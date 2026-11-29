@@ -1,14 +1,12 @@
-# Revisão diária das seções (2026-11-28)
+# Revisão diária das seções (2026-11-29)
 
-**Alertas: 7.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
+**Alertas: 5.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
 
 - SEÇÃO NOVA na gta.wiki: categoria "GTA VI Title Updates" (1 páginas). Decidir: virar seção, dado guardado ou ignorar, e registrar em tools/sections_registry.json.
 - LACUNA em "Characters in GTA VI": a wiki tem e o app não: Dr. Nita, Reagan Carter
-- PÁGINAS NOVAS em "Gameplay in GTA VI": Amateur Hour, AudaCity Stunts, Bad Driver!, Blood Sweat and Gear, Making Gainz, The Last Mile: Backseat Pilot, The Last Mile: Hostile Takeover, The Last Mile: Over and Out, The Last Mile: Passing the Torch, The Last Mile: Stormy Weather, Too Much Baggage, Twist Wrist, Smash, Grab, Veteran Hunted
-- PÁGINAS NOVAS em "Media in GTA VI": Starting From Zero (song)
-- PÁGINAS NOVAS em "Clothing in GTA VI": Clothing in GTA VI/Bargain World
-- PÁGINAS NOVAS em "Organizations in GTA VI": Wildlife Conservation Department
-- PÁGINA MUDOU: "Secrets and Easter Eggs in GTA VI" (revisão 2026-11-27). Rodar o gerador correspondente e conferir.
+- PÁGINAS NOVAS em "Gameplay in GTA VI": Adventures in Babysitting, Cash Injections, Child's Play, Dirty Work, Fresh Evidence, Jason's Stash, Mall Rats, Power Play (GTA VI), Watch It
+- PÁGINAS NOVAS em "Organizations in GTA VI": Vice-Dale County Transit, Vice-Dale Ocean Rescue
+- PÁGINA MUDOU: "Secrets and Easter Eggs in GTA VI" (revisão 2026-11-29). Rodar o gerador correspondente e conferir.
 
 ## Seções da gta.wiki sobre GTA VI (71 categorias)
 
@@ -16,7 +14,7 @@
 |---|---|---|
 | Animals in GTA VI | 54 | covered |
 | Beta changes in GTA VI | 11 | ignored |
-| Beta content in GTA VI | 35 | ignored |
+| Beta content in GTA VI | 38 | ignored |
 | Buildings in GTA VI | 29 | reference |
 | Buildings in GTA VI in Ambrosia | 4 | reference |
 | Buildings in GTA VI in Capri | 6 | reference |
@@ -35,14 +33,14 @@
 | Buildings in GTA VI in the 3D Universe | 1 | reference |
 | Buildings in GTA VI in the Grassrivers | 2 | reference |
 | Buildings in GTA VI in the Leonida Keys | 16 | reference |
-| Businesses in GTA VI | 557 | partial |
-| Characters in GTA VI | 199 | covered |
+| Businesses in GTA VI | 559 | partial |
+| Characters in GTA VI | 217 | covered |
 | Clothing in GTA VI | 5 | partial |
 | Downloadable content in GTA VI | 2 | partial |
 | Features in GTA VI | 2 | partial |
 | GTA VI | 22 | ignored |
 | GTA VI Title Updates | 1 | **NOVA** |
-| Gameplay in GTA VI | 183 | partial |
+| Gameplay in GTA VI | 192 | partial |
 | Images of GTA VI | 0 | ignored |
 | Items in GTA VI | 20 | partial |
 | Locations in GTA VI | 25 | reference |
@@ -54,7 +52,7 @@
 | Locations in GTA VI in Lummox County | 8 | reference |
 | Locations in GTA VI in Mariana County | 22 | reference |
 | Locations in GTA VI in Vice Beach | 8 | reference |
-| Locations in GTA VI in Vice City | 28 | reference |
+| Locations in GTA VI in Vice City | 29 | reference |
 | Locations in GTA VI in Vice-Dale County | 13 | reference |
 | Locations in GTA VI in Waning Sands | 1 | reference |
 | Locations in GTA VI in the 3D Universe | 4 | reference |
@@ -62,13 +60,13 @@
 | Media in GTA VI | 86 | partial |
 | Mission Transcripts in GTA VI | 1 | partial |
 | Navigation templates for GTA VI | 23 | ignored |
-| New content in GTA VI | 1549 | ignored |
+| New content in GTA VI | 1581 | ignored |
 | New pages on GTA VI | 0 | ignored |
-| Organizations in GTA VI | 74 | partial |
+| Organizations in GTA VI | 75 | partial |
 | Properties in GTA VI | 1 | partial |
 | Real-world people credited on GTA VI | 46 | ignored |
-| Returning content in GTA VI | 351 | ignored |
-| Spoilers pertaining to GTA VI | 8 | ignored |
+| Returning content in GTA VI | 356 | ignored |
+| Spoilers pertaining to GTA VI | 10 | ignored |
 | Structures in GTA VI | 0 | reference |
 | Structures in GTA VI in Ambrosia | 1 | reference |
 | Structures in GTA VI in Capri | 0 | reference |
@@ -83,17 +81,16 @@
 | Structures in GTA VI in Vice-Dale County | 24 | reference |
 | Structures in GTA VI in the Leonida Keys | 7 | reference |
 | Upcoming content in GTA VI | 7 | ignored |
-| Vehicles in GTA VI | 347 | covered |
-| Weapons in GTA VI | 72 | covered |
+| Vehicles in GTA VI | 346 | covered |
+| Weapons in GTA VI | 71 | covered |
 
 ## Mudou de tamanho desde o último dia
-- Businesses in GTA VI: 546 → 557
-- Characters in GTA VI: 182 → 199
-- Clothing in GTA VI: 4 → 5
-- Gameplay in GTA VI: 171 → 183
-- Media in GTA VI: 85 → 86
-- Organizations in GTA VI: 73 → 74
-- Vehicles in GTA VI: 349 → 347
+- Businesses in GTA VI: 557 → 559
+- Characters in GTA VI: 199 → 217
+- Gameplay in GTA VI: 183 → 192
+- Organizations in GTA VI: 74 → 75
+- Vehicles in GTA VI: 347 → 346
+- Weapons in GTA VI: 72 → 71
 
 ## Páginas vigiadas
 - Activities in GTA VI: ainda não existe
@@ -106,12 +103,12 @@
 - Gang Operations: ainda não existe
 - Hidden Packages: existe (revisão 2026-11-04)
 - Hobbies in GTA VI: ainda não existe
-- Missions in GTA VI: existe (revisão 2026-11-28)
+- Missions in GTA VI: existe (revisão 2026-11-29)
 - Optional Tasks: ainda não existe
 - Payday Loans: existe (revisão 2026-11-20)
 - Races in GTA VI: ainda não existe
 - Radio stations in GTA VI: ainda não existe
-- Secrets and Easter Eggs in GTA VI: existe (revisão 2026-11-27)
+- Secrets and Easter Eggs in GTA VI: existe (revisão 2026-11-29)
 - Side Missions: existe (revisão 2026-11-25)
 - Smash 'n' Grabs: existe (revisão 2026-11-20)
 - Stick-Ups: ainda não existe

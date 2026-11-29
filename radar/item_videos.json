@@ -1,10 +1,10 @@
 {
- "ts": "2026-11-28",
+ "ts": "2026-11-29",
  "kinds": [
   {
    "kind": "missions",
-   "total": 157,
-   "with_video": 130,
+   "total": 158,
+   "with_video": 132,
    "sample": [
     {
      "item": "Prologue",
@@ -47,7 +47,7 @@
   {
    "kind": "vehicles",
    "total": 329,
-   "with_video": 35,
+   "with_video": 42,
    "sample": [
     {
      "item": "Akane",
@@ -89,7 +89,7 @@
   },
   {
    "kind": "weapons",
-   "total": 69,
+   "total": 68,
    "with_video": 3,
    "sample": [
     {
@@ -141,7 +141,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 21,
+   "with_video": 47,
    "sample": [
     {
      "item": "Hamlet Pawn",
@@ -168,16 +168,16 @@
      "url": "https://www.youtube.com/watch?v=cT8X6dSfn2A"
     },
     {
-     "item": "Legendary Custom Jewelry",
-     "title": "GTA 6 - How To Rob Legendary Custom Jewelry Like  A Pro (No Kills, No Alarm, No Cops)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=YZCYnmt4Jf0"
+     "item": "Peacock",
+     "title": "GTA 6 - Robbing PEACOCK Jewellery Store... Is the Loot Worth It?!",
+     "channel": "Vice City Standard",
+     "url": "https://www.youtube.com/watch?v=37NimeThUZ0"
     },
     {
-     "item": "Avery Pawn",
-     "title": "HIT AVERY PAWN Safe Code In GTA 6",
-     "channel": "How to Everything",
-     "url": "https://www.youtube.com/watch?v=KQa_bHpEXN4"
+     "item": "Crown Jewels",
+     "title": "GTA 6: Crown Jewels Robbery Display Cases & Market Exit",
+     "channel": "Kimani Games",
+     "url": "https://www.youtube.com/watch?v=qCYAn-tGipc"
     }
    ]
   }
@@ -579,6 +579,12 @@
    "channel": "WoW Quests",
    "url": "https://www.youtube.com/watch?v=ZI3xnyRygWo"
   },
+  "m:meet-the-heders": {
+   "id": "0V9G0TffnJ4",
+   "title": "GTA 6 Mission #38 - Meet the Heders (Chapter 3) [Full Walkthrough - PS5 4K]",
+   "channel": "GTA Series Videos",
+   "url": "https://www.youtube.com/watch?v=0V9G0TffnJ4"
+  },
   "m:bumper-to-bumper": {
    "id": "deAU19tjAEY",
    "title": "GTA 6 - Bumper to Bumper (Mentor Yago) - Full Walkthrough",
@@ -669,6 +675,12 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=Q2BVcU-1-mE"
   },
+  "m:mall-rats": {
+   "id": "2zIsWPwvPxs",
+   "title": "Mall Rats Mission Walkthrough | GTA 6 (Grand Theft Auto VI)",
+   "channel": "PerfectParadox",
+   "url": "https://www.youtube.com/watch?v=2zIsWPwvPxs"
+  },
   "m:brother-to-brother": {
    "id": "iqn7xuoTfQU",
    "title": "GTA 6 - Brother To Brother (Back up Yago) - Full Walkthrough",
@@ -747,6 +759,12 @@
    "channel": "Ditech Gaming",
    "url": "https://www.youtube.com/watch?v=b64YxguJB3I"
   },
+  "m:pay-abe-s-fee": {
+   "id": "xPkrbSmMF6Y",
+   "title": "GTA 6 PAY ABE'S FEE NOT SHOWING ON MAP - Where To Find It - Full Guide",
+   "channel": "BOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=xPkrbSmMF6Y"
+  },
   "m:photo-shoot": {
    "id": "JEuQ-674xjM",
    "title": "GTA 6 - Photo/Shoot - Shoot a Promo - Walkthrough Part 90",
@@ -782,12 +800,6 @@
    "title": "#79 GTA 6 Story Mode - Too Much Baggage (Full Walkthrough)",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=jIZjtT_fn3o"
-  },
-  "m:pay-abe-s-fee": {
-   "id": "xPkrbSmMF6Y",
-   "title": "GTA 6 PAY ABE'S FEE NOT SHOWING ON MAP - Where To Find It - Full Guide",
-   "channel": "BOZ and 2 more",
-   "url": "https://www.youtube.com/watch?v=xPkrbSmMF6Y"
   },
   "m:amateur-hour": {
    "id": "JTQNaHNhocQ",
@@ -999,6 +1011,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=VxoMBdmezIY"
   },
+  "v:boomazoom": {
+   "id": "TjBHQryvE1w",
+   "title": "GTA 6 - Spec Ops Boomazoom - Standout Vehicle Location (Swamp Style 8/10)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=TjBHQryvE1w"
+  },
   "v:buccaneer": {
    "id": "6hkHTSKrQtM",
    "title": "How to Get SECRET Albany '65 Buccaneer (Buick Riviera) Car Location in GTA 6! (EASY STEPS)",
@@ -1010,6 +1028,12 @@
    "title": "How to Find SECRET '19 Bravado Buffalo (Dodge Charger) Race Car Location in GTA 6! (Easy Steps)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=pkeisXjBeRw"
+  },
+  "v:caddy": {
+   "id": "s5NuxuDPqro",
+   "title": "GTA 6 - Swampy Sal’s Caddy - Standout Vehicle Location (Swamp Style 9/10)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=s5NuxuDPqro"
   },
   "v:carbonizzare": {
    "id": "VN82s-5tnvE",
@@ -1077,6 +1101,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=QgCrUToF5S0"
   },
+  "v:impaler": {
+   "id": "MW7DdMbNr18",
+   "title": "How to Find SECRET Declasse '20 Impaler Car Location in GTA 6! (RARE Custom Car)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=MW7DdMbNr18"
+  },
   "v:italirsx": {
    "id": "_b3WpGFYh-o",
    "title": "GTA 6 - Grotti Itali RSX Location Guide (Randy's Wish List)",
@@ -1125,6 +1155,18 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=8jy850qN3M4"
   },
+  "v:seasparrow": {
+   "id": "hy04vxJUOMo",
+   "title": "GTA 6 - Bogskimmer Sea Sparrow - Standout Vehicle Location (Swamp Style 2/10)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=hy04vxJUOMo"
+  },
+  "v:stanier": {
+   "id": "45oHwnUhaQU",
+   "title": "How to Find SECRET Vapid '98 Stanier Car Location in GTA 6! (Ford Crown Victoria)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=45oHwnUhaQU"
+  },
   "v:tempesta": {
    "id": "Ip-R_lanfX0",
    "title": "GTA 6 - Pegassi Tempesta Location Guide (Randy's Wish List)",
@@ -1149,11 +1191,23 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=rtB5xz3Swr8"
   },
+  "v:vamos": {
+   "id": "Grwy9htZPC8",
+   "title": "GTA 6 - Declasse Vamos Location Guide (Steal Vehicles for Moses)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=Grwy9htZPC8"
+  },
   "v:vitello": {
    "id": "E4x8uo2kp4A",
    "title": "How to Get Pegassi Vitello in GTA 6! (Secret Lamborghini Supercar Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=E4x8uo2kp4A"
+  },
+  "v:wastelander": {
+   "id": "lz2Ftuq-6SM",
+   "title": "How To Find SECRET HVY Wastelander Truck Location in GTA 6! (Rare Off-Road Vehicle)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=lz2Ftuq-6SM"
   },
   "v:windsordrop": {
    "id": "QpOeEmOFr0c",
@@ -1227,17 +1281,107 @@
    "channel": "GENIX",
    "url": "https://www.youtube.com/watch?v=cT8X6dSfn2A"
   },
+  "h:peacock": {
+   "id": "37NimeThUZ0",
+   "title": "GTA 6 - Robbing PEACOCK Jewellery Store... Is the Loot Worth It?!",
+   "channel": "Vice City Standard",
+   "url": "https://www.youtube.com/watch?v=37NimeThUZ0"
+  },
+  "h:crownjewels": {
+   "id": "qCYAn-tGipc",
+   "title": "GTA 6: Crown Jewels Robbery Display Cases & Market Exit",
+   "channel": "Kimani Games",
+   "url": "https://www.youtube.com/watch?v=qCYAn-tGipc"
+  },
+  "h:vicecitypawn": {
+   "id": "nnTx2MIAZEs",
+   "title": "GTA 6 Vice City Pawn Robbery (Full Run)",
+   "channel": "prestonzen",
+   "url": "https://www.youtube.com/watch?v=nnTx2MIAZEs"
+  },
+  "h:pawnstash": {
+   "id": "oSQyOExOiCs",
+   "title": "GTA 6 Pawn Stash Robbery with the Snap Gun (Full Run)",
+   "channel": "prestonzen",
+   "url": "https://www.youtube.com/watch?v=oSQyOExOiCs"
+  },
+  "h:blancgiroux": {
+   "id": "qUVScaE3TLo",
+   "title": "The Perfect BLANC & GIROUX Jewelry Store Stealth Robbery IN GTA 6.",
+   "channel": "Xerk",
+   "url": "https://www.youtube.com/watch?v=qUVScaE3TLo"
+  },
+  "h:marshal": {
+   "id": "WVcsb2FurF4",
+   "title": "GTA 6: Marshal’s Jewelry Robbery Safe Code, Alarm & CCTV",
+   "channel": "Kimani Games",
+   "url": "https://www.youtube.com/watch?v=WVcsb2FurF4"
+  },
+  "h:casadeempeno": {
+   "id": "zj_9PMPo1A0",
+   "title": "GTA 6 Hit Casa De Empeno Guide, Perfect Heist No Cops, Jewelry Store Robbery Yasmani's Jewelry Jobs",
+   "channel": "Kibbles Gaming",
+   "url": "https://www.youtube.com/watch?v=zj_9PMPo1A0"
+  },
+  "h:rococorich": {
+   "id": "UaHZGpQoH8I",
+   "title": "GTA 6 - Robbing ROCOCO RICH & Outsmarting the Police! (Easy Money)",
+   "channel": "Vice City Standard",
+   "url": "https://www.youtube.com/watch?v=UaHZGpQoH8I"
+  },
   "h:legendarycustomjewelry": {
    "id": "YZCYnmt4Jf0",
    "title": "GTA 6 - How To Rob Legendary Custom Jewelry Like  A Pro (No Kills, No Alarm, No Cops)",
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=YZCYnmt4Jf0"
   },
+  "h:brilliantcuts": {
+   "id": "XphXko-l9yU",
+   "title": "GTA 6 Brilliant Cuts Robbery – All Loot & Easy Getaway",
+   "channel": "Bawsarnold",
+   "url": "https://www.youtube.com/watch?v=XphXko-l9yU"
+  },
+  "h:kowalski": {
+   "id": "X2gid9bgrCE",
+   "title": "GTA 6: Kowalski Jewelry Robbery Safe Code, Alarm & CCTV",
+   "channel": "Kimani Games",
+   "url": "https://www.youtube.com/watch?v=X2gid9bgrCE"
+  },
+  "h:buckjewelrypawn": {
+   "id": "an9z6j8dg-4",
+   "title": "GTA 6 – Jason Robs Buck’s Jewelry & Pawn! Smash and Grab Mission (PS5 Gameplay)",
+   "channel": "WarFuel Gaming",
+   "url": "https://www.youtube.com/watch?v=an9z6j8dg-4"
+  },
   "h:averypawn": {
    "id": "KQa_bHpEXN4",
    "title": "HIT AVERY PAWN Safe Code In GTA 6",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=KQa_bHpEXN4"
+  },
+  "h:florenceco": {
+   "id": "rpWtynAxVYI",
+   "title": "GTA 6 Florence & CO. Robbery - Clean Getaway",
+   "channel": "Wanted Again",
+   "url": "https://www.youtube.com/watch?v=rpWtynAxVYI"
+  },
+  "h:paylineloans247": {
+   "id": "uhOk95lHMPw",
+   "title": "GTA 6 HOW TO CLEAR PAYDAY LOANS STORE PAYLINE LOANS 247 FULL GUIDE #gta6 #grandtheftauto6",
+   "channel": "Christian Konopatzki",
+   "url": "https://www.youtube.com/watch?v=uhOk95lHMPw"
+  },
+  "h:paydayloansstore": {
+   "id": "2Erm3TJAfXQ",
+   "title": "HOW TO ROB PAYDAY LOANS STORE LITTLE CUBA (SAFE, NO ALARM & POLICE) in GTA 6",
+   "channel": "SimDEX",
+   "url": "https://www.youtube.com/watch?v=2Erm3TJAfXQ"
+  },
+  "h:cashflow": {
+   "id": "nz9jQmCEQh4",
+   "title": "GTA 6 Cash Flow Robbery: The 100% Clean Method",
+   "channel": "OnlyLui",
+   "url": "https://www.youtube.com/watch?v=nz9jQmCEQh4"
   },
   "h:manateemotel": {
    "id": "f2T6dmwl_-I",
@@ -1263,6 +1407,12 @@
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=_bM4rxLlmp8"
   },
+  "h:junewarehouse": {
+   "id": "zoSZf1Ztm7A",
+   "title": "GTA 6 - June Warehouse - All Key Valuables - Full Stealth Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=zoSZf1Ztm7A"
+  },
   "h:lacascaramotel": {
    "id": "Ew_tcjbaN_4",
    "title": "GTA 6 - La Cascara Motel All Key Valuables & Safe Code Locations Guide",
@@ -1275,11 +1425,47 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=qEceBVG43lE"
   },
+  "h:stashhouse": {
+   "id": "nS7COVtRl-U",
+   "title": "GTA 6 Stash House Kolt And Associates Robbery Stealth Guide, 100% Port Gellhorn Robbery & Safe Code",
+   "channel": "Kibbles Gaming",
+   "url": "https://www.youtube.com/watch?v=nS7COVtRl-U"
+  },
+  "h:weedgrow": {
+   "id": "bRJ_bsml4Jc",
+   "title": "GTA 6 - Industrial Weed Grow All Key Valuables - Stealth Walkthrough",
+   "channel": "WoW Quests",
+   "url": "https://www.youtube.com/watch?v=bRJ_bsml4Jc"
+  },
+  "h:palmerfishingwarehouse": {
+   "id": "oIL6cShCLso",
+   "title": "GTA 6 - Palmer Fishing Warehouse - All Key Valuables - Full Stealth Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=oIL6cShCLso"
+  },
   "h:watsonbaysafehouse": {
    "id": "RGAZH2mNcGo",
    "title": "GTA 6: Watson Bay Safehouse | Illegal Operation Walkthrough & All Key Valuables",
    "channel": "IGN Guides",
    "url": "https://www.youtube.com/watch?v=RGAZH2mNcGo"
+  },
+  "h:ironsbuildingsupply": {
+   "id": "sflD0jRjMdE",
+   "title": "GTA 6 - Irons Building Supply - All Key Valuables - Full Stealth Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=sflD0jRjMdE"
+  },
+  "h:hogstarsgarage": {
+   "id": "7nlYX-04Ymk",
+   "title": "GTA 6 Hog Stars Garage All Key Valuables (Final Chapter Robbery Opportunity)",
+   "channel": "100% Guides",
+   "url": "https://www.youtube.com/watch?v=7nlYX-04Ymk"
+  },
+  "h:bikerhideout": {
+   "id": "LOCXemKExfk",
+   "title": "HOW TO COMPLETE BIKER HIDEOUT ROBBERY in GTA 6 (FINAL CHAPTER GUIDE)",
+   "channel": "SimDEX",
+   "url": "https://www.youtube.com/watch?v=LOCXemKExfk"
   },
   "h:farmfixmethlab": {
    "id": "3F5sNa7DUQg",
@@ -1287,11 +1473,29 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=3F5sNa7DUQg"
   },
+  "h:parlorapartments": {
+   "id": "lFbenYiHC8k",
+   "title": "GTA 6 - PARLOR APARTMENTS All key valuables Locations (How to clear) | Safe Code combo",
+   "channel": "GuidingLight",
+   "url": "https://www.youtube.com/watch?v=lFbenYiHC8k"
+  },
+  "h:illegalsneakertrade": {
+   "id": "2Xa2mgbRzcU",
+   "title": "GTA 6 - ILLEGAL SNEAKER TRADE All key valuables Locations (How to clear) | Safe Code combo",
+   "channel": "GuidingLight",
+   "url": "https://www.youtube.com/watch?v=2Xa2mgbRzcU"
+  },
   "h:janjakgarage": {
    "id": "28H41l0KP4E",
    "title": "JANJAK'S GARAGE Safe Code In GTA 6 (4444 + Free KZ-59 Rifle)",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=28H41l0KP4E"
+  },
+  "h:southsidetraphouse": {
+   "id": "B3It4YDmos8",
+   "title": "GTA 6 Southside Trap House All Key Valuable Locations (Robbery Opportunity)",
+   "channel": "100% Guides",
+   "url": "https://www.youtube.com/watch?v=B3It4YDmos8"
   },
   "h:kamardevoncommunitycenter": {
    "id": "e-BdBbMnvOs",
@@ -1322,6 +1526,12 @@
    "title": "GTA 6 - Leonida Carrier Warehouse 100% Stealth Walkthrough (Valuables, Safe Code, Drugs, Cash, Guns)",
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=hGpW7_dahCU"
+  },
+  "h:chatfieldstoragelogistics": {
+   "id": "4vYrde4Ekj4",
+   "title": "GTA 6 - Chatfield Storage & Logistics - All Key Valuables & Safe Code Locations Guide",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=4vYrde4Ekj4"
   },
   "h:backroomweedfront": {
    "id": "vhukHTikyQI",

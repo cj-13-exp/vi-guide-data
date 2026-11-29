@@ -1,11 +1,11 @@
 {
- "ts": "2026-11-28T07:01:15Z",
- "since": "2026-11-27T07:06:02Z",
+ "ts": "2026-11-29T06:58:09Z",
+ "since": "2026-11-28T07:01:15Z",
  "pages": [
   {
-   "title": "Amateur Hour",
-   "thumb": "https://gta.wiki/images/thumb/AmateurHour-GTAVI-Thumbnail.png/320px-AmateurHour-GTAVI-Thumbnail.png?ecdbf",
-   "image": "AmateurHour-GTAVI-Thumbnail.png",
+   "title": "Adventures in Babysitting",
+   "thumb": "https://gta.wiki/images/thumb/AdventuresInBabysitting-GTAVI-Thumbnail.png/320px-AdventuresInBabysitting-GTAVI-Thumbnail.png?46dcf",
+   "image": "AdventuresInBabysitting-GTAVI-Thumbnail.png",
    "created": "2026-11-28",
    "group": "atividade",
    "cats": [
@@ -16,48 +16,14 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2726,
-   "url": "https://gta.wiki/wiki/Amateur_Hour"
+   "size": 5843,
+   "url": "https://gta.wiki/wiki/Adventures_in_Babysitting"
   },
   {
-   "title": "Bad Driver!",
-   "thumb": "https://gta.wiki/images/thumb/BadDriver-GTAVI-Mission.png/320px-BadDriver-GTAVI-Mission.png?4898a",
-   "image": "BadDriver-GTAVI-Mission.png",
-   "created": "2026-11-27",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2445,
-   "url": "https://gta.wiki/wiki/Bad_Driver%21"
-  },
-  {
-   "title": "Bargain World",
+   "title": "Bravo Security",
    "thumb": "",
    "image": "",
-   "created": "2026-11-27",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Port Gellhorn"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1641,
-   "url": "https://gta.wiki/wiki/Bargain_World"
-  },
-  {
-   "title": "Basix",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-27",
+   "created": "2026-11-28",
    "group": "empresa",
    "cats": [
     "Businesses in GTA VI"
@@ -67,13 +33,30 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1727,
-   "url": "https://gta.wiki/wiki/Basix"
+   "size": 1518,
+   "url": "https://gta.wiki/wiki/Bravo_Security"
   },
   {
-   "title": "Blood Sweat and Gear",
+   "title": "Camila Fuentes",
    "thumb": "",
    "image": "",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 5934,
+   "url": "https://gta.wiki/wiki/Camila_Fuentes"
+  },
+  {
+   "title": "Cash Injections",
+   "thumb": "https://gta.wiki/images/thumb/CashInjections-GTAVI-Thumbnail.png/320px-CashInjections-GTAVI-Thumbnail.png?a7272",
+   "image": "CashInjections-GTAVI-Thumbnail.png",
    "created": "2026-11-28",
    "group": "atividade",
    "cats": [
@@ -84,14 +67,31 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1554,
-   "url": "https://gta.wiki/wiki/Blood_Sweat_and_Gear"
+   "size": 2951,
+   "url": "https://gta.wiki/wiki/Cash_Injections"
   },
   {
-   "title": "Brian Bradley",
-   "thumb": "https://gta.wiki/images/thumb/BrianBradley-GTAVI-Portrait.png/320px-BrianBradley-GTAVI-Portrait.png?be9cd",
-   "image": "BrianBradley-GTAVI-Portrait.png",
-   "created": "2026-11-27",
+   "title": "Child's Play",
+   "thumb": "https://gta.wiki/images/thumb/Child%27splay-GTAVI-Thumbnail.png/320px-Child%27splay-GTAVI-Thumbnail.png?d55f5",
+   "image": "Child'splay-GTAVI-Thumbnail.png",
+   "created": "2026-11-29",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 5871,
+   "url": "https://gta.wiki/wiki/Child%27s_Play"
+  },
+  {
+   "title": "DJ Pretzel",
+   "thumb": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity13.jpg/320px-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity13.jpg?3341f",
+   "image": "OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity13.jpg",
+   "created": "2026-11-28",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -101,14 +101,14 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1640,
-   "url": "https://gta.wiki/wiki/Brian_Bradley"
+   "size": 1807,
+   "url": "https://gta.wiki/wiki/DJ_Pretzel"
   },
   {
-   "title": "Dave Ling",
-   "thumb": "https://gta.wiki/images/thumb/DaveLing-GTAVI-Portrait.png/320px-DaveLing-GTAVI-Portrait.png?74f5f",
-   "image": "DaveLing-GTAVI-Portrait.png",
-   "created": "2026-11-27",
+   "title": "Denise (Hank's Waffles)",
+   "thumb": "https://gta.wiki/images/thumb/Denise-GTAVI-Portrait.png/320px-Denise-GTAVI-Portrait.png?1ab81",
+   "image": "Denise-GTAVI-Portrait.png",
+   "created": "2026-11-28",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -118,353 +118,386 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1549,
-   "url": "https://gta.wiki/wiki/Dave_Ling"
+   "size": 1117,
+   "url": "https://gta.wiki/wiki/Denise_%28Hank%27s_Waffles%29"
   },
   {
-   "title": "Derrieair",
+   "title": "Dirty Work",
+   "thumb": "https://gta.wiki/images/thumb/DirtyWork-GTAVI-Thumbnail.png/320px-DirtyWork-GTAVI-Thumbnail.png?244aa",
+   "image": "DirtyWork-GTAVI-Thumbnail.png",
+   "created": "2026-11-28",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3160,
+   "url": "https://gta.wiki/wiki/Dirty_Work"
+  },
+  {
+   "title": "Donatello Lambrini",
+   "thumb": "https://gta.wiki/images/thumb/DonatelloLambrini-GTAVI-Portrait.png/320px-DonatelloLambrini-GTAVI-Portrait.png?2505b",
+   "image": "DonatelloLambrini-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1915,
+   "url": "https://gta.wiki/wiki/Donatello_Lambrini"
+  },
+  {
+   "title": "El Gallo",
+   "thumb": "https://gta.wiki/images/thumb/ElGallo-GTAVI-Portrait.png/320px-ElGallo-GTAVI-Portrait.png?3d52a",
+   "image": "ElGallo-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1448,
+   "url": "https://gta.wiki/wiki/El_Gallo"
+  },
+  {
+   "title": "Fresh Evidence",
+   "thumb": "https://gta.wiki/images/thumb/FreshEvidence-GTAVI-Thumbnail.png/320px-FreshEvidence-GTAVI-Thumbnail.png?2ff81",
+   "image": "FreshEvidence-GTAVI-Thumbnail.png",
+   "created": "2026-11-29",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3957,
+   "url": "https://gta.wiki/wiki/Fresh_Evidence"
+  },
+  {
+   "title": "Gabby",
+   "thumb": "https://gta.wiki/images/thumb/Gabby-GTAVI-Portrait.png/320px-Gabby-GTAVI-Portrait.png?2505b",
+   "image": "Gabby-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1547,
+   "url": "https://gta.wiki/wiki/Gabby"
+  },
+  {
+   "title": "Gustavo Herrera",
+   "thumb": "https://gta.wiki/images/thumb/GustavoHerrera-GTAVI-Portrait.png/320px-GustavoHerrera-GTAVI-Portrait.png?220d8",
+   "image": "GustavoHerrera-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3700,
+   "url": "https://gta.wiki/wiki/Gustavo_Herrera"
+  },
+  {
+   "title": "Harper (GTA VI)",
+   "thumb": "https://gta.wiki/images/thumb/Harper-GTAVI-Portrait.png/320px-Harper-GTAVI-Portrait.png?e7366",
+   "image": "Harper-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1220,
+   "url": "https://gta.wiki/wiki/Harper_%28GTA_VI%29"
+  },
+  {
+   "title": "Hector",
+   "thumb": "https://gta.wiki/images/thumb/Hector-GTAVI-Portrait.png/320px-Hector-GTAVI-Portrait.png?7739e",
+   "image": "Hector-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1283,
+   "url": "https://gta.wiki/wiki/Hector"
+  },
+  {
+   "title": "Jason's Stash",
+   "thumb": "https://gta.wiki/images/thumb/Stash-GTAVI.png/320px-Stash-GTAVI.png?8e504",
+   "image": "Stash-GTAVI.png",
+   "created": "2026-11-28",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI",
+    "Spoilers pertaining to GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1369,
+   "url": "https://gta.wiki/wiki/Jason%27s_Stash"
+  },
+  {
+   "title": "Javier (Hank's Waffles)",
+   "thumb": "https://gta.wiki/images/thumb/Javier-GTAVI-Portrait.png/320px-Javier-GTAVI-Portrait.png?5f53c",
+   "image": "Javier-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1130,
+   "url": "https://gta.wiki/wiki/Javier_%28Hank%27s_Waffles%29"
+  },
+  {
+   "title": "Kordell Grant",
+   "thumb": "https://gta.wiki/images/thumb/KordellGrant-GTAVI-Portrait.png/320px-KordellGrant-GTAVI-Portrait.png?244b5",
+   "image": "KordellGrant-GTAVI-Portrait.png",
+   "created": "2026-11-29",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3600,
+   "url": "https://gta.wiki/wiki/Kordell_Grant"
+  },
+  {
+   "title": "Lanhua",
+   "thumb": "",
+   "image": "",
+   "created": "2026-11-28",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1651,
+   "url": "https://gta.wiki/wiki/Lanhua"
+  },
+  {
+   "title": "Mall Rats",
+   "thumb": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval13.jpg/320px-OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval13.jpg?360d6",
+   "image": "OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval13.jpg",
+   "created": "2026-11-28",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2950,
+   "url": "https://gta.wiki/wiki/Mall_Rats"
+  },
+  {
+   "title": "Mitch Grubbler",
+   "thumb": "https://gta.wiki/images/thumb/MitchGrubbler-GTAVI-Portrait.png/320px-MitchGrubbler-GTAVI-Portrait.png?bdeac",
+   "image": "MitchGrubbler-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1220,
+   "url": "https://gta.wiki/wiki/Mitch_Grubbler"
+  },
+  {
+   "title": "Nate Bozer",
+   "thumb": "https://gta.wiki/images/thumb/NateBozer-GTAVI-Portrait.png/320px-NateBozer-GTAVI-Portrait.png?a16f1",
+   "image": "NateBozer-GTAVI-Portrait.png",
+   "created": "2026-11-29",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3423,
+   "url": "https://gta.wiki/wiki/Nate_Bozer"
+  },
+  {
+   "title": "Nikki (GTA VI)",
+   "thumb": "https://gta.wiki/images/thumb/Nikki-GTAVI-Portrait.png/320px-Nikki-GTAVI-Portrait.png?f23f9",
+   "image": "Nikki-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1613,
+   "url": "https://gta.wiki/wiki/Nikki_%28GTA_VI%29"
+  },
+  {
+   "title": "Power Play (GTA VI)",
+   "thumb": "https://gta.wiki/images/thumb/PowerPlay-GTAVI-Thumbnail.png/320px-PowerPlay-GTAVI-Thumbnail.png?0080b",
+   "image": "PowerPlay-GTAVI-Thumbnail.png",
+   "created": "2026-11-29",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4894,
+   "url": "https://gta.wiki/wiki/Power_Play_%28GTA_VI%29"
+  },
+  {
+   "title": "Rafa de León Navarro",
+   "thumb": "https://gta.wiki/images/thumb/RafaDeLe%C3%B3nNavarro-GTAVI-Portrait.png/320px-RafaDeLe%C3%B3nNavarro-GTAVI-Portrait.png?2b1af",
+   "image": "RafaDeLeónNavarro-GTAVI-Portrait.png",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3112,
+   "url": "https://gta.wiki/wiki/Rafa_de_Le%C3%B3n_Navarro"
+  },
+  {
+   "title": "Raina Koleva",
+   "thumb": "https://gta.wiki/images/thumb/RainaKoleva-GTAVI-Portrait.png/320px-RainaKoleva-GTAVI-Portrait.png?3d4f6",
+   "image": "RainaKoleva-GTAVI-Portrait.png",
+   "created": "2026-11-29",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2015,
+   "url": "https://gta.wiki/wiki/Raina_Koleva"
+  },
+  {
+   "title": "Ratero Quintana",
+   "thumb": "",
+   "image": "",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1392,
+   "url": "https://gta.wiki/wiki/Ratero_Quintana"
+  },
+  {
+   "title": "Rocco (dealer)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-11-28",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1680,
+   "url": "https://gta.wiki/wiki/Rocco_%28dealer%29"
+  },
+  {
+   "title": "San Fierro Mammoths",
    "thumb": "",
    "image": "",
    "created": "2026-11-28",
    "group": "outro",
-   "cats": [
-    "Returning content in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1177,
-   "url": "https://gta.wiki/wiki/Derrieair"
-  },
-  {
-   "title": "Francisco Delgado",
-   "thumb": "https://gta.wiki/images/thumb/FranciscoDelgado-GTAVI-Portrait.png/320px-FranciscoDelgado-GTAVI-Portrait.png?60ee8",
-   "image": "FranciscoDelgado-GTAVI-Portrait.png",
-   "created": "2026-11-28",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1430,
-   "url": "https://gta.wiki/wiki/Francisco_Delgado"
-  },
-  {
-   "title": "GTF",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-27",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1055,
-   "url": "https://gta.wiki/wiki/GTF"
-  },
-  {
-   "title": "Geraldo Garcia",
-   "thumb": "https://gta.wiki/images/thumb/GeraldoGarcia-GTAVI-Portrait.png/320px-GeraldoGarcia-GTAVI-Portrait.png?e2c20",
-   "image": "GeraldoGarcia-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1568,
-   "url": "https://gta.wiki/wiki/Geraldo_Garcia"
-  },
-  {
-   "title": "Grower's Glory",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-27",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
+   "cats": [],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1882,
-   "url": "https://gta.wiki/wiki/Grower%27s_Glory"
+   "size": 1175,
+   "url": "https://gta.wiki/wiki/San_Fierro_Mammoths"
   },
   {
-   "title": "HCI Representative",
-   "thumb": "https://gta.wiki/images/thumb/HCIRepresentative-GTAVI-Portrait.png/320px-HCIRepresentative-GTAVI-Portrait.png?3c090",
-   "image": "HCIRepresentative-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1760,
-   "url": "https://gta.wiki/wiki/HCI_Representative"
-  },
-  {
-   "title": "Hannah Garcia",
-   "thumb": "https://gta.wiki/images/thumb/HannahGarcia-GTAVI-Portrait.png/320px-HannahGarcia-GTAVI-Portrait.png?73842",
-   "image": "HannahGarcia-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1501,
-   "url": "https://gta.wiki/wiki/Hannah_Garcia"
-  },
-  {
-   "title": "Jerry Turner",
-   "thumb": "https://gta.wiki/images/thumb/JerryTurner-GTAVI-Portrait.png/320px-JerryTurner-GTAVI-Portrait.png?73842",
-   "image": "JerryTurner-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1968,
-   "url": "https://gta.wiki/wiki/Jerry_Turner"
-  },
-  {
-   "title": "Jo-Beth Farlane",
-   "thumb": "https://gta.wiki/images/thumb/JoBethFarlane-GTAVI-Portrait.png/320px-JoBethFarlane-GTAVI-Portrait.png?74f5f",
-   "image": "JoBethFarlane-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1657,
-   "url": "https://gta.wiki/wiki/Jo-Beth_Farlane"
-  },
-  {
-   "title": "Juanita Ortega",
-   "thumb": "https://gta.wiki/images/thumb/JuanitaOrtega-GTAVI-Portrait.png/320px-JuanitaOrtega-GTAVI-Portrait.png?73842",
-   "image": "JuanitaOrtega-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1980,
-   "url": "https://gta.wiki/wiki/Juanita_Ortega"
-  },
-  {
-   "title": "L20S",
-   "thumb": "https://gta.wiki/images/thumb/L20S-GTAVI-FrontQuarter.png/320px-L20S-GTAVI-FrontQuarter.png?3e9c9",
-   "image": "L20S-GTAVI-FrontQuarter.png",
-   "created": "2026-11-27",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2402,
-   "url": "https://gta.wiki/wiki/L20S"
-  },
-  {
-   "title": "Making Gainz",
-   "thumb": "https://gta.wiki/images/thumb/MakingGainz-GTAVI-Thumbnail.png/320px-MakingGainz-GTAVI-Thumbnail.png?52493",
-   "image": "MakingGainz-GTAVI-Thumbnail.png",
-   "created": "2026-11-27",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 4554,
-   "url": "https://gta.wiki/wiki/Making_Gainz"
-  },
-  {
-   "title": "Marissa Tercio",
-   "thumb": "https://gta.wiki/images/thumb/MarissaTercio-GTAVI-Portrait.png/320px-MarissaTercio-GTAVI-Portrait.png?74f5f",
-   "image": "MarissaTercio-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1371,
-   "url": "https://gta.wiki/wiki/Marissa_Tercio"
-  },
-  {
-   "title": "Mike Jimenez",
-   "thumb": "https://gta.wiki/images/thumb/MikeJimenez-GTAVI-Portrait.png/320px-MikeJimenez-GTAVI-Portrait.png?8f300",
-   "image": "MikeJimenez-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1997,
-   "url": "https://gta.wiki/wiki/Mike_Jimenez"
-  },
-  {
-   "title": "Mitch Farlane",
-   "thumb": "https://gta.wiki/images/thumb/MitchFarlane-GTAVI-Portrait.png/320px-MitchFarlane-GTAVI-Portrait.png?74f5f",
-   "image": "MitchFarlane-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1664,
-   "url": "https://gta.wiki/wiki/Mitch_Farlane"
-  },
-  {
-   "title": "Paradise Taxi",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-28",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1709,
-   "url": "https://gta.wiki/wiki/Paradise_Taxi"
-  },
-  {
-   "title": "Pilot Pete",
-   "thumb": "https://gta.wiki/images/thumb/PilotPete-GTAVI-Portrait.png/320px-PilotPete-GTAVI-Portrait.png?c0b1a",
-   "image": "PilotPete-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 7254,
-   "url": "https://gta.wiki/wiki/Pilot_Pete"
-  },
-  {
-   "title": "Pißwasser Nein Merchandise Man",
-   "thumb": "https://gta.wiki/images/thumb/PisswasserNeinMerchandiseMan-GTAVI-Portrait.png/320px-PisswasserNeinMerchandiseMan-GTAVI-Portrait.png?d7f0f",
-   "image": "PisswasserNeinMerchandiseMan-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2494,
-   "url": "https://gta.wiki/wiki/Pi%C3%9Fwasser_Nein_Merchandise_Man"
-  },
-  {
-   "title": "Starting From Zero (song)",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-27",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1597,
-   "url": "https://gta.wiki/wiki/Starting_From_Zero_%28song%29"
-  },
-  {
-   "title": "The Last Mile: Backseat Pilot",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-27",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2093,
-   "url": "https://gta.wiki/wiki/The_Last_Mile%3A_Backseat_Pilot"
-  },
-  {
-   "title": "The Last Mile: Hostile Takeover",
-   "thumb": "",
-   "image": "",
+   "title": "Watch It",
+   "thumb": "https://gta.wiki/images/thumb/WatchIt-GTAVI-Thumbnail.png/320px-WatchIt-GTAVI-Thumbnail.png?bbf0d",
+   "image": "WatchIt-GTAVI-Thumbnail.png",
    "created": "2026-11-28",
    "group": "atividade",
    "cats": [
@@ -475,127 +508,8 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2105,
-   "url": "https://gta.wiki/wiki/The_Last_Mile%3A_Hostile_Takeover"
-  },
-  {
-   "title": "The Last Mile: Over and Out",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-28",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2108,
-   "url": "https://gta.wiki/wiki/The_Last_Mile%3A_Over_and_Out"
-  },
-  {
-   "title": "The Last Mile: Passing the Torch",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-27",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2555,
-   "url": "https://gta.wiki/wiki/The_Last_Mile%3A_Passing_the_Torch"
-  },
-  {
-   "title": "The Last Mile: Stormy Weather",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-28",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1924,
-   "url": "https://gta.wiki/wiki/The_Last_Mile%3A_Stormy_Weather"
-  },
-  {
-   "title": "Too Much Baggage",
-   "thumb": "https://gta.wiki/images/thumb/TooMuchBaggage-GTAVI-Thumbnail.png/320px-TooMuchBaggage-GTAVI-Thumbnail.png?03a4e",
-   "image": "TooMuchBaggage-GTAVI-Thumbnail.png",
-   "created": "2026-11-28",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3208,
-   "url": "https://gta.wiki/wiki/Too_Much_Baggage"
-  },
-  {
-   "title": "Twist Wrist, Smash, Grab",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-27",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3011,
-   "url": "https://gta.wiki/wiki/Twist_Wrist%2C_Smash%2C_Grab"
-  },
-  {
-   "title": "Wildlife Conservation Department",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-28",
-   "group": "organizacao",
-   "cats": [
-    "Organizations in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1409,
-   "url": "https://gta.wiki/wiki/Wildlife_Conservation_Department"
-  },
-  {
-   "title": "Yolanda",
-   "thumb": "https://gta.wiki/images/thumb/Yolanda-GTAVI-Portrait.png/320px-Yolanda-GTAVI-Portrait.png?26f3e",
-   "image": "Yolanda-GTAVI-Portrait.png",
-   "created": "2026-11-27",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1184,
-   "url": "https://gta.wiki/wiki/Yolanda"
+   "size": 3189,
+   "url": "https://gta.wiki/wiki/Watch_It"
   }
  ]
 }
