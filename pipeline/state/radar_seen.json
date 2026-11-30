@@ -216,7 +216,7 @@
 },
 "truffadethrax": {
 "first": "2026-11-24",
-"last": "2026-11-28",
+"last": "2026-11-30",
 "subject": "Truffade Thrax"
 },
 "stripclubs": {
@@ -267,7 +267,7 @@
 "effigy": {
 "first": "2026-11-24",
 "last": "2026-11-24",
-"subject": "Effigy"
+"subject": "effigy"
 },
 "ufoencounter": {
 "first": "2026-11-24",
@@ -287,7 +287,7 @@
 "pegassitempesta": {
 "first": "2026-11-24",
 "last": "2026-11-25",
-"subject": "Pegassi Tempesta"
+"subject": "- Pegassi Tempesta"
 },
 "pegassitoros": {
 "first": "2026-11-24",
@@ -362,7 +362,7 @@
 "buckinghamwindsordrop": {
 "first": "2026-11-24",
 "last": "2026-11-25",
-"subject": "Buckingham Windsor Drop"
+"subject": "- Buckingham Windsor Drop"
 },
 "theminleonida": {
 "first": "2026-11-24",
@@ -412,7 +412,7 @@
 "picciafuria": {
 "first": "2026-11-24",
 "last": "2026-11-25",
-"subject": "Piccia Furia Supercar"
+"subject": "- Piccia Furia"
 },
 "cutofftool": {
 "first": "2026-11-24",
@@ -427,7 +427,7 @@
 "ascotparagon": {
 "first": "2026-11-24",
 "last": "2026-11-24",
-"subject": "Ascot Paragon Car"
+"subject": "Ascot Paragon"
 },
 "missingperson": {
 "first": "2026-11-24",
@@ -567,11 +567,11 @@
 "inveterocoquetted10": {
 "first": "2026-11-24",
 "last": "2026-11-25",
-"subject": "Invetero Coquette D10"
+"subject": "Invetero Coquette D10 Supercar"
 },
 "fastest": {
 "first": "2026-11-24",
-"last": "2026-11-24",
+"last": "2026-11-29",
 "subject": "Fastest Car"
 },
 "vapid55stainer": {
@@ -1041,7 +1041,7 @@
 },
 "serialkiller": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-11-29",
 "subject": "serial killer"
 },
 "holdofthem": {
@@ -1126,7 +1126,7 @@
 },
 "junewarehouserobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-24",
+"last": "2026-11-26",
 "subject": "June Warehouse Robbery Key Valuables"
 },
 "meditation": {
@@ -1191,7 +1191,7 @@
 },
 "illegalgoodsstorerobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-22",
+"last": "2026-11-25",
 "subject": "Illegal Goods Store Robbery Key Valuables"
 },
 "casaguardiarobberykeyvaluables": {
@@ -1236,8 +1236,8 @@
 },
 "1010mural": {
 "first": "2026-11-24",
-"last": "2026-11-22",
-"subject": "1010 Mural"
+"last": "2026-11-30",
+"subject": "1010 Car Mural"
 },
 "ultimateeditionrewards": {
 "first": "2026-11-24",
@@ -1401,7 +1401,7 @@
 },
 "peeweesbillboards": {
 "first": "2026-11-24",
-"last": "2026-11-24",
+"last": "2026-11-29",
 "subject": "Peewees Billboards"
 },
 "1010murals": {
@@ -1576,8 +1576,8 @@
 },
 "luxurywatches": {
 "first": "2026-11-24",
-"last": "2026-11-24",
-"subject": "LUXURY WATCHES)"
+"last": "2026-11-30",
+"subject": "Luxury Watches"
 },
 "mclarensenna": {
 "first": "2026-11-24",
@@ -1646,7 +1646,7 @@
 },
 "mario": {
 "first": "2026-11-24",
-"last": "2026-11-25",
+"last": "2026-11-28",
 "subject": "Mario"
 },
 "2radiostationssniperoflaperle": {
@@ -1846,7 +1846,7 @@
 },
 "teenagemutantninjaturtles": {
 "first": "2026-11-25",
-"last": "2026-11-24",
+"last": "2026-11-29",
 "subject": "Teenage Mutant Ninja Turtles"
 },
 "cursedknife": {
@@ -1882,7 +1882,7 @@
 "marioandluigihats": {
 "first": "2026-11-25",
 "last": "2026-11-27",
-"subject": "Mario and Luigi Hats"
+"subject": "Mario and Luigi hats"
 },
 "theresupermario": {
 "first": "2026-11-25",
@@ -1991,7 +1991,7 @@
 },
 "hurricanes": {
 "first": "2026-11-25",
-"last": "2026-11-27",
+"last": "2026-11-29",
 "subject": "hurricanes"
 },
 "brooksboatworkssafe": {
@@ -2001,7 +2001,7 @@
 },
 "animalsandwildlifespawn": {
 "first": "2026-11-25",
-"last": "2026-11-25",
+"last": "2026-11-27",
 "subject": "Animals And Wildlife Spawn"
 },
 "kittylitterlab": {
@@ -2431,7 +2431,7 @@
 },
 "snapmaticanimal": {
 "first": "2026-11-25",
-"last": "2026-11-26",
+"last": "2026-11-27",
 "subject": "Snapmatic Animal"
 },
 "findpeeweesbillboards": {
@@ -2487,7 +2487,7 @@
 "ghostbusters": {
 "first": "2026-11-25",
 "last": "2026-11-24",
-"subject": "Ghostbusters"
+"subject": "Ghost Busters Car"
 },
 "18legendaryshotgun": {
 "first": "2026-11-25",
@@ -3491,7 +3491,7 @@
 },
 "scarface": {
 "first": "2026-11-27",
-"last": "2026-11-25",
+"last": "2026-11-29",
 "subject": "Scarface"
 },
 "tinyarthurmorgan": {
@@ -3531,7 +3531,7 @@
 },
 "dearthurmorgan": {
 "first": "2026-11-27",
-"last": "2026-11-27",
+"last": "2026-11-29",
 "subject": "easter egg de Arthur Morgan"
 },
 "cadauma": {
@@ -3811,7 +3811,7 @@
 },
 "uniquesnapmaticanimal": {
 "first": "2026-11-28",
-"last": "2026-11-27",
+"last": "2026-11-30",
 "subject": "Unique Snapmatic Animal"
 },
 "kentonsets": {
@@ -4047,7 +4047,7 @@
 "modshop": {
 "first": "2026-11-29",
 "last": "2026-11-28",
-"subject": "Mod Shop"
+"subject": "CAR MOD SHOP"
 },
 "andstealrare": {
 "first": "2026-11-29",
@@ -4286,17 +4286,17 @@
 },
 "magazinetattoos": {
 "first": "2026-11-29",
-"last": "2026-11-27",
+"last": "2026-11-30",
 "subject": "Magazine Tattoos"
 },
 "jasonmagazinestyles": {
 "first": "2026-11-29",
-"last": "2026-11-27",
+"last": "2026-11-30",
 "subject": "Jason's Magazine Styles"
 },
 "luciamagazinestyles": {
 "first": "2026-11-29",
-"last": "2026-11-27",
+"last": "2026-11-30",
 "subject": "Lucia's Magazine Styles"
 },
 "36jackofheartscollectable": {
@@ -4403,5 +4403,325 @@
 "first": "2026-11-29",
 "last": "2026-11-26",
 "subject": "$25K ROLLS-ROYCE"
+},
+"mostincredible": {
+"first": "2026-11-30",
+"last": "2026-11-28",
+"subject": "Most Incredible"
+},
+"familiararnoldschwarzenegger": {
+"first": "2026-11-30",
+"last": "2026-11-23",
+"subject": "Familiar Arnold Schwarzenegger"
+},
+"undeadnightmare": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Undead Nightmare"
+},
+"paulwalkergreenmitsubishieclipse": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Paul Walker's Green Mitsubishi Eclipse"
+},
+"finalfantasy7": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Final Fantasy 7"
+},
+"freer32nissanskylinegtrclone": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "free R32 Nissan Skyline GT-R clone"
+},
+"freeducatihondaandkawasakilookalikes": {
+"first": "2026-11-30",
+"last": "2026-11-28",
+"subject": "Free Ducati, Honda And Kawasaki Lookalikes"
+},
+"novaautojunkyardkeyvaluables": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Nova Auto Junkyard Key Valuables"
+},
+"stashhousekeyvaluables": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Stash House Key Valuables"
+},
+"vespucciisland": {
+"first": "2026-11-30",
+"last": "2026-11-25",
+"subject": "Vespucci Island"
+},
+"chapter3freepfistergrowler": {
+"first": "2026-11-30",
+"last": "2026-11-24",
+"subject": "Chapter 3's free Pfister Growler"
+},
+"goldbenefactorgildeddubsta": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Gold Benefactor Gilded Dubsta"
+},
+"junewarehousekeyvaluables": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "June Warehouse Key Valuables"
+},
+"wherearebesttattooshops": {
+"first": "2026-11-30",
+"last": "2026-11-27",
+"subject": "Where are the best tattoo shops"
+},
+"luresfish": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Lures & Fish"
+},
+"fighterjet": {
+"first": "2026-11-30",
+"last": "2026-11-27",
+"subject": "Fighter Jet"
+},
+"9legendary": {
+"first": "2026-11-30",
+"last": "2026-11-28",
+"subject": "9 Legendary"
+},
+"vicecitymanateescollectiblecard": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Vice City Manatees Collectible Card"
+},
+"lossantospounderscollectiblecard": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Los Santos Pounders Collectible Card"
+},
+"lapolillanegrakz59": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "LA POLILLA NEGRA KZ-59"
+},
+"goldonshootingranges": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Gold on the Shooting Ranges"
+},
+"maxmoneyoncreditcheckmission": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Max Money on Credit Check Mission"
+},
+"andrewnodesuperchargedversion": {
+"first": "2026-11-30",
+"last": "2026-11-26",
+"subject": "Andrew Node's supercharged version"
+},
+"fastcash": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "fast cash"
+},
+"raulpegassitempestainchapter4": {
+"first": "2026-11-30",
+"last": "2026-11-28",
+"subject": "Raul's Pegassi Tempesta in Chapter 4"
+},
+"creepyphotosmissingpersonssidemission": {
+"first": "2026-11-30",
+"last": "2026-11-23",
+"subject": "Creepy Photos Missing Persons side mission"
+},
+"mushroomtripmazeforpermastaminaboost": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Mushroom Trip Maze for Perma Stamina Boost"
+},
+"treasure": {
+"first": "2026-11-30",
+"last": "2026-11-28",
+"subject": "Treasure"
+},
+"bravadodevilropegauntlet": {
+"first": "2026-11-30",
+"last": "2026-11-25",
+"subject": "Bravado Devil's Rope Gauntlet"
+},
+"fishtypes": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "fish types"
+},
+"todasasrevistasdetatuagemsecretasdojogo": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "todas as revistas de tatuagem secretas do jogo"
+},
+"todasastatuagensderevista": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "todas as Tatuagens de Revista"
+},
+"wyman": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Wyman Car"
+},
+"20jewelrystore": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "20 Jewelry Store"
+},
+"todososrelgiosdeluxodojogo": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "todos os relógios de luxo do jogo"
+},
+"45revistasde": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "45 revistas de"
+},
+"racechallengegoldmedals": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Race Challenge Gold Medals &"
+},
+"18delightsdancerscard": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "18 Delights Dancers Card"
+},
+"24lossantoscorkerscard": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "24 Los Santos Corkers Card"
+},
+"safecrackingminigameeasiestmethod": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Safe Cracking Mini Game (EASIEST METHOD)"
+},
+"wymanclassicpart": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "EVERY WYMAN CLASSIC CAR PART"
+},
+"cargobob": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "CARGOBOB"
+},
+"bloodsweatandgear": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "BLOOD SWEAT AND GEAR"
+},
+"date": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "DATE"
+},
+"felipe": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "FELIPE"
+},
+"88driveshaftfamousstandout": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "8/8 Driveshaft Famous - Standout Vehicle"
+},
+"alien": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Alien"
+},
+"perfectcartelheistinchapter3goodending50000": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Perfect Cartel Heist in Chapter 3 (Good Ending / +$50,000)"
+},
+"baeluxeobeyanimusaudirs7": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Bae-Luxe's SECRET Obey Animus (Audi RS7)"
+},
+"meetandyeasysteps": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "& Meet Andy  —  Easy Steps)"
+},
+"1998chevroletexpressvandeclasse98burrito": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "1998 Chevrolet Express Van (Declasse '98 Burrito)"
+},
+"rauleasysteps": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Raul  —  EASY STEPS)"
+},
+"takeoutkittylittermissionsaltonlab": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Take Out Kitty Litter Mission & Salton Lab"
+},
+"takeoutkittylittermissionbalserolab": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Take Out Kitty Litter Mission & Balsero Lab"
+},
+"canetoadnutrianilemonitor": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Cane Toad, Nutria & Nile Monitor"
+},
+"bretcanetoadvenomglandsmission": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Bret's Cane Toad Venom Glands Mission"
+},
+"bravadobogan": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Bravado Bogan Car"
+},
+"karin98feroci": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Karin '98 Feroci Car"
+},
+"bravado07buffalododgecharger": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Bravado '07 Buffalo (Dodge Charger)"
+},
+"roxyatpartyhouse": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Roxy at the Party House"
+},
+"undergroundcloninglab": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Underground Cloning Lab"
+},
+"tmntsewer": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "TMNT Sewer"
+},
+"maxromancelevelfast": {
+"first": "2026-11-30",
+"last": "2026-11-30",
+"subject": "Max Romance Level FAST"
+},
+"ocelotjugularforrandywishlistspawn": {
+"first": "2026-11-30",
+"last": "2026-11-29",
+"subject": "Ocelot Jugular For Randy's Wish List (Spawn Location)"
 }
 }

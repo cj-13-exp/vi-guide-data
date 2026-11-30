@@ -1,10 +1,10 @@
 {
- "ts": "2026-11-29",
+ "ts": "2026-11-30",
  "kinds": [
   {
    "kind": "missions",
    "total": 158,
-   "with_video": 132,
+   "with_video": 134,
    "sample": [
     {
      "item": "Prologue",
@@ -31,23 +31,23 @@
      "url": "https://www.youtube.com/watch?v=m2APlrqUlqY"
     },
     {
-     "item": "Get Shirley’s Rum",
-     "title": "GTA 6 - Get Shirley’s Rum - Full Walkthrough",
-     "channel": "Trophy Tom",
-     "url": "https://www.youtube.com/watch?v=F0WIP2jHyVs"
-    },
-    {
      "item": "Pipework",
      "title": "GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K]",
      "channel": "GTA Series Videos",
      "url": "https://www.youtube.com/watch?v=gyGEkYIcpYY"
+    },
+    {
+     "item": "Get Shirley’s Rum",
+     "title": "GTA 6 - Get Shirley’s Rum - Full Walkthrough",
+     "channel": "Trophy Tom",
+     "url": "https://www.youtube.com/watch?v=F0WIP2jHyVs"
     }
    ]
   },
   {
    "kind": "vehicles",
-   "total": 329,
-   "with_video": 42,
+   "total": 330,
+   "with_video": 50,
    "sample": [
     {
      "item": "Akane",
@@ -60,6 +60,12 @@
      "title": "How to Get Principe Alvino V1 in GTA 6! (Secret Ducati Panigale V4 Location)",
      "channel": "KingAlexHD",
      "url": "https://www.youtube.com/watch?v=oh75lZ0QS2A"
+    },
+    {
+     "item": "Animus",
+     "title": "How to Find Bae-Luxe's SECRET Obey Animus (Audi RS7) Location in GTA 6!",
+     "channel": "KingAlexHD",
+     "url": "https://www.youtube.com/watch?v=65P-h_3S6oE"
     },
     {
      "item": "Baller",
@@ -78,12 +84,6 @@
      "title": "GTA 6 - Capital Offense Trophy Guide / Achievement Guide (Banshee Car & Vehicle Showroom Location)",
      "channel": "PowerPyx",
      "url": "https://www.youtube.com/watch?v=tsWwtBxLY5g"
-    },
-    {
-     "item": "Bison",
-     "title": "How to Get Bravado Bison (Dodge Ram 1500) Location in GTA 6! (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=VxoMBdmezIY"
     }
    ]
   },
@@ -115,13 +115,43 @@
   {
    "kind": "animals",
    "total": 54,
-   "with_video": 1,
+   "with_video": 14,
    "sample": [
     {
-     "item": "Flamingos",
-     "title": "All 24 Vice City Flamingos Locations in GTA 6",
-     "channel": "JFL VIDEOS",
-     "url": "https://www.youtube.com/watch?v=hY74NaNEGo0"
+     "item": "American Alligator",
+     "title": "GTA 6 - How to Hunt Albino American Alligator (Location) | KELLY RIVER TARGET DECK",
+     "channel": "GuidingLight",
+     "url": "https://www.youtube.com/watch?v=wmmEniU369U"
+    },
+    {
+     "item": "American Crocodile",
+     "title": "How to Find American Crocodile, Cottonmouth Snake & Marsh Rabbit Location in GTA 6",
+     "channel": "MonkeyKingHero",
+     "url": "https://www.youtube.com/watch?v=BY2TonTo2z8"
+    },
+    {
+     "item": "Bengal Tiger",
+     "title": "GTA 6 BENGAL TIGER LOCATION GUIDE #gta6 #grandtheftauto6",
+     "channel": "Christian Konopatzki",
+     "url": "https://www.youtube.com/watch?v=Ikm8TitRRi4"
+    },
+    {
+     "item": "Blue-and-Yellow Macaw",
+     "title": "GTA VI / Blue-And-Yellow Macaw / All Bird Locations",
+     "channel": "TrophyLink",
+     "url": "https://www.youtube.com/watch?v=WxtPJ3haITg"
+    },
+    {
+     "item": "Common Snook",
+     "title": "GTA 6 – Snook Location (How to Find a Common Snook)",
+     "channel": "How To Gaming",
+     "url": "https://www.youtube.com/watch?v=3pdJZ5CtZfk"
+    },
+    {
+     "item": "Deer",
+     "title": "Hunting White-tailed Deer in GTA 6",
+     "channel": "Jeff Favignano",
+     "url": "https://www.youtube.com/watch?v=I7UXUMzMYxk"
     }
    ]
   },
@@ -141,7 +171,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 47,
+   "with_video": 54,
    "sample": [
     {
      "item": "Hamlet Pawn",
@@ -207,17 +237,17 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=m2APlrqUlqY"
   },
-  "m:get-shirley-s-rum": {
-   "id": "F0WIP2jHyVs",
-   "title": "GTA 6 - Get Shirley’s Rum - Full Walkthrough",
-   "channel": "Trophy Tom",
-   "url": "https://www.youtube.com/watch?v=F0WIP2jHyVs"
-  },
   "m:pipework": {
    "id": "gyGEkYIcpYY",
    "title": "GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K]",
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=gyGEkYIcpYY"
+  },
+  "m:get-shirley-s-rum": {
+   "id": "F0WIP2jHyVs",
+   "title": "GTA 6 - Get Shirley’s Rum - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=F0WIP2jHyVs"
   },
   "m:steal-the-scooter": {
    "id": "mE9ncJCrLYo",
@@ -279,29 +309,29 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=XYMogXWZuUk"
   },
-  "m:deposit-cash-into-buckme": {
-   "id": "q-KmvBY_-qA",
-   "title": "#15 GTA 6 - Deposit Cash Into BuckMe (Full Walkthrough)",
-   "channel": "Game Time Live",
-   "url": "https://www.youtube.com/watch?v=q-KmvBY_-qA"
-  },
   "m:buck-me": {
    "id": "QDgttkhvNGY",
    "title": "GTA 6 Mission #12 - Buck Me (Chapter 1) [Full Walkthrough - PS5 4K]",
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=QDgttkhvNGY"
   },
-  "m:save-for-the-future": {
-   "id": "w3ZSinDqFok",
-   "title": "#16 GTA 6 - Save For The Future (Full Walkthrough)",
-   "channel": "Game Time Live",
-   "url": "https://www.youtube.com/watch?v=w3ZSinDqFok"
-  },
   "m:down-to-earth": {
    "id": "zkra3oaa950",
    "title": "GTA 6 Walkthrough Gameplay Part 4 - DOWN TO EARTH (GRAND THEFT AUTO 6)",
    "channel": "theRadBrad",
    "url": "https://www.youtube.com/watch?v=zkra3oaa950"
+  },
+  "m:deposit-cash-into-buckme": {
+   "id": "q-KmvBY_-qA",
+   "title": "#15 GTA 6 - Deposit Cash Into BuckMe (Full Walkthrough)",
+   "channel": "Game Time Live",
+   "url": "https://www.youtube.com/watch?v=q-KmvBY_-qA"
+  },
+  "m:save-for-the-future": {
+   "id": "w3ZSinDqFok",
+   "title": "#16 GTA 6 - Save For The Future (Full Walkthrough)",
+   "channel": "Game Time Live",
+   "url": "https://www.youtube.com/watch?v=w3ZSinDqFok"
   },
   "m:day-release": {
    "id": "slPlJaZG8ww",
@@ -321,17 +351,17 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=HKvWN48ln8A"
   },
-  "m:building-a-life": {
-   "id": "lPkP0cV8UGk",
-   "title": "GTA 6 Building a Life Main Quest Walkthrough",
-   "channel": "Jun Guides",
-   "url": "https://www.youtube.com/watch?v=lPkP0cV8UGk"
-  },
   "m:swamped": {
    "id": "Hm5z-scFVgs",
    "title": "GTA 6 Walkthrough Gameplay Part 6 - SWAMPED (GRAND THEFT AUTO 6)",
    "channel": "theRadBrad",
    "url": "https://www.youtube.com/watch?v=Hm5z-scFVgs"
+  },
+  "m:building-a-life": {
+   "id": "lPkP0cV8UGk",
+   "title": "GTA 6 Building a Life Main Quest Walkthrough",
+   "channel": "Jun Guides",
+   "url": "https://www.youtube.com/watch?v=lPkP0cV8UGk"
   },
   "m:don-gone": {
    "id": "9KwTkHEm28o",
@@ -753,17 +783,17 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=l_GMxQ93mPQ"
   },
+  "m:it-s-a-date": {
+   "id": "tsLjg96_paM",
+   "title": "How To Complete IT'S A DATE! In GTA 6 (BEST CHOICES)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=tsLjg96_paM"
+  },
   "m:party-hard": {
    "id": "b64YxguJB3I",
    "title": "Party Hard Full Quest Walkthrough Guide in GTA 6",
    "channel": "Ditech Gaming",
    "url": "https://www.youtube.com/watch?v=b64YxguJB3I"
-  },
-  "m:pay-abe-s-fee": {
-   "id": "xPkrbSmMF6Y",
-   "title": "GTA 6 PAY ABE'S FEE NOT SHOWING ON MAP - Where To Find It - Full Guide",
-   "channel": "BOZ and 2 more",
-   "url": "https://www.youtube.com/watch?v=xPkrbSmMF6Y"
   },
   "m:photo-shoot": {
    "id": "JEuQ-674xjM",
@@ -800,6 +830,12 @@
    "title": "#79 GTA 6 Story Mode - Too Much Baggage (Full Walkthrough)",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=jIZjtT_fn3o"
+  },
+  "m:pay-abe-s-fee": {
+   "id": "xPkrbSmMF6Y",
+   "title": "GTA 6 PAY ABE'S FEE NOT SHOWING ON MAP - Where To Find It - Full Guide",
+   "channel": "BOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=xPkrbSmMF6Y"
   },
   "m:amateur-hour": {
    "id": "JTQNaHNhocQ",
@@ -884,6 +920,12 @@
    "title": "GTA 6 - This is a Free Call From… - All Key Valuables - Full Stealth Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=VFRPwMJp71k"
+  },
+  "m:power-play": {
+   "id": "lMX1LoJgKGY",
+   "title": "GTA 6 - Power Play (Help Kordell’s Crew) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=lMX1LoJgKGY"
   },
   "m:close-surveillance": {
    "id": "KSZ35f1lUVE",
@@ -987,6 +1029,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=oh75lZ0QS2A"
   },
+  "v:animus": {
+   "id": "65P-h_3S6oE",
+   "title": "How to Find Bae-Luxe's SECRET Obey Animus (Audi RS7) Location in GTA 6!",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=65P-h_3S6oE"
+  },
   "v:baller": {
    "id": "tAJXss3a14w",
    "title": "GTA 6 - Gallivanter Baller ST-D Location Guide (Randy's Wish List)",
@@ -1011,6 +1059,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=VxoMBdmezIY"
   },
+  "v:bogan": {
+   "id": "zKWPJueXJtU",
+   "title": "How to Find SECRET Bravado Bogan Car Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=zKWPJueXJtU"
+  },
   "v:boomazoom": {
    "id": "TjBHQryvE1w",
    "title": "GTA 6 - Spec Ops Boomazoom - Standout Vehicle Location (Swamp Style 8/10)",
@@ -1028,6 +1082,12 @@
    "title": "How to Find SECRET '19 Bravado Buffalo (Dodge Charger) Race Car Location in GTA 6! (Easy Steps)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=pkeisXjBeRw"
+  },
+  "v:burrito": {
+   "id": "VqpljvufIqo",
+   "title": "How to Find SECRET 1998 Chevrolet Express Van (Declasse '98 Burrito) Location in GTA 6!",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=VqpljvufIqo"
   },
   "v:caddy": {
    "id": "s5NuxuDPqro",
@@ -1059,6 +1119,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=ttxt_hfB1Mo"
   },
+  "v:devanity": {
+   "id": "0AhmVI9klK8",
+   "title": "GTA 6 - Driveshaft Devanity - Standout Vehicle Location (Driveshaft Famous 3/8)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=0AhmVI9klK8"
+  },
   "v:dominator": {
    "id": "Dg0-14TvtmY",
    "title": "How to Find SECRET Vapid Dominator (Ford Mustang GT) Race Car Location in GTA 6! (Easy Steps)",
@@ -1082,6 +1148,12 @@
    "title": "GTA 6 – How to Get the BEST FREE SUPERCAR in Chapter 1 (Purple Drank Emerus)",
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=hmWLirRHM48"
+  },
+  "v:feroci": {
+   "id": "AX_EuKOyE5E",
+   "title": "How to Find SECRET Karin '98 Feroci Car Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=AX_EuKOyE5E"
   },
   "v:furia": {
    "id": "Bg_JV5Mp8fM",
@@ -1113,11 +1185,23 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=_b3WpGFYh-o"
   },
+  "v:journey": {
+   "id": "2lx9JyeDB3c",
+   "title": "GTA 6 - Driveshaft Journey - Standout Vehicle Location (Driveshaft Famous 1/8)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=2lx9JyeDB3c"
+  },
   "v:jubilee": {
    "id": "5GZt7vA35HI",
    "title": "How to Get Buckingham Jubilee in GTA 6! (Secret Rolls-Royce Cullinan Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=5GZt7vA35HI"
+  },
+  "v:jugular": {
+   "id": "uaIY5pjhpsg",
+   "title": "GTA 6 - How To Get The Ocelot Jugular For Randy's Wish List (Spawn Location)",
+   "channel": "LunarGaming",
+   "url": "https://www.youtube.com/watch?v=uaIY5pjhpsg"
   },
   "v:lasso": {
    "id": "3HGYfbcbSZ4",
@@ -1160,6 +1244,12 @@
    "title": "GTA 6 - Bogskimmer Sea Sparrow - Standout Vehicle Location (Swamp Style 2/10)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=hy04vxJUOMo"
+  },
+  "v:sovereign": {
+   "id": "JDXm4P_jWT0",
+   "title": "GTA 6 - Driveshaft Sovereign - Standout Vehicle Location (Driveshaft Famous 5/8)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=JDXm4P_jWT0"
   },
   "v:stanier": {
    "id": "45oHwnUhaQU",
@@ -1245,11 +1335,89 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
   },
+  "a:americanalligator": {
+   "id": "wmmEniU369U",
+   "title": "GTA 6 - How to Hunt Albino American Alligator (Location) | KELLY RIVER TARGET DECK",
+   "channel": "GuidingLight",
+   "url": "https://www.youtube.com/watch?v=wmmEniU369U"
+  },
+  "a:americancrocodile": {
+   "id": "BY2TonTo2z8",
+   "title": "How to Find American Crocodile, Cottonmouth Snake & Marsh Rabbit Location in GTA 6",
+   "channel": "MonkeyKingHero",
+   "url": "https://www.youtube.com/watch?v=BY2TonTo2z8"
+  },
+  "a:bengaltiger": {
+   "id": "Ikm8TitRRi4",
+   "title": "GTA 6 BENGAL TIGER LOCATION GUIDE #gta6 #grandtheftauto6",
+   "channel": "Christian Konopatzki",
+   "url": "https://www.youtube.com/watch?v=Ikm8TitRRi4"
+  },
+  "a:blueandyellowmacaw": {
+   "id": "WxtPJ3haITg",
+   "title": "GTA VI / Blue-And-Yellow Macaw / All Bird Locations",
+   "channel": "TrophyLink",
+   "url": "https://www.youtube.com/watch?v=WxtPJ3haITg"
+  },
+  "a:commonsnook": {
+   "id": "3pdJZ5CtZfk",
+   "title": "GTA 6 – Snook Location (How to Find a Common Snook)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=3pdJZ5CtZfk"
+  },
+  "a:deer": {
+   "id": "I7UXUMzMYxk",
+   "title": "Hunting White-tailed Deer in GTA 6",
+   "channel": "Jeff Favignano",
+   "url": "https://www.youtube.com/watch?v=I7UXUMzMYxk"
+  },
   "a:flamingos": {
    "id": "hY74NaNEGo0",
    "title": "All 24 Vice City Flamingos Locations in GTA 6",
    "channel": "JFL VIDEOS",
    "url": "https://www.youtube.com/watch?v=hY74NaNEGo0"
+  },
+  "a:gophertortoise": {
+   "id": "i-ldfW9XZTM",
+   "title": "GTA 6 – Tortoise Location (How to Find a Gopher Tortoise)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=i-ldfW9XZTM"
+  },
+  "a:greatblueheron": {
+   "id": "ENOo2sbvQjc",
+   "title": "GTA 6 – Great Blue Heron Location 🦅 | Animal Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=ENOo2sbvQjc"
+  },
+  "a:greategret": {
+   "id": "SuYBSnDxLUs",
+   "title": "GTA 6 – Great Egret Location 🦅 | Animal Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=SuYBSnDxLUs"
+  },
+  "a:indianpeacock": {
+   "id": "0U5JFa5fEvg",
+   "title": "GTA 6 – Indian Peacock Location 🦅 | Animal Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=0U5JFa5fEvg"
+  },
+  "a:jellyfish": {
+   "id": "GoK-jgCVLbM",
+   "title": "GTA 6 – Moon Jellyfish Location 🪼 | Animal Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=GoK-jgCVLbM"
+  },
+  "a:lionfish": {
+   "id": "Cvd08jq5vWw",
+   "title": "GTA 6 – Red Lionfish Location 🐠 | Animal Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=Cvd08jq5vWw"
+  },
+  "a:monkparakeet": {
+   "id": "tMhNsUDGXAE",
+   "title": "GTA 6 – Monk Parakeet Location 🐓 | Animal Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=tMhNsUDGXAE"
   },
   "e:skunk-ape": {
    "id": "4SOON1kBdL8",
@@ -1509,11 +1677,29 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=gP3btRn1rNU"
   },
+  "h:sabershippingfacility": {
+   "id": "y_HbIEPKj3o",
+   "title": "GTA 6 - Saber Shipping Facility - All Key Valuables - Full Stealth Undetected Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=y_HbIEPKj3o"
+  },
   "h:exoticanimalsfront": {
    "id": "_HSpZQeaDfo",
    "title": "GTA 6: Exotic Animals Front | Illegal Operation Walkthrough & All Key Valuables",
    "channel": "IGN Guides",
    "url": "https://www.youtube.com/watch?v=_HSpZQeaDfo"
+  },
+  "h:millstationradarbase": {
+   "id": "L5HI3yxaKlc",
+   "title": "GTA 6 - Mill station radar base All key valuables Locations (How to clear) | Safe Code combo",
+   "channel": "GuidingLight",
+   "url": "https://www.youtube.com/watch?v=L5HI3yxaKlc"
+  },
+  "h:industrialweedgrow": {
+   "id": "bRJ_bsml4Jc",
+   "title": "GTA 6 - Industrial Weed Grow All Key Valuables - Stealth Walkthrough",
+   "channel": "WoW Quests",
+   "url": "https://www.youtube.com/watch?v=bRJ_bsml4Jc"
   },
   "h:slatortowinginc": {
    "id": "WbHjuJHwl5Y",
@@ -1533,11 +1719,35 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=4vYrde4Ekj4"
   },
+  "h:vespuccimansion": {
+   "id": "3bhu51_siOw",
+   "title": "How to Rob all Key Valuables at Vespucci Mansion in Stealth ► GTA 6",
+   "channel": "ConCon",
+   "url": "https://www.youtube.com/watch?v=3bhu51_siOw"
+  },
+  "h:gasstationmethfront": {
+   "id": "QwLXzkbw7ss",
+   "title": "GTA 6 GAS STATION METH FRONT ROBBERIES NON LETHAL",
+   "channel": "THE GTA UNC",
+   "url": "https://www.youtube.com/watch?v=QwLXzkbw7ss"
+  },
+  "h:walkerfarm": {
+   "id": "IgvkYDkYbEE",
+   "title": "Walker Farm Robbery Opportunity Key Valuables GTA 6",
+   "channel": "ZaFrostPet",
+   "url": "https://www.youtube.com/watch?v=IgvkYDkYbEE"
+  },
   "h:backroomweedfront": {
    "id": "vhukHTikyQI",
    "title": "GTA 6: Backroom Weed Front | Illegal Operation Walkthrough & All Key Valuables",
    "channel": "IGN Guides",
    "url": "https://www.youtube.com/watch?v=vhukHTikyQI"
+  },
+  "h:carterminingboathouse": {
+   "id": "aI_tY1Ob2hk",
+   "title": "GTA 6 Carter Mining Boathouse Safe Code Location & All Key Valuables (Robbery Opportunity)",
+   "channel": "100% Guides",
+   "url": "https://www.youtube.com/watch?v=aI_tY1Ob2hk"
   }
  }
 }
