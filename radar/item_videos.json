@@ -1,10 +1,10 @@
 {
- "ts": "2026-11-30",
+ "ts": "2026-12-02",
  "kinds": [
   {
    "kind": "missions",
    "total": 158,
-   "with_video": 134,
+   "with_video": 138,
    "sample": [
     {
      "item": "Prologue",
@@ -13,10 +13,22 @@
      "url": "https://www.youtube.com/watch?v=Zh6VrJuW_i8"
     },
     {
+     "item": "Gear Up",
+     "title": "GTA 6 - GEAR UP Mission Guide (EASY)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=_ivR75IZ3aQ"
+    },
+    {
      "item": "Gone Fishing",
      "title": "GTA 6 - Gone Fishing - Full Walkthrough",
      "channel": "Trophy Tom",
      "url": "https://www.youtube.com/watch?v=5EUGKWjs3ac"
+    },
+    {
+     "item": "Lab Fees",
+     "title": "GTA 6 - LAB FEES Mission Guide (Brian)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=X4XQm4SkcuQ"
     },
     {
      "item": "Just a Scratch",
@@ -29,25 +41,13 @@
      "title": "GTA 6 Mission #6 - Unwanted Attention (Chapter 1) [Full Walkthrough - PS5 4K]",
      "channel": "GTA Series Videos",
      "url": "https://www.youtube.com/watch?v=m2APlrqUlqY"
-    },
-    {
-     "item": "Pipework",
-     "title": "GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K]",
-     "channel": "GTA Series Videos",
-     "url": "https://www.youtube.com/watch?v=gyGEkYIcpYY"
-    },
-    {
-     "item": "Get Shirley’s Rum",
-     "title": "GTA 6 - Get Shirley’s Rum - Full Walkthrough",
-     "channel": "Trophy Tom",
-     "url": "https://www.youtube.com/watch?v=F0WIP2jHyVs"
     }
    ]
   },
   {
    "kind": "vehicles",
    "total": 330,
-   "with_video": 50,
+   "with_video": 54,
    "sample": [
     {
      "item": "Akane",
@@ -90,8 +90,20 @@
   {
    "kind": "weapons",
    "total": 68,
-   "with_video": 3,
+   "with_video": 5,
    "sample": [
+    {
+     "item": "AZ1200",
+     "title": "Nitepower AZ1200 Semi-Auto Shotgun Location GTA 6",
+     "channel": "WoW Quests",
+     "url": "https://www.youtube.com/watch?v=ypfpIewEhD4"
+    },
+    {
+     "item": "Combat Shotgun",
+     "title": "GTA 6 How To Get The Best Legendary Shotgun Early - Unpacked Comshot 12  Combat Shotgun Location",
+     "channel": "Sofa Supastar Gaming",
+     "url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
+    },
     {
      "item": "Killtelligence SM-69",
      "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
@@ -115,7 +127,7 @@
   {
    "kind": "animals",
    "total": 54,
-   "with_video": 14,
+   "with_video": 21,
    "sample": [
     {
      "item": "American Alligator",
@@ -171,7 +183,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 54,
+   "with_video": 55,
    "sample": [
     {
      "item": "Hamlet Pawn",
@@ -219,11 +231,23 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=Zh6VrJuW_i8"
   },
+  "m:gear-up": {
+   "id": "_ivR75IZ3aQ",
+   "title": "GTA 6 - GEAR UP Mission Guide (EASY)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=_ivR75IZ3aQ"
+  },
   "m:gone-fishing": {
    "id": "5EUGKWjs3ac",
    "title": "GTA 6 - Gone Fishing - Full Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=5EUGKWjs3ac"
+  },
+  "m:lab-fees": {
+   "id": "X4XQm4SkcuQ",
+   "title": "GTA 6 - LAB FEES Mission Guide (Brian)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=X4XQm4SkcuQ"
   },
   "m:just-a-scratch": {
    "id": "A_UeksX3Is0",
@@ -351,6 +375,12 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=HKvWN48ln8A"
   },
+  "m:clock-out": {
+   "id": "7k5prQEp1kc",
+   "title": "GTA 6 - Clock Out (Full Walkthrough) Required For 100% Completion",
+   "channel": "Game Time Live",
+   "url": "https://www.youtube.com/watch?v=7k5prQEp1kc"
+  },
   "m:swamped": {
    "id": "Hm5z-scFVgs",
    "title": "GTA 6 Walkthrough Gameplay Part 6 - SWAMPED (GRAND THEFT AUTO 6)",
@@ -398,6 +428,12 @@
    "title": "GTA 6 Mission #22 - Discharge Time (Chapter 1) [Full Walkthrough - PS5 4K]",
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=dckQ56Ro5_0"
+  },
+  "m:what-s-in-the-bag": {
+   "id": "YxUXF3hCPis",
+   "title": "GTA 6 - WHAT'S IN THE BAG? Mission Guide (EASY)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=YxUXF3hCPis"
   },
   "m:take-care-of-jason": {
    "id": "VrVr86plUMY",
@@ -1113,6 +1149,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=AiSPId9oKfA"
   },
+  "v:contender": {
+   "id": "-1K3CqAgRp0",
+   "title": "HOW TO GET THE KARIN CONTENDER LOCATION GTA 6!",
+   "channel": "Imack Studios",
+   "url": "https://www.youtube.com/watch?v=-1K3CqAgRp0"
+  },
   "v:cypher": {
    "id": "ttxt_hfB1Mo",
    "title": "GTA 6 - Ubermacht Cypher Location Guide (Randy's Wish List)",
@@ -1148,6 +1190,12 @@
    "title": "GTA 6 – How to Get the BEST FREE SUPERCAR in Chapter 1 (Purple Drank Emerus)",
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=hmWLirRHM48"
+  },
+  "v:fcr1000": {
+   "id": "bXYqLyMV0Ms",
+   "title": "GTA 6 - Booty FCR 1000 - Standout Vehicle Location (Blinged Up 3/15)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=bXYqLyMV0Ms"
   },
   "v:feroci": {
    "id": "AX_EuKOyE5E",
@@ -1269,11 +1317,23 @@
    "channel": "Arekkz Gaming",
    "url": "https://www.youtube.com/watch?v=tjp9WItqejs"
   },
+  "v:torlan": {
+   "id": "xW2pdPW0WDY",
+   "title": "GTA 6 - Ambergris Torlan - Standout Vehicle Location (Blinged Up 1/15)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=xW2pdPW0WDY"
+  },
   "v:toros": {
    "id": "uwICyDxlAQ8",
    "title": "HOW TO GET LAMBORGHINI URUS IN GTA 6! (PEGASSI CHARRED TOROS)",
    "channel": "Imack Studios",
    "url": "https://www.youtube.com/watch?v=uwICyDxlAQ8"
+  },
+  "v:transgressor": {
+   "id": "8KMAB8GXLjE",
+   "title": "ALL TRANSGRESSOR CAR LOCATIONS GTA 6! (FIND TRANSGRESSORS CARS FOR WYMAN)",
+   "channel": "Imack Studios",
+   "url": "https://www.youtube.com/watch?v=8KMAB8GXLjE"
   },
   "v:vstr": {
    "id": "rtB5xz3Swr8",
@@ -1316,6 +1376,18 @@
    "title": "How to Get Granforma Zorrusso Location in GTA 6! (Secret Italdesign Zerouno Supercar Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=m8u5eHLpzd8"
+  },
+  "w:az1200": {
+   "id": "ypfpIewEhD4",
+   "title": "Nitepower AZ1200 Semi-Auto Shotgun Location GTA 6",
+   "channel": "WoW Quests",
+   "url": "https://www.youtube.com/watch?v=ypfpIewEhD4"
+  },
+  "w:combatshotgun": {
+   "id": "HBEJFFHCy6k",
+   "title": "GTA 6 How To Get The Best Legendary Shotgun Early - Unpacked Comshot 12  Combat Shotgun Location",
+   "channel": "Sofa Supastar Gaming",
+   "url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
   },
   "w:killtelligencesm69": {
    "id": "mE5ThIOaf-Y",
@@ -1418,6 +1490,48 @@
    "title": "GTA 6 – Monk Parakeet Location 🐓 | Animal Location Guide #GTA6",
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=tMhNsUDGXAE"
+  },
+  "a:pigeon": {
+   "id": "ooJ6rPQXirY",
+   "title": "GTA 6 – Rock Pigeon Location 🦅 | Animal Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=ooJ6rPQXirY"
+  },
+  "a:redcrownedparrot": {
+   "id": "OQhWdg3TvMg",
+   "title": "GTA 6 – Parrot Location (How to Find a Red-Crowned Parrot)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=OQhWdg3TvMg"
+  },
+  "a:scarletmacaw": {
+   "id": "W3LzU6xrh1w",
+   "title": "GTA 6 – Macaw Location (How to Find a Scarlet Macaw)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=W3LzU6xrh1w"
+  },
+  "a:trumpeterswan": {
+   "id": "4DLALoebwCk",
+   "title": "GTA 6 – Trumpeter Swan Location 🦢 | Animal Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=4DLALoebwCk"
+  },
+  "a:westernchimpanzee": {
+   "id": "GjJ2Kzj4RkY",
+   "title": "GTA 6 – Chimpanzee Location (How to Find a Western Chimpanzee)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=GjJ2Kzj4RkY"
+  },
+  "a:whiteheadedcapuchin": {
+   "id": "w7Uj83vV-4k",
+   "title": "GTA 6 – White-Headed Capuchin Location (How to Find a White-Headed Capuchin)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=w7Uj83vV-4k"
+  },
+  "a:yellowcrestedcockatoo": {
+   "id": "WQ2Gz4L6b_s",
+   "title": "GTA 6 – Yellow-Crested Cockatoo Location (How to Find Yellow-Crested Cockatoo)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=WQ2Gz4L6b_s"
   },
   "e:skunk-ape": {
    "id": "4SOON1kBdL8",
@@ -1652,6 +1766,12 @@
    "title": "GTA 6 - ILLEGAL SNEAKER TRADE All key valuables Locations (How to clear) | Safe Code combo",
    "channel": "GuidingLight",
    "url": "https://www.youtube.com/watch?v=2Xa2mgbRzcU"
+  },
+  "h:laperletraphouse": {
+   "id": "1PGx848-H40",
+   "title": "GTA 6: La Perle Trap House | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=1PGx848-H40"
   },
   "h:janjakgarage": {
    "id": "28H41l0KP4E",

@@ -1,12 +1,29 @@
 {
- "ts": "2026-11-30T07:18:17Z",
- "since": "2026-11-29T06:58:09Z",
+ "ts": "2026-12-02T11:35:02Z",
+ "since": "2026-12-01T11:48:32Z",
  "pages": [
   {
-   "title": "Abraham Gonzalez",
-   "thumb": "https://gta.wiki/images/thumb/AbrahamGonzalez-GTAVI-Portrait.png/320px-AbrahamGonzalez-GTAVI-Portrait.png?6dbf6",
-   "image": "AbrahamGonzalez-GTAVI-Portrait.png",
-   "created": "2026-11-29",
+   "title": "Allied Crystal Stadium",
+   "thumb": "https://gta.wiki/images/thumb/AlliedCrystalStadium-GTAVI.jpg/320px-AlliedCrystalStadium-GTAVI.jpg?b5873",
+   "image": "AlliedCrystalStadium-GTAVI.jpg",
+   "created": "2026-12-02",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Ambrosia"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1574,
+   "url": "https://gta.wiki/wiki/Allied_Crystal_Stadium"
+  },
+  {
+   "title": "Anders Helgerson",
+   "thumb": "https://gta.wiki/images/AndersHelgerson-GTAVI-Portrait.png?cb927",
+   "image": "AndersHelgerson-GTAVI-Portrait.png",
+   "created": "2026-12-02",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -15,30 +32,101 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 6528,
-   "url": "https://gta.wiki/wiki/Abraham_Gonzalez"
+   "in_app": false,
+   "size": 1884,
+   "url": "https://gta.wiki/wiki/Anders_Helgerson"
   },
   {
-   "title": "Akulus",
+   "title": "Anders Oats",
    "thumb": "",
    "image": "",
-   "created": "2026-11-29",
-   "group": "outro",
-   "cats": [],
+   "created": "2026-12-02",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1822,
+   "url": "https://gta.wiki/wiki/Anders_Oats"
+  },
+  {
+   "title": "Ashes of Glory",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 915,
-   "url": "https://gta.wiki/wiki/Akulus"
+   "size": 9723,
+   "url": "https://gta.wiki/wiki/Ashes_of_Glory"
   },
   {
-   "title": "Albanian Mob (GTA VI)",
-   "thumb": "https://gta.wiki/images/thumb/TakingLiberties-GTAVI-Thumbnail.png/320px-TakingLiberties-GTAVI-Thumbnail.png?9a061",
-   "image": "TakingLiberties-GTAVI-Thumbnail.png",
-   "created": "2026-11-29",
+   "title": "Asian Fusion",
+   "thumb": "https://gta.wiki/images/thumb/AsianFusion-GTAVI-Storefront1.jpeg/320px-AsianFusion-GTAVI-Storefront1.jpeg?5635a",
+   "image": "AsianFusion-GTAVI-Storefront1.jpeg",
+   "created": "2026-12-01",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3226,
+   "url": "https://gta.wiki/wiki/Asian_Fusion"
+  },
+  {
+   "title": "Big Day Motel",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Liberty",
+    "Spoilers pertaining to GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 971,
+   "url": "https://gta.wiki/wiki/Big_Day_Motel"
+  },
+  {
+   "title": "Booty Bang",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-01",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2004,
+   "url": "https://gta.wiki/wiki/Booty_Bang"
+  },
+  {
+   "title": "Chelonia",
+   "thumb": "https://gta.wiki/images/AndersOats-GTAVI-CheloniaReference.png?cb927",
+   "image": "AndersOats-GTAVI-CheloniaReference.png",
+   "created": "2026-12-02",
    "group": "organizacao",
    "cats": [
     "Organizations in GTA VI"
@@ -48,269 +136,34 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 4888,
-   "url": "https://gta.wiki/wiki/Albanian_Mob_%28GTA_VI%29"
+   "size": 1941,
+   "url": "https://gta.wiki/wiki/Chelonia"
   },
   {
-   "title": "Alejandro Modero",
-   "thumb": "https://gta.wiki/images/thumb/AlejandroModero_GTAVI_Portrait.jpg/320px-AlejandroModero_GTAVI_Portrait.jpg?f39ca",
-   "image": "AlejandroModero_GTAVI_Portrait.jpg",
-   "created": "2026-11-29",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 876,
-   "url": "https://gta.wiki/wiki/Alejandro_Modero"
-  },
-  {
-   "title": "Alexis",
+   "title": "Drip Drops",
    "thumb": "",
    "image": "",
-   "created": "2026-11-29",
-   "group": "personagem",
+   "created": "2026-12-01",
+   "group": "lugar",
    "cats": [
-    "Characters in GTA VI"
+    "Buildings in GTA VI in Vice City"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1556,
-   "url": "https://gta.wiki/wiki/Alexis"
+   "size": 9400,
+   "url": "https://gta.wiki/wiki/Drip_Drops"
   },
   {
-   "title": "Burim",
-   "thumb": "https://gta.wiki/images/thumb/Burim-GTAVI-Portrait.png/320px-Burim-GTAVI-Portrait.png?82dbc",
-   "image": "Burim-GTAVI-Portrait.png",
-   "created": "2026-11-29",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2086,
-   "url": "https://gta.wiki/wiki/Burim"
-  },
-  {
-   "title": "Close Surveillance",
-   "thumb": "https://gta.wiki/images/thumb/CloseSurveillance-GTAVI-Thumbnail.png/320px-CloseSurveillance-GTAVI-Thumbnail.png?b231b",
-   "image": "CloseSurveillance-GTAVI-Thumbnail.png",
-   "created": "2026-11-29",
+   "title": "Endings in GTA VI",
+   "thumb": "https://gta.wiki/images/thumb/TheEndoftheRoad-GTAVI-Aftermath.jpg/320px-TheEndoftheRoad-GTAVI-Aftermath.jpg?1873b",
+   "image": "TheEndoftheRoad-GTAVI-Aftermath.jpg",
+   "created": "2026-12-02",
    "group": "atividade",
    "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 4292,
-   "url": "https://gta.wiki/wiki/Close_Surveillance"
-  },
-  {
-   "title": "Delivery Method",
-   "thumb": "https://gta.wiki/images/thumb/DeliveryMethod-GTAVI-Thumbnail.png/320px-DeliveryMethod-GTAVI-Thumbnail.png?b8c7c",
-   "image": "DeliveryMethod-GTAVI-Thumbnail.png",
-   "created": "2026-11-29",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3064,
-   "url": "https://gta.wiki/wiki/Delivery_Method"
-  },
-  {
-   "title": "Dumpster Lawyer",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-30",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2282,
-   "url": "https://gta.wiki/wiki/Dumpster_Lawyer"
-  },
-  {
-   "title": "Fully Catered",
-   "thumb": "https://gta.wiki/images/thumb/FullyCatered-GTAVI-Thumbnail.png/320px-FullyCatered-GTAVI-Thumbnail.png?b34d8",
-   "image": "FullyCatered-GTAVI-Thumbnail.png",
-   "created": "2026-11-29",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2778,
-   "url": "https://gta.wiki/wiki/Fully_Catered"
-  },
-  {
-   "title": "Headliners",
-   "thumb": "https://gta.wiki/images/thumb/Headliners-GTAVI-Thumbnail.png/320px-Headliners-GTAVI-Thumbnail.png?c77a9",
-   "image": "Headliners-GTAVI-Thumbnail.png",
-   "created": "2026-11-29",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 6141,
-   "url": "https://gta.wiki/wiki/Headliners"
-  },
-  {
-   "title": "Heathen",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-29",
-   "group": "outro",
-   "cats": [],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1129,
-   "url": "https://gta.wiki/wiki/Heathen"
-  },
-  {
-   "title": "Lorena Caminos",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-29",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2200,
-   "url": "https://gta.wiki/wiki/Lorena_Caminos"
-  },
-  {
-   "title": "Martha Washington and Lyle McKenzie",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-29",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 10085,
-   "url": "https://gta.wiki/wiki/Martha_Washington_and_Lyle_McKenzie"
-  },
-  {
-   "title": "Olaf Jensen",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-29",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2016,
-   "url": "https://gta.wiki/wiki/Olaf_Jensen"
-  },
-  {
-   "title": "SCOOP Containers",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-30",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 745,
-   "url": "https://gta.wiki/wiki/SCOOP_Containers"
-  },
-  {
-   "title": "Stockade (police)",
-   "thumb": "",
-   "image": "",
-   "created": "2026-11-29",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3330,
-   "url": "https://gta.wiki/wiki/Stockade_%28police%29"
-  },
-  {
-   "title": "Team Building",
-   "thumb": "https://gta.wiki/images/thumb/TeamBuilding-GTAVI-Thumbnail.png/320px-TeamBuilding-GTAVI-Thumbnail.png?0d9cd",
-   "image": "TeamBuilding-GTAVI-Thumbnail.png",
-   "created": "2026-11-29",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3298,
-   "url": "https://gta.wiki/wiki/Team_Building"
-  },
-  {
-   "title": "Protective Custody",
-   "thumb": "https://gta.wiki/images/thumb/ProtectiveCustody-GTAVI-Thumbnail.png/320px-ProtectiveCustody-GTAVI-Thumbnail.png?74a30",
-   "image": "ProtectiveCustody-GTAVI-Thumbnail.png",
-   "created": "",
-   "group": "atividade",
-   "cats": [
+    "GTA VI",
     "Gameplay in GTA VI",
     "Spoilers pertaining to GTA VI"
    ],
@@ -318,26 +171,43 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 9548,
-   "url": "https://gta.wiki/wiki/Protective_Custody"
+   "in_app": false,
+   "size": 13529,
+   "url": "https://gta.wiki/wiki/Endings_in_GTA_VI"
   },
   {
-   "title": "VCIA Takedown",
-   "thumb": "https://gta.wiki/images/thumb/Headliners-GTAVI-Thumbnail.png/320px-Headliners-GTAVI-Thumbnail.png?c77a9",
-   "image": "Headliners-GTAVI-Thumbnail.png",
-   "created": "2026-11-29",
-   "group": "atividade",
+   "title": "Lethal by Design: A Liberty City Memoir",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "midia",
    "cats": [
-    "Gameplay in GTA VI"
+    "Media in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 9836,
-   "url": "https://gta.wiki/wiki/VCIA_Takedown"
+   "in_app": false,
+   "size": 8550,
+   "url": "https://gta.wiki/wiki/Lethal_by_Design%3A_A_Liberty_City_Memoir"
+  },
+  {
+   "title": "Pizza Pete",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-01",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 4179,
+   "url": "https://gta.wiki/wiki/Pizza_Pete"
   }
  ]
 }

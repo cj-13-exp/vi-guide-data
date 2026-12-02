@@ -430,7 +430,14 @@
 "date": "2026-11-24"
 },
 "m:gear-up": {
-"tried": "2026-11-24"
+"video": {
+"id": "_ivR75IZ3aQ",
+"title": "GTA 6 - GEAR UP Mission Guide (EASY)",
+"channel": "How to Everything",
+"url": "https://www.youtube.com/watch?v=_ivR75IZ3aQ"
+},
+"how": "canal",
+"date": "2026-12-02"
 },
 "m:gone-fishing": {
 "video": {
@@ -443,7 +450,14 @@
 "date": "2026-11-24"
 },
 "m:lab-fees": {
-"tried": "2026-11-24"
+"video": {
+"id": "X4XQm4SkcuQ",
+"title": "GTA 6 - LAB FEES Mission Guide (Brian)",
+"channel": "How to Everything",
+"url": "https://www.youtube.com/watch?v=X4XQm4SkcuQ"
+},
+"how": "canal",
+"date": "2026-12-02"
 },
 "m:just-a-scratch": {
 "video": {
@@ -662,7 +676,14 @@
 "date": "2026-11-24"
 },
 "m:clock-out": {
-"tried": "2026-11-24"
+"video": {
+"id": "7k5prQEp1kc",
+"title": "GTA 6 - Clock Out (Full Walkthrough) Required For 100% Completion",
+"channel": "Game Time Live",
+"url": "https://www.youtube.com/watch?v=7k5prQEp1kc"
+},
+"how": "busca",
+"date": "2026-12-02"
 },
 "m:clear-skies": {
 "video": {
@@ -695,10 +716,17 @@
 "date": "2026-11-24"
 },
 "m:if-the-clothes-fit": {
-"tried": "2026-11-24"
+"tried": "2026-12-02"
 },
 "m:what-s-in-the-bag": {
-"tried": "2026-11-24"
+"video": {
+"id": "YxUXF3hCPis",
+"title": "GTA 6 - WHAT'S IN THE BAG? Mission Guide (EASY)",
+"channel": "How to Everything",
+"url": "https://www.youtube.com/watch?v=YxUXF3hCPis"
+},
+"how": "busca",
+"date": "2026-12-02"
 },
 "m:take-care-of-jason": {
 "video": {
@@ -2661,7 +2689,14 @@
 "date": "2026-11-29"
 },
 "h:laperletraphouse": {
-"tried": "2026-11-29"
+"video": {
+"id": "1PGx848-H40",
+"title": "GTA 6: La Perle Trap House | Illegal Operation Walkthrough & All Key Valuables",
+"channel": "IGN Guides",
+"url": "https://www.youtube.com/watch?v=1PGx848-H40"
+},
+"how": "canal",
+"date": "2026-12-02"
 },
 "h:sound4sondstudio": {
 "tried": "2026-11-29"
@@ -3015,5 +3050,219 @@
 },
 "how": "busca",
 "date": "2026-11-30"
+},
+"v:contender": {
+"video": {
+"id": "-1K3CqAgRp0",
+"title": "HOW TO GET THE KARIN CONTENDER LOCATION GTA 6!",
+"channel": "Imack Studios",
+"url": "https://www.youtube.com/watch?v=-1K3CqAgRp0"
+},
+"how": "canal",
+"date": "2026-12-02"
+},
+"v:fcr1000": {
+"video": {
+"id": "bXYqLyMV0Ms",
+"title": "GTA 6 - Booty FCR 1000 - Standout Vehicle Location (Blinged Up 3/15)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=bXYqLyMV0Ms"
+},
+"how": "canal",
+"date": "2026-12-02"
+},
+"v:torlan": {
+"video": {
+"id": "xW2pdPW0WDY",
+"title": "GTA 6 - Ambergris Torlan - Standout Vehicle Location (Blinged Up 1/15)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=xW2pdPW0WDY"
+},
+"how": "canal",
+"date": "2026-12-02"
+},
+"v:transgressor": {
+"video": {
+"id": "8KMAB8GXLjE",
+"title": "ALL TRANSGRESSOR CAR LOCATIONS GTA 6! (FIND TRANSGRESSORS CARS FOR WYMAN)",
+"channel": "Imack Studios",
+"url": "https://www.youtube.com/watch?v=8KMAB8GXLjE"
+},
+"how": "canal",
+"date": "2026-12-02"
+},
+"a:monkeys": {
+"tried": "2026-12-02"
+},
+"a:mountainlions": {
+"tried": "2026-12-02"
+},
+"a:ninebandedarmadillos": {
+"tried": "2026-12-02"
+},
+"a:ospreys": {
+"tried": "2026-12-02"
+},
+"a:pelicans": {
+"tried": "2026-12-02"
+},
+"a:pigeon": {
+"video": {
+"id": "ooJ6rPQXirY",
+"title": "GTA 6 – Rock Pigeon Location 🦅 | Animal Location Guide #GTA6 ",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=ooJ6rPQXirY"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"a:raccoons": {
+"tried": "2026-12-02"
+},
+"a:ratsanimal": {
+"tried": "2026-12-02"
+},
+"a:redcrownedparrot": {
+"video": {
+"id": "OQhWdg3TvMg",
+"title": "GTA 6 – Parrot Location (How to Find a Red-Crowned Parrot)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=OQhWdg3TvMg"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"a:scarletmacaw": {
+"video": {
+"id": "W3LzU6xrh1w",
+"title": "GTA 6 – Macaw Location (How to Find a Scarlet Macaw)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=W3LzU6xrh1w"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"a:seaturtles": {
+"tried": "2026-12-02"
+},
+"a:seagulls": {
+"tried": "2026-12-02"
+},
+"a:sharksanimal": {
+"tried": "2026-12-02"
+},
+"a:snakes": {
+"tried": "2026-12-02"
+},
+"a:softshellturtle": {
+"tried": "2026-12-02"
+},
+"a:spoonbills": {
+"tried": "2026-12-02"
+},
+"a:squirrels": {
+"tried": "2026-12-02"
+},
+"a:stingrays": {
+"tried": "2026-12-02"
+},
+"a:trumpeterswan": {
+"video": {
+"id": "4DLALoebwCk",
+"title": "GTA 6 – Trumpeter Swan Location 🦢 | Animal Location Guide #GTA6 ",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=4DLALoebwCk"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"a:westernchimpanzee": {
+"video": {
+"id": "GjJ2Kzj4RkY",
+"title": "GTA 6 – Chimpanzee Location (How to Find a Western Chimpanzee)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=GjJ2Kzj4RkY"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"a:whiteheadedcapuchin": {
+"video": {
+"id": "w7Uj83vV-4k",
+"title": "GTA 6 – White-Headed Capuchin Location (How to Find a White-Headed Capuchin)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=w7Uj83vV-4k"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"a:whoopingcranes": {
+"tried": "2026-12-02"
+},
+"a:yellowcrestedcockatoo": {
+"video": {
+"id": "WQ2Gz4L6b_s",
+"title": "GTA 6 – Yellow-Crested Cockatoo Location (How to Find Yellow-Crested Cockatoo)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=WQ2Gz4L6b_s"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"w:38": {
+"tried": "2026-12-02"
+},
+"w:az1200": {
+"video": {
+"id": "ypfpIewEhD4",
+"title": "Nitepower AZ1200 Semi-Auto Shotgun Location GTA 6",
+"channel": "WoW Quests",
+"url": "https://www.youtube.com/watch?v=ypfpIewEhD4"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"w:assaultrifle": {
+"tried": "2026-12-02"
+},
+"w:assaultsmg": {
+"tried": "2026-12-02"
+},
+"w:baseballbat": {
+"tried": "2026-12-02"
+},
+"w:battlerifle": {
+"tried": "2026-12-02"
+},
+"w:boltactionsniper": {
+"tried": "2026-12-02"
+},
+"w:carbinerifle": {
+"tried": "2026-12-02"
+},
+"w:combatshotgun": {
+"video": {
+"id": "HBEJFFHCy6k",
+"title": "GTA 6 How To Get The Best Legendary Shotgun Early - Unpacked Comshot 12  Combat Shotgun Location",
+"channel": "Sofa Supastar Gaming",
+"url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
+},
+"how": "busca",
+"date": "2026-12-02"
+},
+"w:compactrifle": {
+"tried": "2026-12-02"
+},
+"w:compactsubmachinegun": {
+"tried": "2026-12-02"
+},
+"w:crowbar": {
+"tried": "2026-12-02"
+},
+"w:drx": {
+"tried": "2026-12-02"
+},
+"w:dsg": {
+"tried": "2026-12-02"
 }
 }
