@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-02",
+ "ts": "2026-12-03",
  "kinds": [
   {
    "kind": "missions",
    "total": 158,
-   "with_video": 138,
+   "with_video": 140,
    "sample": [
     {
      "item": "Prologue",
@@ -47,8 +47,26 @@
   {
    "kind": "vehicles",
    "total": 330,
-   "with_video": 54,
+   "with_video": 68,
    "sample": [
+    {
+     "item": "700 GT",
+     "title": "GTA 6 How to Find Speeder 700 GT Location Guide - Grand Theft Auto VI",
+     "channel": "Horizon Gaming",
+     "url": "https://www.youtube.com/watch?v=MFeqfrPFeN8"
+    },
+    {
+     "item": "8F Drafter",
+     "title": "How to Find SECRET Obey 8F Drafter (Audi RS5) Car Location in GTA 6! (EASY STEPS)",
+     "channel": "KingAlexHD",
+     "url": "https://www.youtube.com/watch?v=PzqF2ggpcWM"
+    },
+    {
+     "item": "Airboat 09",
+     "title": "GTA 6 How to Find Airgator Airboat 09 Location Guide - Grand Theft Auto VI",
+     "channel": "Horizon Gaming",
+     "url": "https://www.youtube.com/watch?v=2c7kdBcAwCc"
+    },
     {
      "item": "Akane",
      "title": "GTA 6 - Cousin Carlo’s Akane - Unique Standout Vehicle Location",
@@ -56,41 +74,23 @@
      "url": "https://www.youtube.com/watch?v=iz30Exs4R94"
     },
     {
-     "item": "Alvino V1",
-     "title": "How to Get Principe Alvino V1 in GTA 6! (Secret Ducati Panigale V4 Location)",
+     "item": "Aleutian",
+     "title": "GTA 6 – Vapid Aleutian Location 🚗 | Vehicle Location Guide #GTA6 ",
+     "channel": "Dan The Delight",
+     "url": "https://www.youtube.com/watch?v=NsL1PoXhgNc"
+    },
+    {
+     "item": "Allander",
+     "title": "How to Find SECRET Karin Allander (Toyota RAV4) Location in GTA 6! (EASY STEPS)",
      "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=oh75lZ0QS2A"
-    },
-    {
-     "item": "Animus",
-     "title": "How to Find Bae-Luxe's SECRET Obey Animus (Audi RS7) Location in GTA 6!",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=65P-h_3S6oE"
-    },
-    {
-     "item": "Baller",
-     "title": "GTA 6 - Gallivanter Baller ST-D Location Guide (Randy's Wish List)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=tAJXss3a14w"
-    },
-    {
-     "item": "Baller ST-D",
-     "title": "GTA 6 - Gallivanter Baller ST-D Location Guide (Randy's Wish List)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=tAJXss3a14w"
-    },
-    {
-     "item": "Banshee",
-     "title": "GTA 6 - Capital Offense Trophy Guide / Achievement Guide (Banshee Car & Vehicle Showroom Location)",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=tsWwtBxLY5g"
+     "url": "https://www.youtube.com/watch?v=KW73o9OfhOg"
     }
    ]
   },
   {
    "kind": "weapons",
    "total": 68,
-   "with_video": 5,
+   "with_video": 19,
    "sample": [
     {
      "item": "AZ1200",
@@ -105,22 +105,28 @@
      "url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
     },
     {
-     "item": "Killtelligence SM-69",
-     "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
-     "channel": "How to Everything",
-     "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
+     "item": "Drifter",
+     "title": "GTA 6 - Drifter Elegy - Standout Vehicle Location (Street Racer 5/16)",
+     "channel": "Trophy Tom",
+     "url": "https://www.youtube.com/watch?v=prnECFDQKdk"
     },
     {
-     "item": "Nipper .38",
-     "title": "GTA 6 Has a Secret James Bond Pistol! (Assassin Nipper .38 Location)",
-     "channel": "Arekkz Gaming",
-     "url": "https://www.youtube.com/watch?v=_IdfOC3xsv4"
+     "item": "Gorse 425",
+     "title": "GET THE LEGENDARY SHOTGUN EARLY! Free Smuggler Gorse 425 Location | GTA 6 Guide",
+     "channel": "Chappie",
+     "url": "https://www.youtube.com/watch?v=s3KUA67IAu4"
     },
     {
-     "item": "SM-69",
-     "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
-     "channel": "How to Everything",
-     "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
+     "item": "Grenades",
+     "title": "How to Get Frag Grenades in GTA 6",
+     "channel": "Tutorialy",
+     "url": "https://www.youtube.com/watch?v=xNb9hlLbdn4"
+    },
+    {
+     "item": "Heavy Pistol",
+     "title": "The Silver 1922 Heavy Pistol Location GTA 6",
+     "channel": "WoW Quests",
+     "url": "https://www.youtube.com/watch?v=kkKbe-YVNxI"
     }
    ]
   },
@@ -483,6 +489,12 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=oXDkJx3bPjU"
   },
+  "m:moses-mission": {
+   "id": "LodfojZyaT0",
+   "title": "HOW TO UNLOCK MOSES MISSION IN GTA 6! (SLIM JIM & TAKE A VEHICLE TO MOSES GUIDE)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=LodfojZyaT0"
+  },
   "m:painkiller-supplier": {
    "id": "LFa8U4yS2Kk",
    "title": "GTA 6 Missions : Painkiller Supplier  - Meeting Vicki & Dunk (No Commentary)",
@@ -542,6 +554,12 @@
    "title": "GTA 6 - Twist Wrist, Smash, Grab (Join Billy on a Job) - Full Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=Xyj6OdIHaW4"
+  },
+  "m:hit-avery-pawn": {
+   "id": "QYVkps7RU4g",
+   "title": "GTA 6 - Hit Avery Pawn - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=QYVkps7RU4g"
   },
   "m:coffee-break": {
    "id": "p_662qX75Ts",
@@ -1053,11 +1071,41 @@
    "channel": "Pari Bhai",
    "url": "https://www.youtube.com/watch?v=EMQcPxGVMAQ"
   },
+  "v:700gt": {
+   "id": "MFeqfrPFeN8",
+   "title": "GTA 6 How to Find Speeder 700 GT Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=MFeqfrPFeN8"
+  },
+  "v:8fdrafter": {
+   "id": "PzqF2ggpcWM",
+   "title": "How to Find SECRET Obey 8F Drafter (Audi RS5) Car Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=PzqF2ggpcWM"
+  },
+  "v:airboat09": {
+   "id": "2c7kdBcAwCc",
+   "title": "GTA 6 How to Find Airgator Airboat 09 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=2c7kdBcAwCc"
+  },
   "v:akane": {
    "id": "iz30Exs4R94",
    "title": "GTA 6 - Cousin Carlo’s Akane - Unique Standout Vehicle Location",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=iz30Exs4R94"
+  },
+  "v:aleutian": {
+   "id": "NsL1PoXhgNc",
+   "title": "GTA 6 – Vapid Aleutian Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=NsL1PoXhgNc"
+  },
+  "v:allander": {
+   "id": "KW73o9OfhOg",
+   "title": "How to Find SECRET Karin Allander (Toyota RAV4) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=KW73o9OfhOg"
   },
   "v:alvinov1": {
    "id": "oh75lZ0QS2A",
@@ -1065,11 +1113,53 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=oh75lZ0QS2A"
   },
+  "v:ambulance": {
+   "id": "MmXiCGxj0Oc",
+   "title": "HOW TO FIND & MOVE THE AMBULANCE LOCATION IN GTA 6! (AMBULANCE CHASER MISSION)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=MmXiCGxj0Oc"
+  },
   "v:animus": {
    "id": "65P-h_3S6oE",
    "title": "How to Find Bae-Luxe's SECRET Obey Animus (Audi RS7) Location in GTA 6!",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=65P-h_3S6oE"
+  },
+  "v:arcturus": {
+   "id": "hAJNB7AqfxU",
+   "title": "GTA 6 – ‘93 Dundreary Arcturus Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=hAJNB7AqfxU"
+  },
+  "v:asteropegz": {
+   "id": "ofrBdGJxq2U",
+   "title": "How to Find SECRET Karin Asterope GZ in GTA 6! (Car Location – Easy Steps)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=ofrBdGJxq2U"
+  },
+  "v:astron": {
+   "id": "GKFRojY0xyw",
+   "title": "How to Find SECRET Porsche Macan (Pfister Astron) SUV Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=GKFRojY0xyw"
+  },
+  "v:avarus": {
+   "id": "cF5jaoE54i4",
+   "title": "GTA 6 - Monarch Avarus - Standout Vehicle Location (Chopper 1/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=cF5jaoE54i4"
+  },
+  "v:azure": {
+   "id": "7hVGH9gfpkY",
+   "title": "GTA 6 - Revolutionary Azure - Standout Vehicle Location (Patriot 8/12)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=7hVGH9gfpkY"
+  },
+  "v:b3000excavator": {
+   "id": "FmwzGqY4Ja4",
+   "title": "GTA 6 – HVY B3000 EXCAVATOR LOCATION (Where to Find the Excavator)",
+   "channel": "Dragonsubmann",
+   "url": "https://www.youtube.com/watch?v=FmwzGqY4Ja4"
   },
   "v:baller": {
    "id": "tAJXss3a14w",
@@ -1088,6 +1178,18 @@
    "title": "GTA 6 - Capital Offense Trophy Guide / Achievement Guide (Banshee Car & Vehicle Showroom Location)",
    "channel": "PowerPyx",
    "url": "https://www.youtube.com/watch?v=tsWwtBxLY5g"
+  },
+  "v:benson": {
+   "id": "qxwnrRn-mY0",
+   "title": "GTA 6 – ‘97 Interstate Benson Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=qxwnrRn-mY0"
+  },
+  "v:biff": {
+   "id": "1P2ggo-pp20",
+   "title": "GTA 6 – Cartright Biff Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=1P2ggo-pp20"
   },
   "v:bison": {
    "id": "VxoMBdmezIY",
@@ -1389,11 +1491,71 @@
    "channel": "Sofa Supastar Gaming",
    "url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
   },
+  "w:drifter": {
+   "id": "prnECFDQKdk",
+   "title": "GTA 6 - Drifter Elegy - Standout Vehicle Location (Street Racer 5/16)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=prnECFDQKdk"
+  },
+  "w:gorse425": {
+   "id": "s3KUA67IAu4",
+   "title": "GET THE LEGENDARY SHOTGUN EARLY! Free Smuggler Gorse 425 Location | GTA 6 Guide",
+   "channel": "Chappie",
+   "url": "https://www.youtube.com/watch?v=s3KUA67IAu4"
+  },
+  "w:grenades": {
+   "id": "xNb9hlLbdn4",
+   "title": "How to Get Frag Grenades in GTA 6",
+   "channel": "Tutorialy",
+   "url": "https://www.youtube.com/watch?v=xNb9hlLbdn4"
+  },
+  "w:heavypistol": {
+   "id": "kkKbe-YVNxI",
+   "title": "The Silver 1922 Heavy Pistol Location GTA 6",
+   "channel": "WoW Quests",
+   "url": "https://www.youtube.com/watch?v=kkKbe-YVNxI"
+  },
   "w:killtelligencesm69": {
    "id": "mE5ThIOaf-Y",
    "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
+  },
+  "w:laird350": {
+   "id": "91rcA4zjg74",
+   "title": "GTA 6 - Where to Find the Legendary Sniper Rifle / Hunter's Laird 350",
+   "channel": "BLA 1420",
+   "url": "https://www.youtube.com/watch?v=91rcA4zjg74"
+  },
+  "w:longshot": {
+   "id": "q25ZG7dI0PM",
+   "title": "GTA 6 How to Find Woodhatch Longshot Shotgun Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=q25ZG7dI0PM"
+  },
+  "w:microsmg": {
+   "id": "Ign8j14PAXY",
+   "title": "GTA 6 CHROMIUM W-10 Unique Weapon Location (Silenced Micro-SMG)",
+   "channel": "Quick Guides",
+   "url": "https://www.youtube.com/watch?v=Ign8j14PAXY"
+  },
+  "w:moreland850": {
+   "id": "I9h2TtyXskc",
+   "title": "GTA 6 CPD Moreland 850 Location — Missable Shotgun, Capri Cops Secret Mission (By Invitation Only)",
+   "channel": "Postmode",
+   "url": "https://www.youtube.com/watch?v=I9h2TtyXskc"
+  },
+  "w:morgan": {
+   "id": "HAIx2b9ThL8",
+   "title": "How to Find Arthur Morgan’s Hat in GTA 6 | Red Dead Redemption 2 Easter Egg",
+   "channel": "IGN",
+   "url": "https://www.youtube.com/watch?v=HAIx2b9ThL8"
+  },
+  "w:mustang357": {
+   "id": "WabQRVH8JSA",
+   "title": "How to Get LEGENDARY WEAPON COUCH POTATO MUSTANG .357 in GTA 6",
+   "channel": "AIMSKE",
+   "url": "https://www.youtube.com/watch?v=WabQRVH8JSA"
   },
   "w:nipper38": {
    "id": "_IdfOC3xsv4",
@@ -1406,6 +1568,30 @@
    "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
+  },
+  "w:speargun": {
+   "id": "d_tlaVnzigI",
+   "title": "GTA 6: Speargun, Location and How to (Daytime)",
+   "channel": "iRoxanneLady",
+   "url": "https://www.youtube.com/watch?v=d_tlaVnzigI"
+  },
+  "w:super400": {
+   "id": "fS5uXERfXnQ",
+   "title": "Hostile Super400 Location | GTA 6",
+   "channel": "Guslok - Guías 100%",
+   "url": "https://www.youtube.com/watch?v=fS5uXERfXnQ"
+  },
+  "w:vfg1": {
+   "id": "rs4nIn0MRHg",
+   "title": "DON'T MISS THIS  SECRET GOLD ASSAULT RIFLE in GTA 6! (VF-G1 Location Guide)",
+   "channel": "Anubis_RD",
+   "url": "https://www.youtube.com/watch?v=rs4nIn0MRHg"
+  },
+  "w:verro": {
+   "id": "yUeT3TCO-hk",
+   "title": "GTA 6 – Farm Fix Meth Lab | ALL Valuables - Throttler Verro Shotgun & Searing Zombie Bobber Location",
+   "channel": "Maxemilio Gaming",
+   "url": "https://www.youtube.com/watch?v=yUeT3TCO-hk"
   },
   "a:americanalligator": {
    "id": "wmmEniU369U",

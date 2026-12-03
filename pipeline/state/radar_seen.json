@@ -56,7 +56,7 @@
 },
 "mariobros": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Mario Bros"
 },
 "hellspawnshotgun": {
@@ -126,8 +126,8 @@
 },
 "arthurmorganhat": {
 "first": "2026-11-24",
-"last": "2026-11-22",
-"subject": "Arthur Morgan's hat"
+"last": "2026-12-02",
+"subject": "Arthur Morgan's Hat"
 },
 "featuresmultiple": {
 "first": "2026-11-24",
@@ -151,8 +151,8 @@
 },
 "silenthillhotel": {
 "first": "2026-11-24",
-"last": "2026-11-23",
-"subject": "Silent Hill hotel"
+"last": "2026-11-28",
+"subject": "Silent Hill Hotel"
 },
 "marioandluigihat": {
 "first": "2026-11-24",
@@ -176,7 +176,7 @@
 },
 "kraken": {
 "first": "2026-11-24",
-"last": "2026-11-23",
+"last": "2026-11-30",
 "subject": "Kraken"
 },
 "bigfoot": {
@@ -261,8 +261,8 @@
 },
 "keycloner": {
 "first": "2026-11-24",
-"last": "2026-11-27",
-"subject": "Key Cloner -"
+"last": "2026-12-02",
+"subject": "Key Cloner"
 },
 "effigy": {
 "first": "2026-11-24",
@@ -496,8 +496,8 @@
 },
 "andopensafe": {
 "first": "2026-11-24",
-"last": "2026-11-21",
-"subject": "and Open the Safe"
+"last": "2026-12-03",
+"subject": "and open the safe"
 },
 "tomcruisefromcollateral": {
 "first": "2026-11-24",
@@ -526,12 +526,12 @@
 },
 "radiostations": {
 "first": "2026-11-24",
-"last": "2026-11-30",
+"last": "2026-12-02",
 "subject": "radio stations"
 },
 "permanentstaminaboost": {
 "first": "2026-11-24",
-"last": "2026-11-23",
+"last": "2026-12-01",
 "subject": "Permanent Stamina Boost"
 },
 "advancedtrackers": {
@@ -571,8 +571,8 @@
 },
 "fastest": {
 "first": "2026-11-24",
-"last": "2026-11-29",
-"subject": "Fastest Car"
+"last": "2026-12-02",
+"subject": "fastest car"
 },
 "vapid55stainer": {
 "first": "2026-11-24",
@@ -581,7 +581,7 @@
 },
 "illegaloperations": {
 "first": "2026-11-24",
-"last": "2026-11-23",
+"last": "2026-12-03",
 "subject": "Illegal Operations"
 },
 "finalchapterbikerhideoutrobberykeyvaluable": {
@@ -796,8 +796,8 @@
 },
 "rhinotank": {
 "first": "2026-11-24",
-"last": "2026-11-22",
-"subject": "Rhino tank"
+"last": "2026-12-02",
+"subject": "Rhino Tank"
 },
 "ultimateeditioncontentandtogetit": {
 "first": "2026-11-24",
@@ -831,8 +831,8 @@
 },
 "tattoo": {
 "first": "2026-11-24",
-"last": "2026-11-19",
-"subject": "tattoo"
+"last": "2026-12-02",
+"subject": "Tattoo"
 },
 "welcometovicecitymission": {
 "first": "2026-11-24",
@@ -852,7 +852,7 @@
 "randy": {
 "first": "2026-11-24",
 "last": "2026-12-01",
-"subject": "Randy's Car"
+"subject": "Randy vehicle"
 },
 "prologuemission": {
 "first": "2026-11-24",
@@ -976,7 +976,7 @@
 },
 "redhulk": {
 "first": "2026-11-24",
-"last": "2026-11-25",
+"last": "2026-11-29",
 "subject": "Red Hulk"
 },
 "tinyarthurmorgantoy": {
@@ -1106,17 +1106,17 @@
 },
 "24ammunation": {
 "first": "2026-11-24",
-"last": "2026-11-24",
+"last": "2026-12-01",
 "subject": "24 Ammu-Nation"
 },
 "brooksboatworksrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Brooks Boatworks Robbery Key Valuables"
 },
 "lacascaramotelrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "La Cascara Motel Robbery Key Valuables"
 },
 "pawnstorerobberylootsecrets": {
@@ -1126,7 +1126,7 @@
 },
 "junewarehouserobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "June Warehouse Robbery Key Valuables"
 },
 "meditation": {
@@ -1141,7 +1141,7 @@
 },
 "kingpinbowlingalleyrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Kingpin Bowling Alley Robbery Key Valuables"
 },
 "largejewelrystoreheistlootsecrets": {
@@ -1171,22 +1171,22 @@
 },
 "kamardevoncommunitycenterrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-02",
 "subject": "Kamar Devon Community Center Robbery Key Valuables"
 },
 "janjakgaragerobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Janjak's Garage Robbery Key Valuables"
 },
 "koltstashhouserobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Kolt Stash House Robbery Key Valuables"
 },
 "sabershippingyardrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Saber Shipping Yard Robbery Key Valuables"
 },
 "illegalgoodsstorerobberykeyvaluables": {
@@ -1196,7 +1196,7 @@
 },
 "casaguardiarobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Casa Guardia Robbery Key Valuables"
 },
 "61cheatcodes": {
@@ -1346,7 +1346,7 @@
 },
 "itback": {
 "first": "2026-11-24",
-"last": "2026-11-23",
+"last": "2026-11-29",
 "subject": "It Back"
 },
 "15000andstartcheckingout": {
@@ -1406,7 +1406,7 @@
 },
 "1010murals": {
 "first": "2026-11-24",
-"last": "2026-11-29",
+"last": "2026-12-02",
 "subject": "1010 Murals"
 },
 "celltower": {
@@ -1856,7 +1856,7 @@
 },
 "pennywise": {
 "first": "2026-11-25",
-"last": "2026-11-29",
+"last": "2026-12-02",
 "subject": "Pennywise"
 },
 "mostspectacular": {
@@ -1991,7 +1991,7 @@
 },
 "hurricanes": {
 "first": "2026-11-25",
-"last": "2026-11-30",
+"last": "2026-12-01",
 "subject": "hurricanes"
 },
 "brooksboatworkssafe": {
@@ -2007,11 +2007,11 @@
 "kittylitterlab": {
 "first": "2026-11-25",
 "last": "2026-11-30",
-"subject": "Kitty Litter Lab"
+"subject": "Kitty Litter lab"
 },
 "palmerfishingwarehouserobberykeyvaluable": {
 "first": "2026-11-25",
-"last": "2026-11-25",
+"last": "2026-11-28",
 "subject": "Palmer Fishing Warehouse Robbery Key Valuable"
 },
 "yourfirstplaneandhelicopterrightaway": {
@@ -2076,7 +2076,7 @@
 },
 "randywishlistcars": {
 "first": "2026-11-25",
-"last": "2026-12-01",
+"last": "2026-12-03",
 "subject": "Randy's Wishlist cars"
 },
 "unknownstuntmansidemissionpapaaudacity": {
@@ -2431,7 +2431,7 @@
 },
 "snapmaticanimal": {
 "first": "2026-11-25",
-"last": "2026-11-27",
+"last": "2026-12-02",
 "subject": "Snapmatic Animal"
 },
 "findpeeweesbillboards": {
@@ -2516,8 +2516,8 @@
 },
 "friendsmg": {
 "first": "2026-11-26",
-"last": "2026-11-25",
-"subject": "Friend SMG"
+"last": "2026-12-02",
+"subject": "Friend SMG)"
 },
 "tmntteenagemutantninjaturtles": {
 "first": "2026-11-26",
@@ -2551,7 +2551,7 @@
 },
 "silenthill": {
 "first": "2026-11-26",
-"last": "2026-11-30",
+"last": "2026-12-02",
 "subject": "Silent Hill"
 },
 "timeportal": {
@@ -2661,7 +2661,7 @@
 },
 "hunting": {
 "first": "2026-11-26",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "Hunting"
 },
 "andcompletesunriservparkillegaloperation": {
@@ -2716,7 +2716,7 @@
 },
 "watsonbaysafehousekeyvaluable": {
 "first": "2026-11-26",
-"last": "2026-11-27",
+"last": "2026-12-01",
 "subject": "Watson Bay Safehouse Key Valuable"
 },
 "leonidacarrierwarehousekeyvaluable": {
@@ -2941,7 +2941,7 @@
 },
 "pegassiinfernusforrandy": {
 "first": "2026-11-26",
-"last": "2026-11-25",
+"last": "2026-12-02",
 "subject": "Pegassi Infernus for Randy"
 },
 "abductedandfindaliens": {
@@ -3151,7 +3151,7 @@
 },
 "benefactordubsta": {
 "first": "2026-11-26",
-"last": "2026-11-30",
+"last": "2026-12-03",
 "subject": "Benefactor Dubsta"
 },
 "ubermachtcypher": {
@@ -3262,7 +3262,7 @@
 "aliens": {
 "first": "2026-11-27",
 "last": "2026-11-28",
-"subject": "Aliens"
+"subject": "aliens"
 },
 "morethan15000earlyonwithalmostnoeffort": {
 "first": "2026-11-27",
@@ -3346,7 +3346,7 @@
 },
 "pegassigoldropeinfernus": {
 "first": "2026-11-27",
-"last": "2026-11-25",
+"last": "2026-11-27",
 "subject": "Pegassi Gold Rope Infernus"
 },
 "libertycityswingerscollectiblecard": {
@@ -3392,7 +3392,7 @@
 "bfbandito": {
 "first": "2026-11-27",
 "last": "2026-11-28",
-"subject": "- BF Bandito"
+"subject": "BF Bandito"
 },
 "yagoelegyuniquestreetracer": {
 "first": "2026-11-27",
@@ -3491,7 +3491,7 @@
 },
 "scarface": {
 "first": "2026-11-27",
-"last": "2026-11-29",
+"last": "2026-12-01",
 "subject": "Scarface"
 },
 "tinyarthurmorgan": {
@@ -3731,7 +3731,7 @@
 },
 "starwantedlevel": {
 "first": "2026-11-28",
-"last": "2026-11-26",
+"last": "2026-12-03",
 "subject": "6-Star Wanted Level"
 },
 "freepinkporsche": {
@@ -3826,7 +3826,7 @@
 },
 "brettargetdecks": {
 "first": "2026-11-28",
-"last": "2026-11-27",
+"last": "2026-11-30",
 "subject": "Bret's Target Decks"
 },
 "stuntjump": {
@@ -4047,11 +4047,11 @@
 "modshop": {
 "first": "2026-11-29",
 "last": "2026-11-28",
-"subject": "Mod Shop"
+"subject": "CAR MOD SHOP"
 },
 "andstealrare": {
 "first": "2026-11-29",
-"last": "2026-11-28",
+"last": "2026-12-02",
 "subject": "and Steal the Rare Car"
 },
 "silenthillhouse": {
@@ -4066,7 +4066,7 @@
 },
 "pegassicharredtoros": {
 "first": "2026-11-29",
-"last": "2026-11-28",
+"last": "2026-12-02",
 "subject": "Pegassi Charred Toros"
 },
 "sunsetmission": {
@@ -4086,7 +4086,7 @@
 },
 "wainkcuriositiesmap35": {
 "first": "2026-11-29",
-"last": "2026-11-28",
+"last": "2026-12-01",
 "subject": "WAiNK Curiosities Map —  All 35"
 },
 "wainkpeeweebillboardsmap4": {
@@ -4276,8 +4276,8 @@
 },
 "declassevamos": {
 "first": "2026-11-29",
-"last": "2026-11-28",
-"subject": "- Declasse Vamos"
+"last": "2026-12-02",
+"subject": "Declasse Vamos"
 },
 "noflushertag": {
 "first": "2026-11-29",
@@ -4546,7 +4546,7 @@
 },
 "bravadodevilropegauntlet": {
 "first": "2026-11-30",
-"last": "2026-11-25",
+"last": "2026-11-28",
 "subject": "Bravado Devil's Rope Gauntlet"
 },
 "fishtypes": {
@@ -5046,7 +5046,7 @@
 },
 "carterminingboathouserobberykeyvaluables": {
 "first": "2026-12-02",
-"last": "2026-11-30",
+"last": "2026-12-02",
 "subject": "Carter Mining Boathouse Robbery Key Valuables"
 },
 "vespuccimansionrobberykeyvaluables": {
@@ -5062,7 +5062,7 @@
 "transgressor": {
 "first": "2026-12-02",
 "last": "2026-12-01",
-"subject": "Transgressor"
+"subject": "TRANSGRESSOR CAR"
 },
 "backroomweedfrontrobberykeyvaluables": {
 "first": "2026-12-02",
@@ -5256,7 +5256,7 @@
 },
 "slatertowingincrobberykeyvaluables": {
 "first": "2026-12-02",
-"last": "2026-11-23",
+"last": "2026-12-01",
 "subject": "Slater Towing Inc Robbery Key Valuables"
 },
 "haunersrhinotank": {
@@ -5428,5 +5428,470 @@
 "first": "2026-12-02",
 "last": "2026-11-30",
 "subject": "Back Everything Jason Lost After Chapter 1"
+},
+"pissthemed": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Piss-Themed"
+},
+"manhuntquest": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Manhunt Quest"
+},
+"humansacrifice": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Human Sacrifice"
+},
+"fumigationhouse": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Fumigation House"
+},
+"selfawarenpcandhissimulationconspiracyboard": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Self-Aware NPC and His Simulation Conspiracy Board"
+},
+"undauntedyachtcartelboat": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Undaunted Yacht (Cartel Boat)"
+},
+"lylehl38revolver": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Lyle's H&L .38 Revolver"
+},
+"tonymontanashirtand": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Tony Montana shirt and car"
+},
+"jasonfirstyouthoughtyoulostin": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Jason's First Car You Thought You Lost In 'GTA 6"
+},
+"twogamechangingmusclebarnfinds": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Two Game-Changing Muscle Car Barn Finds"
+},
+"caniskamacho": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Canis Kamacho"
+},
+"carsclothinghairstylesandtattoos": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "GTA 6' Cars, Clothing, Hairstyles And Tattoos"
+},
+"bottcherbuzzard": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Bottcher Buzzard"
+},
+"itforbrethuntingquest": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "It for Bret's Hunting Quest"
+},
+"findcarsforwymanmission": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Find Cars for Wyman' mission"
+},
+"cryptobroquest": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Crypto Bro Quest"
+},
+"skunkapeandhowtosolvemystery": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Skunk Ape and how to solve the mystery"
+},
+"scubagearafterchapter1": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Scuba Gear After Chapter 1"
+},
+"18coupes": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "18 Coupes"
+},
+"ubermachtbootyfcr1000goldmotorcycle": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Ubermacht Booty FCR 1000 Gold Motorcycle"
+},
+"buckinghamgoldscarabwindsor": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Buckingham Gold Scarab Windsor"
+},
+"calderambergristorlangoldboat": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Calder Ambergris Torlan Gold Boat"
+},
+"ascotqueenbeeparagon": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Ascot Queen Bee Paragon"
+},
+"buck": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "buck"
+},
+"andcompletesabershippingfacilityillegaloperation": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "and Complete Saber Shipping Facility Illegal Operation"
+},
+"puzzleinfreshevidence": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "puzzle in Fresh Evidence"
+},
+"missionandgetrewards": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "mission and get all rewards"
+},
+"jasonbackafterchapter1": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Jason's Car Back After Chapter 1"
+},
+"stickybombs": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Sticky Bombs"
+},
+"cartelheist": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Cartel Heist"
+},
+"videogame": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Video Game"
+},
+"andcompletelaperletraphouseillegaloperation": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "and Complete La Perle Trap House Illegal Operation"
+},
+"oceanbeachlabrobberykeyvaluables": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Ocean Beach Lab Robbery Key Valuables"
+},
+"collectiblesandtheir": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Collectibles and Their"
+},
+"jackofheartscollectiblecard": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Jack of Hearts Collectible Card"
+},
+"rightwingamericaherocollectiblecard": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Right Wing —  America's Hero Collectible Card"
+},
+"edcomicsuniversecollectiblecard": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "ED Comics Universe Collectible Card"
+},
+"treasuresatbobcatdivesite": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "6 Treasures at the Bobcat Dive Site"
+},
+"freecarsforjasonandlucia": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "free cars for Jason and Lucia"
+},
+"canisblackmothkamacho": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Canis Black Moth Kamacho"
+},
+"itemneededtostealgamemostadvancedcars": {
+"first": "2026-12-03",
+"last": "2026-11-26",
+"subject": "Item Needed to Steal the Game's Most Advanced Cars"
+},
+"backjasonchapter1andfreegarage": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Back Jason's Chapter 1 Car and a Free Garage"
+},
+"one": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "One"
+},
+"vanessapinkporsche": {
+"first": "2026-12-03",
+"last": "2026-11-30",
+"subject": "Vanessa's Pink Porsche"
+},
+"nagasakicarbonrschainedsuperbike": {
+"first": "2026-12-03",
+"last": "2026-11-30",
+"subject": "Nagasaki Carbon RS (Chained Superbike)"
+},
+"themforps5andxbox": {
+"first": "2026-12-03",
+"last": "2026-11-27",
+"subject": "them for PS5 and Xbox"
+},
+"dwnplyandpistolaftermission": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "DWNPLY's Car and Pistol After Mission"
+},
+"mostmoneyin": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "most money in the"
+},
+"luciatodanceforjason": {
+"first": "2026-12-03",
+"last": "2026-11-30",
+"subject": "Lucia to Dance for Jason"
+},
+"tenpintrophy": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Ten Pin Trophy"
+},
+"declasse72tulip": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Declasse 72 Tulip"
+},
+"nightlightschafter": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Nightlight Schafter"
+},
+"ofwymancars": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "of Wyman's cars"
+},
+"casinos": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "casinos"
+},
+"startingfromzeromission": {
+"first": "2026-12-03",
+"last": "2026-11-30",
+"subject": "Starting From Zero mission"
+},
+"jasonvapidganadobackafterchapter1": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Jason's Vapid Ganado Back After Chapter 1"
+},
+"explodingwhale": {
+"first": "2026-12-03",
+"last": "2026-12-01",
+"subject": "Exploding Whale"
+},
+"iatedestemidodocartel": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Iate Destemido do cartel"
+},
+"yconseguirelcochedespiderman": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "y conseguir el coche de Spider-Man"
+},
+"glasses": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "glasses"
+},
+"apparentlydiscovered": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Apparently Discovered"
+},
+"grottiitali": {
+"first": "2026-12-03",
+"last": "2026-11-30",
+"subject": "Grotti Itali"
+},
+"cigarimportfrontrobberykeyvaluables": {
+"first": "2026-12-03",
+"last": "2026-11-30",
+"subject": "Cigar Import Front Robbery Key Valuables"
+},
+"aholtirescan": {
+"first": "2026-12-03",
+"last": "2026-11-29",
+"subject": "Ahol Tire Scan"
+},
+"baddriversidequest": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Bad Driver side quest"
+},
+"pecesyparaqusirvelapesca": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "peces y para qué sirve la pesca"
+},
+"11animaleslegendariosde": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "11 animales legendarios de"
+},
+"themgothluciahoodjasontacticalreddead2gear": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Them! (Goth Lucia, Hood Jason, Tactical & Red Dead 2 Gear)"
+},
+"wash": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "CAR WASH"
+},
+"31wainklandmark": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "31 WAiNK LANDMARK"
+},
+"immortalman": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "IMMORTAL MAN"
+},
+"bottchero15a": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "BOTTCHER O15A"
+},
+"lapwingmammatusplane": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "LAPWING MAMMATUS Plane"
+},
+"quadbike": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "QUAD BIKE"
+},
+"maibatsumanchez": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "MAIBATSU MANCHEZ"
+},
+"taciragno": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "TACI RAGNO"
+},
+"72westerncliffhanger": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "72 WESTERN CLIFFHANGER"
+},
+"westernnightblade": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "WESTERN NIGHTBLADE"
+},
+"nagasakicarbonrs": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "NAGASAKI CARBON RS"
+},
+"77chopperstandout": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "7/7 Chopper - Standout Vehicle"
+},
+"17watchesforjason": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "17 watches for Jason"
+},
+"17watchesforlucia": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "17 watches for Lucia"
+},
+"magazine": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "Magazine"
+},
+"rarecustomprogenemerus": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "RARE Custom Progen Emerus"
+},
+"rarecustomgrotticarbonizzare": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "RARE Custom Grotti Carbonizzare"
+},
+"rarecustompegassitempesta": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "RARE Custom Pegassi Tempesta"
+},
+"getkilltelligencetshirt": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "& Get Killtelligence T-Shirt"
+},
+"leonidablackbobcat": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Leonida Black Bobcat"
+},
+"blueaxanthiciguana": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Blue Axanthic Iguana"
+},
+"gulfcoastboxturtle": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Gulf Coast Box Turtle"
+},
+"bretturtleshellsandiguanagenesmission": {
+"first": "2026-12-03",
+"last": "2026-12-03",
+"subject": "Bret's Turtle Shells and Iguana Genes Mission"
+},
+"insane": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "INSANE"
+},
+"forfireworksshow": {
+"first": "2026-12-03",
+"last": "2026-12-02",
+"subject": "For SECRET FIREWORKS SHOW"
 }
 }

@@ -1,16 +1,19 @@
 {
- "ts": "2026-12-02T11:35:11Z",
+ "ts": "2026-12-03T12:09:44Z",
  "source": "gta.wiki {{LeonidaDayMap}}",
- "n_pages": 88,
+ "n_pages": 94,
  "groups": [
   {
    "group": "places",
-   "n": 68,
-   "n_new_today": 0,
-   "n_on_map": 14,
+   "n": 298,
+   "n_new_today": 230,
+   "n_on_map": 65,
    "pages": [
     "3D Universe Portal",
+    "Bank Jobs",
     "City of Capri Fire Rescue Station 20",
+    "Donnie's Trailer",
+    "Gang Operations",
     "Gyms in GTA VI",
     "Hamilton Private Health Clinic",
     "Jason's House",
@@ -21,9 +24,12 @@
     "Port Gellhorn Station Garage",
     "Splattered House",
     "St. Lucia Lighthouse",
+    "Stick Ups",
     "Still Waters",
     "Strangers & Freaks in GTA VI",
     "The Grand Turkey of Capri",
+    "Underwater Discoveries",
+    "Unique Races",
     "Vice Beach Police Station",
     "Watson Bay Volunteer Fire Rescue Station",
     "Wild Hog Airfield",
@@ -114,7 +120,7 @@
   {
    "group": "payday",
    "n": 7,
-   "n_new_today": 0,
+   "n_new_today": 7,
    "n_on_map": 7,
    "pages": [
     "Payday Loans"
@@ -428,7 +434,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Bonanza"
   },
   {
@@ -490,7 +496,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Capri"
   },
   {
@@ -1848,7 +1854,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-29",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Maroon_Key"
   },
   {
@@ -1894,7 +1900,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Millport"
   },
   {
@@ -2060,7 +2066,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Port_Gellhorn"
   },
   {
@@ -2378,7 +2384,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-28",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Tequesta_Retreat"
   },
   {
@@ -3237,7 +3243,7 @@
     "Wild Hog Airfield ATC Tower"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-21",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Collectible_Card_Sets/locations"
   },
   {
@@ -3254,7 +3260,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-21",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Collectible_Card_Sets/locations"
   },
   {
@@ -3271,7 +3277,7 @@
     "Binco"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3286,7 +3292,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3301,7 +3307,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3316,7 +3322,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3331,7 +3337,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3346,7 +3352,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3361,7 +3367,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3376,7 +3382,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3393,7 +3399,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3408,7 +3414,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3425,7 +3431,7 @@
     "Dock Ring"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3442,7 +3448,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3457,7 +3463,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3472,7 +3478,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Top_Fun_Drone_Races"
   },
   {
@@ -3489,7 +3495,7 @@
     "Ammu Nation"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3506,7 +3512,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3523,7 +3529,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3540,7 +3546,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3572,7 +3578,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3589,7 +3595,7 @@
     "Gellhorn Outfitters"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3606,7 +3612,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3623,7 +3629,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3640,7 +3646,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3657,7 +3663,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3674,7 +3680,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3691,7 +3697,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3708,7 +3714,7 @@
     "Pawn & Gun"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3725,7 +3731,7 @@
     "Phil's Ammu-Nation"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3759,7 +3765,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3776,7 +3782,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3791,7 +3797,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3808,7 +3814,7 @@
     "Rusty Willis Jr. Hunting Supplies"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3825,7 +3831,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3842,7 +3848,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3859,7 +3865,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3876,7 +3882,7 @@
     "Vice City Gun & Pawn"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3893,7 +3899,7 @@
     "Woodhatch Gunsmith"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
@@ -3910,127 +3916,340 @@
     "Zenon's Pawn Shop"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
   },
   {
-   "id": "c4d0dfe4c667",
+   "id": "c369a7038426",
    "group": "payday",
-   "label": "Cash Flow - Port Gellhorn($2,000$10,000)",
+   "label": "Cash Flow",
    "page": "Payday Loans",
-   "section": "Locations",
-   "x": -6404.0,
+   "section": "Interactive Map",
+   "x": -6413.0,
    "y": 3914.0,
-   "fact": "",
+   "fact": "Port Gellhorn",
    "on_map": true,
    "near": [
     "Cash Flow"
    ],
-   "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Payday_Loans"
   },
   {
-   "id": "0d5314644425",
+   "id": "6c8d28265312",
    "group": "payday",
-   "label": "Payday Loans Store - Little Cuba($15,000$25,000)",
+   "label": "Payday Loans Store - Little Cuba",
    "page": "Payday Loans",
-   "section": "Locations",
-   "x": -1295.0,
+   "section": "Interactive Map",
+   "x": -1293.0,
    "y": 442.0,
-   "fact": "",
+   "fact": "Vice City",
    "on_map": true,
    "near": [
     "Payday Loans Store"
    ],
-   "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Payday_Loans"
   },
   {
-   "id": "4b4e1e6523b4",
+   "id": "dd67f3df1ae4",
    "group": "payday",
-   "label": "Payday Loans Store - Rockridge($5,000$15,000)",
+   "label": "Payday Loans Store - Rockridge",
    "page": "Payday Loans",
-   "section": "Locations",
-   "x": -1154.0,
-   "y": 1020.0,
-   "fact": "",
+   "section": "Interactive Map",
+   "x": -1152.0,
+   "y": 1011.0,
+   "fact": "Vice City",
    "on_map": true,
    "near": [
     "Payday Loans Store"
    ],
-   "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Payday_Loans"
   },
   {
-   "id": "4a2dd64e6665",
+   "id": "f56fb1048b77",
    "group": "payday",
-   "label": "Payday Loans Store - Southside($5,000$15,000)",
+   "label": "Payday Loans Store - Southside",
    "page": "Payday Loans",
-   "section": "Locations",
-   "x": -1653.0,
-   "y": -2046.0,
-   "fact": "",
+   "section": "Interactive Map",
+   "x": -1654.0,
+   "y": -2048.0,
+   "fact": "Vice City",
    "on_map": true,
    "near": [
     "Payday Loans Store"
    ],
-   "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Payday_Loans"
   },
   {
-   "id": "c8aa30581c71",
+   "id": "894d786c8f2f",
    "group": "payday",
-   "label": "Payline Loans 247($5,000$15,000)",
+   "label": "Payline Loans 247",
    "page": "Payday Loans",
-   "section": "Locations",
-   "x": -2225.0,
-   "y": -3170.0,
-   "fact": "",
+   "section": "Interactive Map",
+   "x": -2234.0,
+   "y": -3261.0,
+   "fact": "Hamlet",
    "on_map": true,
    "near": [
-    "Payline Loans 247"
+    "Whiz"
    ],
-   "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Payday_Loans"
   },
   {
-   "id": "61d385b4d9df",
+   "id": "209ca9aadbe8",
    "group": "payday",
-   "label": "Quick Buck - Hamlet($5,000$15,000)",
+   "label": "Quick Buck - Hamlet",
    "page": "Payday Loans",
-   "section": "Locations",
-   "x": -2550.0,
-   "y": -3632.0,
-   "fact": "",
+   "section": "Interactive Map",
+   "x": -2541.0,
+   "y": -3645.0,
+   "fact": "Hamlet",
    "on_map": true,
    "near": [
     "Quick Buck"
    ],
-   "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Payday_Loans"
   },
   {
-   "id": "4a81bfeb2b49",
+   "id": "0bf7101fbfea",
    "group": "payday",
-   "label": "Quick Buck - La Perle($5,000$15,000)",
+   "label": "Quick Buck - La Perle",
    "page": "Payday Loans",
-   "section": "Locations",
-   "x": -627.0,
-   "y": 1649.0,
-   "fact": "",
+   "section": "Interactive Map",
+   "x": -611.0,
+   "y": 1648.0,
+   "fact": "Vice City",
    "on_map": true,
    "near": [
     "Quick Buck"
    ],
-   "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Payday_Loans"
+  },
+  {
+   "id": "897ce15e7e12",
+   "group": "places",
+   "label": "247 - Bayside",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -422.0,
+   "y": 1632.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Bean Machine"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "febfa15b8d63",
+   "group": "places",
+   "label": "247 - Belville",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1792.0,
+   "y": 2704.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "705ce4f2bcf4",
+   "group": "places",
+   "label": "247 - Downtown",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -899.0,
+   "y": 102.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "72d49089a64a",
+   "group": "places",
+   "label": "247 - Emerald Springs",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3370.0,
+   "y": 2816.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Gas Station Meth Front"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "b79080ab548a",
+   "group": "places",
+   "label": "247 - Hamlet",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2227.0,
+   "y": -3184.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "3387a023d2ac",
+   "group": "places",
+   "label": "247 - Key Lento",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2000.0,
+   "y": -5344.0,
+   "fact": "Key Lento",
+   "on_map": false,
+   "near": [
+    "24/7 Supermarket"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "f3f5595c4899",
+   "group": "places",
+   "label": "247 - Millport",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1421.0,
+   "y": 6365.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "e6d1969da3de",
+   "group": "places",
+   "label": "247 - Ocean Beach",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1818.0,
+   "y": 314.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "7bebfef74cc7",
+   "group": "places",
+   "label": "247 - Port Gellhorn",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6358.0,
+   "y": 3533.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    "Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "91a9ba8391b6",
+   "group": "places",
+   "label": "247 - Waning Sands",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -298.0,
+   "y": 4237.0,
+   "fact": "Waning Sands",
+   "on_map": false,
+   "near": [
+    "Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "347c19fe45f9",
+   "group": "places",
+   "label": "247 - Washington Beach",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 947.0,
+   "y": 2909.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "40bec9a7bfd1",
+   "group": "places",
+   "label": "247 - West Kalaga",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -4038.0,
+   "y": 7181.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "ed4d9032c588",
+   "group": "places",
+   "label": "247 - West Vice-Dale County",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -4483.0,
+   "y": 230.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "68d3e6eb2c85",
@@ -4065,6 +4284,23 @@
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
+   "id": "e4e41275184d",
+   "group": "places",
+   "label": "A&L Surf Mart",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1949.0,
+   "y": 1312.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    "Sachem"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "2b67b64b8ba9",
    "group": "places",
    "label": "Advanced Skunk Apeonomics",
@@ -4076,7 +4312,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4091,7 +4327,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4129,6 +4365,255 @@
    "url": "https://gta.wiki/wiki/Gyms_in_GTA_VI"
   },
   {
+   "id": "b0adc3218c2d",
+   "group": "places",
+   "label": "Alpha Convenience Store - Belville",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -787.0,
+   "y": 2938.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "eef14563c0f5",
+   "group": "places",
+   "label": "Alpha Convenience Store - Gellhorn",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -5280.0,
+   "y": 3581.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    "Alpha Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "42c56daf3130",
+   "group": "places",
+   "label": "Ambrosia Liquors",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3219.0,
+   "y": 4259.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "db43e59adf05",
+   "group": "places",
+   "label": "Ambrosia Raceway - Figure 8",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -2890.0,
+   "y": 4826.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "84a51e517cac",
+   "group": "places",
+   "label": "Ambrosia Raceway - Oval",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -2896.0,
+   "y": 4829.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "a4461e091c9d",
+   "group": "places",
+   "label": "Ambrosia Raceway - Raceway Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -2973.0,
+   "y": 4672.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [
+    "Ambrosia Raceway Park"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "04cb9c588fec",
+   "group": "places",
+   "label": "Animal Crackers - Farm Tour",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -5763.0,
+   "y": 6602.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Huck's Pump & Go"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "f8829f1d803b",
+   "group": "places",
+   "label": "Animal Crackers - Golf Tour",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -1443.0,
+   "y": 6528.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Ranchers"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "81792a0ac66c",
+   "group": "places",
+   "label": "Animal Crackers - Grayson",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -5762.0,
+   "y": 6598.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Huck's Pump & Go"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "38c96d00d00d",
+   "group": "places",
+   "label": "Animal Crackers - Landfill",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4694.0,
+   "y": -2464.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "aa4c3331dca0",
+   "group": "places",
+   "label": "Animal Crackers - Log Jam",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -1437.0,
+   "y": 6528.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Ranchers"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "ef6fb893e6a7",
+   "group": "places",
+   "label": "Animal Crackers - Mountainside",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3126.0,
+   "y": 7002.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "12b30fcf674f",
+   "group": "places",
+   "label": "Animal Crackers - Red Canyon Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -5766.0,
+   "y": 6602.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Huck's Pump & Go"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "98ba9e7ccf9e",
+   "group": "places",
+   "label": "Animal Crackers - Strip Mine",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3133.0,
+   "y": 6995.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "c2a85f064bea",
+   "group": "places",
+   "label": "Animal Crackers - Wetlands Circuit",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4701.0,
+   "y": -2461.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
    "id": "2e4e72417464",
    "group": "places",
    "label": "Attend Eddie Acosta's Party",
@@ -4140,7 +4625,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4159,6 +4644,121 @@
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
+   "id": "be54dc523ec2",
+   "group": "places",
+   "label": "Backroom Weed Front",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -6336.0,
+   "y": 3283.0,
+   "fact": "Port Gellhorn",
+   "on_map": true,
+   "near": [
+    "Backroom Weed Front"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "f9df0cb450e5",
+   "group": "places",
+   "label": "Blessed Food Market",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1088.0,
+   "y": 1200.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Blessed Food Market"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "80c3fa8a3f55",
+   "group": "places",
+   "label": "Bobcat Key Carcass",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -5739.0,
+   "y": -2972.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "8f6dc506f529",
+   "group": "places",
+   "label": "Boone Speedway - Figure 8",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3187.0,
+   "y": -3485.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "4b9db362b283",
+   "group": "places",
+   "label": "Boone Speedway - Oval",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3194.0,
+   "y": -3482.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "74c828abcbdd",
+   "group": "places",
+   "label": "Boone Speedway - Speedway Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3085.0,
+   "y": -3363.0,
+   "fact": "Hamlet",
+   "on_map": true,
+   "near": [
+    "Boone Speedway"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "ecb296be5330",
+   "group": "places",
+   "label": "Brooks Boatworks",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -6557.0,
+   "y": 4339.0,
+   "fact": "Port Gellhorn",
+   "on_map": true,
+   "near": [
+    "Brooks Boatworks"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
    "id": "7560a4eeb942",
    "group": "places",
    "label": "Brother To Brother",
@@ -4172,7 +4772,7 @@
     ""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4189,7 +4789,7 @@
     "McKittrick Farm"
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4206,8 +4806,89 @@
     "El Rincón Notorio"
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "72a64c6fe527",
+   "group": "places",
+   "label": "Bunch Farms Country Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -4000.0,
+   "y": 5718.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "feae68fb17d6",
+   "group": "places",
+   "label": "Cane Grocery",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2794.0,
+   "y": 4374.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "89f23b1a634f",
+   "group": "places",
+   "label": "Capri Sound Carcass",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -7772.0,
+   "y": -520.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "dc4a747df588",
+   "group": "places",
+   "label": "Carter Mining Boathouse",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -3891.0,
+   "y": 8595.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Carter Mining Boathouse"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "6e9507384828",
+   "group": "places",
+   "label": "Casa Guardia",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1130.0,
+   "y": 387.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Casa Guardia"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "009b751a447e",
@@ -4221,8 +4902,42 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "57b8117ed258",
+   "group": "places",
+   "label": "Chatfield Storage & Logistics",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": 125.0,
+   "y": 358.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Chatfield Storage & Logistics"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "49df570fa6e1",
+   "group": "places",
+   "label": "Cigar Import Front",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1062.0,
+   "y": 1261.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Cigar Import Front"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "4d071cd0ec55",
@@ -4255,7 +4970,7 @@
     ""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4272,8 +4987,236 @@
     ""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "efd9b8d8fcaa",
+   "group": "places",
+   "label": "Coral Farm",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -3881.0,
+   "y": -7581.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "f4da287bc962",
+   "group": "places",
+   "label": "Corked Wine Bank",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1744.0,
+   "y": 1014.0,
+   "fact": "Vice Beach",
+   "on_map": true,
+   "near": [
+    "Corked Wine Bank"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "1de6eed85ca3",
+   "group": "places",
+   "label": "Criminals Industrial Weed Grow",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -5341.0,
+   "y": -1168.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Industrial Weed Grow"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "526495c00f03",
+   "group": "places",
+   "label": "Criminals Mill Station Radar Base",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -4947.0,
+   "y": -2547.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Mill Station Radar Base"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "af4759ff8a46",
+   "group": "places",
+   "label": "Criminals Ocean Beach Lab",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": 1818.0,
+   "y": 602.0,
+   "fact": "Vice Beach",
+   "on_map": true,
+   "near": [
+    "Ocean Beach Lab"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "5f41fb9b4c65",
+   "group": "places",
+   "label": "Criminals Vespucci Mansion",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": 496.0,
+   "y": 1213.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Vespucci Mansion"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "bef955e8d1e9",
+   "group": "places",
+   "label": "Criminals Walker Farm",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -4714.0,
+   "y": 4150.0,
+   "fact": "Ambrosia",
+   "on_map": true,
+   "near": [
+    "Walker Farm"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "87c62ee20b77",
+   "group": "places",
+   "label": "Dale's Shopwell",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6326.0,
+   "y": 3302.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "992521a5cf5b",
+   "group": "places",
+   "label": "Delgado & Sons",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1830.0,
+   "y": 378.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "7954c015211c",
+   "group": "places",
+   "label": "Discount Liquors",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1981.0,
+   "y": -2160.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "27c8fb198730",
+   "group": "places",
+   "label": "Donnie's Trailer",
+   "page": "Donnie's Trailer",
+   "section": "",
+   "x": -2683.0,
+   "y": -6055.0,
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Donnie%27s_Trailer"
+  },
+  {
+   "id": "8135aa409f42",
+   "group": "places",
+   "label": "Downed Private Jet",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -3307.0,
+   "y": -7978.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "331cd21d42d4",
+   "group": "places",
+   "label": "Druthers State Bank",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -1389.0,
+   "y": 2806.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Druthers State Bank"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "9329b1114ad2",
+   "group": "places",
+   "label": "Dutch Courage",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -646.0,
+   "y": 1216.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Liquor Store"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "78be94e0d897",
@@ -4293,6 +5236,23 @@
    "url": "https://gta.wiki/wiki/Gyms_in_GTA_VI"
   },
   {
+   "id": "34487d8fadbc",
+   "group": "places",
+   "label": "Eager Beaver Express",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6333.0,
+   "y": 2749.0,
+   "fact": "Port Gellhorn",
+   "on_map": true,
+   "near": [
+    "Eager Beaver Express"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "269804166173",
    "group": "places",
    "label": "Ei",
@@ -4308,6 +5268,242 @@
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-27",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
+  },
+  {
+   "id": "1f22455e96c4",
+   "group": "places",
+   "label": "Emerald Springs Country Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3994.0,
+   "y": 2125.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Emerald Springs Country Store"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "d0efbd856848",
+   "group": "places",
+   "label": "Emilio's Auto Center Food Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1088.0,
+   "y": 733.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Emilio's Auto Center"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "adc5699e8ca1",
+   "group": "places",
+   "label": "Exotic Animals Front",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -2454.0,
+   "y": -5984.0,
+   "fact": "Key Lento",
+   "on_map": true,
+   "near": [
+    "Exotic Animals Front"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "13811300ee34",
+   "group": "places",
+   "label": "Farm Fix Meth Lab",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1197.0,
+   "y": 3722.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Farm Fix Meth Lab"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "46dd3c91836e",
+   "group": "places",
+   "label": "Final Chapter Hog Stars Garage",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -2765.0,
+   "y": 4064.0,
+   "fact": "Ambrosia",
+   "on_map": true,
+   "near": [
+    "Hog Stars Garage"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "d18ca948bc67",
+   "group": "places",
+   "label": "Fishing Shacks",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -4502.0,
+   "y": -4435.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Fishing Shacks"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "fde1fc21b070",
+   "group": "places",
+   "label": "Fleeca - Downtown",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -717.0,
+   "y": -176.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "a9606cf35bb2",
+   "group": "places",
+   "label": "Fleeca - Key Lento",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -2685.0,
+   "y": -6154.0,
+   "fact": "Key Lento",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "30f59c092d1c",
+   "group": "places",
+   "label": "Fleeca - Ocean Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1696.0,
+   "y": 51.0,
+   "fact": "Vice Beach",
+   "on_map": true,
+   "near": [
+    "Fleeca"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "e2f63b4d27ce",
+   "group": "places",
+   "label": "Fleeca - Ocean Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1808.0,
+   "y": 509.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "2ec2cb94d43c",
+   "group": "places",
+   "label": "Fleeca - Peacock Bay",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -1261.0,
+   "y": -1699.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "e56257518696",
+   "group": "places",
+   "label": "Fleeca - Tequesta",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -938.0,
+   "y": -1101.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Fleeca"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "6691e6472119",
+   "group": "places",
+   "label": "Fleeca - VCIA",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -1722.0,
+   "y": -490.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "b6d39971a84d",
+   "group": "places",
+   "label": "Fleeca - Washington Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1510.0,
+   "y": 1814.0,
+   "fact": "Vice Beach",
+   "on_map": true,
+   "near": [
+    "Fleeca"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
   },
   {
    "id": "9a3e13ff823e",
@@ -4327,6 +5523,226 @@
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
+   "id": "9d1b35305358",
+   "group": "places",
+   "label": "Gas Station Meth Front",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -3379.0,
+   "y": 2822.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Gas Station Meth Front"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "8be0b5e6fa4a",
+   "group": "places",
+   "label": "Gellhorn Raceway - Basic Loop",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6733.0,
+   "y": 2342.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    "Gellhorn International Raceway"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "58a3e9802b6f",
+   "group": "places",
+   "label": "Gellhorn Raceway - Basic Loop CCW",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6851.0,
+   "y": 2205.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "3439a64a761e",
+   "group": "places",
+   "label": "Gellhorn Raceway - Dragway Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6698.0,
+   "y": 2774.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "e004a1bb03ea",
+   "group": "places",
+   "label": "Gellhorn Raceway - Full Loop",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6845.0,
+   "y": 2214.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "f7abb6fbf92d",
+   "group": "places",
+   "label": "Gellhorn Raceway - Full Loop CCW",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6816.0,
+   "y": 2246.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "91dd57ac4697",
+   "group": "places",
+   "label": "Gellhorn Raceway - Intermediate Loop",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6848.0,
+   "y": 2211.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "359d6ac6abae",
+   "group": "places",
+   "label": "Gellhorn Raceway - Intermediate Loop CCW",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6730.0,
+   "y": 2349.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    "Gellhorn International Raceway"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "8f1c7d109f62",
+   "group": "places",
+   "label": "Gellhorn Raceway - Introduction",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6698.0,
+   "y": 2336.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "bd164020dcdb",
+   "group": "places",
+   "label": "Gellhorn Raceway - Long Loop",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6726.0,
+   "y": 2349.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    "Gellhorn International Raceway"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "90786c8a7f38",
+   "group": "places",
+   "label": "Gellhorn Raceway - Long Loop CCW",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6819.0,
+   "y": 2240.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "15235126301e",
+   "group": "places",
+   "label": "Gellhorn Raceway - Raceway Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6726.0,
+   "y": 2211.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "a404189dead4",
+   "group": "places",
+   "label": "Gellhorn Raceway - Short Loop",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6730.0,
+   "y": 2346.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    "Gellhorn International Raceway"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "770d3e729e50",
+   "group": "places",
+   "label": "Gellhorn Raceway - Short Loop CCW",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -6822.0,
+   "y": 2237.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
    "id": "d50afb350c81",
    "group": "places",
    "label": "Get Shirley's Rum",
@@ -4340,8 +5756,59 @@
     "\"House B\""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "c028e2c60703",
+   "group": "places",
+   "label": "Gibson Brothers Bank",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -6934.0,
+   "y": 272.0,
+   "fact": "Capri",
+   "on_map": true,
+   "near": [
+    "Gibson Brothers Bank"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "4e2ccf54fd47",
+   "group": "places",
+   "label": "Globe Oil Food Center - Crosstown",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -762.0,
+   "y": 659.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "827ac751f619",
+   "group": "places",
+   "label": "Globe Oil Food Center - Hamlet",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2813.0,
+   "y": -3424.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "25dad70a022e",
@@ -4378,6 +5845,38 @@
    "url": "https://gta.wiki/wiki/Hamilton_Private_Health_Clinic"
   },
   {
+   "id": "be9c603315d2",
+   "group": "places",
+   "label": "Hamlet - BMX Stunt Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -2579.0,
+   "y": -3098.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "2a7db67edc6f",
+   "group": "places",
+   "label": "Hamlet Convenience Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2755.0,
+   "y": -3350.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "d9376267d5ea",
    "group": "places",
    "label": "Hazardous Materials",
@@ -4389,8 +5888,155 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "0e9bfb044687",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Airport Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -1315.0,
+   "y": -422.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "d4ca679c6da5",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Beach Blast",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": 1430.0,
+   "y": 1325.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "b005e3858da8",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Freeway Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -1318.0,
+   "y": -422.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "408fddf2dc49",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Little Cuba Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -634.0,
+   "y": 1946.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "049ddd230d08",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Mural Tour",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -627.0,
+   "y": 1942.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Ruth & Tamar's Market-Ewo A Botanica"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "274c43be01c8",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Port Cruise",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": 682.0,
+   "y": -1840.0,
+   "fact": "Gloriana Key",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "5859ce9d7116",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Rialto Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": 1427.0,
+   "y": 1325.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "341896004f00",
+   "group": "places",
+   "label": "Hit 'N' Run VC - Shoreline",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -1322.0,
+   "y": -426.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "7f862116674a",
+   "group": "places",
+   "label": "Hit 'N' Run VC - The Tunnel",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": 682.0,
+   "y": -1837.0,
+   "fact": "Gloriana Key",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
   },
   {
    "id": "df915a63ce11",
@@ -4404,8 +6050,74 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "c8be00138e13",
+   "group": "places",
+   "label": "Huck's Pump N Go",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -5757.0,
+   "y": 6621.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Huck's Pump & Go"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "92dfe8e8e739",
+   "group": "places",
+   "label": "Hugo's Quick-Mart",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -877.0,
+   "y": 893.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "1abb68611aca",
+   "group": "places",
+   "label": "Irons Building Supply",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -3021.0,
+   "y": 3965.0,
+   "fact": "Ambrosia",
+   "on_map": true,
+   "near": [
+    "Irons Building Supply"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "cb7e67a1337a",
+   "group": "places",
+   "label": "JanJak’s Garage",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1264.0,
+   "y": 1203.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Janjak's Garage"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "750d05ecc38e",
@@ -4425,6 +6137,23 @@
    "url": "https://gta.wiki/wiki/Jason%27s_House"
   },
   {
+   "id": "fba73ee56afc",
+   "group": "places",
+   "label": "Jim's Mini Mart",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -5139.0,
+   "y": -3184.0,
+   "fact": "Watson Bay",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "a241d8c12798",
    "group": "places",
    "label": "Join a Street Race",
@@ -4438,8 +6167,25 @@
     ""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "50c8fd7b56a0",
+   "group": "places",
+   "label": "June Warehouse",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -6499.0,
+   "y": 3558.0,
+   "fact": "Port Gellhorn",
+   "on_map": true,
+   "near": [
+    "June Warehouse"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "4f09d989fbad",
@@ -4476,6 +6222,38 @@
    "url": "https://gta.wiki/wiki/Key_Lento_Fire_Station"
   },
   {
+   "id": "b5f48e250dc4",
+   "group": "places",
+   "label": "Kingpin Bowling",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -6387.0,
+   "y": 3216.0,
+   "fact": "Port Gellhorn",
+   "on_map": true,
+   "near": [
+    "Kingpin Bowling"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "3d9c39f05e56",
+   "group": "places",
+   "label": "Kraken Sculpture",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": 2443.0,
+   "y": -1750.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
    "id": "601b8e3c7ace",
    "group": "places",
    "label": "L",
@@ -4493,6 +6271,57 @@
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
+   "id": "677f110529ee",
+   "group": "places",
+   "label": "LTD Food Mart - Capri",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6851.0,
+   "y": 544.0,
+   "fact": "Capri",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "19853e4764cc",
+   "group": "places",
+   "label": "LTD Food Mart - Hamlet",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2579.0,
+   "y": -3050.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "90d352e32f5e",
+   "group": "places",
+   "label": "LTD Food Mart - Ocean Beach",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1622.0,
+   "y": 122.0,
+   "fact": "Vice Beach",
+   "on_map": true,
+   "near": [
+    "Food Mart"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "e88363f216fc",
    "group": "places",
    "label": "La Cascara Motel",
@@ -4506,8 +6335,242 @@
     "La Cascara Motel"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-19",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/La_Cascara_Motel"
+  },
+  {
+   "id": "9b3bb847bd90",
+   "group": "places",
+   "label": "La Cascara Motel",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -6861.0,
+   "y": 3958.0,
+   "fact": "Port Gellhorn",
+   "on_map": true,
+   "near": [
+    "La Cascara Motel"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "37c39be3c806",
+   "group": "places",
+   "label": "La Polilla Negra Watson Bay Safehouse",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -4576.0,
+   "y": -2938.0,
+   "fact": "Watson Bay",
+   "on_map": true,
+   "near": [
+    "Watson Bay Safehouse"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "746df8c296b6",
+   "group": "places",
+   "label": "Leonida Bay Carcass",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -5874.0,
+   "y": -3758.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "1007cffa62fc",
+   "group": "places",
+   "label": "Leonida Carrier Warehouse",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -2342.0,
+   "y": 691.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Leonida Carrier Warehouse"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "d788076fac98",
+   "group": "places",
+   "label": "Leonida Key Lento Mini Mart",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2800.0,
+   "y": -6294.0,
+   "fact": "Key Lento",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "a21a1903cd51",
+   "group": "places",
+   "label": "Leonida Truck Stop",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3274.0,
+   "y": -2957.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "44d6db1376a2",
+   "group": "places",
+   "label": "Liquor Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1296.0,
+   "y": -397.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "b1a3ea136721",
+   "group": "places",
+   "label": "Lombank - Bayside",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -346.0,
+   "y": 1616.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "3e09e85401c9",
+   "group": "places",
+   "label": "Lombank - Downtown",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -579.0,
+   "y": -314.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "45e30b5ad756",
+   "group": "places",
+   "label": "Lombank - Ocean Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1760.0,
+   "y": 1318.0,
+   "fact": "Vice Beach",
+   "on_map": true,
+   "near": [
+    "Lombank"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "2957da619132",
+   "group": "places",
+   "label": "Lombank - Ocean Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1661.0,
+   "y": 32.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    "Palometa Seafood Restaurant"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "89e03b02d390",
+   "group": "places",
+   "label": "Lombank - Ocean Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1418.0,
+   "y": 355.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "13b5d2f024f4",
+   "group": "places",
+   "label": "Lombank - Peacock Bay",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -1312.0,
+   "y": -1802.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "1b382de27741",
+   "group": "places",
+   "label": "M7 Nova Auto Junkyard",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -2477.0,
+   "y": -3408.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    "M7 Compound"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "f7f40fa64b45",
@@ -4540,8 +6603,25 @@
     "Malibu"
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "f525ccec5b4b",
+   "group": "places",
+   "label": "Manatee Motel",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -3011.0,
+   "y": -4118.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Manatee Motel"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "852aec42098f",
@@ -4561,6 +6641,21 @@
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
+   "id": "7bb58e7f3714",
+   "group": "places",
+   "label": "Mount Kalaga - Cycling Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3290.0,
+   "y": 6432.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
    "id": "93aee5acd79f",
    "group": "places",
    "label": "Muscle Sands",
@@ -4576,6 +6671,130 @@
    "first_seen": "2026-11-30",
    "page_rev": "2026-11-30",
    "url": "https://gta.wiki/wiki/Gyms_in_GTA_VI"
+  },
+  {
+   "id": "75f7cf93bc06",
+   "group": "places",
+   "label": "Nuestra Señora Lujuriosa",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -2793.0,
+   "y": -6914.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "dfaf34cf63f4",
+   "group": "places",
+   "label": "Nuestra Señora de la Noche",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -2626.0,
+   "y": -7159.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "b50bb17afd69",
+   "group": "places",
+   "label": "Nuestra Señora de la Ética Laxa",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -3230.0,
+   "y": -7506.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "d68da455decd",
+   "group": "places",
+   "label": "Nuestra Señora del Ocio",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -488.0,
+   "y": -5302.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "3becc8fa9f6f",
+   "group": "places",
+   "label": "Ocean Beach Liquor",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1696.0,
+   "y": 390.0,
+   "fact": "Vice Beach",
+   "on_map": true,
+   "near": [
+    "Ocean Beach Liquor"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "fd654ee256b4",
+   "group": "places",
+   "label": "Old Shipwreck",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -800.0,
+   "y": -6351.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "d658b78c80ba",
+   "group": "places",
+   "label": "One Stop Liquor - Key Lento",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3091.0,
+   "y": -6522.0,
+   "fact": "Key Lento",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "b8a40c8fe29a",
+   "group": "places",
+   "label": "One Stop Liquor - Ocean Beach",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1789.0,
+   "y": 1395.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "f7ad8293b169",
@@ -4595,6 +6814,91 @@
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
+   "id": "79e6424cdd53",
+   "group": "places",
+   "label": "PTT Youngin$ Illegal Goods Store",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1706.0,
+   "y": -1818.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "PTT YOUNGIN$ Illegal Goods Store"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "c711659f4a06",
+   "group": "places",
+   "label": "PTT Youngin$ Kamar Devon Community Center",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1683.0,
+   "y": -1971.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Kamar Devon Community Center"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "67e850ba635e",
+   "group": "places",
+   "label": "PTT Youngin$ Southside Trap House",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1715.0,
+   "y": -2160.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Southside Trap House"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "831b0a4a4d74",
+   "group": "places",
+   "label": "Palmer Fishing Warehouse",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -5357.0,
+   "y": -3136.0,
+   "fact": "Watson Bay",
+   "on_map": true,
+   "near": [
+    "Palmer Fishing Warehouse"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "747c3d92bf38",
+   "group": "places",
+   "label": "Palmis Liquor",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1066.0,
+   "y": 1270.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Palmis Liquor"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "e4857a58bc8e",
    "group": "places",
    "label": "Peach!",
@@ -4606,8 +6910,25 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "b6c9da930fe6",
+   "group": "places",
+   "label": "Poppers Convenience Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -4928.0,
+   "y": -3424.0,
+   "fact": "Watson Bay",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "433fc249da12",
@@ -4640,8 +6961,138 @@
     "Paper Boys Paper Company Warehouse"
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "35dd89f13a05",
+   "group": "places",
+   "label": "Quick Picks Mini Mart",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -790.0,
+   "y": -269.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "d939e808f461",
+   "group": "places",
+   "label": "RON Stop'N'Snack - Balsero",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2064.0,
+   "y": 1146.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "72d341ff8b8b",
+   "group": "places",
+   "label": "RON Stop'N'Snack - Balsero",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2752.0,
+   "y": 922.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "cd5d29ed3ee2",
+   "group": "places",
+   "label": "RON Stop'N'Snack - Bayside",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -67.0,
+   "y": 1936.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "2d675990f95f",
+   "group": "places",
+   "label": "RON Stop'N'Snack - Little Cuba",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1050.0,
+   "y": 211.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "20d2dd1bd4bc",
+   "group": "places",
+   "label": "RON Stop'N'Snack - Salton",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1974.0,
+   "y": 176.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "718b2695bff8",
+   "group": "places",
+   "label": "RON Stop'N'Snack - Southside",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1702.0,
+   "y": -1773.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "81849b161620",
+   "group": "places",
+   "label": "RON Stop'N'Snack - Washington Beach",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1654.0,
+   "y": 1734.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "c7175c7b39d4",
@@ -4657,8 +7108,42 @@
     ""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "24ddc2635843",
+   "group": "places",
+   "label": "Ramon's Groceries",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2579.0,
+   "y": -3293.0,
+   "fact": "Hamlet",
+   "on_map": false,
+   "near": [
+    "Parking Lot"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "66fd105fc303",
+   "group": "places",
+   "label": "Randy's Big Gas Mart",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -4842.0,
+   "y": -3382.0,
+   "fact": "Watson Bay",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "0e80932ba9be",
@@ -4672,8 +7157,161 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "6537f79e30eb",
+   "group": "places",
+   "label": "Redshaw's General Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3155.0,
+   "y": 6976.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Redshaw's Gas & General Store"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "f22fc25fae09",
+   "group": "places",
+   "label": "Rico's Convenience Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1280.0,
+   "y": 810.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "7071 Warren Thacker Manor"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "57f16e5b2604",
+   "group": "places",
+   "label": "Robbery Opportunity",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -2013.0,
+   "y": 3917.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [
+    "The Thirsty Wolf"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "64df7c7237f7",
+   "group": "places",
+   "label": "Robbery Opportunity - Kolts & Associates",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -6362.0,
+   "y": 4323.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "b96c405b3a05",
+   "group": "places",
+   "label": "Robbery Opportunity - M7",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1357.0,
+   "y": 7114.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Weed Grow"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "98511747fded",
+   "group": "places",
+   "label": "Robbery Opportunity - San4San",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -995.0,
+   "y": 1491.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Vetiver Minimarket"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "e8b9b9c7be16",
+   "group": "places",
+   "label": "Robbery Opportunity - San4San",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1334.0,
+   "y": 701.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Venture Apts North"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "bebf0b419f57",
+   "group": "places",
+   "label": "Robbery Opportunity - The Guardia Brothers",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1418.0,
+   "y": 179.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "81cae4dc4afb",
+   "group": "places",
+   "label": "Robbery Opportunity - The Guardia Brothers",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1539.0,
+   "y": 579.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "e100f267dd0f",
@@ -4691,6 +7329,53 @@
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
+   "id": "b4b8a9182b87",
+   "group": "places",
+   "label": "Sailboat Wreck",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -585.0,
+   "y": -5453.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "199c0fbdf187",
+   "group": "places",
+   "label": "San4San La Perle Trap House",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -784.0,
+   "y": 1706.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "La Perle Trap House"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "93a46778feee",
+   "group": "places",
+   "label": "Sarena's Bargain Store",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6541.0,
+   "y": 3606.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "76588843baa6",
    "group": "places",
    "label": "Search for Tree Effigies",
@@ -4702,7 +7387,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4717,7 +7402,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4732,8 +7417,123 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "0a1167f1910e",
+   "group": "places",
+   "label": "Selfie Circle",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -8003.0,
+   "y": 1944.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "666ad3167b39",
+   "group": "places",
+   "label": "Shorefront - Ambrosia",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -2758.0,
+   "y": 4378.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "2eb74fc6ee47",
+   "group": "places",
+   "label": "Shorefront - Downtown",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -755.0,
+   "y": -227.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "b48db907aaea",
+   "group": "places",
+   "label": "Shorefront - Ocean Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1626.0,
+   "y": 234.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "98078e7c0fba",
+   "group": "places",
+   "label": "Shorefront - Ocean Beach",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": 1776.0,
+   "y": 1146.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "d942d636d16e",
+   "group": "places",
+   "label": "Shorefront - Rockridge",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -1350.0,
+   "y": 803.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "ShoreFront"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
+  },
+  {
+   "id": "757e11744551",
+   "group": "places",
+   "label": "Shorefront - Watson Bay",
+   "page": "Bank Jobs",
+   "section": "Interactive Map",
+   "x": -5059.0,
+   "y": -3274.0,
+   "fact": "Watson Bay",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
   },
   {
    "id": "6b9156fcf92f",
@@ -4747,8 +7547,57 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "b18dde1187b6",
+   "group": "places",
+   "label": "Slator Towing Inc",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -1427.0,
+   "y": -1344.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Slator Towing Inc"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "32d8829858b3",
+   "group": "places",
+   "label": "Small Weed Farm",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -4204.0,
+   "y": 1924.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "d6d225efa65f",
+   "group": "places",
+   "label": "Sound4Sound Studio",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -390.0,
+   "y": 1920.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "cfbcb8368010",
@@ -4762,7 +7611,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4828,7 +7677,7 @@
     "\"House B\""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4847,6 +7696,113 @@
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-26",
    "url": "https://gta.wiki/wiki/Still_Waters"
+  },
+  {
+   "id": "67a1a4698d35",
+   "group": "places",
+   "label": "Submerged Fishing Boat",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -902.0,
+   "y": -6230.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "a5f196e400d3",
+   "group": "places",
+   "label": "Sunken Fighter Plane",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -1097.0,
+   "y": -5471.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "4addc9bfc295",
+   "group": "places",
+   "label": "Sunken Fishing Vessel",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -2425.0,
+   "y": -7042.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "f5b8179c1489",
+   "group": "places",
+   "label": "Sunken Helicopter",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -1463.0,
+   "y": -5986.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "aa236ea9f76c",
+   "group": "places",
+   "label": "Sunken Passenger Jet",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -760.0,
+   "y": -6601.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "359c3f5fda43",
+   "group": "places",
+   "label": "Sunken Yacht",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -1401.0,
+   "y": -5669.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "b75a0d5513b5",
+   "group": "places",
+   "label": "Sunrise RV Park",
+   "page": "Gang Operations",
+   "section": "Interactive Map",
+   "x": -3478.0,
+   "y": -4490.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Sunrise RV Park"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
    "id": "d5ea52cf5331",
@@ -4875,7 +7831,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4890,7 +7846,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
@@ -4905,8 +7861,42 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "8f5641a9ea56",
+   "group": "places",
+   "label": "The Lock Box Gift Shoppe",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6820.0,
+   "y": 248.0,
+   "fact": "Capri",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "e4ed0a4085c2",
+   "group": "places",
+   "label": "Three Sheets Liquor",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2477.0,
+   "y": -5974.0,
+   "fact": "Key Lento",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "0310cddfb7f9",
@@ -4920,8 +7910,279 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "2d9be1973432",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Air Time Stunt Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4003.0,
+   "y": 4912.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "5b1301e6a9e2",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Big Mud",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4035.0,
+   "y": 4704.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "a1391e715cff",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Dirt Slam",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4038.0,
+   "y": 4694.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "6af5ac03a3d0",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Dirt Track Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4243.0,
+   "y": 4355.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "43d047f1485e",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Drag Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3702.0,
+   "y": 5002.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "ea5c3106a839",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Figure 8 Blitz",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3923.0,
+   "y": 4995.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "8b7be37f8e94",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Hill Climb Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3747.0,
+   "y": 4877.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "5672c0c65178",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Hog Hustle",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4038.0,
+   "y": 4701.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "9ba6000bdc93",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Muck Scramble",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4038.0,
+   "y": 4698.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "51b147ce50e8",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Oval Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3882.0,
+   "y": 5008.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "bc98266c13bc",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Skid Loop",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3926.0,
+   "y": 4995.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "17e5cd357cbc",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Sludge Rush",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4042.0,
+   "y": 4694.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "1d53f8a4074a",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Swamp Run Trial",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -3725.0,
+   "y": 4966.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "5d72df69e2e6",
+   "group": "places",
+   "label": "Thrillbilly Mud Club - Trash Dash",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -4042.0,
+   "y": 4691.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "id": "e66c54ceedf3",
+   "group": "places",
+   "label": "Trolley Car Reefs",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -4290.0,
+   "y": -5833.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "76c0c72c3e0d",
+   "group": "places",
+   "label": "Trotman's Super Market",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1120.0,
+   "y": 6470.0,
+   "fact": "Leonida",
+   "on_map": true,
+   "near": [
+    "Trotman's Super Market"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "7c7a43cbffa3",
+   "group": "places",
+   "label": "Tucker's Citrus Farms",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3754.0,
+   "y": 2947.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Tucker's Farmshop"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "4302c6c53c2a",
@@ -4937,8 +8198,104 @@
     ""
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "73fd6f107014",
+   "group": "places",
+   "label": "Uncle Jack’s Liquor - Bayside",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -390.0,
+   "y": 1258.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Uncle Jack's Liquor"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "b29f5c561696",
+   "group": "places",
+   "label": "Uncle Jack’s Liquor - Port Gellhorn",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6365.0,
+   "y": 3866.0,
+   "fact": "Port Gellhorn",
+   "on_map": true,
+   "near": [
+    "Uncle Jack's Liquor"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "9a719b094218",
+   "group": "places",
+   "label": "Uncle Jack’s Liquor - Tequesta",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -813.0,
+   "y": -970.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "dd1ba878e824",
+   "group": "places",
+   "label": "Underwater Hotel",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -2996.0,
+   "y": -6292.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "af5c084ace63",
+   "group": "places",
+   "label": "Urca de Cinco Torres",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -2583.0,
+   "y": -6812.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "d7f30048dd6e",
+   "group": "places",
+   "label": "Urca de Santa Sierra",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -1873.0,
+   "y": -7047.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
   },
   {
    "id": "f99d37764d44",
@@ -4971,8 +8328,23 @@
     "Killtelligence Provisions"
    ],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "bedbf83fbf88",
+   "group": "places",
+   "label": "Vetiver Minimarket",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1008.0,
+   "y": 1536.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "b40cf8511e5f",
@@ -5009,6 +8381,21 @@
    "url": "https://gta.wiki/wiki/Gyms_in_GTA_VI"
   },
   {
+   "id": "51e1c1b74f9e",
+   "group": "places",
+   "label": "Waning Sands - Motocross Stunt Run",
+   "page": "Unique Races",
+   "section": "Interactive Map",
+   "x": -426.0,
+   "y": 5037.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
    "id": "8fecbbc8a3d0",
    "group": "places",
    "label": "Watson Bay Volunteer Fire Rescue Station",
@@ -5024,6 +8411,23 @@
    "first_seen": "2026-11-26",
    "page_rev": "2026-11-25",
    "url": "https://gta.wiki/wiki/Watson_Bay_Volunteer_Fire_Rescue_Station"
+  },
+  {
+   "id": "b482fbde3446",
+   "group": "places",
+   "label": "Wells Rosa",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1264.0,
+   "y": -1766.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "8bd22aae5fcd",
@@ -5058,6 +8462,334 @@
    "url": "https://gta.wiki/wiki/Wilma_White_Center"
   },
   {
+   "id": "f0ef8b1fe348",
+   "group": "places",
+   "label": "Wrecked Galleon",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -4371.0,
+   "y": -8117.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "ff49f22713e6",
+   "group": "places",
+   "label": "Wrecked Sailing Ship",
+   "page": "Underwater Discoveries",
+   "section": "Interactive Map",
+   "x": -1009.0,
+   "y": -5738.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "id": "e91ad90df2dd",
+   "group": "places",
+   "label": "XYZ Market",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -778.0,
+   "y": 992.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "b9c56ee17306",
+   "group": "places",
+   "label": "Xero Food Mart - Ambrosia",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -2656.0,
+   "y": 4157.0,
+   "fact": "Ambrosia",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "2995280a1d94",
+   "group": "places",
+   "label": "Xero Food Mart - Belville",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1418.0,
+   "y": 2518.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "ad7cd93071fc",
+   "group": "places",
+   "label": "Xero Food Mart - Buckskin Swamp 1",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3626.0,
+   "y": 736.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "afc50b92b37d",
+   "group": "places",
+   "label": "Xero Food Mart - Buckskin Swamp 2",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -3558.0,
+   "y": 832.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "3d02b9e0a26e",
+   "group": "places",
+   "label": "Xero Food Mart - Capri",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6534.0,
+   "y": -189.0,
+   "fact": "Capri",
+   "on_map": false,
+   "near": [
+    "Xero Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "12daf91e695c",
+   "group": "places",
+   "label": "Xero Food Mart - Crosstown",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -701.0,
+   "y": 1152.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Xero Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "5faba3111284",
+   "group": "places",
+   "label": "Xero Food Mart - Grassrivers",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -4096.0,
+   "y": -2371.0,
+   "fact": "Watson Bay",
+   "on_map": false,
+   "near": [
+    "Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "9068be0a22e2",
+   "group": "places",
+   "label": "Xero Food Mart - Grassrivers",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6234.0,
+   "y": -781.0,
+   "fact": "Capri",
+   "on_map": false,
+   "near": [
+    "Xero Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "f70ca3a8ccdf",
+   "group": "places",
+   "label": "Xero Food Mart - La Perle",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -621.0,
+   "y": 1917.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Ruth & Tamar's Market-Ewo A Botanica"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "9812ec38a895",
+   "group": "places",
+   "label": "Xero Food Mart - Millport",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1270.0,
+   "y": 6352.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "67e33c0106ff",
+   "group": "places",
+   "label": "Xero Food Mart - Rockridge",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1286.0,
+   "y": 1002.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Xero Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "6509d77645ab",
+   "group": "places",
+   "label": "Xero Food Mart - Salton",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1562.0,
+   "y": -86.0,
+   "fact": "Vice City",
+   "on_map": true,
+   "near": [
+    "Food Mart"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "49465193948f",
+   "group": "places",
+   "label": "Xero Food Mart - South Kelly County",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -5312.0,
+   "y": 1101.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "2302085e3fbd",
+   "group": "places",
+   "label": "Xero Food Mart - Southside",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1667.0,
+   "y": -2192.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    "Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "4da1f7a52040",
+   "group": "places",
+   "label": "Xero Food Mart - Southwind",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -6384.0,
+   "y": -6410.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    "Xero Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "996e553752e7",
+   "group": "places",
+   "label": "Xero Food Mart - Tequesta",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -1101.0,
+   "y": -890.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "d1a42c0b479b",
+   "group": "places",
+   "label": "Xero Food Mart - Waning Sands",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 170.0,
+   "y": 4035.0,
+   "fact": "Waning Sands",
+   "on_map": false,
+   "near": [
+    "Xero Gas Station"
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
    "id": "6bda0526794c",
    "group": "places",
    "label": "Y",
@@ -5088,6 +8820,23 @@
    "first_seen": "2026-11-30",
    "page_rev": "2026-11-30",
    "url": "https://gta.wiki/wiki/Gyms_in_GTA_VI"
+  },
+  {
+   "id": "6d8ccf23ce6c",
+   "group": "places",
+   "label": "Zak’s Liquor",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": -749.0,
+   "y": 1789.0,
+   "fact": "Vice City",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "dd654c88ffbe",
@@ -5137,6 +8886,23 @@
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-27",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
+  },
+  {
+   "id": "707cd0bb5a88",
+   "group": "places",
+   "label": "¡Superprecios! Market",
+   "page": "Stick Ups",
+   "section": "Interactive Map",
+   "x": 1802.0,
+   "y": 45.0,
+   "fact": "Vice Beach",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-03",
+   "page_rev": "2026-12-02",
+   "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
    "id": "864ec315f89f",
@@ -5832,7 +9598,7 @@
     ""
    ],
    "first_seen": "2026-12-01",
-   "page_rev": "2026-11-30",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Gellhorn%27s_Missing_Tourists"
   },
   {
@@ -5849,7 +9615,7 @@
     ""
    ],
    "first_seen": "2026-12-01",
-   "page_rev": "2026-11-30",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Gellhorn%27s_Missing_Tourists"
   },
   {
@@ -5866,7 +9632,7 @@
     "Water Tower"
    ],
    "first_seen": "2026-12-01",
-   "page_rev": "2026-11-30",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Gellhorn%27s_Missing_Tourists"
   },
   {
@@ -5881,7 +9647,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-12-01",
-   "page_rev": "2026-11-30",
+   "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Gellhorn%27s_Missing_Tourists"
   },
   {

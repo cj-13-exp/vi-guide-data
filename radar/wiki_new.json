@@ -1,28 +1,31 @@
 {
- "ts": "2026-12-02T11:35:02Z",
- "since": "2026-12-01T11:48:32Z",
+ "ts": "2026-12-03T12:08:44Z",
+ "since": "2026-12-02T11:35:02Z",
  "pages": [
   {
-   "title": "Allied Crystal Stadium",
-   "thumb": "https://gta.wiki/images/thumb/AlliedCrystalStadium-GTAVI.jpg/320px-AlliedCrystalStadium-GTAVI.jpg?b5873",
-   "image": "AlliedCrystalStadium-GTAVI.jpg",
+   "title": "Bank Jobs",
+   "thumb": "",
+   "image": "",
    "created": "2026-12-02",
-   "group": "lugar",
+   "group": "atividade",
    "cats": [
-    "Buildings in GTA VI in Ambrosia"
+    "Gameplay in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
+   "map_points": 44,
+   "xy": [
+    1510.0,
+    1814.0
+   ],
    "in_app": true,
-   "size": 1574,
-   "url": "https://gta.wiki/wiki/Allied_Crystal_Stadium"
+   "size": 10588,
+   "url": "https://gta.wiki/wiki/Bank_Jobs"
   },
   {
-   "title": "Anders Helgerson",
-   "thumb": "https://gta.wiki/images/AndersHelgerson-GTAVI-Portrait.png?cb927",
-   "image": "AndersHelgerson-GTAVI-Portrait.png",
+   "title": "Big Mike",
+   "thumb": "https://gta.wiki/images/thumb/BigMike-GTAVI-Portrait.png/320px-BigMike-GTAVI-Portrait.png?62473",
+   "image": "BigMike-GTAVI-Portrait.png",
    "created": "2026-12-02",
    "group": "personagem",
    "cats": [
@@ -32,65 +35,48 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 1884,
-   "url": "https://gta.wiki/wiki/Anders_Helgerson"
+   "in_app": true,
+   "size": 1312,
+   "url": "https://gta.wiki/wiki/Big_Mike"
   },
   {
-   "title": "Anders Oats",
-   "thumb": "",
-   "image": "",
+   "title": "Binnacle Street",
+   "thumb": "https://gta.wiki/images/thumb/BinnacleStreet-GTAVI.png/320px-BinnacleStreet-GTAVI.png?fe7c4",
+   "image": "BinnacleStreet-GTAVI.png",
    "created": "2026-12-02",
-   "group": "empresa",
+   "group": "lugar",
    "cats": [
-    "Businesses in GTA VI"
+    "Structures in GTA VI in the Leonida Keys"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1822,
-   "url": "https://gta.wiki/wiki/Anders_Oats"
+   "size": 917,
+   "url": "https://gta.wiki/wiki/Binnacle_Street"
   },
   {
-   "title": "Ashes of Glory",
-   "thumb": "",
-   "image": "",
+   "title": "Bush",
+   "thumb": "https://gta.wiki/images/thumb/Bush-GTAVI-Portrait.png/320px-Bush-GTAVI-Portrait.png?ca655",
+   "image": "Bush-GTAVI-Portrait.png",
    "created": "2026-12-02",
-   "group": "midia",
+   "group": "personagem",
    "cats": [
-    "Media in GTA VI"
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 9723,
-   "url": "https://gta.wiki/wiki/Ashes_of_Glory"
+   "size": 1924,
+   "url": "https://gta.wiki/wiki/Bush"
   },
   {
-   "title": "Asian Fusion",
-   "thumb": "https://gta.wiki/images/thumb/AsianFusion-GTAVI-Storefront1.jpeg/320px-AsianFusion-GTAVI-Storefront1.jpeg?5635a",
-   "image": "AsianFusion-GTAVI-Storefront1.jpeg",
-   "created": "2026-12-01",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 3226,
-   "url": "https://gta.wiki/wiki/Asian_Fusion"
-  },
-  {
-   "title": "Big Day Motel",
-   "thumb": "",
-   "image": "",
+   "title": "Caminos Residence",
+   "thumb": "https://gta.wiki/images/thumb/CaminosResidence-GTAVI.png/320px-CaminosResidence-GTAVI.png?4be93",
+   "image": "CaminosResidence-GTAVI.png",
    "created": "2026-12-02",
    "group": "lugar",
    "cats": [
@@ -101,31 +87,32 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 971,
-   "url": "https://gta.wiki/wiki/Big_Day_Motel"
+   "in_app": false,
+   "size": 1621,
+   "url": "https://gta.wiki/wiki/Caminos_Residence"
   },
   {
-   "title": "Booty Bang",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-01",
-   "group": "empresa",
+   "title": "Caminos Residence (Sommers Real Estate)",
+   "thumb": "https://gta.wiki/images/thumb/SecondCaminosResidence-GTAVI.png/320px-SecondCaminosResidence-GTAVI.png?4be93",
+   "image": "SecondCaminosResidence-GTAVI.png",
+   "created": "2026-12-02",
+   "group": "lugar",
    "cats": [
-    "Businesses in GTA VI"
+    "Buildings in GTA VI in Liberty",
+    "Spoilers pertaining to GTA VI"
    ],
    "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 2004,
-   "url": "https://gta.wiki/wiki/Booty_Bang"
+   "in_app": false,
+   "size": 1332,
+   "url": "https://gta.wiki/wiki/Caminos_Residence_%28Sommers_Real_Estate%29"
   },
   {
-   "title": "Chelonia",
-   "thumb": "https://gta.wiki/images/AndersOats-GTAVI-CheloniaReference.png?cb927",
-   "image": "AndersOats-GTAVI-CheloniaReference.png",
+   "title": "Cash City",
+   "thumb": "",
+   "image": "",
    "created": "2026-12-02",
    "group": "organizacao",
    "cats": [
@@ -135,68 +122,207 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 1941,
-   "url": "https://gta.wiki/wiki/Chelonia"
+   "in_app": false,
+   "size": 2280,
+   "url": "https://gta.wiki/wiki/Cash_City"
   },
   {
-   "title": "Drip Drops",
+   "title": "Challenges in GTA VI",
    "thumb": "",
    "image": "",
-   "created": "2026-12-01",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 9400,
-   "url": "https://gta.wiki/wiki/Drip_Drops"
-  },
-  {
-   "title": "Endings in GTA VI",
-   "thumb": "https://gta.wiki/images/thumb/TheEndoftheRoad-GTAVI-Aftermath.jpg/320px-TheEndoftheRoad-GTAVI-Aftermath.jpg?1873b",
-   "image": "TheEndoftheRoad-GTAVI-Aftermath.jpg",
    "created": "2026-12-02",
    "group": "atividade",
    "cats": [
-    "GTA VI",
-    "Gameplay in GTA VI",
-    "Spoilers pertaining to GTA VI"
+    "Gameplay in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 13529,
-   "url": "https://gta.wiki/wiki/Endings_in_GTA_VI"
+   "size": 2000,
+   "url": "https://gta.wiki/wiki/Challenges_in_GTA_VI"
   },
   {
-   "title": "Lethal by Design: A Liberty City Memoir",
+   "title": "Declan",
    "thumb": "",
    "image": "",
    "created": "2026-12-02",
-   "group": "midia",
+   "group": "personagem",
    "cats": [
-    "Media in GTA VI"
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 8550,
-   "url": "https://gta.wiki/wiki/Lethal_by_Design%3A_A_Liberty_City_Memoir"
+   "size": 1776,
+   "url": "https://gta.wiki/wiki/Declan"
   },
   {
-   "title": "Pizza Pete",
+   "title": "Donnie's Trailer",
+   "thumb": "https://gta.wiki/images/thumb/Donnie%27sTrailer-GTAVI-Overview.png/320px-Donnie%27sTrailer-GTAVI-Overview.png?adf13",
+   "image": "Donnie'sTrailer-GTAVI-Overview.png",
+   "created": "2026-12-02",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in the Leonida Keys"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2683.0,
+    -6055.0
+   ],
+   "in_app": true,
+   "size": 2406,
+   "url": "https://gta.wiki/wiki/Donnie%27s_Trailer"
+  },
+  {
+   "title": "Erica Karahalis",
    "thumb": "",
    "image": "",
-   "created": "2026-12-01",
+   "created": "2026-12-03",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2592,
+   "url": "https://gta.wiki/wiki/Erica_Karahalis"
+  },
+  {
+   "title": "Fred (GTA VI)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1242,
+   "url": "https://gta.wiki/wiki/Fred_%28GTA_VI%29"
+  },
+  {
+   "title": "Gang Operations",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 82,
+   "xy": [
+    -4502.0,
+    -4435.0
+   ],
+   "in_app": true,
+   "size": 14241,
+   "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "title": "Hugh Johnson",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "outro",
+   "cats": [],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 958,
+   "url": "https://gta.wiki/wiki/Hugh_Johnson"
+  },
+  {
+   "title": "Jacki",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1238,
+   "url": "https://gta.wiki/wiki/Jacki"
+  },
+  {
+   "title": "Jett's Diner",
+   "thumb": "https://gta.wiki/images/thumb/JettsDiner-GTAVI.png/320px-JettsDiner-GTAVI.png?fc43d",
+   "image": "JettsDiner-GTAVI.png",
+   "created": "2026-12-02",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Liberty",
+    "Spoilers pertaining to GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 988,
+   "url": "https://gta.wiki/wiki/Jett%27s_Diner"
+  },
+  {
+   "title": "Kamal",
+   "thumb": "https://gta.wiki/images/thumb/Kamal-GTAVI-Portrait.png/320px-Kamal-GTAVI-Portrait.png?d7e35",
+   "image": "Kamal-GTAVI-Portrait.png",
+   "created": "2026-12-02",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1410,
+   "url": "https://gta.wiki/wiki/Kamal"
+  },
+  {
+   "title": "LaVaughn",
+   "thumb": "https://gta.wiki/images/thumb/LaVaughan-GTAVI-Portrait.png/320px-LaVaughan-GTAVI-Portrait.png?1ce20",
+   "image": "LaVaughan-GTAVI-Portrait.png",
+   "created": "2026-12-02",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1727,
+   "url": "https://gta.wiki/wiki/LaVaughn"
+  },
+  {
+   "title": "Leonida National Bank",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
    "group": "empresa",
    "cats": [
     "Businesses in GTA VI"
@@ -206,8 +332,309 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 4179,
-   "url": "https://gta.wiki/wiki/Pizza_Pete"
+   "size": 1575,
+   "url": "https://gta.wiki/wiki/Leonida_National_Bank"
+  },
+  {
+   "title": "Lucretia Law Group",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-03",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI",
+    "Spoilers pertaining to GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2802,
+   "url": "https://gta.wiki/wiki/Lucretia_Law_Group"
+  },
+  {
+   "title": "Mariana's Cafeteria",
+   "thumb": "https://gta.wiki/images/thumb/MarianasCafeteria-GTAVI-Exterior.jpg/320px-MarianasCafeteria-GTAVI-Exterior.jpg?70ea3",
+   "image": "MarianasCafeteria-GTAVI-Exterior.jpg",
+   "created": "2026-12-03",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3354,
+   "url": "https://gta.wiki/wiki/Mariana%27s_Cafeteria"
+  },
+  {
+   "title": "Maximo Grill",
+   "thumb": "https://gta.wiki/images/thumb/MaximoGrill-GTAVI-Exterior.jpg/320px-MaximoGrill-GTAVI-Exterior.jpg?aecc4",
+   "image": "MaximoGrill-GTAVI-Exterior.jpg",
+   "created": "2026-12-03",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2929,
+   "url": "https://gta.wiki/wiki/Maximo_Grill"
+  },
+  {
+   "title": "Miguel Castro",
+   "thumb": "https://gta.wiki/images/thumb/MiguelCastro-GTAVI-Portrait.png/320px-MiguelCastro-GTAVI-Portrait.png?140c5",
+   "image": "MiguelCastro-GTAVI-Portrait.png",
+   "created": "2026-12-02",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1777,
+   "url": "https://gta.wiki/wiki/Miguel_Castro"
+  },
+  {
+   "title": "Peaches",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI",
+    "Spoilers pertaining to GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1576,
+   "url": "https://gta.wiki/wiki/Peaches"
+  },
+  {
+   "title": "Pelican Lane",
+   "thumb": "https://gta.wiki/images/thumb/PelicanLane-GTAVI.png/320px-PelicanLane-GTAVI.png?fe7c4",
+   "image": "PelicanLane-GTAVI.png",
+   "created": "2026-12-02",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in the Leonida Keys"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 877,
+   "url": "https://gta.wiki/wiki/Pelican_Lane"
+  },
+  {
+   "title": "Poozle",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-03",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 900,
+   "url": "https://gta.wiki/wiki/Poozle"
+  },
+  {
+   "title": "Reggie's Family Soul Food",
+   "thumb": "https://gta.wiki/images/thumb/ReggiesFamilySoulFood-GTAVI-Exterior.jpg/320px-ReggiesFamilySoulFood-GTAVI-Exterior.jpg?122cb",
+   "image": "ReggiesFamilySoulFood-GTAVI-Exterior.jpg",
+   "created": "2026-12-03",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3085,
+   "url": "https://gta.wiki/wiki/Reggie%27s_Family_Soul_Food"
+  },
+  {
+   "title": "Roberto Dario",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-03",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1737,
+   "url": "https://gta.wiki/wiki/Roberto_Dario"
+  },
+  {
+   "title": "Rosita's Cuban Cafe",
+   "thumb": "https://gta.wiki/images/thumb/RositasCubanCafe-GTAVI-Exterior.jpg/320px-RositasCubanCafe-GTAVI-Exterior.jpg?380bf",
+   "image": "RositasCubanCafe-GTAVI-Exterior.jpg",
+   "created": "2026-12-02",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4287,
+   "url": "https://gta.wiki/wiki/Rosita%27s_Cuban_Cafe"
+  },
+  {
+   "title": "Secrete",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-03",
+   "group": "outro",
+   "cats": [],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 693,
+   "url": "https://gta.wiki/wiki/Secrete"
+  },
+  {
+   "title": "Stick Ups",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 174,
+   "xy": [
+    -2000.0,
+    -5344.0
+   ],
+   "in_app": true,
+   "size": 19122,
+   "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "title": "Time to Act",
+   "thumb": "https://gta.wiki/images/thumb/TimetoAct-GTAVI-Title.png/320px-TimetoAct-GTAVI-Title.png?982a9",
+   "image": "TimetoAct-GTAVI-Title.png",
+   "created": "2026-12-03",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 4113,
+   "url": "https://gta.wiki/wiki/Time_to_Act"
+  },
+  {
+   "title": "Underwater Discoveries",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 50,
+   "xy": [
+    -585.0,
+    -5453.0
+   ],
+   "in_app": true,
+   "size": 7719,
+   "url": "https://gta.wiki/wiki/Underwater_Discoveries"
+  },
+  {
+   "title": "Unique Races",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-02",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 108,
+   "xy": [
+    -3290.0,
+    6432.0
+   ],
+   "in_app": true,
+   "size": 14125,
+   "url": "https://gta.wiki/wiki/Unique_Races"
+  },
+  {
+   "title": "Valentin's Cuban Cuisine",
+   "thumb": "https://gta.wiki/images/thumb/ValetinsCubanCuisine-GTAVI-Exterior.jpg/320px-ValetinsCubanCuisine-GTAVI-Exterior.jpg?75a01",
+   "image": "ValetinsCubanCuisine-GTAVI-Exterior.jpg",
+   "created": "2026-12-03",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 4002,
+   "url": "https://gta.wiki/wiki/Valentin%27s_Cuban_Cuisine"
+  },
+  {
+   "title": "Payday Loans",
+   "thumb": "",
+   "image": "",
+   "created": "",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 14,
+   "xy": [
+    -2541.0,
+    -3645.0
+   ],
+   "in_app": true,
+   "size": 5176,
+   "url": "https://gta.wiki/wiki/Payday_Loans"
   }
  ]
 }
