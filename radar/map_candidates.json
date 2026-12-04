@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T12:09:44Z",
+ "ts": "2026-12-04T07:09:12Z",
  "source": "gta.wiki {{LeonidaDayMap}}",
- "n_pages": 94,
+ "n_pages": 96,
  "groups": [
   {
    "group": "places",
    "n": 298,
-   "n_new_today": 230,
-   "n_on_map": 65,
+   "n_new_today": 0,
+   "n_on_map": 73,
    "pages": [
     "3D Universe Portal",
     "Bank Jobs",
@@ -47,9 +47,9 @@
   },
   {
    "group": "vehicles",
-   "n": 31,
-   "n_new_today": 0,
-   "n_on_map": 0,
+   "n": 32,
+   "n_new_today": 1,
+   "n_on_map": 1,
    "pages": [
     "Bison 900",
     "Bison 900 (police)",
@@ -61,24 +61,14 @@
     "L35P (police)",
     "Pumper",
     "Reef Clipper II",
-    "Stanier G2 (police)"
-   ]
-  },
-  {
-   "group": "guns",
-   "n": 26,
-   "n_new_today": 0,
-   "n_on_map": 8,
-   "pages": [
-    "Black Eagle (manufacturer)",
-    "Port Gellhorn Pawn & Gun",
-    "Weapon Stores in GTA VI"
+    "Stanier G2 (police)",
+    "Thicc Herbie"
    ]
   },
   {
    "group": "areas",
-   "n": 25,
-   "n_new_today": 0,
+   "n": 26,
+   "n_new_today": 1,
    "n_on_map": 0,
    "pages": [
     "Abismo Key",
@@ -96,6 +86,7 @@
     "Key Lento",
     "Leaf Links",
     "Maroon Key",
+    "Maroon Key Air Force Station",
     "Millport",
     "Port Gellhorn",
     "Port Vice City",
@@ -106,6 +97,33 @@
     "Vice City",
     "Waxman Island",
     "Wild Hog Point"
+   ]
+  },
+  {
+   "group": "guns",
+   "n": 26,
+   "n_new_today": 0,
+   "n_on_map": 9,
+   "pages": [
+    "Barrage Gun Supply",
+    "Biff's Gun Supply",
+    "Big Shots",
+    "Black Eagle",
+    "Black Eagle (manufacturer)",
+    "Chuck's Tackle & Shot",
+    "Gellhorn Outfitters",
+    "Guns Aplenty!",
+    "Hamlet Traders",
+    "Iron & Oak",
+    "Jackson Firearms",
+    "Martez Empeños",
+    "Pawn & Gun - Crosstown",
+    "Port Gellhorn Pawn & Gun",
+    "Prestige Firearms",
+    "Quickscope",
+    "Richardson Hunting Supplies",
+    "Rusty Willis Jr. Hunting Supplies",
+    "Weapon Stores in GTA VI"
    ]
   },
   {
@@ -120,7 +138,7 @@
   {
    "group": "payday",
    "n": 7,
-   "n_new_today": 7,
+   "n_new_today": 0,
    "n_on_map": 7,
    "pages": [
     "Payday Loans"
@@ -384,7 +402,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Ambrosia"
   },
   {
@@ -496,7 +514,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Capri"
   },
   {
@@ -1542,7 +1560,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Grayson"
   },
   {
@@ -1604,7 +1622,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Hamlet"
   },
   {
@@ -1678,7 +1696,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-12-01",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Key_Lento"
   },
   {
@@ -1854,8 +1872,210 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-29",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Maroon_Key"
+  },
+  {
+   "id": "d2b6facee6e5",
+   "group": "areas",
+   "label": "Maroon Key Air Force Station",
+   "page": "Maroon Key Air Force Station",
+   "section": "",
+   "x": -4405,
+   "y": -6841,
+   "shape": "polygon",
+   "poly": [
+    [
+     -4366.0,
+     -7149.0
+    ],
+    [
+     -4343.0,
+     -7151.0
+    ],
+    [
+     -4341.0,
+     -6982.0
+    ],
+    [
+     -4309.0,
+     -6952.0
+    ],
+    [
+     -4275.0,
+     -6908.0
+    ],
+    [
+     -4234.0,
+     -6894.0
+    ],
+    [
+     -4196.0,
+     -6865.0
+    ],
+    [
+     -4191.0,
+     -6828.0
+    ],
+    [
+     -4202.0,
+     -6798.0
+    ],
+    [
+     -4247.0,
+     -6757.0
+    ],
+    [
+     -4203.0,
+     -6715.0
+    ],
+    [
+     -4209.0,
+     -6707.0
+    ],
+    [
+     -4257.0,
+     -6747.0
+    ],
+    [
+     -4285.0,
+     -6725.0
+    ],
+    [
+     -4311.0,
+     -6713.0
+    ],
+    [
+     -4328.0,
+     -6712.0
+    ],
+    [
+     -4344.0,
+     -6713.0
+    ],
+    [
+     -4365.0,
+     -6707.0
+    ],
+    [
+     -4408.0,
+     -6724.0
+    ],
+    [
+     -4424.0,
+     -6723.0
+    ],
+    [
+     -4458.0,
+     -6730.0
+    ],
+    [
+     -4475.0,
+     -6724.0
+    ],
+    [
+     -4484.0,
+     -6724.0
+    ],
+    [
+     -4505.0,
+     -6718.0
+    ],
+    [
+     -4514.0,
+     -6711.0
+    ],
+    [
+     -4528.0,
+     -6709.0
+    ],
+    [
+     -4545.0,
+     -6724.0
+    ],
+    [
+     -4570.0,
+     -6735.0
+    ],
+    [
+     -4590.0,
+     -6746.0
+    ],
+    [
+     -4596.0,
+     -6754.0
+    ],
+    [
+     -4599.0,
+     -6781.0
+    ],
+    [
+     -4602.0,
+     -6799.0
+    ],
+    [
+     -4583.0,
+     -6833.0
+    ],
+    [
+     -4566.0,
+     -6856.0
+    ],
+    [
+     -4526.0,
+     -6884.0
+    ],
+    [
+     -4502.0,
+     -6899.0
+    ],
+    [
+     -4500.0,
+     -6922.0
+    ],
+    [
+     -4496.0,
+     -6939.0
+    ],
+    [
+     -4467.0,
+     -6943.0
+    ],
+    [
+     -4426.0,
+     -6954.0
+    ],
+    [
+     -4407.0,
+     -6969.0
+    ],
+    [
+     -4387.0,
+     -6987.0
+    ],
+    [
+     -4370.0,
+     -7003.0
+    ],
+    [
+     -4365.0,
+     -7016.0
+    ],
+    [
+     -4365.0,
+     -7049.0
+    ],
+    [
+     -4372.0,
+     -7107.0
+    ]
+   ],
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-04",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Maroon_Key_Air_Force_Station"
   },
   {
    "id": "c594ece1186b",
@@ -2902,7 +3122,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-29",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Vice_City"
   },
   {
@@ -3485,8 +3705,8 @@
    "id": "2250355a0215",
    "group": "guns",
    "label": "Barrage Gun Supply",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Barrage Gun Supply",
+   "section": "",
    "x": -6419.0,
    "y": -6340.0,
    "fact": "",
@@ -3495,15 +3715,15 @@
     "Ammu Nation"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Barrage_Gun_Supply"
   },
   {
    "id": "534bb9469883",
    "group": "guns",
    "label": "Biff's Gun Supply",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Biff's Gun Supply",
+   "section": "",
    "x": -3299.0,
    "y": 4245.0,
    "fact": "",
@@ -3512,15 +3732,15 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Biff%27s_Gun_Supply"
   },
   {
    "id": "f63bc1eaf7b9",
    "group": "guns",
    "label": "Big Shots",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Big Shots",
+   "section": "",
    "x": -2325.0,
    "y": -3396.0,
    "fact": "",
@@ -3529,15 +3749,15 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Big_Shots"
   },
   {
    "id": "563b28fa4920",
    "group": "guns",
    "label": "Black Eagle",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Black Eagle",
+   "section": "",
    "x": -2579.0,
    "y": 1375.0,
    "fact": "",
@@ -3546,8 +3766,8 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-01",
+   "url": "https://gta.wiki/wiki/Black_Eagle"
   },
   {
    "id": "e31b93084319",
@@ -3570,23 +3790,23 @@
    "id": "def7891a48f9",
    "group": "guns",
    "label": "Chuck's Tackle & Shot",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Chuck's Tackle & Shot",
+   "section": "",
    "x": -2150.0,
    "y": -5539.0,
    "fact": "",
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Chuck%27s_Tackle_%26_Shot"
   },
   {
    "id": "f7b9f11c4b74",
    "group": "guns",
    "label": "Gellhorn Outfitters",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Gellhorn Outfitters",
+   "section": "",
    "x": -6750.0,
    "y": 4031.0,
    "fact": "",
@@ -3595,32 +3815,32 @@
     "Gellhorn Outfitters"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-01",
+   "url": "https://gta.wiki/wiki/Gellhorn_Outfitters"
   },
   {
    "id": "1b8478f9e5a9",
    "group": "guns",
    "label": "Guns Aplenty!",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Guns Aplenty!",
+   "section": "",
    "x": -4837.0,
    "y": -3369.0,
    "fact": "",
    "on_map": false,
    "near": [
-    ""
+    "Randy's Big Gas Mart"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Guns_Aplenty%21"
   },
   {
    "id": "cbdf9ced882a",
    "group": "guns",
    "label": "Hamlet Traders",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Hamlet Traders",
+   "section": "",
    "x": -2577.0,
    "y": -3051.0,
    "fact": "",
@@ -3629,32 +3849,32 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Hamlet_Traders"
   },
   {
    "id": "ab3a0002a92d",
    "group": "guns",
    "label": "Iron & Oak",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Iron & Oak",
+   "section": "",
    "x": -266.0,
    "y": 1839.0,
    "fact": "",
-   "on_map": false,
+   "on_map": true,
    "near": [
-    ""
+    "Iron & Oak"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-01",
+   "url": "https://gta.wiki/wiki/Iron_%26_Oak"
   },
   {
    "id": "98794c4bc23f",
    "group": "guns",
    "label": "Jackson Firearms",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Jackson Firearms",
+   "section": "",
    "x": -1721.0,
    "y": 427.0,
    "fact": "",
@@ -3663,15 +3883,15 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Jackson_Firearms"
   },
   {
    "id": "3e91eb5dbc7b",
    "group": "guns",
    "label": "Martez Empeños",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Martez Empeños",
+   "section": "",
    "x": -1218.0,
    "y": 144.0,
    "fact": "",
@@ -3680,15 +3900,15 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Martez_Empe%C3%B1os"
   },
   {
    "id": "fb2bf85bcf02",
    "group": "guns",
    "label": "Pawn & Gun - Crosstown",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Pawn & Gun - Crosstown",
+   "section": "",
    "x": -759.0,
    "y": 656.0,
    "fact": "",
@@ -3697,8 +3917,8 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Pawn_%26_Gun_-_Crosstown"
   },
   {
    "id": "6bc40d4faae6",
@@ -3755,8 +3975,8 @@
    "id": "deb398131fad",
    "group": "guns",
    "label": "Prestige Firearms",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Prestige Firearms",
+   "section": "",
    "x": 1674.0,
    "y": 1375.0,
    "fact": "",
@@ -3765,15 +3985,15 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Prestige_Firearms"
   },
   {
    "id": "604ddb80b28b",
    "group": "guns",
    "label": "Quickscope",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Quickscope",
+   "section": "",
    "x": -655.0,
    "y": 218.0,
    "fact": "",
@@ -3782,30 +4002,32 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Quickscope"
   },
   {
    "id": "0b03c10989b3",
    "group": "guns",
    "label": "Richardson Hunting Supplies",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Richardson Hunting Supplies",
+   "section": "",
    "x": -5564.0,
    "y": -1451.0,
    "fact": "",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-11-20",
+   "url": "https://gta.wiki/wiki/Richardson_Hunting_Supplies"
   },
   {
    "id": "191479ee9414",
    "group": "guns",
    "label": "Rusty Willis Jr. Hunting Supplies",
-   "page": "Weapon Stores in GTA VI",
-   "section": "Locations",
+   "page": "Rusty Willis Jr. Hunting Supplies",
+   "section": "",
    "x": -3160.0,
    "y": 6967.0,
    "fact": "",
@@ -3814,8 +4036,8 @@
     "Rusty Willis Jr. Hunting Supplies"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
-   "url": "https://gta.wiki/wiki/Weapon_Stores_in_GTA_VI"
+   "page_rev": "2026-11-20",
+   "url": "https://gta.wiki/wiki/Rusty_Willis_Jr._Hunting_Supplies"
   },
   {
    "id": "5ae34c62b27a",
@@ -3998,7 +4220,7 @@
    "fact": "Hamlet",
    "on_map": true,
    "near": [
-    "Whiz"
+    "Payline Loans 247"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -4065,7 +4287,9 @@
    "y": 2704.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -4148,7 +4372,9 @@
    "y": 6365.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -4246,7 +4472,9 @@
    "y": 230.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -4265,7 +4493,7 @@
     "Tortoise Head Power Plant (S)"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -4277,10 +4505,12 @@
    "x": -6495.0,
    "y": 3470.0,
    "fact": "",
-   "on_map": false,
-   "near": [],
+   "on_map": true,
+   "near": [
+    "Radio Tower"
+   ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -4325,7 +4555,9 @@
    "y": 4071.0,
    "fact": "",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-11-26",
    "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
@@ -4374,7 +4606,9 @@
    "y": 2938.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -4556,7 +4790,7 @@
    "fact": "Leonida",
    "on_map": false,
    "near": [
-    ""
+    "Redshaw's Gas Station"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -4590,7 +4824,7 @@
    "fact": "Leonida",
    "on_map": false,
    "near": [
-    ""
+    "Redshaw's Gas Station"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -4640,7 +4874,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -4819,7 +5053,9 @@
    "y": 5718.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -5166,7 +5402,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Donnie%27s_Trailer"
   },
   {
@@ -5266,7 +5502,7 @@
     "Cell Tower"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -5382,7 +5618,7 @@
    "fact": "Vice City",
    "on_map": false,
    "near": [
-    ""
+    "Driscoll Tower"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -5519,7 +5755,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -6145,9 +6381,9 @@
    "x": -5139.0,
    "y": -3184.0,
    "fact": "Watson Bay",
-   "on_map": false,
+   "on_map": true,
    "near": [
-    ""
+    "Mini Mart"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -6267,7 +6503,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -6432,7 +6668,7 @@
    "fact": "Hamlet",
    "on_map": false,
    "near": [
-    ""
+    "Abandoned Gas Station"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -6637,7 +6873,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -6774,7 +7010,9 @@
    "y": -6522.0,
    "fact": "Key Lento",
    "on_map": false,
-   "near": [],
+   "near": [
+    "Strip Mall"
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -6788,9 +7026,9 @@
    "x": 1789.0,
    "y": 1395.0,
    "fact": "Vice Beach",
-   "on_map": false,
+   "on_map": true,
    "near": [
-    ""
+    "One Stop Liquor"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -6810,7 +7048,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -6922,9 +7160,9 @@
    "x": -4928.0,
    "y": -3424.0,
    "fact": "Watson Bay",
-   "on_map": false,
+   "on_map": true,
    "near": [
-    ""
+    "Poppers Convenience Store"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -7137,9 +7375,9 @@
    "x": -4842.0,
    "y": -3382.0,
    "fact": "Watson Bay",
-   "on_map": false,
+   "on_map": true,
    "near": [
-    ""
+    "Randy's Big Gas Mart"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -7239,7 +7477,7 @@
    "fact": "Leonida",
    "on_map": false,
    "near": [
-    "Weed Grow"
+    ""
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -7273,7 +7511,7 @@
    "fact": "Vice City",
    "on_map": false,
    "near": [
-    "Venture Apts North"
+    "Parlor Apartments Rockridge"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -7325,7 +7563,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -7370,7 +7608,9 @@
    "y": 3606.0,
    "fact": "Port Gellhorn",
    "on_map": false,
-   "near": [],
+   "near": [
+    "Juice Fruit Sign"
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -7480,7 +7720,7 @@
    "fact": "Vice Beach",
    "on_map": false,
    "near": [
-    ""
+    "Sixth & Harper"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -7495,8 +7735,10 @@
    "x": 1776.0,
    "y": 1146.0,
    "fact": "Vice Beach",
-   "on_map": false,
-   "near": [],
+   "on_map": true,
+   "near": [
+    "ShoreFront"
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Bank_Jobs"
@@ -7527,9 +7769,9 @@
    "x": -5059.0,
    "y": -3274.0,
    "fact": "Watson Bay",
-   "on_map": false,
+   "on_map": true,
    "near": [
-    ""
+    "Shorefront"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
@@ -7609,7 +7851,9 @@
    "y": 6902.0,
    "fact": "",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-11-26",
    "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
@@ -7643,7 +7887,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -8341,7 +8585,9 @@
    "y": 1536.0,
    "fact": "Vice City",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -8390,7 +8636,9 @@
    "y": 5037.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Unique_Races"
@@ -8404,9 +8652,9 @@
    "x": -5019.0,
    "y": -3392.0,
    "fact": "",
-   "on_map": false,
+   "on_map": true,
    "near": [
-    ""
+    "Watson Bay Volunteer Fire Rescue"
    ],
    "first_seen": "2026-11-26",
    "page_rev": "2026-11-25",
@@ -8535,7 +8783,9 @@
    "y": 2518.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -8550,7 +8800,9 @@
    "y": 736.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    "Xero Gas Station"
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -8665,7 +8917,9 @@
    "y": 6352.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Stick_Ups"
@@ -8801,7 +9055,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -8867,7 +9121,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -8884,7 +9138,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-27",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -9459,7 +9713,7 @@
    "fact": "",
    "on_map": true,
    "near": [
-    "Roval Jewelry"
+    "Roval"
    ],
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-20",
@@ -9664,7 +9918,7 @@
     "24/7 Supermarket"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-24",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Bison_900"
   },
   {
@@ -9678,7 +9932,7 @@
    "fact": "Features a Watson Bay Police Department livery.",
    "on_map": false,
    "near": [
-    ""
+    "Watson Bay Volunteer Fire Rescue"
    ],
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-22",
@@ -9695,7 +9949,7 @@
    "fact": "Features a Watson Bay Police Department livery.",
    "on_map": false,
    "near": [
-    ""
+    "Watson Bay Volunteer Fire Rescue"
    ],
    "first_seen": "2026-11-24",
    "page_rev": "2026-12-01",
@@ -9805,7 +10059,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-23",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Hauler"
   },
   {
@@ -9849,7 +10103,7 @@
    "fact": "Features a Vice-Dale Fire Rescue livery.",
    "on_map": false,
    "near": [
-    ""
+    "Hamlet City Fire Rescue Department"
    ],
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-29",
@@ -9866,7 +10120,7 @@
    "fact": "Features a Vice-Dale Fire Rescue livery.",
    "on_map": false,
    "near": [
-    ""
+    "Hamlet City Fire Rescue Department"
    ],
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-29",
@@ -9883,7 +10137,7 @@
    "fact": "Features a Vice-Dale Fire Rescue livery.",
    "on_map": false,
    "near": [
-    ""
+    "Hamlet City Fire Rescue Department"
    ],
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-29",
@@ -9900,7 +10154,7 @@
    "fact": "Features a Vice-Dale Fire Rescue livery.",
    "on_map": false,
    "near": [
-    ""
+    "Hamlet City Fire Rescue Department"
    ],
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-29",
@@ -10015,10 +10269,10 @@
    "fact": "Features a Hamlet City Police Department livery.",
    "on_map": false,
    "near": [
-    ""
+    "Hamlet City Fire Rescue Department"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10031,9 +10285,11 @@
    "y": -3545.0,
    "fact": "Features a Hamlet City Police Department livery.",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10046,9 +10302,11 @@
    "y": -3586.0,
    "fact": "Features a Hamlet City Police Department livery.",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10061,9 +10319,11 @@
    "y": -3593.0,
    "fact": "Features a Hamlet City Police Department livery.",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10078,7 +10338,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10093,7 +10353,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10108,7 +10368,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10123,7 +10383,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10138,8 +10398,25 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
+  },
+  {
+   "id": "d145ea66a67c",
+   "group": "vehicles",
+   "label": "Thicc Herbie",
+   "page": "Thicc Herbie",
+   "section": "Location",
+   "x": -4429.0,
+   "y": -6803.0,
+   "fact": "",
+   "on_map": true,
+   "near": [
+    "Thicc Herbie"
+   ],
+   "first_seen": "2026-12-04",
+   "page_rev": "2026-12-03",
+   "url": "https://gta.wiki/wiki/Thicc_Herbie"
   }
  ]
 }

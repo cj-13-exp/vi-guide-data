@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-03",
+ "ts": "2026-12-04",
  "kinds": [
   {
    "kind": "missions",
-   "total": 158,
-   "with_video": 140,
+   "total": 160,
+   "with_video": 147,
    "sample": [
     {
      "item": "Prologue",
@@ -13,16 +13,16 @@
      "url": "https://www.youtube.com/watch?v=Zh6VrJuW_i8"
     },
     {
-     "item": "Gear Up",
-     "title": "GTA 6 - GEAR UP Mission Guide (EASY)",
-     "channel": "How to Everything",
-     "url": "https://www.youtube.com/watch?v=_ivR75IZ3aQ"
-    },
-    {
      "item": "Gone Fishing",
      "title": "GTA 6 - Gone Fishing - Full Walkthrough",
      "channel": "Trophy Tom",
      "url": "https://www.youtube.com/watch?v=5EUGKWjs3ac"
+    },
+    {
+     "item": "Gear Up",
+     "title": "GTA 6 - GEAR UP Mission Guide (EASY)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=_ivR75IZ3aQ"
     },
     {
      "item": "Lab Fees",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 330,
-   "with_video": 68,
+   "total": 334,
+   "with_video": 95,
    "sample": [
     {
      "item": "700 GT",
@@ -89,8 +89,8 @@
   },
   {
    "kind": "weapons",
-   "total": 68,
-   "with_video": 19,
+   "total": 72,
+   "with_video": 22,
    "sample": [
     {
      "item": "AZ1200",
@@ -111,6 +111,12 @@
      "url": "https://www.youtube.com/watch?v=prnECFDQKdk"
     },
     {
+     "item": "Flare Gun",
+     "title": "GTA 6 - Flasher Flare Gun Location",
+     "channel": "AGXG",
+     "url": "https://www.youtube.com/watch?v=qwyCTX1q3Ng"
+    },
+    {
      "item": "Gorse 425",
      "title": "GET THE LEGENDARY SHOTGUN EARLY! Free Smuggler Gorse 425 Location | GTA 6 Guide",
      "channel": "Chappie",
@@ -121,19 +127,13 @@
      "title": "How to Get Frag Grenades in GTA 6",
      "channel": "Tutorialy",
      "url": "https://www.youtube.com/watch?v=xNb9hlLbdn4"
-    },
-    {
-     "item": "Heavy Pistol",
-     "title": "The Silver 1922 Heavy Pistol Location GTA 6",
-     "channel": "WoW Quests",
-     "url": "https://www.youtube.com/watch?v=kkKbe-YVNxI"
     }
    ]
   },
   {
    "kind": "animals",
    "total": 54,
-   "with_video": 21,
+   "with_video": 22,
    "sample": [
     {
      "item": "American Alligator",
@@ -237,17 +237,17 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=Zh6VrJuW_i8"
   },
-  "m:gear-up": {
-   "id": "_ivR75IZ3aQ",
-   "title": "GTA 6 - GEAR UP Mission Guide (EASY)",
-   "channel": "How to Everything",
-   "url": "https://www.youtube.com/watch?v=_ivR75IZ3aQ"
-  },
   "m:gone-fishing": {
    "id": "5EUGKWjs3ac",
    "title": "GTA 6 - Gone Fishing - Full Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=5EUGKWjs3ac"
+  },
+  "m:gear-up": {
+   "id": "_ivR75IZ3aQ",
+   "title": "GTA 6 - GEAR UP Mission Guide (EASY)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=_ivR75IZ3aQ"
   },
   "m:lab-fees": {
    "id": "X4XQm4SkcuQ",
@@ -267,17 +267,17 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=m2APlrqUlqY"
   },
-  "m:pipework": {
-   "id": "gyGEkYIcpYY",
-   "title": "GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K]",
-   "channel": "GTA Series Videos",
-   "url": "https://www.youtube.com/watch?v=gyGEkYIcpYY"
-  },
   "m:get-shirley-s-rum": {
    "id": "F0WIP2jHyVs",
    "title": "GTA 6 - Get Shirley’s Rum - Full Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=F0WIP2jHyVs"
+  },
+  "m:pipework": {
+   "id": "gyGEkYIcpYY",
+   "title": "GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K]",
+   "channel": "GTA Series Videos",
+   "url": "https://www.youtube.com/watch?v=gyGEkYIcpYY"
   },
   "m:steal-the-scooter": {
    "id": "mE9ncJCrLYo",
@@ -339,29 +339,29 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=XYMogXWZuUk"
   },
-  "m:buck-me": {
-   "id": "QDgttkhvNGY",
-   "title": "GTA 6 Mission #12 - Buck Me (Chapter 1) [Full Walkthrough - PS5 4K]",
-   "channel": "GTA Series Videos",
-   "url": "https://www.youtube.com/watch?v=QDgttkhvNGY"
-  },
-  "m:down-to-earth": {
-   "id": "zkra3oaa950",
-   "title": "GTA 6 Walkthrough Gameplay Part 4 - DOWN TO EARTH (GRAND THEFT AUTO 6)",
-   "channel": "theRadBrad",
-   "url": "https://www.youtube.com/watch?v=zkra3oaa950"
-  },
   "m:deposit-cash-into-buckme": {
    "id": "q-KmvBY_-qA",
    "title": "#15 GTA 6 - Deposit Cash Into BuckMe (Full Walkthrough)",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=q-KmvBY_-qA"
   },
+  "m:buck-me": {
+   "id": "QDgttkhvNGY",
+   "title": "GTA 6 Mission #12 - Buck Me (Chapter 1) [Full Walkthrough - PS5 4K]",
+   "channel": "GTA Series Videos",
+   "url": "https://www.youtube.com/watch?v=QDgttkhvNGY"
+  },
   "m:save-for-the-future": {
    "id": "w3ZSinDqFok",
    "title": "#16 GTA 6 - Save For The Future (Full Walkthrough)",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=w3ZSinDqFok"
+  },
+  "m:down-to-earth": {
+   "id": "zkra3oaa950",
+   "title": "GTA 6 Walkthrough Gameplay Part 4 - DOWN TO EARTH (GRAND THEFT AUTO 6)",
+   "channel": "theRadBrad",
+   "url": "https://www.youtube.com/watch?v=zkra3oaa950"
   },
   "m:day-release": {
    "id": "slPlJaZG8ww",
@@ -387,17 +387,17 @@
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=7k5prQEp1kc"
   },
-  "m:swamped": {
-   "id": "Hm5z-scFVgs",
-   "title": "GTA 6 Walkthrough Gameplay Part 6 - SWAMPED (GRAND THEFT AUTO 6)",
-   "channel": "theRadBrad",
-   "url": "https://www.youtube.com/watch?v=Hm5z-scFVgs"
-  },
   "m:building-a-life": {
    "id": "lPkP0cV8UGk",
    "title": "GTA 6 Building a Life Main Quest Walkthrough",
    "channel": "Jun Guides",
    "url": "https://www.youtube.com/watch?v=lPkP0cV8UGk"
+  },
+  "m:swamped": {
+   "id": "Hm5z-scFVgs",
+   "title": "GTA 6 Walkthrough Gameplay Part 6 - SWAMPED (GRAND THEFT AUTO 6)",
+   "channel": "theRadBrad",
+   "url": "https://www.youtube.com/watch?v=Hm5z-scFVgs"
   },
   "m:don-gone": {
    "id": "9KwTkHEm28o",
@@ -669,11 +669,23 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=0V9G0TffnJ4"
   },
+  "m:yasmani-s-jewelry-jobs": {
+   "id": "2s4JufdNNHw",
+   "title": "GTA 6 - Yasmani’s Jewelry Jobs - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=2s4JufdNNHw"
+  },
   "m:bumper-to-bumper": {
    "id": "deAU19tjAEY",
    "title": "GTA 6 - Bumper to Bumper (Mentor Yago) - Full Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=deAU19tjAEY"
+  },
+  "m:car-service": {
+   "id": "CJPnWAbSXGk",
+   "title": "GTA 6 Mission #45 - Car Service (Chapter 3) [Full Walkthrough - PS5 4K]",
+   "channel": "GTA Series Videos",
+   "url": "https://www.youtube.com/watch?v=CJPnWAbSXGk"
   },
   "m:send-more-money-to-lorena": {
    "id": "R-nq2hcylC0",
@@ -711,17 +723,35 @@
    "channel": "WoW Quests",
    "url": "https://www.youtube.com/watch?v=PAZbruM1nFw"
   },
+  "m:credit-check": {
+   "id": "2lYybouYLtQ",
+   "title": "GTA 6 Credit Check Mission - Fleeca Bank Robberies - Safe Codes - Precise, clean, and fast Guide",
+   "channel": "360GameTV",
+   "url": "https://www.youtube.com/watch?v=2lYybouYLtQ"
+  },
   "m:clonin-keys-makin-gs": {
    "id": "9yBG8atjQs0",
    "title": "How to Unlock the Key Cloner in GTA 6 (Clonin' Keys, Makin' Gs)",
    "channel": "Perfect Score",
    "url": "https://www.youtube.com/watch?v=9yBG8atjQs0"
   },
+  "m:sinfrontera-national-bank-mission": {
+   "id": "KMB9FTesBNw",
+   "title": "GTA 6 - Chapter 3 Mission #17 - Sinfrontera National Bank [Mission Playthrough - 4K 60fps]",
+   "channel": "Aquish GTA",
+   "url": "https://www.youtube.com/watch?v=KMB9FTesBNw"
+  },
   "m:ride-or-die": {
    "id": "-uVKD075Zb4",
    "title": "GTA 6 - Ride Or Die (Meet Dre’Quan) - Full Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=-uVKD075Zb4"
+  },
+  "m:raul-s-next-job": {
+   "id": "daS4mNnxRcU",
+   "title": "GTA 6 - RAUL'S NEXT JOB Mission Guide",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=daS4mNnxRcU"
   },
   "m:security-expert": {
    "id": "5ctGFp_zOKo",
@@ -849,6 +879,12 @@
    "channel": "Ditech Gaming",
    "url": "https://www.youtube.com/watch?v=b64YxguJB3I"
   },
+  "m:pay-abe-s-fee": {
+   "id": "xPkrbSmMF6Y",
+   "title": "GTA 6 PAY ABE'S FEE NOT SHOWING ON MAP - Where To Find It - Full Guide",
+   "channel": "BOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=xPkrbSmMF6Y"
+  },
   "m:photo-shoot": {
    "id": "JEuQ-674xjM",
    "title": "GTA 6 - Photo/Shoot - Shoot a Promo - Walkthrough Part 90",
@@ -884,12 +920,6 @@
    "title": "#79 GTA 6 Story Mode - Too Much Baggage (Full Walkthrough)",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=jIZjtT_fn3o"
-  },
-  "m:pay-abe-s-fee": {
-   "id": "xPkrbSmMF6Y",
-   "title": "GTA 6 PAY ABE'S FEE NOT SHOWING ON MAP - Where To Find It - Full Guide",
-   "channel": "BOZ and 2 more",
-   "url": "https://www.youtube.com/watch?v=xPkrbSmMF6Y"
   },
   "m:amateur-hour": {
    "id": "JTQNaHNhocQ",
@@ -1017,6 +1047,12 @@
    "channel": "GuidingLight",
    "url": "https://www.youtube.com/watch?v=jU6J2KfA054"
   },
+  "m:that-s-where-the-money-is": {
+   "id": "8_Von-aorfg",
+   "title": "GTA 6 - That’s Where The Money Is… (Wait at the Cafe) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=8_Von-aorfg"
+  },
   "m:starting-from-zero": {
    "id": "PEs382CcjrM",
    "title": "GTA 6 - Mission #73 - Starting From Zero | 4K Ultra HD",
@@ -1064,6 +1100,12 @@
    "title": "GTA 6 - Audacity Stunts: Downtown Mission Walkthrough",
    "channel": "Levas",
    "url": "https://www.youtube.com/watch?v=BekefmezmTY"
+  },
+  "m:gellhorn-s-missing-tourists": {
+   "id": "amCW1LNOU68",
+   "title": "GTA 6 - Gellhorn’s Missing Tourists Locations Walkthrough (Alvan West Quest)",
+   "channel": "PowerPyx",
+   "url": "https://www.youtube.com/watch?v=amCW1LNOU68"
   },
   "m:hit-n-run-vc": {
    "id": "EMQcPxGVMAQ",
@@ -1173,6 +1215,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=tAJXss3a14w"
   },
+  "v:bandito": {
+   "id": "S6qmqOP--Yk",
+   "title": "GTA 6 - BF Bandito Location Guide (Steal Vehicles for Moses)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=S6qmqOP--Yk"
+  },
   "v:banshee": {
    "id": "tsWwtBxLY5g",
    "title": "GTA 6 - Capital Offense Trophy Guide / Achievement Guide (Banshee Car & Vehicle Showroom Location)",
@@ -1197,6 +1245,42 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=VxoMBdmezIY"
   },
+  "v:bison1800": {
+   "id": "zTxamErVoLw",
+   "title": "How to Find SECRET Bret's Bison 1800 (RAM 1500) Location in GTA 6! (Easy Steps)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=zTxamErVoLw"
+  },
+  "v:bison3800": {
+   "id": "vPjUCPHVyCU",
+   "title": "How to Find SECRET Bravado Bison 3800 (RAM 3500) Location in GTA 6! (Easy Steps)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=vPjUCPHVyCU"
+  },
+  "v:bison900": {
+   "id": "k8FCp0a8ujQ",
+   "title": "GTA 6 – ‘95 Bravado Bison 900 Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=k8FCp0a8ujQ"
+  },
+  "v:blistacompact": {
+   "id": "hKQ-3AVj95Y",
+   "title": "GTA Vice City – Blista Compact Car Location | Where To Find The Blista Compact For Sunshine Autos",
+   "channel": "1UPTips",
+   "url": "https://www.youtube.com/watch?v=hKQ-3AVj95Y"
+  },
+  "v:bobcat500": {
+   "id": "_nkggwiSu8Y",
+   "title": "How & Where to Find the SECRET Rare Declasse '55 Bobcat 500 Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=_nkggwiSu8Y"
+  },
+  "v:bobcatxl": {
+   "id": "i9IjHKlL3vg",
+   "title": "GTA 6 How to Find Declasse 84 Bobcat XL Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=i9IjHKlL3vg"
+  },
   "v:bogan": {
    "id": "zKWPJueXJtU",
    "title": "How to Find SECRET Bravado Bogan Car Location in GTA 6! (EASY STEPS)",
@@ -1208,6 +1292,12 @@
    "title": "GTA 6 - Spec Ops Boomazoom - Standout Vehicle Location (Swamp Style 8/10)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=TjBHQryvE1w"
+  },
+  "v:brigade": {
+   "id": "wHXDlBsvlGk",
+   "title": "How to Get SECRET Hauners Brigade SWAT Armored Truck Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=wHXDlBsvlGk"
   },
   "v:buccaneer": {
    "id": "6hkHTSKrQtM",
@@ -1227,11 +1317,47 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=VqpljvufIqo"
   },
+  "v:buzzardpolice": {
+   "id": "ypSHq5GPDZE",
+   "title": "Grand Theft Auto VI - Buzzard Police Helicopter Location",
+   "channel": "Beelzebub",
+   "url": "https://www.youtube.com/watch?v=ypSHq5GPDZE"
+  },
+  "v:buzzardattackchopper": {
+   "id": "psg1A5gLXAE",
+   "title": "Buzzard Attack Chopper Location GTA VI #gtavi #gta6 #gta6tips #gta6vehicles",
+   "channel": "LeonidaTouristBoard",
+   "url": "https://www.youtube.com/watch?v=psg1A5gLXAE"
+  },
+  "v:cb69": {
+   "id": "GAogFT2HLDM",
+   "title": "GTA 6 – Ocean Pearl CB69 (Calder CB69) Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=GAogFT2HLDM"
+  },
+  "v:cr5013": {
+   "id": "ua37aFPKZOU",
+   "title": "GTA 6 – MTL CR5013 Location 🚜 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=ua37aFPKZOU"
+  },
   "v:caddy": {
    "id": "s5NuxuDPqro",
    "title": "GTA 6 - Swampy Sal’s Caddy - Standout Vehicle Location (Swamp Style 9/10)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=s5NuxuDPqro"
+  },
+  "v:caracara4x4": {
+   "id": "M8fGQRIZR1w",
+   "title": "How To Get The VAPID CARACARA 4x4 In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=M8fGQRIZR1w"
+  },
+  "v:carbonrs": {
+   "id": "vNp-lXa362I",
+   "title": "How To Get The NAGASAKI CARBON RS In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=vNp-lXa362I"
   },
   "v:carbonizzare": {
    "id": "VN82s-5tnvE",
@@ -1245,11 +1371,23 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=km6A9Ds4_Pk"
   },
+  "v:chavosxs": {
+   "id": "TZ2GbMKlB54",
+   "title": "How to Find SECRET Honda Accord (Dinka Chavos XS) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=TZ2GbMKlB54"
+  },
   "v:clarion": {
    "id": "AiSPId9oKfA",
    "title": "How to Get Clarion in GTA 6! (Secret Cigarette Racing Speedboat Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=AiSPId9oKfA"
+  },
+  "v:cliffhanger": {
+   "id": "zLSVIZ_1njo",
+   "title": "How To Get The '72 WESTERN CLIFFHANGER In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=zLSVIZ_1njo"
   },
   "v:contender": {
    "id": "-1K3CqAgRp0",
@@ -1268,6 +1406,12 @@
    "title": "GTA 6 - Driveshaft Devanity - Standout Vehicle Location (Driveshaft Famous 3/8)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=0AhmVI9klK8"
+  },
+  "v:deviant": {
+   "id": "KZVy8tMgLyo",
+   "title": "GTA 6 - All Find Cars for Wyman Locations (Transgressor, Riata, Mamba, Reynolds, Deviant)",
+   "channel": "PowerPyx",
+   "url": "https://www.youtube.com/watch?v=KZVy8tMgLyo"
   },
   "v:dominator": {
    "id": "Dg0-14TvtmY",
@@ -1329,6 +1473,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=MW7DdMbNr18"
   },
+  "v:impalersz": {
+   "id": "CNOi5gZFiFk",
+   "title": "How to Find SECRET Sheriff Police Car Location in GTA 6! (Declasse '95 Impaler SZ)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=CNOi5gZFiFk"
+  },
   "v:italirsx": {
    "id": "_b3WpGFYh-o",
    "title": "GTA 6 - Grotti Itali RSX Location Guide (Randy's Wish List)",
@@ -1359,11 +1509,35 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=3HGYfbcbSZ4"
   },
+  "v:mallard": {
+   "id": "teSOw2n3Xu0",
+   "title": "How to Find Kyle's Mallard Plane Location in GTA 6 (Easy Steps)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=teSOw2n3Xu0"
+  },
+  "v:mammatus": {
+   "id": "uWYAtX5DukA",
+   "title": "How To Get The LAPWING MAMMATUS Plane In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=uWYAtX5DukA"
+  },
+  "v:manchez": {
+   "id": "0wzBAIc_Nak",
+   "title": "How To Get The MAIBATSU MANCHEZ In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=0wzBAIc_Nak"
+  },
   "v:neon": {
    "id": "Rcs0NTY3DMY",
    "title": "How to Get Pfister Neon in GTA 6! (Secret Porsche Taycan Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=Rcs0NTY3DMY"
+  },
+  "v:nightblade": {
+   "id": "-WJsISO3Eg0",
+   "title": "How To Get The WESTERN NIGHTBLADE In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=-WJsISO3Eg0"
   },
   "v:phoenix": {
    "id": "nF3zax-BvM8",
@@ -1371,17 +1545,41 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=nF3zax-BvM8"
   },
+  "v:ragno": {
+   "id": "ZyYrrz5WC0w",
+   "title": "How To Get The TACI RAGNO In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=ZyYrrz5WC0w"
+  },
   "v:rancher": {
    "id": "RM4OQzQ0dUo",
    "title": "GTA 6 - Red Apple Orchard Rancher - Unique Standout Vehicle Location",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=RM4OQzQ0dUo"
   },
+  "v:riata": {
+   "id": "KZVy8tMgLyo",
+   "title": "GTA 6 - All Find Cars for Wyman Locations (Transgressor, Riata, Mamba, Reynolds, Deviant)",
+   "channel": "PowerPyx",
+   "url": "https://www.youtube.com/watch?v=KZVy8tMgLyo"
+  },
+  "v:ruiner": {
+   "id": "7RhuflzYpIw",
+   "title": "How to Find SECRET Imponte '82 Ruiner Car Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=7RhuflzYpIw"
+  },
   "v:sfb1000": {
    "id": "tbws101uGGg",
    "title": "How to Get Nagasaki SFB 1000 in GTA 6! (Secret Kawasaki Ninja ZX-10R Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=tbws101uGGg"
+  },
+  "v:sandkingxt": {
+   "id": "4LgnwUNL2gc",
+   "title": "How to Find SECRET Vapid Sandking XT Truck Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=4LgnwUNL2gc"
   },
   "v:schafters": {
    "id": "8jy850qN3M4",
@@ -1406,6 +1604,12 @@
    "title": "How to Find SECRET Vapid '98 Stanier Car Location in GTA 6! (Ford Crown Victoria)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=45oHwnUhaQU"
+  },
+  "v:streetblazer": {
+   "id": "tah_YpIXJp4",
+   "title": "How To Get A QUAD BIKE In GTA 6 (Nagasaki Street Blazer)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=tah_YpIXJp4"
   },
   "v:tempesta": {
    "id": "Ip-R_lanfX0",
@@ -1497,6 +1701,12 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=prnECFDQKdk"
   },
+  "w:flaregun": {
+   "id": "qwyCTX1q3Ng",
+   "title": "GTA 6 - Flasher Flare Gun Location",
+   "channel": "AGXG",
+   "url": "https://www.youtube.com/watch?v=qwyCTX1q3Ng"
+  },
   "w:gorse425": {
    "id": "s3KUA67IAu4",
    "title": "GET THE LEGENDARY SHOTGUN EARLY! Free Smuggler Gorse 425 Location | GTA 6 Guide",
@@ -1515,6 +1725,12 @@
    "channel": "WoW Quests",
    "url": "https://www.youtube.com/watch?v=kkKbe-YVNxI"
   },
+  "w:heavyrevolver": {
+   "id": "efksb9FWHhY",
+   "title": "GTA 6 Swamp Bait Akulus Heavy Revolver (Early Game) - Unique Weapon Location - I’m in Love!!",
+   "channel": "OSgaming9134",
+   "url": "https://www.youtube.com/watch?v=efksb9FWHhY"
+  },
   "w:killtelligencesm69": {
    "id": "mE5ThIOaf-Y",
    "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
@@ -1532,6 +1748,12 @@
    "title": "GTA 6 How to Find Woodhatch Longshot Shotgun Location Guide - Grand Theft Auto VI",
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=q25ZG7dI0PM"
+  },
+  "w:m306": {
+   "id": "k3CAdDuNnUU",
+   "title": "GTA 6 – Legendary Black Eagle Import M306 TMR Rifle Location Guide",
+   "channel": "GCROCK XTRA",
+   "url": "https://www.youtube.com/watch?v=k3CAdDuNnUU"
   },
   "w:microsmg": {
    "id": "Ign8j14PAXY",
@@ -1569,12 +1791,6 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
   },
-  "w:speargun": {
-   "id": "d_tlaVnzigI",
-   "title": "GTA 6: Speargun, Location and How to (Daytime)",
-   "channel": "iRoxanneLady",
-   "url": "https://www.youtube.com/watch?v=d_tlaVnzigI"
-  },
   "w:super400": {
    "id": "fS5uXERfXnQ",
    "title": "Hostile Super400 Location | GTA 6",
@@ -1586,6 +1802,12 @@
    "title": "DON'T MISS THIS  SECRET GOLD ASSAULT RIFLE in GTA 6! (VF-G1 Location Guide)",
    "channel": "Anubis_RD",
    "url": "https://www.youtube.com/watch?v=rs4nIn0MRHg"
+  },
+  "w:vf5c": {
+   "id": "fIViIarbBEI",
+   "title": "Unique Weapon Variant Scrapper VF5C SMG Location GTA 6",
+   "channel": "ZaFrostPet",
+   "url": "https://www.youtube.com/watch?v=fIViIarbBEI"
   },
   "w:verro": {
    "id": "yUeT3TCO-hk",
@@ -1694,6 +1916,12 @@
    "title": "GTA 6 – Macaw Location (How to Find a Scarlet Macaw)",
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=W3LzU6xrh1w"
+  },
+  "a:softshellturtle": {
+   "id": "GyX5WzzRyW4",
+   "title": "GTA 6 ALL 3 Animal Locations: Super Red Iguana, Softshell Turtle & Piebald Whitetail Buck",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=GyX5WzzRyW4"
   },
   "a:trumpeterswan": {
    "id": "4DLALoebwCk",
