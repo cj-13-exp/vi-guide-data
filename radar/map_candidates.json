@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-04T07:09:12Z",
+ "ts": "2026-12-05T07:02:11Z",
  "source": "gta.wiki {{LeonidaDayMap}}",
- "n_pages": 96,
+ "n_pages": 98,
  "groups": [
   {
    "group": "places",
-   "n": 298,
-   "n_new_today": 0,
-   "n_on_map": 73,
+   "n": 310,
+   "n_new_today": 12,
+   "n_on_map": 74,
    "pages": [
     "3D Universe Portal",
     "Bank Jobs",
@@ -21,6 +21,7 @@
     "Key Lento Fire Station",
     "La Cascara Motel",
     "Madewell Lumber",
+    "Meditation Spots",
     "Port Gellhorn Station Garage",
     "Splattered House",
     "St. Lucia Lighthouse",
@@ -28,6 +29,7 @@
     "Still Waters",
     "Strangers & Freaks in GTA VI",
     "The Grand Turkey of Capri",
+    "Ulfsstadr",
     "Underwater Discoveries",
     "Unique Races",
     "Vice Beach Police Station",
@@ -48,7 +50,7 @@
   {
    "group": "vehicles",
    "n": 32,
-   "n_new_today": 1,
+   "n_new_today": 0,
    "n_on_map": 1,
    "pages": [
     "Bison 900",
@@ -68,7 +70,7 @@
   {
    "group": "areas",
    "n": 26,
-   "n_new_today": 1,
+   "n_new_today": 0,
    "n_on_map": 0,
    "pages": [
     "Abismo Key",
@@ -320,7 +322,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/Abismo_Key"
   },
   {
@@ -514,7 +516,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Capri"
   },
   {
@@ -1560,7 +1562,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Grayson"
   },
   {
@@ -2120,7 +2122,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Millport"
   },
   {
@@ -2286,7 +2288,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Port_Gellhorn"
   },
   {
@@ -2976,7 +2978,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/Vice_Beach"
   },
   {
@@ -4493,7 +4495,7 @@
     "Tortoise Head Power Plant (S)"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -4510,7 +4512,7 @@
     "Radio Tower"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -4848,6 +4850,21 @@
    "url": "https://gta.wiki/wiki/Unique_Races"
   },
   {
+   "id": "bef8fa6af19a",
+   "group": "places",
+   "label": "Ascent Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -3401.0,
+   "y": 6330.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
+  },
+  {
    "id": "2e4e72417464",
    "group": "places",
    "label": "Attend Eddie Acosta's Party",
@@ -4874,7 +4891,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -4891,7 +4908,7 @@
     "Backroom Weed Front"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -4989,7 +5006,7 @@
     "Brooks Boatworks"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5106,7 +5123,7 @@
     "Carter Mining Boathouse"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5123,7 +5140,7 @@
     "Casa Guardia"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5155,7 +5172,7 @@
     "Chatfield Storage & Logistics"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5172,7 +5189,7 @@
     "Cigar Import Front"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5272,7 +5289,7 @@
     "Industrial Weed Grow"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5289,7 +5306,7 @@
     "Mill Station Radar Base"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5306,7 +5323,7 @@
     "Ocean Beach Lab"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5323,7 +5340,7 @@
     "Vespucci Mansion"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5340,7 +5357,7 @@
     "Walker Farm"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5502,7 +5519,7 @@
     "Cell Tower"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -5553,7 +5570,7 @@
     "Exotic Animals Front"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5570,7 +5587,7 @@
     "Farm Fix Meth Lab"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5587,7 +5604,7 @@
     "Hog Stars Garage"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5604,7 +5621,7 @@
     "Fishing Shacks"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -5755,7 +5772,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -5772,7 +5789,7 @@
     "Gas Station Meth Front"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6335,7 +6352,7 @@
     "Irons Building Supply"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6352,7 +6369,7 @@
     "Janjak's Garage"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6371,6 +6388,23 @@
    "first_seen": "2026-11-29",
    "page_rev": "2026-12-02",
    "url": "https://gta.wiki/wiki/Jason%27s_House"
+  },
+  {
+   "id": "4393e93cc359",
+   "group": "places",
+   "label": "Jason's House Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -2354.0,
+   "y": -5532.0,
+   "fact": "Key Lento",
+   "on_map": true,
+   "near": [
+    "Jason's House"
+   ],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
   },
   {
    "id": "fba73ee56afc",
@@ -6420,8 +6454,23 @@
     "June Warehouse"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "7d8323e83481",
+   "group": "places",
+   "label": "Jutting Cliff Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -3061.0,
+   "y": 7147.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
   },
   {
    "id": "4f09d989fbad",
@@ -6471,7 +6520,7 @@
     "Kingpin Bowling"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6503,7 +6552,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -6588,7 +6637,7 @@
     "La Cascara Motel"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6605,7 +6654,7 @@
     "Watson Bay Safehouse"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6637,7 +6686,7 @@
     "Leonida Carrier Warehouse"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6805,7 +6854,7 @@
     "M7 Compound"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6856,7 +6905,7 @@
     "Manatee Motel"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -6873,8 +6922,23 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
+  },
+  {
+   "id": "1454210311b3",
+   "group": "places",
+   "label": "Meditation Spot",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -5925.0,
+   "y": 3397.0,
+   "fact": "Port Gellhorn",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
   },
   {
    "id": "7bb58e7f3714",
@@ -7048,7 +7112,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -7065,7 +7129,7 @@
     "PTT YOUNGIN$ Illegal Goods Store"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7082,7 +7146,7 @@
     "Kamar Devon Community Center"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7099,7 +7163,7 @@
     "Southside Trap House"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7116,7 +7180,7 @@
     "Palmer Fishing Warehouse"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7399,6 +7463,21 @@
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
+   "id": "8fc14c24fa16",
+   "group": "places",
+   "label": "Red Rocks Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -5159.0,
+   "y": 5107.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
+  },
+  {
    "id": "6537f79e30eb",
    "group": "places",
    "label": "Redshaw's General Store",
@@ -7446,7 +7525,7 @@
     "The Thirsty Wolf"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7463,7 +7542,7 @@
     ""
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7480,7 +7559,7 @@
     ""
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7497,7 +7576,7 @@
     "Vetiver Minimarket"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7514,7 +7593,7 @@
     "Parlor Apartments Rockridge"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7531,7 +7610,7 @@
     ""
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7548,7 +7627,7 @@
     ""
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7563,7 +7642,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -7595,7 +7674,7 @@
     "La Perle Trap House"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7659,6 +7738,21 @@
    "first_seen": "2026-11-26",
    "page_rev": "2026-12-03",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "ecef03bf60a8",
+   "group": "places",
+   "label": "Seaside Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": 367.0,
+   "y": 5022.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
   },
   {
    "id": "0a1167f1910e",
@@ -7806,7 +7900,7 @@
     "Slator Towing Inc"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7821,8 +7915,23 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "fef3254ec9a6",
+   "group": "places",
+   "label": "Smooth Sand Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -8707.0,
+   "y": 1087.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
   },
   {
    "id": "d6d225efa65f",
@@ -7838,7 +7947,7 @@
     ""
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
   },
   {
@@ -7887,7 +7996,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -8045,8 +8154,23 @@
     "Sunrise RV Park"
    ],
    "first_seen": "2026-12-03",
-   "page_rev": "2026-12-02",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Gang_Operations"
+  },
+  {
+   "id": "24adce838111",
+   "group": "places",
+   "label": "Swamp Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -3807.0,
+   "y": 1637.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
   },
   {
    "id": "d5ea52cf5331",
@@ -8446,6 +8570,21 @@
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
+   "id": "bcfbcef67e42",
+   "group": "places",
+   "label": "Ulfsstadr",
+   "page": "Ulfsstadr",
+   "section": "",
+   "x": -5900.0,
+   "y": 1300.0,
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Ulfsstadr"
+  },
+  {
    "id": "73fd6f107014",
    "group": "places",
    "label": "Uncle Jack’s Liquor - Bayside",
@@ -8644,6 +8783,38 @@
    "url": "https://gta.wiki/wiki/Unique_Races"
   },
   {
+   "id": "4768dad3ab95",
+   "group": "places",
+   "label": "Water Wheel Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -4064.0,
+   "y": 7410.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
+  },
+  {
+   "id": "6e6b04c62a49",
+   "group": "places",
+   "label": "Waterfall Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -2254.0,
+   "y": 7647.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
+  },
+  {
    "id": "8fecbbc8a3d0",
    "group": "places",
    "label": "Watson Bay Volunteer Fire Rescue Station",
@@ -8708,6 +8879,21 @@
    "first_seen": "2026-11-24",
    "page_rev": "2026-11-25",
    "url": "https://gta.wiki/wiki/Wilma_White_Center"
+  },
+  {
+   "id": "8e66e6635396",
+   "group": "places",
+   "label": "Worn Stone Meditation",
+   "page": "Meditation Spots",
+   "section": "Interactive Map",
+   "x": -4301.0,
+   "y": 2060.0,
+   "fact": "Leonida",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-05",
+   "page_rev": "2026-12-04",
+   "url": "https://gta.wiki/wiki/Meditation_Spots"
   },
   {
    "id": "f0ef8b1fe348",
@@ -9055,7 +9241,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -9121,7 +9307,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -9138,7 +9324,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-04",
+   "page_rev": "2026-12-05",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
   },
   {
@@ -10089,7 +10275,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-11-28",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/L35P_%28police%29"
   },
   {
@@ -10272,7 +10458,7 @@
     "Hamlet City Fire Rescue Department"
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10289,7 +10475,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10306,7 +10492,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10323,7 +10509,7 @@
     ""
    ],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10338,7 +10524,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10353,7 +10539,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10368,7 +10554,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10383,7 +10569,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {
@@ -10398,7 +10584,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-24",
-   "page_rev": "2026-12-03",
+   "page_rev": "2026-12-04",
    "url": "https://gta.wiki/wiki/Stanier_G2_%28police%29"
   },
   {

@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-04",
+ "ts": "2026-12-05",
  "kinds": [
   {
    "kind": "missions",
-   "total": 160,
-   "with_video": 147,
+   "total": 164,
+   "with_video": 155,
    "sample": [
     {
      "item": "Prologue",
@@ -47,7 +47,7 @@
   {
    "kind": "vehicles",
    "total": 334,
-   "with_video": 95,
+   "with_video": 109,
    "sample": [
     {
      "item": "700 GT",
@@ -176,8 +176,14 @@
   {
    "kind": "eggs",
    "total": 36,
-   "with_video": 1,
+   "with_video": 2,
    "sample": [
+    {
+     "item": "Literal Easter Egg",
+     "title": "FIRST GTA 6 EASTER EGG FOUND: ITS A LITERAL EASTER EGG!",
+     "channel": "MrDalekJD",
+     "url": "https://www.youtube.com/watch?v=Mj_beVHUJE4"
+    },
     {
      "item": "Skunk Ape (Bigfoot)",
      "title": "GTA 6 - Skunk Ape (Bigfoot) Easter Egg Mission & All Endings (Skunk Apeology 101)",
@@ -189,7 +195,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 55,
+   "with_video": 56,
    "sample": [
     {
      "item": "Hamlet Pawn",
@@ -1053,6 +1059,12 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=8_Von-aorfg"
   },
+  "m:sunset": {
+   "id": "QA930vAR4R4",
+   "title": "How to complete Sunset mission guide & walkthrough in GTA 6",
+   "channel": "AlphaZin",
+   "url": "https://www.youtube.com/watch?v=QA930vAR4R4"
+  },
   "m:starting-from-zero": {
    "id": "PEs382CcjrM",
    "title": "GTA 6 - Mission #73 - Starting From Zero | 4K Ultra HD",
@@ -1064,6 +1076,12 @@
    "title": "GTA 6 - Go to the Hangar (Undetected) | Bird in the Hand Mission",
    "channel": "Gacha Chief",
    "url": "https://www.youtube.com/watch?v=lZrNIZ4yD2g"
+  },
+  "m:taking-liberties": {
+   "id": "jJkG4PQM8Zg",
+   "title": "GTA 6 - TAKING LIBERTIES Mission Guide",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=jJkG4PQM8Zg"
   },
   "m:doggie-bag": {
    "id": "oa9CI5miCg8",
@@ -1082,6 +1100,18 @@
    "title": "GTA 6  - Mission: Operation Savage Glory Walkthrough Gameplay (4K PS5 PRO)",
    "channel": "Boss Fight Database",
    "url": "https://www.youtube.com/watch?v=nIWz0Ac3zJY"
+  },
+  "m:honest-abe": {
+   "id": "b2RdLnZnauE",
+   "title": "GTA 6 Chapter 5: Honest Abe (Negotiate a Deal with Abe) Full Walkthrough",
+   "channel": "FP Good Game",
+   "url": "https://www.youtube.com/watch?v=b2RdLnZnauE"
+  },
+  "m:unfinished-business": {
+   "id": "Mabnuzcyn7M",
+   "title": "GTA 6 - How to Complete Unfinished Business & Unlock Abe's Offer (Skip the Call/Message Wait)",
+   "channel": "PikaStu",
+   "url": "https://www.youtube.com/watch?v=Mabnuzcyn7M"
   },
   "m:protective-custody": {
    "id": "ELbE-w73oVk",
@@ -1112,6 +1142,30 @@
    "title": "GTA 6 Optional Mission  \"Hit 'n' Run VC – Shoreline\" – Full Walkthrough & Gameplay",
    "channel": "Pari Bhai",
    "url": "https://www.youtube.com/watch?v=EMQcPxGVMAQ"
+  },
+  "m:illegal-goods-store": {
+   "id": "IzPDr1leCqk",
+   "title": "GTA 6 - Illegal Goods Store - All Key Valuables - Full Stealth Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=IzPDr1leCqk"
+  },
+  "m:kamar-devon-community-center": {
+   "id": "e-BdBbMnvOs",
+   "title": "GTA 6 - Kamar Devon Community Center - All Key Valuables - Full Stealth Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=e-BdBbMnvOs"
+  },
+  "m:nova-auto-junkyard": {
+   "id": "iBcE0hU5qBQ",
+   "title": "GTA 6 - Nova Auto Junkyard All Key Valuables & Safe Code Locations Guide",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=iBcE0hU5qBQ"
+  },
+  "m:weed-grow": {
+   "id": "qxv4e3tqOn8",
+   "title": "GTA 6: Industrial Weed Grow | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=qxv4e3tqOn8"
   },
   "v:700gt": {
    "id": "MFeqfrPFeN8",
@@ -1377,6 +1431,18 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=TZ2GbMKlB54"
   },
+  "v:cheetahclassic": {
+   "id": "L8Zd6S1zShk",
+   "title": "GTA 6: How to Get a FREE Grotti Cheetah Classic (All 5 Photo Locations)",
+   "channel": "beargames 2",
+   "url": "https://www.youtube.com/watch?v=L8Zd6S1zShk"
+  },
+  "v:chino": {
+   "id": "f3GEubF67bg",
+   "title": "How & Where to Find SECRET Dundreary '65 Chino in GTA 6! (RARE CLASSIC CAR LOCATION)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=f3GEubF67bg"
+  },
   "v:clarion": {
    "id": "AiSPId9oKfA",
    "title": "How to Get Clarion in GTA 6! (Secret Cigarette Racing Speedboat Location)",
@@ -1389,17 +1455,65 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=zLSVIZ_1njo"
   },
+  "v:comets2cabrio": {
+   "id": "yGQ9SfFQGP8",
+   "title": "How To Get The PFISTER COMET S2 Cabrio In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=yGQ9SfFQGP8"
+  },
   "v:contender": {
    "id": "-1K3CqAgRp0",
    "title": "HOW TO GET THE KARIN CONTENDER LOCATION GTA 6!",
    "channel": "Imack Studios",
    "url": "https://www.youtube.com/watch?v=-1K3CqAgRp0"
   },
+  "v:coquette": {
+   "id": "tJwae6SBooA",
+   "title": "How to Get the INVERO VICE VINYL COQUETTE LOCATION in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=tJwae6SBooA"
+  },
+  "v:coquetteclassic": {
+   "id": "Y09oaK_7Vjc",
+   "title": "How to Find the Coquette Classic in GTA 6",
+   "channel": "McDroppin",
+   "url": "https://www.youtube.com/watch?v=Y09oaK_7Vjc"
+  },
+  "v:coquetted10": {
+   "id": "bttPNKOD7Rc",
+   "title": "How to Get Invetero Coquette D10 Location in GTA 6! (Chevrolet Corvette C8)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=bttPNKOD7Rc"
+  },
+  "v:crake": {
+   "id": "AIsf1ub8kEw",
+   "title": "GTA 6 How to Find Decker Crake Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=AIsf1ub8kEw"
+  },
+  "v:crawler": {
+   "id": "kLTJOxmjeAA",
+   "title": "GTA 6 Steal the Crawler for Moses Guide / Walkthrough, How to Get 82' Canis Crawler",
+   "channel": "Kibbles Gaming",
+   "url": "https://www.youtube.com/watch?v=kLTJOxmjeAA"
+  },
   "v:cypher": {
    "id": "ttxt_hfB1Mo",
    "title": "GTA 6 - Ubermacht Cypher Location Guide (Randy's Wish List)",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=ttxt_hfB1Mo"
+  },
+  "v:d7700": {
+   "id": "5fKvHQFHGVY",
+   "title": "GTA 6 How to Find Declasse D7700 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=5fKvHQFHGVY"
+  },
+  "v:dashound": {
+   "id": "5DBcvLqjWj4",
+   "title": "GTA 6 How to Find Whiffler Dashound Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=5DBcvLqjWj4"
   },
   "v:devanity": {
    "id": "0AhmVI9klK8",
@@ -1527,6 +1641,18 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=0wzBAIc_Nak"
   },
+  "v:montagne": {
+   "id": "hMkdjFhTJE4",
+   "title": "How to Find Vapid Montagne XL (Ford Explorer) Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=hMkdjFhTJE4"
+  },
+  "v:montagnexl": {
+   "id": "hMkdjFhTJE4",
+   "title": "How to Find Vapid Montagne XL (Ford Explorer) Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=hMkdjFhTJE4"
+  },
   "v:neon": {
    "id": "Rcs0NTY3DMY",
    "title": "How to Get Pfister Neon in GTA 6! (Secret Porsche Taycan Location)",
@@ -1538,6 +1664,12 @@
    "title": "How To Get The WESTERN NIGHTBLADE In GTA 6",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=-WJsISO3Eg0"
+  },
+  "v:penumbra": {
+   "id": "muA5KYBzbm0",
+   "title": "GTA 6 - Party Girl Penumbra - Standout Vehicle Location (Girlypop 9/16)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=muA5KYBzbm0"
   },
   "v:phoenix": {
    "id": "nF3zax-BvM8",
@@ -1592,6 +1724,12 @@
    "title": "GTA 6 - Bogskimmer Sea Sparrow - Standout Vehicle Location (Swamp Style 2/10)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=hy04vxJUOMo"
+  },
+  "v:shamal": {
+   "id": "cIaqMw5X6to",
+   "title": "GTA 6 - How to Get Your Own Private Jet (Cellerica Shamal)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=cIaqMw5X6to"
   },
   "v:sovereign": {
    "id": "JDXm4P_jWT0",
@@ -1947,6 +2085,12 @@
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=WQ2Gz4L6b_s"
   },
+  "e:literal-egg": {
+   "id": "Mj_beVHUJE4",
+   "title": "FIRST GTA 6 EASTER EGG FOUND: ITS A LITERAL EASTER EGG!",
+   "channel": "MrDalekJD",
+   "url": "https://www.youtube.com/watch?v=Mj_beVHUJE4"
+  },
   "e:skunk-ape": {
    "id": "4SOON1kBdL8",
    "title": "GTA 6 - Skunk Ape (Bigfoot) Easter Egg Mission & All Endings (Skunk Apeology 101)",
@@ -2210,6 +2354,12 @@
    "title": "GTA 6 - Casa Guardia All Key Valuables & Safe Code Locations Guide",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=gP3btRn1rNU"
+  },
+  "h:sabershippingyard": {
+   "id": "GsT7tXRgGSc",
+   "title": "GTA 6: Saber Shipping Yard | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=GsT7tXRgGSc"
   },
   "h:sabershippingfacility": {
    "id": "y_HbIEPKj3o",
