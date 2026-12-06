@@ -1,304 +1,347 @@
 {
- "ts": "2026-12-05T07:02:02Z",
- "since": "2026-12-04T07:09:03Z",
+ "ts": "2026-12-06T07:03:08Z",
+ "since": "2026-12-05T07:02:02Z",
  "pages": [
   {
-   "title": "Betrunken",
+   "title": "Andy Lisher",
    "thumb": "",
    "image": "",
-   "created": "2026-12-04",
-   "group": "empresa",
+   "created": "2026-12-05",
+   "group": "personagem",
    "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1635,
-   "url": "https://gta.wiki/wiki/Betrunken"
-  },
-  {
-   "title": "Brian and Bradley",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-04",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1385,
-   "url": "https://gta.wiki/wiki/Brian_and_Bradley"
-  },
-  {
-   "title": "Bush (film)",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-04",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1176,
-   "url": "https://gta.wiki/wiki/Bush_%28film%29"
-  },
-  {
-   "title": "Comet (1988)",
-   "thumb": "https://gta.wiki/images/thumb/88Comet-GTAVI-FrontQuarter.png/320px-88Comet-GTAVI-FrontQuarter.png?1723c",
-   "image": "88Comet-GTAVI-FrontQuarter.png",
-   "created": "2026-12-04",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 3696,
-   "url": "https://gta.wiki/wiki/Comet_%281988%29"
+   "size": 1425,
+   "url": "https://gta.wiki/wiki/Andy_Lisher"
   },
   {
-   "title": "Denzel Curry",
+   "title": "Blissbot",
    "thumb": "",
    "image": "",
-   "created": "2026-12-04",
+   "created": "2026-12-06",
    "group": "outro",
    "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1307,
-   "url": "https://gta.wiki/wiki/Denzel_Curry"
-  },
-  {
-   "title": "ED Comics",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-04",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1150,
-   "url": "https://gta.wiki/wiki/ED_Comics"
-  },
-  {
-   "title": "Kamar Devon Community Center",
-   "thumb": "https://gta.wiki/images/thumb/KamarDevonCommunityCenter-GTAVI-IllicitOperations.png/320px-KamarDevonCommunityCenter-GTAVI-IllicitOperations.png?112b4",
-   "image": "KamarDevonCommunityCenter-GTAVI-IllicitOperations.png",
-   "created": "2026-12-05",
-   "group": "lugar",
-   "cats": [
-    "Gameplay in GTA VI",
-    "Locations in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2816,
-   "url": "https://gta.wiki/wiki/Kamar_Devon_Community_Center"
-  },
-  {
-   "title": "La Mano de la Suerte",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-05",
-   "group": "veiculo",
-   "cats": [
-    "Spoilers pertaining to GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1510,
-   "url": "https://gta.wiki/wiki/La_Mano_de_la_Suerte"
-  },
-  {
-   "title": "Marino Gutierrez",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-04",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1799,
-   "url": "https://gta.wiki/wiki/Marino_Gutierrez"
-  },
-  {
-   "title": "Nova Auto Junkyard",
-   "thumb": "https://gta.wiki/images/thumb/NovaAutoJunkyard-GTAVI-IllicitOperations.png/320px-NovaAutoJunkyard-GTAVI-IllicitOperations.png?db527",
-   "image": "NovaAutoJunkyard-GTAVI-IllicitOperations.png",
-   "created": "2026-12-04",
-   "group": "lugar",
-   "cats": [
-    "Gameplay in GTA VI",
-    "Locations in GTA VI in Vice-Dale County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2844,
-   "url": "https://gta.wiki/wiki/Nova_Auto_Junkyard"
-  },
-  {
-   "title": "Phil Cassidy (HD Universe)",
-   "thumb": "https://gta.wiki/images/thumb/PhilCassidySr-GTAVI-Portrait.png/320px-PhilCassidySr-GTAVI-Portrait.png?5bec0",
-   "image": "PhilCassidySr-GTAVI-Portrait.png",
-   "created": "2026-12-04",
-   "group": "personagem",
-   "cats": [
-    "Beta content in GTA VI",
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2148,
-   "url": "https://gta.wiki/wiki/Phil_Cassidy_%28HD_Universe%29"
-  },
-  {
-   "title": "Polyart",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-04",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
+    "Items in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1280,
-   "url": "https://gta.wiki/wiki/Polyart"
+   "size": 3562,
+   "url": "https://gta.wiki/wiki/Blissbot"
   },
   {
-   "title": "Righteous Slaughter Overkill",
+   "title": "Body Copy",
    "thumb": "",
    "image": "",
-   "created": "2026-12-04",
+   "created": "2026-12-05",
    "group": "midia",
    "cats": [
     "Media in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 1185,
-   "url": "https://gta.wiki/wiki/Righteous_Slaughter_Overkill"
+   "in_app": true,
+   "size": 7656,
+   "url": "https://gta.wiki/wiki/Body_Copy"
   },
   {
-   "title": "Serious Crime Task Force",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-04",
-   "group": "organizacao",
+   "title": "Bring Out the Chimp",
+   "thumb": "https://gta.wiki/images/thumb/BringOutTheChimp-GTAVI-Mission.png/320px-BringOutTheChimp-GTAVI-Mission.png?d64ae",
+   "image": "BringOutTheChimp-GTAVI-Mission.png",
+   "created": "2026-12-05",
+   "group": "atividade",
    "cats": [
-    "Organizations in GTA VI"
+    "Gameplay in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2725,
-   "url": "https://gta.wiki/wiki/Serious_Crime_Task_Force"
+   "size": 4044,
+   "url": "https://gta.wiki/wiki/Bring_Out_the_Chimp"
   },
   {
-   "title": "Ulfsstadr",
-   "thumb": "https://gta.wiki/images/thumb/Ulfsstadr-GTAVI-Overview.png/320px-Ulfsstadr-GTAVI-Overview.png?bd42a",
-   "image": "Ulfsstadr-GTAVI-Overview.png",
-   "created": "2026-12-04",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5900.0,
-    1300.0
-   ],
-   "in_app": false,
-   "size": 3139,
-   "url": "https://gta.wiki/wiki/Ulfsstadr"
-  },
-  {
-   "title": "Weed Grow",
-   "thumb": "https://gta.wiki/images/thumb/WeedGrow-GTAVI-IllicitOperations.png/320px-WeedGrow-GTAVI-IllicitOperations.png?197d1",
-   "image": "WeedGrow-GTAVI-IllicitOperations.png",
-   "created": "2026-12-04",
-   "group": "lugar",
-   "cats": [
-    "Gameplay in GTA VI",
-    "Locations in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2679,
-   "url": "https://gta.wiki/wiki/Weed_Grow"
-  },
-  {
-   "title": "Lindsey Buckingham",
-   "thumb": "",
-   "image": "",
-   "created": "",
+   "title": "Cool Dog",
+   "thumb": "https://gta.wiki/images/thumb/CoolDog-GTAVI-Portrait.png/320px-CoolDog-GTAVI-Portrait.png?47d46",
+   "image": "CoolDog-GTAVI-Portrait.png",
+   "created": "2026-12-05",
    "group": "personagem",
    "cats": [
-    "Characters in GTA VI",
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1304,
-   "url": "https://gta.wiki/wiki/Lindsey_Buckingham"
+   "size": 3725,
+   "url": "https://gta.wiki/wiki/Cool_Dog"
+  },
+  {
+   "title": "Dodo, Rise!",
+   "thumb": "https://gta.wiki/images/thumb/DodoRise-GTAVI-Mission.png/320px-DodoRise-GTAVI-Mission.png?ede96",
+   "image": "DodoRise-GTAVI-Mission.png",
+   "created": "2026-12-05",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4840,
+   "url": "https://gta.wiki/wiki/Dodo%2C_Rise%21"
+  },
+  {
+   "title": "Driftair",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1902,
+   "url": "https://gta.wiki/wiki/Driftair"
+  },
+  {
+   "title": "Endzone",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1708,
+   "url": "https://gta.wiki/wiki/Endzone"
+  },
+  {
+   "title": "Humanity vs. Space",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 8113,
+   "url": "https://gta.wiki/wiki/Humanity_vs._Space"
+  },
+  {
+   "title": "ISuppository",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "outro",
+   "cats": [
+    "Items in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 4020,
+   "url": "https://gta.wiki/wiki/ISuppository"
+  },
+  {
+   "title": "Jeremy (GTA VI)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1852,
+   "url": "https://gta.wiki/wiki/Jeremy_%28GTA_VI%29"
+  },
+  {
+   "title": "Knife Flights in GTA VI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2137,
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
+   "title": "Passion B.C.",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-06",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 7385,
+   "url": "https://gta.wiki/wiki/Passion_B.C."
+  },
+  {
+   "title": "Sisters of the Sea",
+   "thumb": "https://gta.wiki/images/thumb/SistersOfTheSea-GTAVI-Mission.png/320px-SistersOfTheSea-GTAVI-Mission.png?28c2b",
+   "image": "SistersOfTheSea-GTAVI-Mission.png",
+   "created": "2026-12-05",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3862,
+   "url": "https://gta.wiki/wiki/Sisters_of_the_Sea"
+  },
+  {
+   "title": "Slouch",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1771,
+   "url": "https://gta.wiki/wiki/Slouch"
+  },
+  {
+   "title": "Stefan Heggard",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2455,
+   "url": "https://gta.wiki/wiki/Stefan_Heggard"
+  },
+  {
+   "title": "Stunt Jumps in GTA VI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2257,
+   "url": "https://gta.wiki/wiki/Stunt_Jumps_in_GTA_VI"
+  },
+  {
+   "title": "Stunts in GTA VI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "atividade",
+   "cats": [
+    "GTA VI",
+    "Gameplay in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2464,
+   "url": "https://gta.wiki/wiki/Stunts_in_GTA_VI"
+  },
+  {
+   "title": "Twin Flames",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3799,
+   "url": "https://gta.wiki/wiki/Twin_Flames"
+  },
+  {
+   "title": "Under the Bridge in GTA VI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-05",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2172,
+   "url": "https://gta.wiki/wiki/Under_the_Bridge_in_GTA_VI"
   }
  ]
 }

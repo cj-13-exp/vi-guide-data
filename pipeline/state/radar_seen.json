@@ -306,7 +306,7 @@
 },
 "ofrandywishlistsupercars": {
 "first": "2026-11-24",
-"last": "2026-11-24",
+"last": "2026-12-05",
 "subject": "of Randy's Wishlist Supercars"
 },
 "bikinisforluciaandswimsuitsforjason": {
@@ -1141,7 +1141,7 @@
 },
 "kingpinbowlingalleyrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-12-01",
+"last": "2026-12-03",
 "subject": "Kingpin Bowling Alley Robbery Key Valuables"
 },
 "largejewelrystoreheistlootsecrets": {
@@ -1176,7 +1176,7 @@
 },
 "janjakgaragerobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-12-01",
+"last": "2026-12-03",
 "subject": "Janjak's Garage Robbery Key Valuables"
 },
 "koltstashhouserobberykeyvaluables": {
@@ -1186,7 +1186,7 @@
 },
 "sabershippingyardrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-12-01",
+"last": "2026-12-03",
 "subject": "Saber Shipping Yard Robbery Key Valuables"
 },
 "illegalgoodsstorerobberykeyvaluables": {
@@ -1596,7 +1596,7 @@
 },
 "collectiblecards": {
 "first": "2026-11-24",
-"last": "2026-11-28",
+"last": "2026-12-02",
 "subject": "Collectible Cards"
 },
 "gym": {
@@ -1841,8 +1841,8 @@
 },
 "bunker": {
 "first": "2026-11-24",
-"last": "2026-11-21",
-"subject": "BUNKER"
+"last": "2026-12-03",
+"subject": "bunker"
 },
 "teenagemutantninjaturtles": {
 "first": "2026-11-25",
@@ -2536,7 +2536,7 @@
 },
 "tommyvercetti": {
 "first": "2026-11-26",
-"last": "2026-12-03",
+"last": "2026-12-05",
 "subject": "Tommy Vercetti"
 },
 "timetravel": {
@@ -2791,8 +2791,8 @@
 },
 "goodending": {
 "first": "2026-11-26",
-"last": "2026-12-03",
-"subject": "good ending"
+"last": "2026-12-06",
+"subject": "Good Ending"
 },
 "couchpotatomustang357revolver": {
 "first": "2026-11-26",
@@ -2861,7 +2861,7 @@
 },
 "hoop": {
 "first": "2026-11-26",
-"last": "2026-12-03",
+"last": "2026-12-04",
 "subject": "Hoop"
 },
 "vapidstanier55": {
@@ -3146,8 +3146,8 @@
 },
 "grotticarbonizzare": {
 "first": "2026-11-26",
-"last": "2026-11-26",
-"subject": "- Grotti Carbonizzare"
+"last": "2026-12-01",
+"subject": "Grotti Carbonizzare"
 },
 "benefactordubsta": {
 "first": "2026-11-26",
@@ -3401,7 +3401,7 @@
 },
 "morehairstylesforluciaandjason": {
 "first": "2026-11-27",
-"last": "2026-11-26",
+"last": "2026-12-01",
 "subject": "more hairstyles for Lucia and Jason"
 },
 "dodorisesidemission": {
@@ -3576,8 +3576,8 @@
 },
 "lastofus": {
 "first": "2026-11-28",
-"last": "2026-11-27",
-"subject": "Last Of Us"
+"last": "2026-12-05",
+"subject": "Last of Us"
 },
 "petsematary": {
 "first": "2026-11-28",
@@ -4567,7 +4567,7 @@
 "wyman": {
 "first": "2026-11-30",
 "last": "2026-11-30",
-"subject": "Wyman car"
+"subject": "Wyman Car"
 },
 "20jewelrystore": {
 "first": "2026-11-30",
@@ -5236,7 +5236,7 @@
 },
 "penumbraff": {
 "first": "2026-12-02",
-"last": "2026-12-01",
+"last": "2026-12-03",
 "subject": "Penumbra FF"
 },
 "professionalcriminalprofile": {
@@ -5326,7 +5326,7 @@
 },
 "magazinestyle": {
 "first": "2026-12-02",
-"last": "2026-12-01",
+"last": "2026-12-03",
 "subject": "Magazine Style"
 },
 "tattoomagazine": {
@@ -6341,8 +6341,8 @@
 },
 "alienabduction": {
 "first": "2026-12-05",
-"last": "2026-12-02",
-"subject": "alien abduction"
+"last": "2026-12-05",
+"subject": "Alien Abduction"
 },
 "outfitsandtheir": {
 "first": "2026-12-05",
@@ -6483,5 +6483,135 @@
 "first": "2026-12-05",
 "last": "2026-12-04",
 "subject": "Bravado '95 Bison 900 (Dodge Ram 1500)"
+},
+"movie": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "Movie"
+},
+"robotdoll": {
+"first": "2026-12-06",
+"last": "2026-12-03",
+"subject": "Robot Doll"
+},
+"throwingegg": {
+"first": "2026-12-06",
+"last": "2026-11-29",
+"subject": "Throwing Egg"
+},
+"rdr": {
+"first": "2026-12-06",
+"last": "2026-12-04",
+"subject": "RDR"
+},
+"sanandreas": {
+"first": "2026-12-06",
+"last": "2026-11-29",
+"subject": "San Andreas"
+},
+"rest": {
+"first": "2026-12-06",
+"last": "2026-11-29",
+"subject": "Rest"
+},
+"underwaterburgfacility": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"subject": "Underwater Burg Facility"
+},
+"alienmission": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "alien mission"
+},
+"pointsofinterestandwaink": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "Points of Interest and WAiNK"
+},
+"golden": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "Golden Car"
+},
+"spiderwebcoquetterareand36kloot": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "Spiderweb Coquette rare car (and $3.6K loot)"
+},
+"nilemonitor": {
+"first": "2026-12-06",
+"last": "2026-12-02",
+"subject": "Nile Monitor"
+},
+"rocco": {
+"first": "2026-12-06",
+"last": "2026-11-29",
+"subject": "Rocco"
+},
+"vapidfirebugdominator": {
+"first": "2026-12-06",
+"last": "2026-12-02",
+"subject": "Vapid Firebug Dominator"
+},
+"oneeyedwillie": {
+"first": "2026-12-06",
+"last": "2026-12-03",
+"subject": "One-Eyed Willie's"
+},
+"noflushutilitydrawing": {
+"first": "2026-12-06",
+"last": "2026-12-03",
+"subject": "No Flush utility drawing"
+},
+"cartelheistperfectlyandsavenicole": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "Cartel Heist perfectly and save Nicole"
+},
+"3celltower": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"subject": "3 Cell Tower"
+},
+"themfree": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "Them FREE"
+},
+"128standout": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "128 Standout Vehicle"
+},
+"toystory": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"subject": "TOY STORY"
+},
+"zorbball": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"subject": "Zorb Ball"
+},
+"texaschainsawmassacre": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"subject": "Texas Chainsaw Massacre"
+},
+"3freelegendarysnipersufoassassins": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"subject": "3 FREE Legendary Snipers UFO Assassins"
+},
+"giantunderwaterkraken": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"subject": "Giant Underwater Kraken"
+},
+"yourownprivatejetforfreepermanently": {
+"first": "2026-12-06",
+"last": "2026-12-05",
+"subject": "Your Own PRIVATE JET For FREE PERMANENTLY"
 }
 }

@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-05",
+ "ts": "2026-12-06",
  "kinds": [
   {
    "kind": "missions",
-   "total": 164,
-   "with_video": 155,
+   "total": 168,
+   "with_video": 162,
    "sample": [
     {
      "item": "Prologue",
@@ -47,7 +47,7 @@
   {
    "kind": "vehicles",
    "total": 334,
-   "with_video": 109,
+   "with_video": 112,
    "sample": [
     {
      "item": "700 GT",
@@ -89,8 +89,8 @@
   },
   {
    "kind": "weapons",
-   "total": 72,
-   "with_video": 22,
+   "total": 71,
+   "with_video": 21,
    "sample": [
     {
      "item": "AZ1200",
@@ -195,8 +195,26 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 56,
+   "with_video": 62,
    "sample": [
+    {
+     "item": "The Siren's Chest",
+     "title": "GTA 6 - Is THE SIREN'S CHEST the EASIEST Robbery in the Game?!",
+     "channel": "Vice City Standard",
+     "url": "https://www.youtube.com/watch?v=fLKeXGyUEgE"
+    },
+    {
+     "item": "Timeless Peculiars",
+     "title": "GTA 6 - TIMELESS PECULIARS Robbery! How Much MONEY Can You Make?!",
+     "channel": "Vice City Standard",
+     "url": "https://www.youtube.com/watch?v=UkV1QdNHHL8"
+    },
+    {
+     "item": "Victoria Lee Jeweler",
+     "title": "GTA 6: How to Rob Victoria Lee Jeweler Without the Cops Knowing",
+     "channel": "WarLikeStatue",
+     "url": "https://www.youtube.com/watch?v=eFN9D0t6b8A"
+    },
     {
      "item": "Hamlet Pawn",
      "title": "GTA 6: Hamlet Pawn Shop Robbery",
@@ -210,28 +228,10 @@
      "url": "https://www.youtube.com/watch?v=geG6XbQF5oA"
     },
     {
-     "item": "Donovan Banks & Co.",
-     "title": "GTA 6 Hit Donovan Banks & CO. Perfect Heist, Amethyst Necklace, Jewelry Store No Cops, Safe Code",
-     "channel": "Kibbles Gaming",
-     "url": "https://www.youtube.com/watch?v=_ljMcYr6X64"
-    },
-    {
-     "item": "Icegem Diamonds & Watches",
-     "title": "GTA 6 Silent Jewelry Store Robbery — $16K at Icegem Diamonds & Watches",
-     "channel": "GENIX",
-     "url": "https://www.youtube.com/watch?v=cT8X6dSfn2A"
-    },
-    {
-     "item": "Peacock",
-     "title": "GTA 6 - Robbing PEACOCK Jewellery Store... Is the Loot Worth It?!",
-     "channel": "Vice City Standard",
-     "url": "https://www.youtube.com/watch?v=37NimeThUZ0"
-    },
-    {
-     "item": "Crown Jewels",
-     "title": "GTA 6: Crown Jewels Robbery Display Cases & Market Exit",
-     "channel": "Kimani Games",
-     "url": "https://www.youtube.com/watch?v=qCYAn-tGipc"
+     "item": "Ernesto's Pawn",
+     "title": "GTA 6 – How to Rob Ernesto’s Pawn (100% Loot Guide)",
+     "channel": "How To Gaming",
+     "url": "https://www.youtube.com/watch?v=j27FapR8G0Q"
     }
    ]
   }
@@ -969,6 +969,12 @@
    "channel": "Christian Konopatzki",
    "url": "https://www.youtube.com/watch?v=5SMQS6lOda0"
   },
+  "m:call-nate": {
+   "id": "7Bo7xKoVsNk",
+   "title": "CALL NATE & SPEND TIME WITH NATE - CASH FLOW - GTA 6 Main Mission",
+   "channel": "Fredericma45 Gaming",
+   "url": "https://www.youtube.com/watch?v=7Bo7xKoVsNk"
+  },
   "m:cash-injections": {
    "id": "Qogv71X4V_M",
    "title": "GTA 6 - Chapter 4 Mission #10 - Cash Injections [Mission Playthrough - 4K 60fps]",
@@ -986,6 +992,12 @@
    "title": "gta 6 - how to complete heist planning Mission (complete prep work) | Vcia takedown",
    "channel": "GuidingLight",
    "url": "https://www.youtube.com/watch?v=zp1-8v1HtO8"
+  },
+  "m:nate-will-be-in-touch": {
+   "id": "mxKdlGbpeiQ",
+   "title": "Nate Will Be In Touch: Wait for a call Pt. 2 – Main Mission | GTA 6 PS5",
+   "channel": "PanyapiN Gaming ปัญญพินจ์ เกมมิ่ง",
+   "url": "https://www.youtube.com/watch?v=mxKdlGbpeiQ"
   },
   "m:adventures-in-babysitting": {
    "id": "whYd0XVOKZ0",
@@ -1046,6 +1058,12 @@
    "title": "GTA 6 - Headliners - Helping Dre’Quan - Walkthrough Part 113",
    "channel": "Trophygamers",
    "url": "https://www.youtube.com/watch?v=IohTQf1O_1c"
+  },
+  "m:heist-plans-in-place": {
+   "id": "dtyfa1j03iA",
+   "title": "How to Complete Heist Plans in Place in GTA 6 (2026)",
+   "channel": "Axionrealm",
+   "url": "https://www.youtube.com/watch?v=dtyfa1j03iA"
   },
   "m:tie-up-loose-ends": {
    "id": "jU6J2KfA054",
@@ -1131,6 +1149,18 @@
    "channel": "Levas",
    "url": "https://www.youtube.com/watch?v=BekefmezmTY"
   },
+  "m:bring-out-the-chimp": {
+   "id": "JJISFKBvBx8",
+   "title": "GTA 6 Story Mode - Bring Out The Chimp (Full Walkthrough) Strangers & Freaks",
+   "channel": "Game Time Live",
+   "url": "https://www.youtube.com/watch?v=JJISFKBvBx8"
+  },
+  "m:dodo-rise": {
+   "id": "RejpOq37Dy0",
+   "title": "GTA 6 DODO RISE MISSION FULL GUIDE RANDOM ENCOUNTER DODO JEFF #gta6 #grandtheftauto6",
+   "channel": "Christian Konopatzki",
+   "url": "https://www.youtube.com/watch?v=RejpOq37Dy0"
+  },
   "m:gellhorn-s-missing-tourists": {
    "id": "amCW1LNOU68",
    "title": "GTA 6 - Gellhorn’s Missing Tourists Locations Walkthrough (Alvan West Quest)",
@@ -1160,6 +1190,18 @@
    "title": "GTA 6 - Nova Auto Junkyard All Key Valuables & Safe Code Locations Guide",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=iBcE0hU5qBQ"
+  },
+  "m:sisters-of-the-sea": {
+   "id": "SntJUWCgqv0",
+   "title": "GTA 6 Story Mode - Sisters Of The Sea (Full Walkthrough) Strangers & Freaks",
+   "channel": "Game Time Live",
+   "url": "https://www.youtube.com/watch?v=SntJUWCgqv0"
+  },
+  "m:twin-flames": {
+   "id": "EpXogSEL-4Y",
+   "title": "GTA 6: Shut Down the Fracking Site (Twin Flames Walkthrough)",
+   "channel": "Gamerpillar",
+   "url": "https://www.youtube.com/watch?v=EpXogSEL-4Y"
   },
   "m:weed-grow": {
    "id": "qxv4e3tqOn8",
@@ -1527,6 +1569,18 @@
    "channel": "PowerPyx",
    "url": "https://www.youtube.com/watch?v=KZVy8tMgLyo"
   },
+  "v:dibnah": {
+   "id": "0g2kJv5UOnk",
+   "title": "GTA 6 How to Find Calder Dibnah Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=0g2kJv5UOnk"
+  },
+  "v:dodo": {
+   "id": "aT3Psbax3yo",
+   "title": "GTA 6 - Where to Locate the Asset in the park (Location) |DODO, RISE!",
+   "channel": "GuidingLight",
+   "url": "https://www.youtube.com/watch?v=aT3Psbax3yo"
+  },
   "v:dominator": {
    "id": "Dg0-14TvtmY",
    "title": "How to Find SECRET Vapid Dominator (Ford Mustang GT) Race Car Location in GTA 6! (Easy Steps)",
@@ -1538,6 +1592,12 @@
    "title": "How to Find SECRET Vapid Dominator ASP (Ford Mustang SVT Cobra) Race Car Location in GTA 6!",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=5_WGRMgLFOY"
+  },
+  "v:dominatorbuggy": {
+   "id": "5xbbgnKdh_U",
+   "title": "How To Get The '67 DOMINATOR BUGGY In GTA 6 (Ultimate Edition)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=5xbbgnKdh_U"
   },
   "v:dubsta": {
    "id": "1JdNaPpL-HE",
@@ -1869,12 +1929,6 @@
    "channel": "OSgaming9134",
    "url": "https://www.youtube.com/watch?v=efksb9FWHhY"
   },
-  "w:killtelligencesm69": {
-   "id": "mE5ThIOaf-Y",
-   "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
-   "channel": "How to Everything",
-   "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
-  },
   "w:laird350": {
    "id": "91rcA4zjg74",
    "title": "GTA 6 - Where to Find the Legendary Sniper Rifle / Hunter's Laird 350",
@@ -2097,6 +2151,24 @@
    "channel": "Techzamazing",
    "url": "https://www.youtube.com/watch?v=4SOON1kBdL8"
   },
+  "h:thesirenchest": {
+   "id": "fLKeXGyUEgE",
+   "title": "GTA 6 - Is THE SIREN'S CHEST the EASIEST Robbery in the Game?!",
+   "channel": "Vice City Standard",
+   "url": "https://www.youtube.com/watch?v=fLKeXGyUEgE"
+  },
+  "h:timelesspeculiars": {
+   "id": "UkV1QdNHHL8",
+   "title": "GTA 6 - TIMELESS PECULIARS Robbery! How Much MONEY Can You Make?!",
+   "channel": "Vice City Standard",
+   "url": "https://www.youtube.com/watch?v=UkV1QdNHHL8"
+  },
+  "h:victorialeejeweler": {
+   "id": "eFN9D0t6b8A",
+   "title": "GTA 6: How to Rob Victoria Lee Jeweler Without the Cops Knowing",
+   "channel": "WarLikeStatue",
+   "url": "https://www.youtube.com/watch?v=eFN9D0t6b8A"
+  },
   "h:hamletpawn": {
    "id": "2mXZT7svqeE",
    "title": "GTA 6: Hamlet Pawn Shop Robbery",
@@ -2109,17 +2181,35 @@
    "channel": "Vice City Standard",
    "url": "https://www.youtube.com/watch?v=geG6XbQF5oA"
   },
+  "h:ernestopawn": {
+   "id": "j27FapR8G0Q",
+   "title": "GTA 6 – How to Rob Ernesto’s Pawn (100% Loot Guide)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=j27FapR8G0Q"
+  },
   "h:donovanbanksco": {
    "id": "_ljMcYr6X64",
    "title": "GTA 6 Hit Donovan Banks & CO. Perfect Heist, Amethyst Necklace, Jewelry Store No Cops, Safe Code",
    "channel": "Kibbles Gaming",
    "url": "https://www.youtube.com/watch?v=_ljMcYr6X64"
   },
+  "h:plush": {
+   "id": "hVXTeBOLdwQ",
+   "title": "HOW TO ROB PLUSH JEWELRY (NO POLICE, NO ALARM) in GTA 6",
+   "channel": "SimDEX",
+   "url": "https://www.youtube.com/watch?v=hVXTeBOLdwQ"
+  },
   "h:icegemdiamondswatches": {
    "id": "cT8X6dSfn2A",
    "title": "GTA 6 Silent Jewelry Store Robbery — $16K at Icegem Diamonds & Watches",
    "channel": "GENIX",
    "url": "https://www.youtube.com/watch?v=cT8X6dSfn2A"
+  },
+  "h:richardsonjewelrydiamonds": {
+   "id": "b46WQl2f_Bw",
+   "title": "GTA 6 Richardson Jewelry & Diamonds Robbery! 💎🔥 Full Heist Gameplay #GTA6 #GTAVI #JewelryRobbery #",
+   "channel": "D2_GAMING🔥VAMIKA🔥",
+   "url": "https://www.youtube.com/watch?v=b46WQl2f_Bw"
   },
   "h:peacock": {
    "id": "37NimeThUZ0",
