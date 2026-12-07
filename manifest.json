@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-06T07:09:09Z",
+ "generated": "2026-12-07T07:31:35Z",
  "files": {
   "data": {
    "globals": [
@@ -15,9 +15,9 @@
    "globals": [
     "WIKI"
    ],
-   "sha256": "c349c1dfa9af99966cc5e3c34d7f516f4c93b32fa69e7351638078ee12e2f1b9",
-   "bytes": 71244,
-   "count": 668
+   "sha256": "0c56eb403b3157006fed2bc38a159642413ef6e4e4dbc3bb2a8012adba49bf12",
+   "bytes": 73461,
+   "count": 687
   },
   "photos": {
    "globals": [
@@ -31,9 +31,9 @@
    "globals": [
     "WIKI2"
    ],
-   "sha256": "9bd0d1accd7e68f3af5941bf07c97b5a3c6d7e6e7fa892d0397e251c0a399de8",
-   "bytes": 4850,
-   "count": 72
+   "sha256": "0056d3580877f0abdfbce738403a093c86d5ebf26ccc4ca92819acb8910a8352",
+   "bytes": 4921,
+   "count": 73
   },
   "real": {
    "globals": [
@@ -65,18 +65,18 @@
    "globals": [
     "MISSIONS"
    ],
-   "sha256": "30a8de490bdc9880ec24c954076f7cc4d1e2772e4d7a245d99437f3deb9ff05d",
-   "bytes": 31146,
-   "count": 174
+   "sha256": "297c3f2be906716c7d0504f30e9e8a574d778d73554b79242c16141e33694e99",
+   "bytes": 32324,
+   "count": 180
   },
   "wiki3": {
    "globals": [
     "GVD",
     "WIKI3"
    ],
-   "sha256": "44c485b4e7504bb249d5225f49ed16494b3b261c89f7a7deaf8fa071a0cae7b2",
-   "bytes": 31913,
-   "count": 181
+   "sha256": "53b3328d72f2d6799a4faf3d46c3aa8ee07be8eeebd417efb433b53fc48bffa8",
+   "bytes": 32197,
+   "count": 184
   },
   "ref": {
    "globals": [
@@ -98,9 +98,9 @@
    "globals": [
     "IGP"
    ],
-   "sha256": "b1f692e1406406699e629d6e9f405e18e06f1b547ba008f1ec348270dbbe1b23",
-   "bytes": 33943,
-   "count": 806
+   "sha256": "cd7e9610762b4cd869a68c809c89736415c628d3dd6ba26b15f6e755412dc202",
+   "bytes": 34830,
+   "count": 829
   },
   "official": {
    "globals": [
@@ -123,9 +123,9 @@
     "HEISTS",
     "LAYERS"
    ],
-   "sha256": "43e8c48c301623f760dad8af771fbb518b7bb616c1ccd50a99abda5c67d5d621",
-   "bytes": 266310,
-   "count": 3718
+   "sha256": "c39cf1b83f38ba9ff51268d42ab935fd7e0b2421031c3518fa349522361646ec",
+   "bytes": 275803,
+   "count": 3857
   },
   "gbinfo": {
    "globals": [

@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-06",
+ "ts": "2026-12-07",
  "kinds": [
   {
    "kind": "missions",
-   "total": 168,
-   "with_video": 162,
+   "total": 174,
+   "with_video": 167,
    "sample": [
     {
      "item": "Prologue",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 334,
-   "with_video": 112,
+   "total": 339,
+   "with_video": 127,
    "sample": [
     {
      "item": "700 GT",
@@ -89,7 +89,7 @@
   },
   {
    "kind": "weapons",
-   "total": 71,
+   "total": 72,
    "with_video": 21,
    "sample": [
     {
@@ -195,7 +195,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 62,
+   "with_video": 66,
    "sample": [
     {
      "item": "The Siren's Chest",
@@ -699,6 +699,18 @@
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=R-nq2hcylC0"
   },
+  "m:hometown-heroes": {
+   "id": "E3zaMhbMTqI",
+   "title": "GTA 6 - Hometown Heroes (Join Billy on a Job) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=E3zaMhbMTqI"
+  },
+  "m:the-impaler": {
+   "id": "cy4f6_3dFxo",
+   "title": "GTA 6 Sidequest - The Impaler (Steal the Impaler) Full Walkthrough",
+   "channel": "FP Good Game",
+   "url": "https://www.youtube.com/watch?v=cy4f6_3dFxo"
+  },
   "m:tyrone": {
    "id": "b78Xa-Jlsts",
    "title": "GTA 6 - Here, Kitty Kitty (Speak with Tyrone) - Full Walkthrough",
@@ -1155,6 +1167,12 @@
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=JJISFKBvBx8"
   },
+  "m:check-in-with-kenton": {
+   "id": "nOkKt-moTHc",
+   "title": "CHECK IN WITH KENTON - Side Mission (Grand Theft Auto 6)",
+   "channel": "Supersonic Blue",
+   "url": "https://www.youtube.com/watch?v=nOkKt-moTHc"
+  },
   "m:dodo-rise": {
    "id": "RejpOq37Dy0",
    "title": "GTA 6 DODO RISE MISSION FULL GUIDE RANDOM ENCOUNTER DODO JEFF #gta6 #grandtheftauto6",
@@ -1185,6 +1203,12 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=e-BdBbMnvOs"
   },
+  "m:maritime-disputes": {
+   "id": "OeUnj0vAGA0",
+   "title": "GTA 6: Maritime Disputes Walkthrough (Keaton's Quest)",
+   "channel": "Gamerpillar",
+   "url": "https://www.youtube.com/watch?v=OeUnj0vAGA0"
+  },
   "m:nova-auto-junkyard": {
    "id": "iBcE0hU5qBQ",
    "title": "GTA 6 - Nova Auto Junkyard All Key Valuables & Safe Code Locations Guide",
@@ -1196,6 +1220,12 @@
    "title": "GTA 6 Story Mode - Sisters Of The Sea (Full Walkthrough) Strangers & Freaks",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=SntJUWCgqv0"
+  },
+  "m:the-final-flush": {
+   "id": "IestpXKg0eg",
+   "title": "GTA 6 - The Final Flush (Meet at Frank’s Waffles) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=IestpXKg0eg"
   },
   "m:twin-flames": {
    "id": "EpXogSEL-4Y",
@@ -1599,11 +1629,29 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=5xbbgnKdh_U"
   },
+  "v:dorado": {
+   "id": "Rn2_5PcLzjo",
+   "title": "GTA 6 - Allegiance Dorado - Standout Vehicle Location (Patriot 2/12)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=Rn2_5PcLzjo"
+  },
+  "v:doublet": {
+   "id": "Bqc-tb5P7YA",
+   "title": "How to Find the SECRET Dinka Double-T Motorcycle Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=Bqc-tb5P7YA"
+  },
   "v:dubsta": {
    "id": "1JdNaPpL-HE",
    "title": "GTA 6 - Benefactor Dubsta Location Guide (Randy's Wish List)",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=1JdNaPpL-HE"
+  },
+  "v:duster": {
+   "id": "V-z02CwS1kg",
+   "title": "GTA 6 How to Find Bottcher Duster Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=V-z02CwS1kg"
   },
   "v:emerus": {
    "id": "hmWLirRHM48",
@@ -1611,17 +1659,71 @@
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=hmWLirRHM48"
   },
+  "v:emperor": {
+   "id": "UftbXDIs_ts",
+   "title": "How to Get Emperor Vectre (Lexus RC F) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=UftbXDIs_ts"
+  },
+  "v:enduro": {
+   "id": "MtUjGLiugqg",
+   "title": "GTA 6 – Dinka '72 Enduro Location 🏍️ | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=MtUjGLiugqg"
+  },
+  "v:erode": {
+   "id": "zm1I0mnucnA",
+   "title": "GTA 6 - Glacier Erode - Standout Vehicle Location (Pedal Power 3/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=zm1I0mnucnA"
+  },
   "v:fcr1000": {
    "id": "bXYqLyMV0Ms",
    "title": "GTA 6 - Booty FCR 1000 - Standout Vehicle Location (Blinged Up 3/15)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=bXYqLyMV0Ms"
   },
+  "v:fr36": {
+   "id": "JJQWpb-hcnM",
+   "title": "How to Find SECRET Fathom FR36 (Infiniti G35) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=JJQWpb-hcnM"
+  },
+  "v:fane": {
+   "id": "bKQ6guSzVuI",
+   "title": "GTA 6 How to Find Shift-E Fan-E Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=bKQ6guSzVuI"
+  },
   "v:feroci": {
    "id": "AX_EuKOyE5E",
    "title": "How to Find SECRET Karin '98 Feroci Car Location in GTA 6! (EASY STEPS)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=AX_EuKOyE5E"
+  },
+  "v:fieldmaster": {
+   "id": "Qj5OkRABRSo",
+   "title": "GTA 6 How to Find 99 Jack Sheepe Fieldmaster Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=Qj5OkRABRSo"
+  },
+  "v:flatdeck": {
+   "id": "M_JpuCtrVWM",
+   "title": "GTA 6 How to Find Hulls Flatdeck Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=M_JpuCtrVWM"
+  },
+  "v:forklift": {
+   "id": "47paEiifhak",
+   "title": "GTA 6 – Forklift Location (How to Find a Forklift)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=47paEiifhak"
+  },
+  "v:freighttrain": {
+   "id": "2Pjat7lPwps",
+   "title": "GTA 6: How To Rob Cargo Ships, Freight Trains & Shipping Containers! Secret Locations & Rarest Items",
+   "channel": "Unknown Player",
+   "url": "https://www.youtube.com/watch?v=2Pjat7lPwps"
   },
   "v:furia": {
    "id": "Bg_JV5Mp8fM",
@@ -1677,6 +1779,12 @@
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=uaIY5pjhpsg"
   },
+  "v:kitcar": {
+   "id": "1pBC_jyxWz8",
+   "title": "GTA 6 - Find Kit Cars Locations Guide (Find Cars for Wyman)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=1pBC_jyxWz8"
+  },
   "v:lasso": {
    "id": "3HGYfbcbSZ4",
    "title": "How to Get Willard '90 Lasso Location in GTA 6! (Secret Buick Reatta Location)",
@@ -1689,6 +1797,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=teSOw2n3Xu0"
   },
+  "v:mambagt": {
+   "id": "9OGP6uTw3Ic",
+   "title": "GTA 6 - Find Mamba GTs Locations Guide (Find Cars for Wyman)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=9OGP6uTw3Ic"
+  },
   "v:mammatus": {
    "id": "uWYAtX5DukA",
    "title": "How To Get The LAPWING MAMMATUS Plane In GTA 6",
@@ -1700,6 +1814,12 @@
    "title": "How To Get The MAIBATSU MANCHEZ In GTA 6",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=0wzBAIc_Nak"
+  },
+  "v:marshall": {
+   "id": "tbDNVQAyzIQ",
+   "title": "GTA 6 - Driveshaft Marshall - Standout Vehicle Location (Driveshaft Famous 2/8)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=tbDNVQAyzIQ"
   },
   "v:montagne": {
    "id": "hMkdjFhTJE4",
@@ -2271,6 +2391,12 @@
    "channel": "Bawsarnold",
    "url": "https://www.youtube.com/watch?v=XphXko-l9yU"
   },
+  "h:skala": {
+   "id": "HGvj6p-jLrM",
+   "title": "GTA 6 - Skala | High-End Jewelry Store Heist & Police Escape!",
+   "channel": "Loki Gaming",
+   "url": "https://www.youtube.com/watch?v=HGvj6p-jLrM"
+  },
   "h:kowalski": {
    "id": "X2gid9bgrCE",
    "title": "GTA 6: Kowalski Jewelry Robbery Safe Code, Alarm & CCTV",
@@ -2294,6 +2420,12 @@
    "title": "GTA 6 Florence & CO. Robbery - Clean Getaway",
    "channel": "Wanted Again",
    "url": "https://www.youtube.com/watch?v=rpWtynAxVYI"
+  },
+  "h:quickbuck": {
+   "id": "ET2e9FF3OKo",
+   "title": "GTA 6 - Payday Loan Robbery! Robbing QUICK BUCK - LA PERLE!! & Escaping With Ease!!",
+   "channel": "Vice City Standard",
+   "url": "https://www.youtube.com/watch?v=ET2e9FF3OKo"
   },
   "h:paylineloans247": {
    "id": "uhOk95lHMPw",
@@ -2487,11 +2619,23 @@
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=hGpW7_dahCU"
   },
+  "h:cigarimportfront": {
+   "id": "wX-q0as_NE8",
+   "title": "GTA 6: Cigar Import Front | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=wX-q0as_NE8"
+  },
   "h:chatfieldstoragelogistics": {
    "id": "4vYrde4Ekj4",
    "title": "GTA 6 - Chatfield Storage & Logistics - All Key Valuables & Safe Code Locations Guide",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=4vYrde4Ekj4"
+  },
+  "h:oceanbeachlab": {
+   "id": "guZu5sY3yxg",
+   "title": "GTA 6: Ocean Beach Lab | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=guZu5sY3yxg"
   },
   "h:vespuccimansion": {
    "id": "3bhu51_siOw",
