@@ -1,63 +1,12 @@
 {
- "ts": "2026-12-07T07:24:06Z",
- "since": "2026-12-06T07:03:08Z",
+ "ts": "2026-12-08T07:07:53Z",
+ "since": "2026-12-07T07:24:06Z",
  "pages": [
   {
-   "title": "2028",
+   "title": "Andrew Node",
    "thumb": "",
    "image": "",
-   "created": "2026-12-06",
-   "group": "outro",
-   "cats": [
-    "Spoilers pertaining to GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1194,
-   "url": "https://gta.wiki/wiki/2028"
-  },
-  {
-   "title": "Ambrosia Station",
-   "thumb": "https://gta.wiki/images/thumb/AmbrosiaStation-GTAVI.jpg/320px-AmbrosiaStation-GTAVI.jpg?1588d",
-   "image": "AmbrosiaStation-GTAVI.jpg",
    "created": "2026-12-07",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Ambrosia"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1860,
-   "url": "https://gta.wiki/wiki/Ambrosia_Station"
-  },
-  {
-   "title": "Capri Station",
-   "thumb": "https://gta.wiki/images/thumb/CapriStation-GTAVI.jpg/320px-CapriStation-GTAVI.jpg?67fb1",
-   "image": "CapriStation-GTAVI.jpg",
-   "created": "2026-12-07",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Ambrosia"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1836,
-   "url": "https://gta.wiki/wiki/Capri_Station"
-  },
-  {
-   "title": "Charles",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -67,148 +16,11 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 3355,
-   "url": "https://gta.wiki/wiki/Charles"
+   "size": 5861,
+   "url": "https://gta.wiki/wiki/Andrew_Node"
   },
   {
-   "title": "Check in with Kenton",
-   "thumb": "https://gta.wiki/images/thumb/CheckInWithKenton-GTAVI-Mission.png/320px-CheckInWithKenton-GTAVI-Mission.png?cbdf5",
-   "image": "CheckInWithKenton-GTAVI-Mission.png",
-   "created": "2026-12-06",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2404,
-   "url": "https://gta.wiki/wiki/Check_in_with_Kenton"
-  },
-  {
-   "title": "DJ TipDollaz",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1742,
-   "url": "https://gta.wiki/wiki/DJ_TipDollaz"
-  },
-  {
-   "title": "Dante Fresh",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 5262,
-   "url": "https://gta.wiki/wiki/Dante_Fresh"
-  },
-  {
-   "title": "Dante Fresh's Tiger",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1367,
-   "url": "https://gta.wiki/wiki/Dante_Fresh%27s_Tiger"
-  },
-  {
-   "title": "Dr. Merle O'Shaughnessy",
-   "thumb": "https://gta.wiki/images/thumb/DrMerleOShaughnessy-GTAVI-Portrait.png/320px-DrMerleOShaughnessy-GTAVI-Portrait.png?3eea1",
-   "image": "DrMerleOShaughnessy-GTAVI-Portrait.png",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2699,
-   "url": "https://gta.wiki/wiki/Dr._Merle_O%27Shaughnessy"
-  },
-  {
-   "title": "Draper Island Station",
-   "thumb": "https://gta.wiki/images/thumb/DraperIslandStation-GTAVI.jpg/320px-DraperIslandStation-GTAVI.jpg?423b6",
-   "image": "DraperIslandStation-GTAVI.jpg",
-   "created": "2026-12-07",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Draper Island"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1764,
-   "url": "https://gta.wiki/wiki/Draper_Island_Station"
-  },
-  {
-   "title": "Eric Guzman",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI",
-    "Spoilers pertaining to GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1768,
-   "url": "https://gta.wiki/wiki/Eric_Guzman"
-  },
-  {
-   "title": "Grayson Station",
-   "thumb": "https://gta.wiki/images/thumb/GraysonStation-GTAVI.jpg/320px-GraysonStation-GTAVI.jpg?234d8",
-   "image": "GraysonStation-GTAVI.jpg",
-   "created": "2026-12-07",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Grayson"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 2028,
-   "url": "https://gta.wiki/wiki/Grayson_Station"
-  },
-  {
-   "title": "Help Me Help You Help Me: The Pyramid of Success",
+   "title": "Ask Dr. Nita",
    "thumb": "",
    "image": "",
    "created": "2026-12-07",
@@ -221,13 +33,64 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 7212,
-   "url": "https://gta.wiki/wiki/Help_Me_Help_You_Help_Me%3A_The_Pyramid_of_Success"
+   "size": 557,
+   "url": "https://gta.wiki/wiki/Ask_Dr._Nita"
   },
   {
-   "title": "Henshaw Rhode",
-   "thumb": "https://gta.wiki/images/thumb/HenshawRhode-GTAVI-FrontQuarter.png/320px-HenshawRhode-GTAVI-FrontQuarter.png?46d63",
-   "image": "HenshawRhode-GTAVI-FrontQuarter.png",
+   "title": "Briana",
+   "thumb": "https://gta.wiki/images/thumb/Briana-GTAVI-Portrait.png/320px-Briana-GTAVI-Portrait.png?0f87d",
+   "image": "Briana-GTAVI-Portrait.png",
+   "created": "2026-12-07",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2119,
+   "url": "https://gta.wiki/wiki/Briana"
+  },
+  {
+   "title": "Carolee Carmello",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-07",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 842,
+   "url": "https://gta.wiki/wiki/Carolee_Carmello"
+  },
+  {
+   "title": "ChatBBW",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-07",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2640,
+   "url": "https://gta.wiki/wiki/ChatBBW"
+  },
+  {
+   "title": "Como (police)",
+   "thumb": "https://gta.wiki/images/thumb/PoliceComo-GTAVI-FrontQuarter-MCSO.png/320px-PoliceComo-GTAVI-FrontQuarter-MCSO.png?ed8d8",
+   "image": "PoliceComo-GTAVI-FrontQuarter-MCSO.png",
    "created": "2026-12-07",
    "group": "veiculo",
    "cats": [
@@ -238,123 +101,97 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2108,
-   "url": "https://gta.wiki/wiki/Henshaw_Rhode"
+   "size": 2534,
+   "url": "https://gta.wiki/wiki/Como_%28police%29"
   },
   {
-   "title": "Hometown Heroes",
+   "title": "Fuck, Marry, Murder",
    "thumb": "",
    "image": "",
-   "created": "2026-12-06",
-   "group": "atividade",
+   "created": "2026-12-07",
+   "group": "midia",
    "cats": [
-    "Gameplay in GTA VI"
+    "Media in GTA VI"
    ],
-   "new_content": true,
+   "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 3952,
-   "url": "https://gta.wiki/wiki/Hometown_Heroes"
+   "in_app": false,
+   "size": 481,
+   "url": "https://gta.wiki/wiki/Fuck%2C_Marry%2C_Murder"
   },
   {
-   "title": "Island Dreams (business)",
-   "thumb": "https://gta.wiki/images/thumb/IslandDreams-GTAVI-Business.png/320px-IslandDreams-GTAVI-Business.png?2fcfe",
-   "image": "IslandDreams-GTAVI-Business.png",
-   "created": "2026-12-06",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in the Leonida Keys"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2009.0,
-    -5709.0
-   ],
-   "in_app": true,
-   "size": 3353,
-   "url": "https://gta.wiki/wiki/Island_Dreams_%28business%29"
-  },
-  {
-   "title": "José Bermúdez",
-   "thumb": "https://gta.wiki/images/thumb/Jos%C3%A9Berm%C3%BAdez-GTAVI-Portrait.png/320px-Jos%C3%A9Berm%C3%BAdez-GTAVI-Portrait.png?4dfbc",
-   "image": "JoséBermúdez-GTAVI-Portrait.png",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3578,
-   "url": "https://gta.wiki/wiki/Jos%C3%A9_Berm%C3%BAdez"
-  },
-  {
-   "title": "KD",
-   "thumb": "https://gta.wiki/images/thumb/KD-GTAVI-Portrait.png/320px-KD-GTAVI-Portrait.png?c7a27",
-   "image": "KD-GTAVI-Portrait.png",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
+   "title": "JT",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "midia",
+   "cats": [],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 3539,
-   "url": "https://gta.wiki/wiki/KD"
+   "size": 951,
+   "url": "https://gta.wiki/wiki/JT"
   },
   {
-   "title": "Leonida Auto World",
-   "thumb": "https://gta.wiki/images/thumb/LeonidaAutoWorld-GTAVI-FrontExterior.png/320px-LeonidaAutoWorld-GTAVI-FrontExterior.png?cc87c",
-   "image": "LeonidaAutoWorld-GTAVI-FrontExterior.png",
-   "created": "2026-12-06",
-   "group": "lugar",
+   "title": "K17 MCD",
+   "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI.png/320px-K17MCD-GTAVI.png?fd8ea",
+   "image": "K17MCD-GTAVI.png",
+   "created": "2026-12-08",
+   "group": "arma",
    "cats": [
-    "Buildings in GTA VI in Vice City",
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2513,
+   "url": "https://gta.wiki/wiki/K17_MCD"
+  },
+  {
+   "title": "Lofty Floss Thermal Insulation",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-07",
+   "group": "empresa",
+   "cats": [
     "Businesses in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2640.0,
-    845.0
-   ],
-   "in_app": true,
-   "size": 2459,
-   "url": "https://gta.wiki/wiki/Leonida_Auto_World"
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2133,
+   "url": "https://gta.wiki/wiki/Lofty_Floss_Thermal_Insulation"
   },
   {
-   "title": "Leonida Russian Mafia",
+   "title": "Officer Jackson",
    "thumb": "",
    "image": "",
-   "created": "2026-12-06",
-   "group": "organizacao",
+   "created": "2026-12-08",
+   "group": "personagem",
    "cats": [
-    "Organizations in GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": true,
+   "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2009,
-   "url": "https://gta.wiki/wiki/Leonida_Russian_Mafia"
+   "size": 1825,
+   "url": "https://gta.wiki/wiki/Officer_Jackson"
   },
   {
-   "title": "Levi",
-   "thumb": "https://gta.wiki/images/thumb/Levi-GTAVI-Portrait.png/320px-Levi-GTAVI-Portrait.png?0e756",
-   "image": "Levi-GTAVI-Portrait.png",
-   "created": "2026-12-06",
+   "title": "Pooch",
+   "thumb": "https://gta.wiki/images/thumb/Pooch-GTAVI-Portrait.png/320px-Pooch-GTAVI-Portrait.png?2737e",
+   "image": "Pooch-GTAVI-Portrait.png",
+   "created": "2026-12-07",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -364,66 +201,14 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1723,
-   "url": "https://gta.wiki/wiki/Levi"
+   "size": 1788,
+   "url": "https://gta.wiki/wiki/Pooch"
   },
   {
-   "title": "Millport Station",
-   "thumb": "https://gta.wiki/images/thumb/MillportStation-GTAVI.jpg/320px-MillportStation-GTAVI.jpg?90715",
-   "image": "MillportStation-GTAVI.jpg",
+   "title": "Samantha",
+   "thumb": "https://gta.wiki/images/thumb/Samantha-GTAVI-Portrait.png/320px-Samantha-GTAVI-Portrait.png?e6643",
+   "image": "Samantha-GTAVI-Portrait.png",
    "created": "2026-12-07",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Millport"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1669,
-   "url": "https://gta.wiki/wiki/Millport_Station"
-  },
-  {
-   "title": "Pussy Palace",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice Beach",
-    "Spoilers pertaining to GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2252,
-   "url": "https://gta.wiki/wiki/Pussy_Palace"
-  },
-  {
-   "title": "Pussy Palace Private Security",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
-   "group": "organizacao",
-   "cats": [
-    "Organizations in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1769,
-   "url": "https://gta.wiki/wiki/Pussy_Palace_Private_Security"
-  },
-  {
-   "title": "Rico Greezy",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-06",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -433,116 +218,48 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1567,
-   "url": "https://gta.wiki/wiki/Rico_Greezy"
+   "size": 1682,
+   "url": "https://gta.wiki/wiki/Samantha"
   },
   {
-   "title": "Royce Jones",
-   "thumb": "https://gta.wiki/images/thumb/RoyceJones-GTAVI-Portrait.png/320px-RoyceJones-GTAVI-Portrait.png?2e9cc",
-   "image": "RoyceJones-GTAVI-Portrait.png",
-   "created": "2026-12-06",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3074,
-   "url": "https://gta.wiki/wiki/Royce_Jones"
-  },
-  {
-   "title": "SND Data Center Station",
-   "thumb": "https://gta.wiki/images/thumb/SNDStation-GTAVI.jpg/320px-SNDStation-GTAVI.jpg?69513",
-   "image": "SNDStation-GTAVI.jpg",
+   "title": "She Got Assets",
+   "thumb": "",
+   "image": "",
    "created": "2026-12-07",
-   "group": "lugar",
+   "group": "midia",
    "cats": [
-    "Structures in GTA VI in Mariana County"
+    "Media in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1806,
-   "url": "https://gta.wiki/wiki/SND_Data_Center_Station"
+   "size": 760,
+   "url": "https://gta.wiki/wiki/She_Got_Assets"
   },
   {
-   "title": "Search the Dive Sites",
-   "thumb": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-ReviewSite-Nov17th-43.jpg/320px-OfficialScreenshots-GTAVI-ReviewSite-Nov17th-43.jpg?05e12",
-   "image": "OfficialScreenshots-GTAVI-ReviewSite-Nov17th-43.jpg",
-   "created": "2026-12-06",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2348,
-   "url": "https://gta.wiki/wiki/Search_the_Dive_Sites"
-  },
-  {
-   "title": "The Final Flush",
-   "thumb": "https://gta.wiki/images/thumb/TheFinalFlush-GTAVI-Mission.png/320px-TheFinalFlush-GTAVI-Mission.png?2481b",
-   "image": "TheFinalFlush-GTAVI-Mission.png",
-   "created": "2026-12-06",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 4084,
-   "url": "https://gta.wiki/wiki/The_Final_Flush"
-  },
-  {
-   "title": "The Impaler",
+   "title": "Shufflers",
    "thumb": "",
    "image": "",
-   "created": "2026-12-06",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2172,
-   "url": "https://gta.wiki/wiki/The_Impaler"
-  },
-  {
-   "title": "Waning Sands Station",
-   "thumb": "https://gta.wiki/images/thumb/WaningSandsStation-GTAVI.jpg/320px-WaningSandsStation-GTAVI.jpg?8d36e",
-   "image": "WaningSandsStation-GTAVI.jpg",
    "created": "2026-12-07",
-   "group": "lugar",
+   "group": "empresa",
    "cats": [
-    "Structures in GTA VI in Waning Sands"
+    "Businesses in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1940,
-   "url": "https://gta.wiki/wiki/Waning_Sands_Station"
+   "size": 935,
+   "url": "https://gta.wiki/wiki/Shufflers"
   },
   {
-   "title": "LineAir",
+   "title": "Slop.AI",
    "thumb": "",
    "image": "",
-   "created": "",
+   "created": "2026-12-07",
    "group": "empresa",
    "cats": [
     "Businesses in GTA VI"
@@ -551,9 +268,29 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
+   "in_app": false,
+   "size": 1974,
+   "url": "https://gta.wiki/wiki/Slop.AI"
+  },
+  {
+   "title": "UFO Abduction",
+   "thumb": "https://gta.wiki/images/thumb/Aliens-GTAVI-JasonArms.png/320px-Aliens-GTAVI-JasonArms.png?727ff",
+   "image": "Aliens-GTAVI-JasonArms.png",
+   "created": "2026-12-07",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 2,
+   "xy": [
+    -5635.0,
+    3607.0
+   ],
    "in_app": true,
-   "size": 1829,
-   "url": "https://gta.wiki/wiki/LineAir"
+   "size": 5130,
+   "url": "https://gta.wiki/wiki/UFO_Abduction"
   }
  ]
 }

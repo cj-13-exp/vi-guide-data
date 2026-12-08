@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-07",
+ "ts": "2026-12-08",
  "kinds": [
   {
    "kind": "missions",
-   "total": 174,
-   "with_video": 167,
+   "total": 175,
+   "with_video": 169,
    "sample": [
     {
      "item": "Prologue",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 339,
-   "with_video": 127,
+   "total": 340,
+   "with_video": 135,
    "sample": [
     {
      "item": "700 GT",
@@ -89,8 +89,8 @@
   },
   {
    "kind": "weapons",
-   "total": 72,
-   "with_video": 21,
+   "total": 73,
+   "with_video": 23,
    "sample": [
     {
      "item": "AZ1200",
@@ -195,7 +195,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 66,
+   "with_video": 73,
    "sample": [
     {
      "item": "The Siren's Chest",
@@ -1215,6 +1215,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=iBcE0hU5qBQ"
   },
+  "m:search-the-dive-sites": {
+   "id": "Nlm98Rqaxoo",
+   "title": "EASY WAY TO FIND ALL THE SHIPWRECK LOCATION IN SEARCH THE DIVE SITES MISSION GUIDE| GTA 6",
+   "channel": "RONSTECH",
+   "url": "https://www.youtube.com/watch?v=Nlm98Rqaxoo"
+  },
   "m:sisters-of-the-sea": {
    "id": "SntJUWCgqv0",
    "title": "GTA 6 Story Mode - Sisters Of The Sea (Full Walkthrough) Strangers & Freaks",
@@ -1232,6 +1238,12 @@
    "title": "GTA 6: Shut Down the Fracking Site (Twin Flames Walkthrough)",
    "channel": "Gamerpillar",
    "url": "https://www.youtube.com/watch?v=EpXogSEL-4Y"
+  },
+  "m:ufo-abduction": {
+   "id": "ZVsqlb-BH6c",
+   "title": "Gta 6 - How to Complete ALIEN UFO ABDUCTION EASTER EGG (all Puzzle Solutions)",
+   "channel": "GuidingLight",
+   "url": "https://www.youtube.com/watch?v=ZVsqlb-BH6c"
   },
   "m:weed-grow": {
    "id": "qxv4e3tqOn8",
@@ -1731,6 +1743,54 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=Bg_JV5Mp8fM"
   },
+  "v:futo": {
+   "id": "bRkcMuXasZg",
+   "title": "GTA 6 - Karin Futo Location - Steal Car for Moses",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=bRkcMuXasZg"
+  },
+  "v:ganado": {
+   "id": "wPBe9DrCHHU",
+   "title": "GTA 6 - Vapid Smush! Ganado - Standout Vehicle Location (Topper 6/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=wPBe9DrCHHU"
+  },
+  "v:garda": {
+   "id": "WKrhtRuGtbg",
+   "title": "GTA 6 How to Find Dingus Garda Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=WKrhtRuGtbg"
+  },
+  "v:gauntletclassiccustom": {
+   "id": "eCfng0v1BSs",
+   "title": "GTA 6 Gauntlet classic custom location ",
+   "channel": "Last Stand Gaming",
+   "url": "https://www.youtube.com/watch?v=eCfng0v1BSs"
+  },
+  "v:gauntlethellfire": {
+   "id": "1h_-MtbLE2o",
+   "title": "GTA 6 - Bravado Gauntlet Hellfire Location Guide (Randy's Wish List)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=1h_-MtbLE2o"
+  },
+  "v:gauntletinterceptor": {
+   "id": "diuHpE5ywqg",
+   "title": "GTA 6 Secret Unmarked Police bravado Gauntlet Interceptor! (location + Can you store it?)",
+   "channel": "TheRaiderMedic",
+   "url": "https://www.youtube.com/watch?v=diuHpE5ywqg"
+  },
+  "v:golfer": {
+   "id": "w8uk0OFAiuo",
+   "title": "GTA 6 - Brimstone Golfer - Standout Vehicle Location (Hot Rods 3/10)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=w8uk0OFAiuo"
+  },
+  "v:granger": {
+   "id": "UJRG94FFDIA",
+   "title": "GTA 6 – Declasse Granger Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=UJRG94FFDIA"
+  },
   "v:growler": {
    "id": "MYu6GAIhD98",
    "title": "GTA 6 - How To Get Vanesa's Pink Growler (FREE CAR FOR LUCIA)",
@@ -2049,6 +2109,12 @@
    "channel": "OSgaming9134",
    "url": "https://www.youtube.com/watch?v=efksb9FWHhY"
   },
+  "w:k17mcd": {
+   "id": "CJFXX6d-Tls",
+   "title": "GTA 6 How To Get The FREE Full Auto Pistol (Stoner K17 MCD Location)",
+   "channel": "Fittest Gamers",
+   "url": "https://www.youtube.com/watch?v=CJFXX6d-Tls"
+  },
   "w:laird350": {
    "id": "91rcA4zjg74",
    "title": "GTA 6 - Where to Find the Legendary Sniper Rifle / Hunter's Laird 350",
@@ -2066,6 +2132,12 @@
    "title": "GTA 6 – Legendary Black Eagle Import M306 TMR Rifle Location Guide",
    "channel": "GCROCK XTRA",
    "url": "https://www.youtube.com/watch?v=k3CAdDuNnUU"
+  },
+  "w:machinepistol": {
+   "id": "utZ4PRjaU74",
+   "title": "GTA 6 INSANE Gruesome SECRET BUNKER with Conspiracy Machine Pistol & RPG  LOCATION Walkthrough",
+   "channel": "EPICTREASURE",
+   "url": "https://www.youtube.com/watch?v=utZ4PRjaU74"
   },
   "w:microsmg": {
    "id": "Ign8j14PAXY",
@@ -2331,17 +2403,47 @@
    "channel": "D2_GAMING🔥VAMIKA🔥",
    "url": "https://www.youtube.com/watch?v=b46WQl2f_Bw"
   },
+  "h:allthatglitters": {
+   "id": "WU81gtTl3HM",
+   "title": "All That Glitters Robbery - Grand Theft Auto VI",
+   "channel": "CPFY",
+   "url": "https://www.youtube.com/watch?v=WU81gtTl3HM"
+  },
   "h:peacock": {
    "id": "37NimeThUZ0",
    "title": "GTA 6 - Robbing PEACOCK Jewellery Store... Is the Loot Worth It?!",
    "channel": "Vice City Standard",
    "url": "https://www.youtube.com/watch?v=37NimeThUZ0"
   },
+  "h:fastcash": {
+   "id": "oiOwdcAM0gA",
+   "title": "GTA 6 Fast Cash Pawn Robbery",
+   "channel": "Kreuzberger",
+   "url": "https://www.youtube.com/watch?v=oiOwdcAM0gA"
+  },
+  "h:thejewelryplace": {
+   "id": "j4Q-Ko1WOBQ",
+   "title": "GTA 6: The Jewelry Place Robbery Display Case Loot",
+   "channel": "Kimani Games",
+   "url": "https://www.youtube.com/watch?v=j4Q-Ko1WOBQ"
+  },
   "h:crownjewels": {
    "id": "qCYAn-tGipc",
    "title": "GTA 6: Crown Jewels Robbery Display Cases & Market Exit",
    "channel": "Kimani Games",
    "url": "https://www.youtube.com/watch?v=qCYAn-tGipc"
+  },
+  "h:doradopawnshop": {
+   "id": "txCIyUoNX6E",
+   "title": "How To ROB DORADO PAWN SHOP in GTA 6 (NO ALARMS & COPS)",
+   "channel": "GPSOLVED",
+   "url": "https://www.youtube.com/watch?v=txCIyUoNX6E"
+  },
+  "h:downtownpawn": {
+   "id": "cAtR-xKm3Fw",
+   "title": "DOWN TOWN PAWN SHOP ROBBERY GTA6 GTA 6",
+   "channel": "Bistar gaming",
+   "url": "https://www.youtube.com/watch?v=cAtR-xKm3Fw"
   },
   "h:vicecitypawn": {
    "id": "nnTx2MIAZEs",
@@ -2360,6 +2462,18 @@
    "title": "The Perfect BLANC & GIROUX Jewelry Store Stealth Robbery IN GTA 6.",
    "channel": "Xerk",
    "url": "https://www.youtube.com/watch?v=qUVScaE3TLo"
+  },
+  "h:rovaljewelry": {
+   "id": "ClL5O0eIUj8",
+   "title": "GTA 6 How to Rob Roval Jewelry With No Alarm (Safe Code Included)",
+   "channel": "Skill Games",
+   "url": "https://www.youtube.com/watch?v=ClL5O0eIUj8"
+  },
+  "h:covgari": {
+   "id": "InzO8DdeUf4",
+   "title": "GTA 6: Covgari Jewelry Robbery Safe Location & Loot",
+   "channel": "Kimani Games",
+   "url": "https://www.youtube.com/watch?v=InzO8DdeUf4"
   },
   "h:marshal": {
    "id": "WVcsb2FurF4",
