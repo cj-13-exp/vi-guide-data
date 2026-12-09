@@ -1,80 +1,12 @@
 {
- "ts": "2026-12-08T07:07:53Z",
- "since": "2026-12-07T07:24:06Z",
+ "ts": "2026-12-09T07:39:12Z",
+ "since": "2026-12-08T07:07:53Z",
  "pages": [
   {
-   "title": "Andrew Node",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 5861,
-   "url": "https://gta.wiki/wiki/Andrew_Node"
-  },
-  {
-   "title": "Ask Dr. Nita",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 557,
-   "url": "https://gta.wiki/wiki/Ask_Dr._Nita"
-  },
-  {
-   "title": "Briana",
-   "thumb": "https://gta.wiki/images/thumb/Briana-GTAVI-Portrait.png/320px-Briana-GTAVI-Portrait.png?0f87d",
-   "image": "Briana-GTAVI-Portrait.png",
-   "created": "2026-12-07",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2119,
-   "url": "https://gta.wiki/wiki/Briana"
-  },
-  {
-   "title": "Carolee Carmello",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 842,
-   "url": "https://gta.wiki/wiki/Carolee_Carmello"
-  },
-  {
-   "title": "ChatBBW",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
+   "title": "Aunt Zola's Soul Food",
+   "thumb": "https://gta.wiki/images/thumb/AuntZolasSoulFood-GTAVI-Exterior.jpg/320px-AuntZolasSoulFood-GTAVI-Exterior.jpg?b826b",
+   "image": "AuntZolasSoulFood-GTAVI-Exterior.jpg",
+   "created": "2026-12-08",
    "group": "empresa",
    "cats": [
     "Businesses in GTA VI"
@@ -83,95 +15,12 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 2640,
-   "url": "https://gta.wiki/wiki/ChatBBW"
-  },
-  {
-   "title": "Como (police)",
-   "thumb": "https://gta.wiki/images/thumb/PoliceComo-GTAVI-FrontQuarter-MCSO.png/320px-PoliceComo-GTAVI-FrontQuarter-MCSO.png?ed8d8",
-   "image": "PoliceComo-GTAVI-FrontQuarter-MCSO.png",
-   "created": "2026-12-07",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
    "in_app": true,
-   "size": 2534,
-   "url": "https://gta.wiki/wiki/Como_%28police%29"
+   "size": 3210,
+   "url": "https://gta.wiki/wiki/Aunt_Zola%27s_Soul_Food"
   },
   {
-   "title": "Fuck, Marry, Murder",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 481,
-   "url": "https://gta.wiki/wiki/Fuck%2C_Marry%2C_Murder"
-  },
-  {
-   "title": "JT",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-08",
-   "group": "midia",
-   "cats": [],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 951,
-   "url": "https://gta.wiki/wiki/JT"
-  },
-  {
-   "title": "K17 MCD",
-   "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI.png/320px-K17MCD-GTAVI.png?fd8ea",
-   "image": "K17MCD-GTAVI.png",
-   "created": "2026-12-08",
-   "group": "arma",
-   "cats": [
-    "Weapons in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2513,
-   "url": "https://gta.wiki/wiki/K17_MCD"
-  },
-  {
-   "title": "Lofty Floss Thermal Insulation",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 2133,
-   "url": "https://gta.wiki/wiki/Lofty_Floss_Thermal_Insulation"
-  },
-  {
-   "title": "Officer Jackson",
+   "title": "Bailey the Pillar",
    "thumb": "",
    "image": "",
    "created": "2026-12-08",
@@ -179,19 +28,39 @@
    "cats": [
     "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1825,
-   "url": "https://gta.wiki/wiki/Officer_Jackson"
+   "size": 1904,
+   "url": "https://gta.wiki/wiki/Bailey_the_Pillar"
   },
   {
-   "title": "Pooch",
-   "thumb": "https://gta.wiki/images/thumb/Pooch-GTAVI-Portrait.png/320px-Pooch-GTAVI-Portrait.png?2737e",
-   "image": "Pooch-GTAVI-Portrait.png",
-   "created": "2026-12-07",
+   "title": "Bobcat Key Experimental Home",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Mariana County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -6545.0,
+    -2390.0
+   ],
+   "in_app": true,
+   "size": 1602,
+   "url": "https://gta.wiki/wiki/Bobcat_Key_Experimental_Home"
+  },
+  {
+   "title": "Booker",
+   "thumb": "https://gta.wiki/images/thumb/Booker-GTAVI-Portrait.png/320px-Booker-GTAVI-Portrait.png?deb62",
+   "image": "Booker-GTAVI-Portrait.png",
+   "created": "2026-12-08",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -201,65 +70,14 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1788,
-   "url": "https://gta.wiki/wiki/Pooch"
+   "size": 1834,
+   "url": "https://gta.wiki/wiki/Booker"
   },
   {
-   "title": "Samantha",
-   "thumb": "https://gta.wiki/images/thumb/Samantha-GTAVI-Portrait.png/320px-Samantha-GTAVI-Portrait.png?e6643",
-   "image": "Samantha-GTAVI-Portrait.png",
-   "created": "2026-12-07",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1682,
-   "url": "https://gta.wiki/wiki/Samantha"
-  },
-  {
-   "title": "She Got Assets",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 760,
-   "url": "https://gta.wiki/wiki/She_Got_Assets"
-  },
-  {
-   "title": "Shufflers",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 935,
-   "url": "https://gta.wiki/wiki/Shufflers"
-  },
-  {
-   "title": "Slop.AI",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-07",
+   "title": "Calypso's Crab House",
+   "thumb": "https://gta.wiki/images/thumb/CalypsosCrabHouse-GTAVI-Exterior.jpg/320px-CalypsosCrabHouse-GTAVI-Exterior.jpg?f9ffe",
+   "image": "CalypsosCrabHouse-GTAVI-Exterior.jpg",
+   "created": "2026-12-08",
    "group": "empresa",
    "cats": [
     "Businesses in GTA VI"
@@ -268,29 +86,425 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 1974,
-   "url": "https://gta.wiki/wiki/Slop.AI"
+   "in_app": true,
+   "size": 3298,
+   "url": "https://gta.wiki/wiki/Calypso%27s_Crab_House"
   },
   {
-   "title": "UFO Abduction",
-   "thumb": "https://gta.wiki/images/thumb/Aliens-GTAVI-JasonArms.png/320px-Aliens-GTAVI-JasonArms.png?727ff",
-   "image": "Aliens-GTAVI-JasonArms.png",
-   "created": "2026-12-07",
+   "title": "Cellerica Campus",
+   "thumb": "https://gta.wiki/images/thumb/CellericaCampus-GTAVI.jpg/320px-CellericaCampus-GTAVI.jpg?0c642",
+   "image": "CellericaCampus-GTAVI.jpg",
+   "created": "2026-12-08",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Leonard County"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2271,
+   "url": "https://gta.wiki/wiki/Cellerica_Campus"
+  },
+  {
+   "title": "Climbing the Cellerichain",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
    "group": "atividade",
    "cats": [
     "Gameplay in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 2,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4178,
+   "url": "https://gta.wiki/wiki/Climbing_the_Cellerichain"
+  },
+  {
+   "title": "Dunk's Trailer",
+   "thumb": "https://gta.wiki/images/thumb/Dunk%27sTrailer-GTAVI-Overview.png/320px-Dunk%27sTrailer-GTAVI-Overview.png?7b030",
+   "image": "Dunk'sTrailer-GTAVI-Overview.png",
+   "created": "2026-12-09",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
    "xy": [
-    -5635.0,
-    3607.0
+    -6435.0,
+    3690.0
    ],
    "in_app": true,
-   "size": 5130,
-   "url": "https://gta.wiki/wiki/UFO_Abduction"
+   "size": 3068,
+   "url": "https://gta.wiki/wiki/Dunk%27s_Trailer"
+  },
+  {
+   "title": "Eager Beaver",
+   "thumb": "https://gta.wiki/images/thumb/Eager_Beaver-GTAVI.webp/320px-Eager_Beaver-GTAVI.webp?8d8ea",
+   "image": "Eager_Beaver-GTAVI.webp",
+   "created": "2026-12-08",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1472,
+   "url": "https://gta.wiki/wiki/Eager_Beaver"
+  },
+  {
+   "title": "Eddie Acosta",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2389,
+   "url": "https://gta.wiki/wiki/Eddie_Acosta"
+  },
+  {
+   "title": "Gino's Nitrogen Ice Cream",
+   "thumb": "https://gta.wiki/images/thumb/GinosNitrogenIceCream-GTAVI-Exterior.jpg/320px-GinosNitrogenIceCream-GTAVI-Exterior.jpg?a0258",
+   "image": "GinosNitrogenIceCream-GTAVI-Exterior.jpg",
+   "created": "2026-12-08",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3175,
+   "url": "https://gta.wiki/wiki/Gino%27s_Nitrogen_Ice_Cream"
+  },
+  {
+   "title": "Julia Peña",
+   "thumb": "https://gta.wiki/images/thumb/JuliaPe%C3%B1a-GTAVI-Portrait.png/320px-JuliaPe%C3%B1a-GTAVI-Portrait.png?5bf01",
+   "image": "JuliaPeña-GTAVI-Portrait.png",
+   "created": "2026-12-08",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2078,
+   "url": "https://gta.wiki/wiki/Julia_Pe%C3%B1a"
+  },
+  {
+   "title": "Keiran Vodka",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1755,
+   "url": "https://gta.wiki/wiki/Keiran_Vodka"
+  },
+  {
+   "title": "Lawton Matthews",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2518,
+   "url": "https://gta.wiki/wiki/Lawton_Matthews"
+  },
+  {
+   "title": "Liliana Saavedra",
+   "thumb": "https://gta.wiki/images/thumb/LilianaSaavedra-GTAVI-Portrait.png/320px-LilianaSaavedra-GTAVI-Portrait.png?618d4",
+   "image": "LilianaSaavedra-GTAVI-Portrait.png",
+   "created": "2026-12-08",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2120,
+   "url": "https://gta.wiki/wiki/Liliana_Saavedra"
+  },
+  {
+   "title": "Lovemunch",
+   "thumb": "https://gta.wiki/images/thumb/Lovemunch-GTAVI-Exterior.jpg/320px-Lovemunch-GTAVI-Exterior.jpg?a8147",
+   "image": "Lovemunch-GTAVI-Exterior.jpg",
+   "created": "2026-12-08",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3592,
+   "url": "https://gta.wiki/wiki/Lovemunch"
+  },
+  {
+   "title": "Mo' Money Music",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1961,
+   "url": "https://gta.wiki/wiki/Mo%27_Money_Music"
+  },
+  {
+   "title": "Pablo Rodriguez",
+   "thumb": "https://gta.wiki/images/thumb/PabloRodriguez-GTAVI-Portrait.png/320px-PabloRodriguez-GTAVI-Portrait.png?5bf01",
+   "image": "PabloRodriguez-GTAVI-Portrait.png",
+   "created": "2026-12-08",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1508,
+   "url": "https://gta.wiki/wiki/Pablo_Rodriguez"
+  },
+  {
+   "title": "Pay the Cellerica Fee",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1604,
+   "url": "https://gta.wiki/wiki/Pay_the_Cellerica_Fee"
+  },
+  {
+   "title": "Roger McLaren",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "outro",
+   "cats": [],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2020,
+   "url": "https://gta.wiki/wiki/Roger_McLaren"
+  },
+  {
+   "title": "Sal's House",
+   "thumb": "https://gta.wiki/images/thumb/Sal%27sHouse-GTAVI-Overview.png/320px-Sal%27sHouse-GTAVI-Overview.png?2c9a8",
+   "image": "Sal'sHouse-GTAVI-Overview.png",
+   "created": "2026-12-08",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -6428.0,
+    2724.0
+   ],
+   "in_app": false,
+   "size": 2571,
+   "url": "https://gta.wiki/wiki/Sal%27s_House"
+  },
+  {
+   "title": "Sal (GTA VI)",
+   "thumb": "https://gta.wiki/images/thumb/Sal-GTAVI-Portrait.png/320px-Sal-GTAVI-Portrait.png?d42f7",
+   "image": "Sal-GTAVI-Portrait.png",
+   "created": "2026-12-08",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3156,
+   "url": "https://gta.wiki/wiki/Sal_%28GTA_VI%29"
+  },
+  {
+   "title": "Sebastián Núñez",
+   "thumb": "https://gta.wiki/images/thumb/Sebasti%C3%A1nN%C3%BA%C3%B1ez-GTAVI-Portrait.png/320px-Sebasti%C3%A1nN%C3%BA%C3%B1ez-GTAVI-Portrait.png?618d4",
+   "image": "SebastiánNúñez-GTAVI-Portrait.png",
+   "created": "2026-12-08",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2049,
+   "url": "https://gta.wiki/wiki/Sebasti%C3%A1n_N%C3%BA%C3%B1ez"
+  },
+  {
+   "title": "Shy Tailor of Bally Kin Kelly",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 840,
+   "url": "https://gta.wiki/wiki/Shy_Tailor_of_Bally_Kin_Kelly"
+  },
+  {
+   "title": "Spin On This",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3294,
+   "url": "https://gta.wiki/wiki/Spin_On_This"
+  },
+  {
+   "title": "The Rusty Anchor Cover Band",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1201,
+   "url": "https://gta.wiki/wiki/The_Rusty_Anchor_Cover_Band"
+  },
+  {
+   "title": "The Steel Drop",
+   "thumb": "https://gta.wiki/images/thumb/TheSteelDrop-GTAVI-Overview.png/320px-TheSteelDrop-GTAVI-Overview.png?27d84",
+   "image": "TheSteelDrop-GTAVI-Overview.png",
+   "created": "2026-12-09",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Lummox County",
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1877.0,
+    7995.0
+   ],
+   "in_app": true,
+   "size": 4048,
+   "url": "https://gta.wiki/wiki/The_Steel_Drop"
+  },
+  {
+   "title": "The Sweetie Pie Cafe",
+   "thumb": "https://gta.wiki/images/thumb/TheSweetiePieCafe-GTAVI-Exterior.jpg/320px-TheSweetiePieCafe-GTAVI-Exterior.jpg?1b494",
+   "image": "TheSweetiePieCafe-GTAVI-Exterior.jpg",
+   "created": "2026-12-08",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3733,
+   "url": "https://gta.wiki/wiki/The_Sweetie_Pie_Cafe"
+  },
+  {
+   "title": "Torreri Bread",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-08",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4071,
+   "url": "https://gta.wiki/wiki/Torreri_Bread"
   }
  ]
 }

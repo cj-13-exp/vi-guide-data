@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-08",
+ "ts": "2026-12-09",
  "kinds": [
   {
    "kind": "missions",
-   "total": 175,
-   "with_video": 169,
+   "total": 178,
+   "with_video": 171,
    "sample": [
     {
      "item": "Prologue",
@@ -47,7 +47,7 @@
   {
    "kind": "vehicles",
    "total": 340,
-   "with_video": 135,
+   "with_video": 160,
    "sample": [
     {
      "item": "700 GT",
@@ -89,14 +89,20 @@
   },
   {
    "kind": "weapons",
-   "total": 73,
-   "with_video": 23,
+   "total": 74,
+   "with_video": 25,
    "sample": [
     {
      "item": "AZ1200",
      "title": "Nitepower AZ1200 Semi-Auto Shotgun Location GTA 6",
      "channel": "WoW Quests",
      "url": "https://www.youtube.com/watch?v=ypfpIewEhD4"
+    },
+    {
+     "item": "Bullhead",
+     "title": "How to GET & USE the ARRAS BULLHEAD LOCATION in GTA 6! (EASY STEPS)",
+     "channel": "KingAlexHD",
+     "url": "https://www.youtube.com/watch?v=RYSJwi54Q7o"
     },
     {
      "item": "Combat Shotgun",
@@ -121,12 +127,6 @@
      "title": "GET THE LEGENDARY SHOTGUN EARLY! Free Smuggler Gorse 425 Location | GTA 6 Guide",
      "channel": "Chappie",
      "url": "https://www.youtube.com/watch?v=s3KUA67IAu4"
-    },
-    {
-     "item": "Grenades",
-     "title": "How to Get Frag Grenades in GTA 6",
-     "channel": "Tutorialy",
-     "url": "https://www.youtube.com/watch?v=xNb9hlLbdn4"
     }
    ]
   },
@@ -705,6 +705,12 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=E3zaMhbMTqI"
   },
+  "m:pay-the-cellerica-fee": {
+   "id": "HQ0PA2vEnKc",
+   "title": "Pay the Cellerica Fee FULL GUIDE GTA 6",
+   "channel": "ZaFrostPet",
+   "url": "https://www.youtube.com/watch?v=HQ0PA2vEnKc"
+  },
   "m:the-impaler": {
    "id": "cy4f6_3dFxo",
    "title": "GTA 6 Sidequest - The Impaler (Steal the Impaler) Full Walkthrough",
@@ -1226,6 +1232,12 @@
    "title": "GTA 6 Story Mode - Sisters Of The Sea (Full Walkthrough) Strangers & Freaks",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=SntJUWCgqv0"
+  },
+  "m:spin-on-this": {
+   "id": "6ILipDmaYhc",
+   "title": "GTA 6 - Tyrone's Final Mission Walkthrough (Spin on This! Trophy Guide)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=6ILipDmaYhc"
   },
   "m:the-final-flush": {
    "id": "IestpXKg0eg",
@@ -1791,11 +1803,71 @@
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=UJRG94FFDIA"
   },
+  "v:granger3600lx": {
+   "id": "P9kouAv53aw",
+   "title": "GTA 6 – Declasse Granger 3600LX Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=P9kouAv53aw"
+  },
+  "v:gresleyxt": {
+   "id": "tlDS4Ac3J_Y",
+   "title": "Where to Find Bravado Gresley XT in GTA 6 [EXACT LOCATION]",
+   "channel": "GTA 6 Tutorials",
+   "url": "https://www.youtube.com/watch?v=tlDS4Ac3J_Y"
+  },
+  "v:greta": {
+   "id": "P4LtyVEr_RM",
+   "title": "GTA 6 – BF Greta Location 🚗 | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=P4LtyVEr_RM"
+  },
+  "v:grouse": {
+   "id": "NY1qDEIL_Ec",
+   "title": "GTA 6 - Getaway Grouse - Standout Vehicle Location (Demolition Derby 3/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=NY1qDEIL_Ec"
+  },
   "v:growler": {
    "id": "MYu6GAIhD98",
    "title": "GTA 6 - How To Get Vanesa's Pink Growler (FREE CAR FOR LUCIA)",
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=MYu6GAIhD98"
+  },
+  "v:guardiantx2": {
+   "id": "ghQS6cl4TOo",
+   "title": "How & Where to Find the SECRET Rare Vapid Guardian TX2 Truck Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=ghQS6cl4TOo"
+  },
+  "v:hauler": {
+   "id": "YVhiHPQWUWE",
+   "title": "SECRET Terminator 2 Truck Location in GTA 6! (Cartright Hauler – Easter Egg)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=YVhiHPQWUWE"
+  },
+  "v:hellion": {
+   "id": "61kxK4_eWPs",
+   "title": "GTA 6 - Annis Hellion Location (Steal Vehicle for Moses)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=61kxK4_eWPs"
+  },
+  "v:hemming": {
+   "id": "2UYGX4H-u5c",
+   "title": "GTA 6 How to Find Rugger Hemming Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=2UYGX4H-u5c"
+  },
+  "v:henshawrhode": {
+   "id": "EBAaMr62_vM",
+   "title": "GTA 6 - Henshaw Rhode - Standout Vehicle Location (Patriot 5/12)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=EBAaMr62_vM"
+  },
+  "v:hermes": {
+   "id": "r6d5M-DWlCY",
+   "title": "GTA 6 Albany Hermes Location",
+   "channel": "GosuNoob",
+   "url": "https://www.youtube.com/watch?v=r6d5M-DWlCY"
   },
   "v:hustler": {
    "id": "QgCrUToF5S0",
@@ -1814,6 +1886,30 @@
    "title": "How to Find SECRET Sheriff Police Car Location in GTA 6! (Declasse '95 Impaler SZ)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=CNOi5gZFiFk"
+  },
+  "v:infernusclassic": {
+   "id": "3q5wXz8q8mc",
+   "title": "How to Find the Pegassi Infernus Classic in GTA 6",
+   "channel": "McDroppin",
+   "url": "https://www.youtube.com/watch?v=3q5wXz8q8mc"
+  },
+  "v:injection": {
+   "id": "fPKOUz3dF8Q",
+   "title": "How to Find SECRET BF '73 Injection (Volkswagen Baja Beetle) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=fPKOUz3dF8Q"
+  },
+  "v:intruder": {
+   "id": "yNiTRXzRoOQ",
+   "title": "GTA 6 – Karin Intruder Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=yNiTRXzRoOQ"
+  },
+  "v:iota": {
+   "id": "I1STby8MQL0",
+   "title": "GTA 6 – Maibatsu Iota Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=I1STby8MQL0"
   },
   "v:italirsx": {
    "id": "_b3WpGFYh-o",
@@ -1839,17 +1935,65 @@
    "channel": "LunarGaming",
    "url": "https://www.youtube.com/watch?v=uaIY5pjhpsg"
   },
+  "v:kamacho": {
+   "id": "S2gM_MxDrGE",
+   "title": "GTA 6 FREE Gunrunner Kamacho Location & SECRET Loot!",
+   "channel": "Swifterrs",
+   "url": "https://www.youtube.com/watch?v=S2gM_MxDrGE"
+  },
+  "v:kayak": {
+   "id": "cw2d3pwymYg",
+   "title": "GTA 6 – Kayak Location (How to Find a Kayak)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=cw2d3pwymYg"
+  },
   "v:kitcar": {
    "id": "1pBC_jyxWz8",
    "title": "GTA 6 - Find Kit Cars Locations Guide (Find Cars for Wyman)",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=1pBC_jyxWz8"
   },
+  "v:l35p": {
+   "id": "tpqLQlIvP2g",
+   "title": "GTA 6 - Cold Case L35P - Standout Vehicle Location (Law & Order 2/5)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=tpqLQlIvP2g"
+  },
+  "v:landstalkerxl": {
+   "id": "4mv3luDHOxE",
+   "title": "How to Find SECRET Dundreary Landstalker XL (Lincoln Navigator) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=4mv3luDHOxE"
+  },
   "v:lasso": {
    "id": "3HGYfbcbSZ4",
    "title": "How to Get Willard '90 Lasso Location in GTA 6! (Secret Buick Reatta Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=3HGYfbcbSZ4"
+  },
+  "v:lectro": {
+   "id": "n4kXQbF0g4w",
+   "title": "GTA 6 – FREE Principe Emilios Lectro Motorcycle Location! (How to Get It)",
+   "channel": "Mr. Buddenz",
+   "url": "https://www.youtube.com/watch?v=n4kXQbF0g4w"
+  },
+  "v:lombike": {
+   "id": "k11e5aPAO2c",
+   "title": "GTA 6 – Walter Lombike Location 🚲 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=k11e5aPAO2c"
+  },
+  "v:lowline": {
+   "id": "cktWMC0a56w",
+   "title": "How & Where to Find SECRET Vapid Lowline Car Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=cktWMC0a56w"
+  },
+  "v:mb210": {
+   "id": "CBASk5vqLLk",
+   "title": "GTA 6 – Jobuilt MB2-10 Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=CBASk5vqLLk"
   },
   "v:mallard": {
    "id": "teSOw2n3Xu0",
@@ -1869,17 +2013,35 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=uWYAtX5DukA"
   },
+  "v:manana": {
+   "id": "mnnxw_RzWQM",
+   "title": "HOW TO GET THE CADILLAC ELDORADO (ALBANY '77 MANANA) in GTA 6! (SECRET CAR LOCATION)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=mnnxw_RzWQM"
+  },
   "v:manchez": {
    "id": "0wzBAIc_Nak",
    "title": "How To Get The MAIBATSU MANCHEZ In GTA 6",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=0wzBAIc_Nak"
   },
+  "v:marquis": {
+   "id": "X8rJDdBHtMo",
+   "title": "GTA 6 How to Find Calder Marquis Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=X8rJDdBHtMo"
+  },
   "v:marshall": {
    "id": "tbDNVQAyzIQ",
    "title": "GTA 6 - Driveshaft Marshall - Standout Vehicle Location (Driveshaft Famous 2/8)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=tbDNVQAyzIQ"
+  },
+  "v:maverick": {
+   "id": "5wKITOxp03s",
+   "title": "How to Find SECRET Mer-Can Outlaw (Can-Am Maverick) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=5wKITOxp03s"
   },
   "v:montagne": {
    "id": "hMkdjFhTJE4",
@@ -2067,6 +2229,12 @@
    "channel": "WoW Quests",
    "url": "https://www.youtube.com/watch?v=ypfpIewEhD4"
   },
+  "w:bullhead": {
+   "id": "RYSJwi54Q7o",
+   "title": "How to GET & USE the ARRAS BULLHEAD LOCATION in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=RYSJwi54Q7o"
+  },
   "w:combatshotgun": {
    "id": "HBEJFFHCy6k",
    "title": "GTA 6 How To Get The Best Legendary Shotgun Early - Unpacked Comshot 12  Combat Shotgun Location",
@@ -2096,6 +2264,12 @@
    "title": "How to Get Frag Grenades in GTA 6",
    "channel": "Tutorialy",
    "url": "https://www.youtube.com/watch?v=xNb9hlLbdn4"
+  },
+  "w:heathen": {
+   "id": "TW12FgbrGVo",
+   "title": "GTA 6 Kingpin Heathen Legendary Burst Fire Weapon Location",
+   "channel": "100% Guides",
+   "url": "https://www.youtube.com/watch?v=TW12FgbrGVo"
   },
   "w:heavypistol": {
    "id": "kkKbe-YVNxI",
