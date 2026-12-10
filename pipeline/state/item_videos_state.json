@@ -723,7 +723,7 @@
 "date": "2026-11-24"
 },
 "m:if-the-clothes-fit": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "m:what-s-in-the-bag": {
 "video": {
@@ -3351,19 +3351,19 @@
 "date": "2026-12-02"
 },
 "a:monkeys": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:mountainlions": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:ninebandedarmadillos": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:ospreys": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:pelicans": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:pigeon": {
 "video": {
@@ -3376,10 +3376,10 @@
 "date": "2026-12-02"
 },
 "a:raccoons": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:ratsanimal": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:redcrownedparrot": {
 "video": {
@@ -3402,16 +3402,16 @@
 "date": "2026-12-02"
 },
 "a:seaturtles": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:seagulls": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:sharksanimal": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:snakes": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:softshellturtle": {
 "video": {
@@ -3424,13 +3424,13 @@
 "date": "2026-12-04"
 },
 "a:spoonbills": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:squirrels": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:stingrays": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:trumpeterswan": {
 "video": {
@@ -3463,7 +3463,7 @@
 "date": "2026-12-02"
 },
 "a:whoopingcranes": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "a:yellowcrestedcockatoo": {
 "video": {
@@ -3476,7 +3476,7 @@
 "date": "2026-12-02"
 },
 "w:38": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:az1200": {
 "video": {
@@ -3489,22 +3489,22 @@
 "date": "2026-12-02"
 },
 "w:assaultrifle": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:assaultsmg": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:baseballbat": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:battlerifle": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:boltactionsniper": {
 "tried": "2026-12-02"
 },
 "w:carbinerifle": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:combatshotgun": {
 "video": {
@@ -3517,19 +3517,19 @@
 "date": "2026-12-02"
 },
 "w:compactrifle": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:compactsubmachinegun": {
 "tried": "2026-12-02"
 },
 "w:crowbar": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:drx": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:dsg": {
-"tried": "2026-12-02"
+"tried": "2026-12-10"
 },
 "w:dw9": {
 "tried": "2026-12-03"
@@ -5249,5 +5249,133 @@
 },
 "v:maverickairambulance": {
 "tried": "2026-12-09"
+},
+"m:kingpin-bowling": {
+"video": {
+"id": "PeabUPTYtV0",
+"title": "GTA 6: Kingpin Bowling | Illegal Operation Walkthrough & All Key Valuables",
+"channel": "IGN Guides",
+"url": "https://www.youtube.com/watch?v=PeabUPTYtV0"
+},
+"how": "canal",
+"date": "2026-12-10"
+},
+"m:la-cascara-motel": {
+"video": {
+"id": "Ew_tcjbaN_4",
+"title": "GTA 6 - La Cascara Motel All Key Valuables & Safe Code Locations Guide",
+"channel": "HarryNinetyFour",
+"url": "https://www.youtube.com/watch?v=Ew_tcjbaN_4"
+},
+"how": "canal",
+"date": "2026-12-10"
+},
+"m:southside-trap-house": {
+"video": {
+"id": "hOhXAN-4bbQ",
+"title": "GTA 6: Southside Trap House | Illegal Operation Walkthrough & All Key Valuables",
+"channel": "IGN Guides",
+"url": "https://www.youtube.com/watch?v=hOhXAN-4bbQ"
+},
+"how": "canal",
+"date": "2026-12-10"
+},
+"m:island-dreams-mission": {
+"video": {
+"id": "GZp2XxV8hLg",
+"title": "How to Find All Treasures in Island Dreams Mission in GTA 6",
+"channel": "Checkmark Academy",
+"url": "https://www.youtube.com/watch?v=GZp2XxV8hLg"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"m:retest-freddie-s-defenses": {
+"video": {
+"id": "djk006cnLY0",
+"title": "GTA 6 Retest Freddie’s Defenses FULL QUEST WALKTHROUGH",
+"channel": "ZaFrostPet",
+"url": "https://www.youtube.com/watch?v=djk006cnLY0"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"v:boattrailer3axle": {
+"tried": "2026-12-10"
+},
+"v:cometretrocustom": {
+"tried": "2026-12-10"
+},
+"v:freddiedubsta": {
+"tried": "2026-12-10"
+},
+"v:ghostsexposedparkland": {
+"video": {
+"id": "6UaXDqHN8Bc",
+"title": "GTA 6 - Declasse Ghosts Exposed Parkland - Standout Vehicle Location (Leonida Man 16/30)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=6UaXDqHN8Bc"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"v:mesa": {
+"video": {
+"id": "UXeQerwVpO0",
+"title": "GTA 6 – Canis Mesa Location 🚗 | Vehicle Location Guide #GTA6",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=UXeQerwVpO0"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"v:minivan": {
+"tried": "2026-12-10"
+},
+"v:monsterfuto": {
+"video": {
+"id": "U3yUkTCy32g",
+"title": "GTA 6 – HOW TO GET THE MONSTER FUTO Early! (Unique Vehicle Guide)",
+"channel": "Mic Fury",
+"url": "https://www.youtube.com/watch?v=U3yUkTCy32g"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"v:montagnepickup": {
+"video": {
+"id": "1XtYManVMqQ",
+"title": "GTA 6 – Vapid Montagne Pickup Location 🛻 | Vehicle Location Guide",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=1XtYManVMqQ"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"v:moocher": {
+"video": {
+"id": "AiWM0Er0urU",
+"title": "GTA 6 – Preacher’s Moocher (‘83 Willard Moocher) Location 🚗 | Vehicle Location Guide #gta6 ",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=AiWM0Er0urU"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"v:moonbeam": {
+"tried": "2026-12-10"
+},
+"v:mule": {
+"video": {
+"id": "ERtPJiUsN_M",
+"title": "Where To Find The DRUG MULE KZ-59 ASSAULT RIFLE - Legendary Weapon Variant - GTA 6",
+"channel": "rly avg DAVE",
+"url": "https://www.youtube.com/watch?v=ERtPJiUsN_M"
+},
+"how": "busca",
+"date": "2026-12-10"
+},
+"v:narcosub": {
+"tried": "2026-12-10"
 }
 }

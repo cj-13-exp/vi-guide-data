@@ -1,221 +1,68 @@
 {
- "ts": "2026-12-09T07:39:12Z",
- "since": "2026-12-08T07:07:53Z",
+ "ts": "2026-12-10T07:44:28Z",
+ "since": "2026-12-09T07:39:12Z",
  "pages": [
   {
-   "title": "Aunt Zola's Soul Food",
-   "thumb": "https://gta.wiki/images/thumb/AuntZolasSoulFood-GTAVI-Exterior.jpg/320px-AuntZolasSoulFood-GTAVI-Exterior.jpg?b826b",
-   "image": "AuntZolasSoulFood-GTAVI-Exterior.jpg",
-   "created": "2026-12-08",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3210,
-   "url": "https://gta.wiki/wiki/Aunt_Zola%27s_Soul_Food"
-  },
-  {
-   "title": "Bailey the Pillar",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1904,
-   "url": "https://gta.wiki/wiki/Bailey_the_Pillar"
-  },
-  {
-   "title": "Bobcat Key Experimental Home",
+   "title": "1010 Murals",
    "thumb": "",
    "image": "",
    "created": "2026-12-09",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6545.0,
-    -2390.0
-   ],
-   "in_app": true,
-   "size": 1602,
-   "url": "https://gta.wiki/wiki/Bobcat_Key_Experimental_Home"
-  },
-  {
-   "title": "Booker",
-   "thumb": "https://gta.wiki/images/thumb/Booker-GTAVI-Portrait.png/320px-Booker-GTAVI-Portrait.png?deb62",
-   "image": "Booker-GTAVI-Portrait.png",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1834,
-   "url": "https://gta.wiki/wiki/Booker"
-  },
-  {
-   "title": "Calypso's Crab House",
-   "thumb": "https://gta.wiki/images/thumb/CalypsosCrabHouse-GTAVI-Exterior.jpg/320px-CalypsosCrabHouse-GTAVI-Exterior.jpg?f9ffe",
-   "image": "CalypsosCrabHouse-GTAVI-Exterior.jpg",
-   "created": "2026-12-08",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3298,
-   "url": "https://gta.wiki/wiki/Calypso%27s_Crab_House"
-  },
-  {
-   "title": "Cellerica Campus",
-   "thumb": "https://gta.wiki/images/thumb/CellericaCampus-GTAVI.jpg/320px-CellericaCampus-GTAVI.jpg?0c642",
-   "image": "CellericaCampus-GTAVI.jpg",
-   "created": "2026-12-08",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Leonard County"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2271,
-   "url": "https://gta.wiki/wiki/Cellerica_Campus"
-  },
-  {
-   "title": "Climbing the Cellerichain",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-08",
    "group": "atividade",
    "cats": [
     "Gameplay in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 4178,
-   "url": "https://gta.wiki/wiki/Climbing_the_Cellerichain"
+   "map_points": 10,
+   "xy": [
+    1395.0,
+    1366.0
+   ],
+   "in_app": false,
+   "size": 2492,
+   "url": "https://gta.wiki/wiki/1010_Murals"
   },
   {
-   "title": "Dunk's Trailer",
-   "thumb": "https://gta.wiki/images/thumb/Dunk%27sTrailer-GTAVI-Overview.png/320px-Dunk%27sTrailer-GTAVI-Overview.png?7b030",
-   "image": "Dunk'sTrailer-GTAVI-Overview.png",
+   "title": "Ahol Street Art",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 228,
+   "xy": [
+    -855.0,
+    1378.0
+   ],
+   "in_app": true,
+   "size": 28433,
+   "url": "https://gta.wiki/wiki/Ahol_Street_Art"
+  },
+  {
+   "title": "Badger R&D Tower",
+   "thumb": "",
+   "image": "",
    "created": "2026-12-09",
    "group": "lugar",
    "cats": [
-    "Buildings in GTA VI in Port Gellhorn"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6435.0,
-    3690.0
-   ],
-   "in_app": true,
-   "size": 3068,
-   "url": "https://gta.wiki/wiki/Dunk%27s_Trailer"
-  },
-  {
-   "title": "Eager Beaver",
-   "thumb": "https://gta.wiki/images/thumb/Eager_Beaver-GTAVI.webp/320px-Eager_Beaver-GTAVI.webp?8d8ea",
-   "image": "Eager_Beaver-GTAVI.webp",
-   "created": "2026-12-08",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
+    "Buildings in GTA VI in the Leonida Keys"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1472,
-   "url": "https://gta.wiki/wiki/Eager_Beaver"
+   "size": 2582,
+   "url": "https://gta.wiki/wiki/Badger_R%26D_Tower"
   },
   {
-   "title": "Eddie Acosta",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2389,
-   "url": "https://gta.wiki/wiki/Eddie_Acosta"
-  },
-  {
-   "title": "Gino's Nitrogen Ice Cream",
-   "thumb": "https://gta.wiki/images/thumb/GinosNitrogenIceCream-GTAVI-Exterior.jpg/320px-GinosNitrogenIceCream-GTAVI-Exterior.jpg?a0258",
-   "image": "GinosNitrogenIceCream-GTAVI-Exterior.jpg",
-   "created": "2026-12-08",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3175,
-   "url": "https://gta.wiki/wiki/Gino%27s_Nitrogen_Ice_Cream"
-  },
-  {
-   "title": "Julia Peña",
-   "thumb": "https://gta.wiki/images/thumb/JuliaPe%C3%B1a-GTAVI-Portrait.png/320px-JuliaPe%C3%B1a-GTAVI-Portrait.png?5bf01",
-   "image": "JuliaPeña-GTAVI-Portrait.png",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2078,
-   "url": "https://gta.wiki/wiki/Julia_Pe%C3%B1a"
-  },
-  {
-   "title": "Keiran Vodka",
-   "thumb": "",
-   "image": "",
+   "title": "Cobra Marital Arts (HD Universe)",
+   "thumb": "https://gta.wiki/images/thumb/CobraMaritalArts-GTAVI-Tshirt.jpg/320px-CobraMaritalArts-GTAVI-Tshirt.jpg?d4b45",
+   "image": "CobraMaritalArts-GTAVI-Tshirt.jpg",
    "created": "2026-12-09",
    "group": "empresa",
    "cats": [
@@ -226,185 +73,51 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1755,
-   "url": "https://gta.wiki/wiki/Keiran_Vodka"
+   "size": 938,
+   "url": "https://gta.wiki/wiki/Cobra_Marital_Arts_%28HD_Universe%29"
   },
   {
-   "title": "Lawton Matthews",
+   "title": "Doubloons",
    "thumb": "",
    "image": "",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2518,
-   "url": "https://gta.wiki/wiki/Lawton_Matthews"
-  },
-  {
-   "title": "Liliana Saavedra",
-   "thumb": "https://gta.wiki/images/thumb/LilianaSaavedra-GTAVI-Portrait.png/320px-LilianaSaavedra-GTAVI-Portrait.png?618d4",
-   "image": "LilianaSaavedra-GTAVI-Portrait.png",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2120,
-   "url": "https://gta.wiki/wiki/Liliana_Saavedra"
-  },
-  {
-   "title": "Lovemunch",
-   "thumb": "https://gta.wiki/images/thumb/Lovemunch-GTAVI-Exterior.jpg/320px-Lovemunch-GTAVI-Exterior.jpg?a8147",
-   "image": "Lovemunch-GTAVI-Exterior.jpg",
-   "created": "2026-12-08",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 3592,
-   "url": "https://gta.wiki/wiki/Lovemunch"
-  },
-  {
-   "title": "Mo' Money Music",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-08",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1961,
-   "url": "https://gta.wiki/wiki/Mo%27_Money_Music"
-  },
-  {
-   "title": "Pablo Rodriguez",
-   "thumb": "https://gta.wiki/images/thumb/PabloRodriguez-GTAVI-Portrait.png/320px-PabloRodriguez-GTAVI-Portrait.png?5bf01",
-   "image": "PabloRodriguez-GTAVI-Portrait.png",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1508,
-   "url": "https://gta.wiki/wiki/Pablo_Rodriguez"
-  },
-  {
-   "title": "Pay the Cellerica Fee",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-08",
+   "created": "2026-12-09",
    "group": "atividade",
    "cats": [
     "Gameplay in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1604,
-   "url": "https://gta.wiki/wiki/Pay_the_Cellerica_Fee"
+   "map_points": 160,
+   "xy": [
+    -2501.0,
+    -7016.0
+   ],
+   "in_app": false,
+   "size": 19791,
+   "url": "https://gta.wiki/wiki/Doubloons"
   },
   {
-   "title": "Roger McLaren",
+   "title": "Faminol",
    "thumb": "",
    "image": "",
-   "created": "2026-12-08",
+   "created": "2026-12-09",
    "group": "outro",
-   "cats": [],
-   "new_content": true,
+   "cats": [
+    "Items in GTA VI"
+   ],
+   "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 2020,
-   "url": "https://gta.wiki/wiki/Roger_McLaren"
+   "size": 4072,
+   "url": "https://gta.wiki/wiki/Faminol"
   },
   {
-   "title": "Sal's House",
-   "thumb": "https://gta.wiki/images/thumb/Sal%27sHouse-GTAVI-Overview.png/320px-Sal%27sHouse-GTAVI-Overview.png?2c9a8",
-   "image": "Sal'sHouse-GTAVI-Overview.png",
-   "created": "2026-12-08",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Port Gellhorn"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6428.0,
-    2724.0
-   ],
-   "in_app": false,
-   "size": 2571,
-   "url": "https://gta.wiki/wiki/Sal%27s_House"
-  },
-  {
-   "title": "Sal (GTA VI)",
-   "thumb": "https://gta.wiki/images/thumb/Sal-GTAVI-Portrait.png/320px-Sal-GTAVI-Portrait.png?d42f7",
-   "image": "Sal-GTAVI-Portrait.png",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3156,
-   "url": "https://gta.wiki/wiki/Sal_%28GTA_VI%29"
-  },
-  {
-   "title": "Sebastián Núñez",
-   "thumb": "https://gta.wiki/images/thumb/Sebasti%C3%A1nN%C3%BA%C3%B1ez-GTAVI-Portrait.png/320px-Sebasti%C3%A1nN%C3%BA%C3%B1ez-GTAVI-Portrait.png?618d4",
-   "image": "SebastiánNúñez-GTAVI-Portrait.png",
-   "created": "2026-12-08",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2049,
-   "url": "https://gta.wiki/wiki/Sebasti%C3%A1n_N%C3%BA%C3%B1ez"
-  },
-  {
-   "title": "Shy Tailor of Bally Kin Kelly",
+   "title": "Filthy Chicks (HD Universe)",
    "thumb": "",
    "image": "",
-   "created": "2026-12-08",
+   "created": "2026-12-09",
    "group": "midia",
    "cats": [
     "Media in GTA VI"
@@ -414,14 +127,196 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 840,
-   "url": "https://gta.wiki/wiki/Shy_Tailor_of_Bally_Kin_Kelly"
+   "size": 1475,
+   "url": "https://gta.wiki/wiki/Filthy_Chicks_%28HD_Universe%29"
   },
   {
-   "title": "Spin On This",
+   "title": "Filthy Chicks II",
    "thumb": "",
    "image": "",
-   "created": "2026-12-08",
+   "created": "2026-12-09",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1479,
+   "url": "https://gta.wiki/wiki/Filthy_Chicks_II"
+  },
+  {
+   "title": "Freddie's Dubsta",
+   "thumb": "https://gta.wiki/images/thumb/Freddy%27sDubsta-GTAVI-FrontQuarter.png/320px-Freddy%27sDubsta-GTAVI-FrontQuarter.png?d2a66",
+   "image": "Freddy'sDubsta-GTAVI-FrontQuarter.png",
+   "created": "2026-12-09",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2406,
+   "url": "https://gta.wiki/wiki/Freddie%27s_Dubsta"
+  },
+  {
+   "title": "Ghosts Exposed Parkland",
+   "thumb": "https://gta.wiki/images/thumb/GhostsExposedParkland-GTAVI-FrontQuarter.png/320px-GhostsExposedParkland-GTAVI-FrontQuarter.png?ee98c",
+   "image": "GhostsExposedParkland-GTAVI-FrontQuarter.png",
+   "created": "2026-12-09",
+   "group": "veiculo",
+   "cats": [
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1265,
+   "url": "https://gta.wiki/wiki/Ghosts_Exposed_Parkland"
+  },
+  {
+   "title": "IAA Black Site",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Mariana County"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -5681.0,
+    -1613.0
+   ],
+   "in_app": false,
+   "size": 3815,
+   "url": "https://gta.wiki/wiki/IAA_Black_Site"
+  },
+  {
+   "title": "Kingpin Bowling",
+   "thumb": "https://gta.wiki/images/thumb/KingpinBowling-GTAVI-IllicitOperations.png/320px-KingpinBowling-GTAVI-IllicitOperations.png?4e5dc",
+   "image": "KingpinBowling-GTAVI-IllicitOperations.png",
+   "created": "2026-12-09",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn",
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3548,
+   "url": "https://gta.wiki/wiki/Kingpin_Bowling"
+  },
+  {
+   "title": "Lake Bonner",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Leonard County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1819,
+   "url": "https://gta.wiki/wiki/Lake_Bonner"
+  },
+  {
+   "title": "Let Me Bounce (HD Universe)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1476,
+   "url": "https://gta.wiki/wiki/Let_Me_Bounce_%28HD_Universe%29"
+  },
+  {
+   "title": "Messages in a Bottle",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 12,
+   "xy": [
+    -3747.0,
+    -5866.0
+   ],
+   "in_app": false,
+   "size": 2151,
+   "url": "https://gta.wiki/wiki/Messages_in_a_Bottle"
+  },
+  {
+   "title": "Meteorites",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 327,
+   "xy": [
+    -2851.0,
+    -7034.0
+   ],
+   "in_app": true,
+   "size": 23484,
+   "url": "https://gta.wiki/wiki/Meteorites"
+  },
+  {
+   "title": "Monster Futo",
+   "thumb": "https://gta.wiki/images/thumb/MonsterFuto-GTAVI-FrontQuarter.png/320px-MonsterFuto-GTAVI-FrontQuarter.png?0d943",
+   "image": "MonsterFuto-GTAVI-FrontQuarter.png",
+   "created": "2026-12-09",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2378,
+   "url": "https://gta.wiki/wiki/Monster_Futo"
+  },
+  {
+   "title": "Retest Freddie’s Defenses",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
    "group": "atividade",
    "cats": [
     "Gameplay in GTA VI"
@@ -431,80 +326,254 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 3294,
-   "url": "https://gta.wiki/wiki/Spin_On_This"
+   "size": 3846,
+   "url": "https://gta.wiki/wiki/Retest_Freddie%E2%80%99s_Defenses"
   },
   {
-   "title": "The Rusty Anchor Cover Band",
+   "title": "Return of the Anaconda III",
    "thumb": "",
    "image": "",
-   "created": "2026-12-08",
-   "group": "organizacao",
+   "created": "2026-12-09",
+   "group": "midia",
    "cats": [
-    "Organizations in GTA VI"
+    "Media in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1557,
+   "url": "https://gta.wiki/wiki/Return_of_the_Anaconda_III"
+  },
+  {
+   "title": "Ripe Pick'ns Grove",
+   "thumb": "https://gta.wiki/images/thumb/RipePick%27nsGrove-GTAVI-Overview.png/320px-RipePick%27nsGrove-GTAVI-Overview.png?c0361",
+   "image": "RipePick'nsGrove-GTAVI-Overview.png",
+   "created": "2026-12-09",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Leonard County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2508.0,
+    5469.0
+   ],
+   "in_app": true,
+   "size": 3352,
+   "url": "https://gta.wiki/wiki/Ripe_Pick%27ns_Grove"
+  },
+  {
+   "title": "Safes in GTA VI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 326,
+   "xy": [
+    1658.0,
+    387.0
+   ],
+   "in_app": false,
+   "size": 22918,
+   "url": "https://gta.wiki/wiki/Safes_in_GTA_VI"
+  },
+  {
+   "title": "Ship Names",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1201,
-   "url": "https://gta.wiki/wiki/The_Rusty_Anchor_Cover_Band"
+   "size": 2118,
+   "url": "https://gta.wiki/wiki/Ship_Names"
   },
   {
-   "title": "The Steel Drop",
-   "thumb": "https://gta.wiki/images/thumb/TheSteelDrop-GTAVI-Overview.png/320px-TheSteelDrop-GTAVI-Overview.png?27d84",
-   "image": "TheSteelDrop-GTAVI-Overview.png",
+   "title": "Shooting Ranges in GTA VI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 30,
+   "xy": [
+    -5942.0,
+    4611.0
+   ],
+   "in_app": false,
+   "size": 4296,
+   "url": "https://gta.wiki/wiki/Shooting_Ranges_in_GTA_VI"
+  },
+  {
+   "title": "Southside Trap House",
+   "thumb": "https://gta.wiki/images/thumb/SouthsideTrapHouse-GTAVI-IllicitOperations.png/320px-SouthsideTrapHouse-GTAVI-IllicitOperations.png?1841d",
+   "image": "SouthsideTrapHouse-GTAVI-IllicitOperations.png",
    "created": "2026-12-09",
    "group": "lugar",
    "cats": [
-    "Buildings in GTA VI in Lummox County",
-    "Businesses in GTA VI"
+    "Buildings in GTA VI in Vice City",
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2427,
+   "url": "https://gta.wiki/wiki/Southside_Trap_House"
+  },
+  {
+   "title": "Standard Issue Weapons",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 231,
+   "xy": [
+    -4454.0,
+    -6931.0
+   ],
+   "in_app": true,
+   "size": 16851,
+   "url": "https://gta.wiki/wiki/Standard_Issue_Weapons"
+  },
+  {
+   "title": "Status Auto Imports",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Vice City"
    ],
    "new_content": false,
    "returning": false,
-   "map_points": 1,
-   "xy": [
-    -1877.0,
-    7995.0
-   ],
+   "map_points": 0,
+   "xy": null,
    "in_app": true,
-   "size": 4048,
-   "url": "https://gta.wiki/wiki/The_Steel_Drop"
+   "size": 2154,
+   "url": "https://gta.wiki/wiki/Status_Auto_Imports"
   },
   {
-   "title": "The Sweetie Pie Cafe",
-   "thumb": "https://gta.wiki/images/thumb/TheSweetiePieCafe-GTAVI-Exterior.jpg/320px-TheSweetiePieCafe-GTAVI-Exterior.jpg?1b494",
-   "image": "TheSweetiePieCafe-GTAVI-Exterior.jpg",
-   "created": "2026-12-08",
-   "group": "empresa",
+   "title": "Sunset Drive",
+   "thumb": "https://gta.wiki/images/thumb/SunsetDrive-GTAVI.png/320px-SunsetDrive-GTAVI.png?3c713",
+   "image": "SunsetDrive-GTAVI.png",
+   "created": "2026-12-09",
+   "group": "lugar",
    "cats": [
-    "Businesses in GTA VI"
+    "Structures in GTA VI in the Leonida Keys"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 3733,
-   "url": "https://gta.wiki/wiki/The_Sweetie_Pie_Cafe"
+   "size": 1236,
+   "url": "https://gta.wiki/wiki/Sunset_Drive"
   },
   {
-   "title": "Torreri Bread",
+   "title": "Take Out Kitty Litter",
    "thumb": "",
    "image": "",
-   "created": "2026-12-08",
-   "group": "empresa",
+   "created": "2026-12-09",
+   "group": "atividade",
    "cats": [
-    "Businesses in GTA VI"
+    "Gameplay in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
+   "map_points": 40,
+   "xy": [
+    -664.0,
+    1580.0
+   ],
+   "in_app": false,
+   "size": 7759,
+   "url": "https://gta.wiki/wiki/Take_Out_Kitty_Litter"
+  },
+  {
+   "title": "Towable ATMs",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 121,
+   "xy": [
+    -6384.0,
+    3910.0
+   ],
    "in_app": true,
-   "size": 4071,
-   "url": "https://gta.wiki/wiki/Torreri_Bread"
+   "size": 8185,
+   "url": "https://gta.wiki/wiki/Towable_ATMs"
+  },
+  {
+   "title": "Treasures in GTA VI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 120,
+   "xy": [
+    -2739.0,
+    -7411.0
+   ],
+   "in_app": false,
+   "size": 21314,
+   "url": "https://gta.wiki/wiki/Treasures_in_GTA_VI"
+  },
+  {
+   "title": "Yellow Loot Boxes",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-09",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 903,
+   "xy": [
+    -5262.0,
+    3573.0
+   ],
+   "in_app": false,
+   "size": 67565,
+   "url": "https://gta.wiki/wiki/Yellow_Loot_Boxes"
   }
  ]
 }

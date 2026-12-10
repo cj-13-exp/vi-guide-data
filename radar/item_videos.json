@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-09",
+ "ts": "2026-12-10",
  "kinds": [
   {
    "kind": "missions",
-   "total": 178,
-   "with_video": 171,
+   "total": 182,
+   "with_video": 175,
    "sample": [
     {
      "item": "Prologue",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 340,
-   "with_video": 160,
+   "total": 343,
+   "with_video": 166,
    "sample": [
     {
      "item": "700 GT",
@@ -89,7 +89,7 @@
   },
   {
    "kind": "weapons",
-   "total": 74,
+   "total": 71,
    "with_video": 25,
    "sample": [
     {
@@ -297,11 +297,11 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=eijJoetMDLs"
   },
-  "m:island-dreams": {
-   "id": "Cpc6dR3W-7A",
-   "title": "GTA 6 - Island Dreams (Work for Kenton) - Full Walkthrough",
-   "channel": "Trophy Tom",
-   "url": "https://www.youtube.com/watch?v=Cpc6dR3W-7A"
+  "m:island-dreams-mission": {
+   "id": "GZp2XxV8hLg",
+   "title": "How to Find All Treasures in Island Dreams Mission in GTA 6",
+   "channel": "Checkmark Academy",
+   "url": "https://www.youtube.com/watch?v=GZp2XxV8hLg"
   },
   "m:feng-shui": {
    "id": "n05E916smas",
@@ -1209,6 +1209,18 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=e-BdBbMnvOs"
   },
+  "m:kingpin-bowling": {
+   "id": "PeabUPTYtV0",
+   "title": "GTA 6: Kingpin Bowling | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=PeabUPTYtV0"
+  },
+  "m:la-cascara-motel": {
+   "id": "Ew_tcjbaN_4",
+   "title": "GTA 6 - La Cascara Motel All Key Valuables & Safe Code Locations Guide",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=Ew_tcjbaN_4"
+  },
   "m:maritime-disputes": {
    "id": "OeUnj0vAGA0",
    "title": "GTA 6: Maritime Disputes Walkthrough (Keaton's Quest)",
@@ -1221,6 +1233,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=iBcE0hU5qBQ"
   },
+  "m:retest-freddie-s-defenses": {
+   "id": "djk006cnLY0",
+   "title": "GTA 6 Retest Freddie’s Defenses FULL QUEST WALKTHROUGH",
+   "channel": "ZaFrostPet",
+   "url": "https://www.youtube.com/watch?v=djk006cnLY0"
+  },
   "m:search-the-dive-sites": {
    "id": "Nlm98Rqaxoo",
    "title": "EASY WAY TO FIND ALL THE SHIPWRECK LOCATION IN SEARCH THE DIVE SITES MISSION GUIDE| GTA 6",
@@ -1232,6 +1250,12 @@
    "title": "GTA 6 Story Mode - Sisters Of The Sea (Full Walkthrough) Strangers & Freaks",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=SntJUWCgqv0"
+  },
+  "m:southside-trap-house": {
+   "id": "hOhXAN-4bbQ",
+   "title": "GTA 6: Southside Trap House | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=hOhXAN-4bbQ"
   },
   "m:spin-on-this": {
    "id": "6ILipDmaYhc",
@@ -1791,6 +1815,12 @@
    "channel": "TheRaiderMedic",
    "url": "https://www.youtube.com/watch?v=diuHpE5ywqg"
   },
+  "v:ghostsexposedparkland": {
+   "id": "6UaXDqHN8Bc",
+   "title": "GTA 6 - Declasse Ghosts Exposed Parkland - Standout Vehicle Location (Leonida Man 16/30)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=6UaXDqHN8Bc"
+  },
   "v:golfer": {
    "id": "w8uk0OFAiuo",
    "title": "GTA 6 - Brimstone Golfer - Standout Vehicle Location (Hot Rods 3/10)",
@@ -2043,17 +2073,47 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=5wKITOxp03s"
   },
+  "v:mesa": {
+   "id": "UXeQerwVpO0",
+   "title": "GTA 6 – Canis Mesa Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=UXeQerwVpO0"
+  },
+  "v:monsterfuto": {
+   "id": "U3yUkTCy32g",
+   "title": "GTA 6 – HOW TO GET THE MONSTER FUTO Early! (Unique Vehicle Guide)",
+   "channel": "Mic Fury",
+   "url": "https://www.youtube.com/watch?v=U3yUkTCy32g"
+  },
   "v:montagne": {
    "id": "hMkdjFhTJE4",
    "title": "How to Find Vapid Montagne XL (Ford Explorer) Location in GTA 6 (EASY STEPS)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=hMkdjFhTJE4"
   },
+  "v:montagnepickup": {
+   "id": "1XtYManVMqQ",
+   "title": "GTA 6 – Vapid Montagne Pickup Location 🛻 | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=1XtYManVMqQ"
+  },
   "v:montagnexl": {
    "id": "hMkdjFhTJE4",
    "title": "How to Find Vapid Montagne XL (Ford Explorer) Location in GTA 6 (EASY STEPS)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=hMkdjFhTJE4"
+  },
+  "v:moocher": {
+   "id": "AiWM0Er0urU",
+   "title": "GTA 6 – Preacher’s Moocher (‘83 Willard Moocher) Location 🚗 | Vehicle Location Guide #gta6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=AiWM0Er0urU"
+  },
+  "v:mule": {
+   "id": "ERtPJiUsN_M",
+   "title": "Where To Find The DRUG MULE KZ-59 ASSAULT RIFLE - Legendary Weapon Variant - GTA 6",
+   "channel": "rly avg DAVE",
+   "url": "https://www.youtube.com/watch?v=ERtPJiUsN_M"
   },
   "v:neon": {
    "id": "Rcs0NTY3DMY",
