@@ -1,212 +1,165 @@
 {
- "ts": "2026-12-10T07:44:28Z",
- "since": "2026-12-09T07:39:12Z",
+ "ts": "2026-12-11T07:38:45Z",
+ "since": "2026-12-10T07:44:28Z",
  "pages": [
   {
-   "title": "1010 Murals",
+   "title": "Aaron Morton",
    "thumb": "",
    "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 10,
-   "xy": [
-    1395.0,
-    1366.0
-   ],
-   "in_app": false,
-   "size": 2492,
-   "url": "https://gta.wiki/wiki/1010_Murals"
-  },
-  {
-   "title": "Ahol Street Art",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 228,
-   "xy": [
-    -855.0,
-    1378.0
-   ],
-   "in_app": true,
-   "size": 28433,
-   "url": "https://gta.wiki/wiki/Ahol_Street_Art"
-  },
-  {
-   "title": "Badger R&D Tower",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in the Leonida Keys"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2582,
-   "url": "https://gta.wiki/wiki/Badger_R%26D_Tower"
-  },
-  {
-   "title": "Cobra Marital Arts (HD Universe)",
-   "thumb": "https://gta.wiki/images/thumb/CobraMaritalArts-GTAVI-Tshirt.jpg/320px-CobraMaritalArts-GTAVI-Tshirt.jpg?d4b45",
-   "image": "CobraMaritalArts-GTAVI-Tshirt.jpg",
-   "created": "2026-12-09",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 938,
-   "url": "https://gta.wiki/wiki/Cobra_Marital_Arts_%28HD_Universe%29"
-  },
-  {
-   "title": "Doubloons",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 160,
-   "xy": [
-    -2501.0,
-    -7016.0
-   ],
-   "in_app": false,
-   "size": 19791,
-   "url": "https://gta.wiki/wiki/Doubloons"
-  },
-  {
-   "title": "Faminol",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
+   "created": "2026-12-10",
    "group": "outro",
    "cats": [
-    "Items in GTA VI"
+    "Real-world people credited on GTA VI"
    ],
    "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 4072,
-   "url": "https://gta.wiki/wiki/Faminol"
+   "size": 658,
+   "url": "https://gta.wiki/wiki/Aaron_Morton"
   },
   {
-   "title": "Filthy Chicks (HD Universe)",
+   "title": "Abraham Lim",
    "thumb": "",
    "image": "",
-   "created": "2026-12-09",
-   "group": "midia",
+   "created": "2026-12-10",
+   "group": "outro",
    "cats": [
-    "Media in GTA VI"
+    "Real-world people credited on GTA VI"
    ],
    "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1475,
-   "url": "https://gta.wiki/wiki/Filthy_Chicks_%28HD_Universe%29"
+   "size": 706,
+   "url": "https://gta.wiki/wiki/Abraham_Lim"
   },
   {
-   "title": "Filthy Chicks II",
+   "title": "Annie Henk",
    "thumb": "",
    "image": "",
-   "created": "2026-12-09",
-   "group": "midia",
+   "created": "2026-12-10",
+   "group": "outro",
    "cats": [
-    "Media in GTA VI"
+    "Real-world people credited on GTA VI"
    ],
    "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1479,
-   "url": "https://gta.wiki/wiki/Filthy_Chicks_II"
+   "size": 614,
+   "url": "https://gta.wiki/wiki/Annie_Henk"
   },
   {
-   "title": "Freddie's Dubsta",
-   "thumb": "https://gta.wiki/images/thumb/Freddy%27sDubsta-GTAVI-FrontQuarter.png/320px-Freddy%27sDubsta-GTAVI-FrontQuarter.png?d2a66",
-   "image": "Freddy'sDubsta-GTAVI-FrontQuarter.png",
-   "created": "2026-12-09",
-   "group": "veiculo",
-   "cats": [
-    "Returning content in GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2406,
-   "url": "https://gta.wiki/wiki/Freddie%27s_Dubsta"
-  },
-  {
-   "title": "Ghosts Exposed Parkland",
-   "thumb": "https://gta.wiki/images/thumb/GhostsExposedParkland-GTAVI-FrontQuarter.png/320px-GhostsExposedParkland-GTAVI-FrontQuarter.png?ee98c",
-   "image": "GhostsExposedParkland-GTAVI-FrontQuarter.png",
-   "created": "2026-12-09",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1265,
-   "url": "https://gta.wiki/wiki/Ghosts_Exposed_Parkland"
-  },
-  {
-   "title": "IAA Black Site",
+   "title": "Anthony Ruiz",
    "thumb": "",
    "image": "",
-   "created": "2026-12-09",
-   "group": "lugar",
+   "created": "2026-12-10",
+   "group": "outro",
    "cats": [
-    "Locations in GTA VI in Mariana County"
+    "Real-world people credited on GTA VI"
    ],
    "new_content": false,
    "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5681.0,
-    -1613.0
-   ],
+   "map_points": 0,
+   "xy": null,
    "in_app": false,
-   "size": 3815,
-   "url": "https://gta.wiki/wiki/IAA_Black_Site"
+   "size": 729,
+   "url": "https://gta.wiki/wiki/Anthony_Ruiz"
   },
   {
-   "title": "Kingpin Bowling",
-   "thumb": "https://gta.wiki/images/thumb/KingpinBowling-GTAVI-IllicitOperations.png/320px-KingpinBowling-GTAVI-IllicitOperations.png?4e5dc",
-   "image": "KingpinBowling-GTAVI-IllicitOperations.png",
-   "created": "2026-12-09",
+   "title": "Barzin Akhavan",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 633,
+   "url": "https://gta.wiki/wiki/Barzin_Akhavan"
+  },
+  {
+   "title": "Bobby Moynihan",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 920,
+   "url": "https://gta.wiki/wiki/Bobby_Moynihan"
+  },
+  {
+   "title": "Brad Carter",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 874,
+   "url": "https://gta.wiki/wiki/Brad_Carter"
+  },
+  {
+   "title": "Brad Fleischer",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 709,
+   "url": "https://gta.wiki/wiki/Brad_Fleischer"
+  },
+  {
+   "title": "Brendan Sagalow",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 611,
+   "url": "https://gta.wiki/wiki/Brendan_Sagalow"
+  },
+  {
+   "title": "Brooks Boatworks",
+   "thumb": "https://gta.wiki/images/thumb/BrooksBoatworks-GTAVI-IllicitOperations.png/320px-BrooksBoatworks-GTAVI-IllicitOperations.png?51933",
+   "image": "BrooksBoatworks-GTAVI-IllicitOperations.png",
+   "created": "2026-12-10",
    "group": "lugar",
    "cats": [
     "Buildings in GTA VI in Port Gellhorn",
@@ -217,31 +170,492 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 3548,
-   "url": "https://gta.wiki/wiki/Kingpin_Bowling"
+   "size": 4361,
+   "url": "https://gta.wiki/wiki/Brooks_Boatworks"
   },
   {
-   "title": "Lake Bonner",
+   "title": "Carl Palmer",
    "thumb": "",
    "image": "",
    "created": "2026-12-10",
-   "group": "lugar",
+   "group": "outro",
    "cats": [
-    "Locations in GTA VI in Leonard County"
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 779,
+   "url": "https://gta.wiki/wiki/Carl_Palmer"
+  },
+  {
+   "title": "Christine Spang",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 674,
+   "url": "https://gta.wiki/wiki/Christine_Spang"
+  },
+  {
+   "title": "David Stishan",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 586,
+   "url": "https://gta.wiki/wiki/David_Stishan"
+  },
+  {
+   "title": "East Carraway Police Department",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI",
+    "Spoilers pertaining to GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1819,
-   "url": "https://gta.wiki/wiki/Lake_Bonner"
+   "size": 1549,
+   "url": "https://gta.wiki/wiki/East_Carraway_Police_Department"
   },
   {
-   "title": "Let Me Bounce (HD Universe)",
+   "title": "Edwina Rai",
    "thumb": "",
    "image": "",
-   "created": "2026-12-09",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 710,
+   "url": "https://gta.wiki/wiki/Edwina_Rai"
+  },
+  {
+   "title": "El Jefe",
+   "thumb": "https://gta.wiki/images/thumb/GuardiaBoss-GTAVI-Portrait.png/320px-GuardiaBoss-GTAVI-Portrait.png?40060",
+   "image": "GuardiaBoss-GTAVI-Portrait.png",
+   "created": "2026-12-10",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2735,
+   "url": "https://gta.wiki/wiki/El_Jefe"
+  },
+  {
+   "title": "Elaine Del Valle",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 728,
+   "url": "https://gta.wiki/wiki/Elaine_Del_Valle"
+  },
+  {
+   "title": "Gellhorn Redoubt",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1447,
+   "url": "https://gta.wiki/wiki/Gellhorn_Redoubt"
+  },
+  {
+   "title": "Hiram Delgado",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 609,
+   "url": "https://gta.wiki/wiki/Hiram_Delgado"
+  },
+  {
+   "title": "Hood Brat",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 744,
+   "url": "https://gta.wiki/wiki/Hood_Brat"
+  },
+  {
+   "title": "J. Eddie Martinez",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 815,
+   "url": "https://gta.wiki/wiki/J._Eddie_Martinez"
+  },
+  {
+   "title": "Jake Ventimiglia",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 686,
+   "url": "https://gta.wiki/wiki/Jake_Ventimiglia"
+  },
+  {
+   "title": "Jariko Denman",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 854,
+   "url": "https://gta.wiki/wiki/Jariko_Denman"
+  },
+  {
+   "title": "Jordan J. Adams",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 617,
+   "url": "https://gta.wiki/wiki/Jordan_J._Adams"
+  },
+  {
+   "title": "June Warehouse",
+   "thumb": "https://gta.wiki/images/thumb/JuneWarehouse-GTAVI-IllicitOperations.png/320px-JuneWarehouse-GTAVI-IllicitOperations.png?ff3a7",
+   "image": "JuneWarehouse-GTAVI-IllicitOperations.png",
+   "created": "2026-12-10",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn",
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2488,
+   "url": "https://gta.wiki/wiki/June_Warehouse"
+  },
+  {
+   "title": "Kelly Grago",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 646,
+   "url": "https://gta.wiki/wiki/Kelly_Grago"
+  },
+  {
+   "title": "Krissy Celess",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 734,
+   "url": "https://gta.wiki/wiki/Krissy_Celess"
+  },
+  {
+   "title": "Lisa Emery",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 812,
+   "url": "https://gta.wiki/wiki/Lisa_Emery"
+  },
+  {
+   "title": "Mallory Wu",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 839,
+   "url": "https://gta.wiki/wiki/Mallory_Wu"
+  },
+  {
+   "title": "Massi Pregoni",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 863,
+   "url": "https://gta.wiki/wiki/Massi_Pregoni"
+  },
+  {
+   "title": "Michael Jai White",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 727,
+   "url": "https://gta.wiki/wiki/Michael_Jai_White"
+  },
+  {
+   "title": "Mike Forbs",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 602,
+   "url": "https://gta.wiki/wiki/Mike_Forbs"
+  },
+  {
+   "title": "Mutandis Corporation",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 6226,
+   "url": "https://gta.wiki/wiki/Mutandis_Corporation"
+  },
+  {
+   "title": "Naiqui Macabroad",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 703,
+   "url": "https://gta.wiki/wiki/Naiqui_Macabroad"
+  },
+  {
+   "title": "Nick Pupo",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 697,
+   "url": "https://gta.wiki/wiki/Nick_Pupo"
+  },
+  {
+   "title": "Oksana Grishina",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 838,
+   "url": "https://gta.wiki/wiki/Oksana_Grishina"
+  },
+  {
+   "title": "Orlagh Cassidy",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 997,
+   "url": "https://gta.wiki/wiki/Orlagh_Cassidy"
+  },
+  {
+   "title": "Rafi Silver",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 668,
+   "url": "https://gta.wiki/wiki/Rafi_Silver"
+  },
+  {
+   "title": "Recuerdos de un Hombre Horrible",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
    "group": "midia",
    "cats": [
     "Media in GTA VI"
@@ -251,329 +665,283 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1476,
-   "url": "https://gta.wiki/wiki/Let_Me_Bounce_%28HD_Universe%29"
+   "size": 1621,
+   "url": "https://gta.wiki/wiki/Recuerdos_de_un_Hombre_Horrible"
   },
   {
-   "title": "Messages in a Bottle",
+   "title": "Roger Wayne",
    "thumb": "",
    "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
+   "created": "2026-12-10",
+   "group": "outro",
    "cats": [
-    "Gameplay in GTA VI"
+    "Real-world people credited on GTA VI"
    ],
-   "new_content": true,
+   "new_content": false,
    "returning": false,
-   "map_points": 12,
-   "xy": [
-    -3747.0,
-    -5866.0
-   ],
+   "map_points": 0,
+   "xy": null,
    "in_app": false,
-   "size": 2151,
-   "url": "https://gta.wiki/wiki/Messages_in_a_Bottle"
+   "size": 599,
+   "url": "https://gta.wiki/wiki/Roger_Wayne"
   },
   {
-   "title": "Meteorites",
+   "title": "Roselyn Sanchez",
    "thumb": "",
    "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
+   "created": "2026-12-10",
+   "group": "outro",
    "cats": [
-    "Gameplay in GTA VI"
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 814,
+   "url": "https://gta.wiki/wiki/Roselyn_Sanchez"
+  },
+  {
+   "title": "Salvador Cortes",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 327,
-   "xy": [
-    -2851.0,
-    -7034.0
-   ],
+   "map_points": 0,
+   "xy": null,
    "in_app": true,
-   "size": 23484,
-   "url": "https://gta.wiki/wiki/Meteorites"
+   "size": 1777,
+   "url": "https://gta.wiki/wiki/Salvador_Cortes"
   },
   {
-   "title": "Monster Futo",
-   "thumb": "https://gta.wiki/images/thumb/MonsterFuto-GTAVI-FrontQuarter.png/320px-MonsterFuto-GTAVI-FrontQuarter.png?0d943",
-   "image": "MonsterFuto-GTAVI-FrontQuarter.png",
-   "created": "2026-12-09",
+   "title": "Sebastian Montañez",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 639,
+   "url": "https://gta.wiki/wiki/Sebastian_Monta%C3%B1ez"
+  },
+  {
+   "title": "Serge Didenko",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 586,
+   "url": "https://gta.wiki/wiki/Serge_Didenko"
+  },
+  {
+   "title": "Sergio Castellitto",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 832,
+   "url": "https://gta.wiki/wiki/Sergio_Castellitto"
+  },
+  {
+   "title": "Sierra Katow",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 780,
+   "url": "https://gta.wiki/wiki/Sierra_Katow"
+  },
+  {
+   "title": "Spenser Granese",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 684,
+   "url": "https://gta.wiki/wiki/Spenser_Granese"
+  },
+  {
+   "title": "Sunrise Premium Autos",
+   "thumb": "https://gta.wiki/images/thumb/SunrisePremiumAutos-GTAVI.png/320px-SunrisePremiumAutos-GTAVI.png?fc7bf",
+   "image": "SunrisePremiumAutos-GTAVI.png",
+   "created": "2026-12-10",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Vice City"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1464,
+   "url": "https://gta.wiki/wiki/Sunrise_Premium_Autos"
+  },
+  {
+   "title": "Taryn Manning",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 765,
+   "url": "https://gta.wiki/wiki/Taryn_Manning"
+  },
+  {
+   "title": "Taylor Novak",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 785,
+   "url": "https://gta.wiki/wiki/Taylor_Novak"
+  },
+  {
+   "title": "Tifané Williams",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 635,
+   "url": "https://gta.wiki/wiki/Tifan%C3%A9_Williams"
+  },
+  {
+   "title": "Tommy Rice",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-10",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 810,
+   "url": "https://gta.wiki/wiki/Tommy_Rice"
+  },
+  {
+   "title": "Valkyrie (police)",
+   "thumb": "https://gta.wiki/images/thumb/PoliceValkyrie-GTAVI-FrontQuarter-NOOSE.png/320px-PoliceValkyrie-GTAVI-FrontQuarter-NOOSE.png?20bd1",
+   "image": "PoliceValkyrie-GTAVI-FrontQuarter-NOOSE.png",
+   "created": "2026-12-10",
    "group": "veiculo",
    "cats": [
-    "Returning content in GTA VI",
     "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2378,
-   "url": "https://gta.wiki/wiki/Monster_Futo"
-  },
-  {
-   "title": "Retest Freddie’s Defenses",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3846,
-   "url": "https://gta.wiki/wiki/Retest_Freddie%E2%80%99s_Defenses"
-  },
-  {
-   "title": "Return of the Anaconda III",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1557,
-   "url": "https://gta.wiki/wiki/Return_of_the_Anaconda_III"
-  },
-  {
-   "title": "Ripe Pick'ns Grove",
-   "thumb": "https://gta.wiki/images/thumb/RipePick%27nsGrove-GTAVI-Overview.png/320px-RipePick%27nsGrove-GTAVI-Overview.png?c0361",
-   "image": "RipePick'nsGrove-GTAVI-Overview.png",
-   "created": "2026-12-09",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Leonard County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 1,
    "xy": [
-    -2508.0,
-    5469.0
+    -2851.0,
+    4319.0
    ],
    "in_app": true,
-   "size": 3352,
-   "url": "https://gta.wiki/wiki/Ripe_Pick%27ns_Grove"
+   "size": 2583,
+   "url": "https://gta.wiki/wiki/Valkyrie_%28police%29"
   },
   {
-   "title": "Safes in GTA VI",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 326,
-   "xy": [
-    1658.0,
-    387.0
-   ],
-   "in_app": false,
-   "size": 22918,
-   "url": "https://gta.wiki/wiki/Safes_in_GTA_VI"
-  },
-  {
-   "title": "Ship Names",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 2118,
-   "url": "https://gta.wiki/wiki/Ship_Names"
-  },
-  {
-   "title": "Shooting Ranges in GTA VI",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 30,
-   "xy": [
-    -5942.0,
-    4611.0
-   ],
-   "in_app": false,
-   "size": 4296,
-   "url": "https://gta.wiki/wiki/Shooting_Ranges_in_GTA_VI"
-  },
-  {
-   "title": "Southside Trap House",
-   "thumb": "https://gta.wiki/images/thumb/SouthsideTrapHouse-GTAVI-IllicitOperations.png/320px-SouthsideTrapHouse-GTAVI-IllicitOperations.png?1841d",
-   "image": "SouthsideTrapHouse-GTAVI-IllicitOperations.png",
-   "created": "2026-12-09",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City",
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2427,
-   "url": "https://gta.wiki/wiki/Southside_Trap_House"
-  },
-  {
-   "title": "Standard Issue Weapons",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 231,
-   "xy": [
-    -4454.0,
-    -6931.0
-   ],
-   "in_app": true,
-   "size": 16851,
-   "url": "https://gta.wiki/wiki/Standard_Issue_Weapons"
-  },
-  {
-   "title": "Status Auto Imports",
+   "title": "Victor Almanzar",
    "thumb": "",
    "image": "",
    "created": "2026-12-10",
-   "group": "lugar",
+   "group": "outro",
    "cats": [
-    "Buildings in GTA VI in Vice City"
+    "Real-world people credited on GTA VI"
    ],
    "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 2154,
-   "url": "https://gta.wiki/wiki/Status_Auto_Imports"
+   "in_app": false,
+   "size": 682,
+   "url": "https://gta.wiki/wiki/Victor_Almanzar"
   },
   {
-   "title": "Sunset Drive",
-   "thumb": "https://gta.wiki/images/thumb/SunsetDrive-GTAVI.png/320px-SunsetDrive-GTAVI.png?3c713",
-   "image": "SunsetDrive-GTAVI.png",
-   "created": "2026-12-09",
-   "group": "lugar",
+   "title": "Victoria Lee Parella",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "outro",
    "cats": [
-    "Structures in GTA VI in the Leonida Keys"
+    "Real-world people credited on GTA VI"
    ],
-   "new_content": true,
+   "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1236,
-   "url": "https://gta.wiki/wiki/Sunset_Drive"
-  },
-  {
-   "title": "Take Out Kitty Litter",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 40,
-   "xy": [
-    -664.0,
-    1580.0
-   ],
-   "in_app": false,
-   "size": 7759,
-   "url": "https://gta.wiki/wiki/Take_Out_Kitty_Litter"
-  },
-  {
-   "title": "Towable ATMs",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 121,
-   "xy": [
-    -6384.0,
-    3910.0
-   ],
-   "in_app": true,
-   "size": 8185,
-   "url": "https://gta.wiki/wiki/Towable_ATMs"
-  },
-  {
-   "title": "Treasures in GTA VI",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 120,
-   "xy": [
-    -2739.0,
-    -7411.0
-   ],
-   "in_app": false,
-   "size": 21314,
-   "url": "https://gta.wiki/wiki/Treasures_in_GTA_VI"
-  },
-  {
-   "title": "Yellow Loot Boxes",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-09",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 903,
-   "xy": [
-    -5262.0,
-    3573.0
-   ],
-   "in_app": false,
-   "size": 67565,
-   "url": "https://gta.wiki/wiki/Yellow_Loot_Boxes"
+   "size": 956,
+   "url": "https://gta.wiki/wiki/Victoria_Lee_Parella"
   }
  ]
 }

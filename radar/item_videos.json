@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-10",
+ "ts": "2026-12-11",
  "kinds": [
   {
    "kind": "missions",
-   "total": 182,
-   "with_video": 175,
+   "total": 184,
+   "with_video": 178,
    "sample": [
     {
      "item": "Prologue",
@@ -46,9 +46,15 @@
   },
   {
    "kind": "vehicles",
-   "total": 343,
-   "with_video": 166,
+   "total": 344,
+   "with_video": 169,
    "sample": [
+    {
+     "item": "015A",
+     "title": "GTA 6 How to Find Bottcher 015A Location Guide - Grand Theft Auto VI",
+     "channel": "Horizon Gaming",
+     "url": "https://www.youtube.com/watch?v=_VP8l3Yn_Xo"
+    },
     {
      "item": "700 GT",
      "title": "GTA 6 How to Find Speeder 700 GT Location Guide - Grand Theft Auto VI",
@@ -68,29 +74,23 @@
      "url": "https://www.youtube.com/watch?v=2c7kdBcAwCc"
     },
     {
-     "item": "Akane",
-     "title": "GTA 6 - Cousin Carlo’s Akane - Unique Standout Vehicle Location",
-     "channel": "Trophy Tom",
-     "url": "https://www.youtube.com/watch?v=iz30Exs4R94"
+     "item": "Airport Bus",
+     "title": "GTA 6 How to Find Whiffler Airport Bus Location Guide - Grand Theft Auto VI",
+     "channel": "Horizon Gaming",
+     "url": "https://www.youtube.com/watch?v=EJI_E1PK0jo"
     },
     {
-     "item": "Aleutian",
-     "title": "GTA 6 – Vapid Aleutian Location 🚗 | Vehicle Location Guide #GTA6 ",
-     "channel": "Dan The Delight",
-     "url": "https://www.youtube.com/watch?v=NsL1PoXhgNc"
-    },
-    {
-     "item": "Allander",
-     "title": "How to Find SECRET Karin Allander (Toyota RAV4) Location in GTA 6! (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=KW73o9OfhOg"
+     "item": "Airtug",
+     "title": "GTA 6 How to Find HVY Airtug Location Guide - Grand Theft Auto VI",
+     "channel": "Horizon Gaming",
+     "url": "https://www.youtube.com/watch?v=5tPCmpqYAN0"
     }
    ]
   },
   {
    "kind": "weapons",
    "total": 71,
-   "with_video": 25,
+   "with_video": 31,
    "sample": [
     {
      "item": "AZ1200",
@@ -123,10 +123,10 @@
      "url": "https://www.youtube.com/watch?v=qwyCTX1q3Ng"
     },
     {
-     "item": "Gorse 425",
-     "title": "GET THE LEGENDARY SHOTGUN EARLY! Free Smuggler Gorse 425 Location | GTA 6 Guide",
-     "channel": "Chappie",
-     "url": "https://www.youtube.com/watch?v=s3KUA67IAu4"
+     "item": "Flashlight",
+     "title": "How To Get & Use Flashlight in GTA 6 | Full Guide",
+     "channel": "GPSOLVED",
+     "url": "https://www.youtube.com/watch?v=MZcFv44uE5Q"
     }
    ]
   },
@@ -657,6 +657,12 @@
    "channel": "ZHUBA",
    "url": "https://www.youtube.com/watch?v=FVDBZUrlYCE"
   },
+  "m:encrypted-hard-drive": {
+   "id": "Q74MVIgJwzM",
+   "title": "How To Get the Encrypted Hard Drive Mission To Progress in GTA 6",
+   "channel": "How To GTA 6 Tutorials",
+   "url": "https://www.youtube.com/watch?v=Q74MVIgJwzM"
+  },
   "m:boobie-time": {
    "id": "-BWqzOICZqQ",
    "title": "GTA 6 - Boobie Time (Talk to Boobie - Full Walkthrough",
@@ -1173,6 +1179,12 @@
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=JJISFKBvBx8"
   },
+  "m:brooks-boatworks": {
+   "id": "qEceBVG43lE",
+   "title": "GTA 6 - Brooks Boatworks All Key Valuables Locations Guide",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=qEceBVG43lE"
+  },
   "m:check-in-with-kenton": {
    "id": "nOkKt-moTHc",
    "title": "CHECK IN WITH KENTON - Side Mission (Grand Theft Auto 6)",
@@ -1202,6 +1214,12 @@
    "title": "GTA 6 - Illegal Goods Store - All Key Valuables - Full Stealth Walkthrough",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=IzPDr1leCqk"
+  },
+  "m:june-warehouse": {
+   "id": "xcV5bdBQ1Co",
+   "title": "GTA 6: June Warehouse | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=xcV5bdBQ1Co"
   },
   "m:kamar-devon-community-center": {
    "id": "e-BdBbMnvOs",
@@ -1287,6 +1305,12 @@
    "channel": "IGN Guides",
    "url": "https://www.youtube.com/watch?v=qxv4e3tqOn8"
   },
+  "v:015a": {
+   "id": "_VP8l3Yn_Xo",
+   "title": "GTA 6 How to Find Bottcher 015A Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=_VP8l3Yn_Xo"
+  },
   "v:700gt": {
    "id": "MFeqfrPFeN8",
    "title": "GTA 6 How to Find Speeder 700 GT Location Guide - Grand Theft Auto VI",
@@ -1304,6 +1328,18 @@
    "title": "GTA 6 How to Find Airgator Airboat 09 Location Guide - Grand Theft Auto VI",
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=2c7kdBcAwCc"
+  },
+  "v:airportbus": {
+   "id": "EJI_E1PK0jo",
+   "title": "GTA 6 How to Find Whiffler Airport Bus Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=EJI_E1PK0jo"
+  },
+  "v:airtug": {
+   "id": "5tPCmpqYAN0",
+   "title": "GTA 6 How to Find HVY Airtug Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=5tPCmpqYAN0"
   },
   "v:akane": {
    "id": "iz30Exs4R94",
@@ -2313,6 +2349,12 @@
    "channel": "AGXG",
    "url": "https://www.youtube.com/watch?v=qwyCTX1q3Ng"
   },
+  "w:flashlight": {
+   "id": "MZcFv44uE5Q",
+   "title": "How To Get & Use Flashlight in GTA 6 | Full Guide",
+   "channel": "GPSOLVED",
+   "url": "https://www.youtube.com/watch?v=MZcFv44uE5Q"
+  },
   "w:gorse425": {
    "id": "s3KUA67IAu4",
    "title": "GET THE LEGENDARY SHOTGUN EARLY! Free Smuggler Gorse 425 Location | GTA 6 Guide",
@@ -2342,6 +2384,12 @@
    "title": "GTA 6 Swamp Bait Akulus Heavy Revolver (Early Game) - Unique Weapon Location - I’m in Love!!",
    "channel": "OSgaming9134",
    "url": "https://www.youtube.com/watch?v=efksb9FWHhY"
+  },
+  "w:jerrycan": {
+   "id": "MM4XKDv7Wgs",
+   "title": "Where to Find a Jerry Can in GTA 6 [EXACT LOCATION]",
+   "channel": "GTA 6 Tutorials",
+   "url": "https://www.youtube.com/watch?v=MM4XKDv7Wgs"
   },
   "w:k17mcd": {
    "id": "CJFXX6d-Tls",
@@ -2373,11 +2421,23 @@
    "channel": "EPICTREASURE",
    "url": "https://www.youtube.com/watch?v=utZ4PRjaU74"
   },
+  "w:mediator": {
+   "id": "hDJm65_jo1g",
+   "title": "GTA 6 Hawk & Little Mediator Tactical Rifle - Guns #40 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=hDJm65_jo1g"
+  },
   "w:microsmg": {
    "id": "Ign8j14PAXY",
    "title": "GTA 6 CHROMIUM W-10 Unique Weapon Location (Silenced Micro-SMG)",
    "channel": "Quick Guides",
    "url": "https://www.youtube.com/watch?v=Ign8j14PAXY"
+  },
+  "w:molotovcocktails": {
+   "id": "Uo9sqeGGJ_8",
+   "title": "Where To Find Molotov Cocktails In GTA 6 Chapter 2",
+   "channel": "skidman_studio",
+   "url": "https://www.youtube.com/watch?v=Uo9sqeGGJ_8"
   },
   "w:moreland850": {
    "id": "I9h2TtyXskc",
@@ -2409,6 +2469,12 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
   },
+  "w:shortstraw": {
+   "id": "VRYm-hyIKkY",
+   "title": "GTA 6 How to Find Mason & Keen Shortstraw Shotgun - Guns #28 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=VRYm-hyIKkY"
+  },
   "w:super400": {
    "id": "fS5uXERfXnQ",
    "title": "Hostile Super400 Location | GTA 6",
@@ -2432,6 +2498,12 @@
    "title": "GTA 6 – Farm Fix Meth Lab | ALL Valuables - Throttler Verro Shotgun & Searing Zombie Bobber Location",
    "channel": "Maxemilio Gaming",
    "url": "https://www.youtube.com/watch?v=yUeT3TCO-hk"
+  },
+  "w:wcr1": {
+   "id": "xgcZxlhBQZg",
+   "title": "GTA 6 How to Find Iron & Oak WCR1 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=xgcZxlhBQZg"
   },
   "a:americanalligator": {
    "id": "wmmEniU369U",

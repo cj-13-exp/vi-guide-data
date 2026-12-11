@@ -1,17 +1,15 @@
-# Revisão diária das seções (2026-12-10)
+# Revisão diária das seções (2026-12-11)
 
-**Alertas: 10.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
+**Alertas: 8.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
 
 - SEÇÃO NOVA na gta.wiki: categoria "GTA VI Title Updates" (2 páginas). Decidir: virar seção, dado guardado ou ignorar, e registrar em tools/sections_registry.json.
 - SEÇÃO NOVA na gta.wiki: categoria "Safehouses in GTA VI" (6 páginas). Decidir: virar seção, dado guardado ou ignorar, e registrar em tools/sections_registry.json.
-- LACUNA em "Characters in GTA VI": a wiki tem e o app não: Dr. Nita, Martha Washington and Lyle McKenzie
-- PÁGINAS NOVAS em "Gameplay in GTA VI": 1010 Murals, Ahol Street Art, Doubloons, Island Dreams (mission), Kingpin Bowling, La Cascara Motel, Messages in a Bottle, Meteorites, Retest Freddie’s Defenses, Ship Names, Southside Trap House, Standard Issue Weapons, Take Out Kitty Litter, Towable ATMs, Yellow Loot Boxes
-- PÁGINAS NOVAS em "Items in GTA VI": Faminol, Zebra Bar
-- PÁGINAS NOVAS em "Media in GTA VI": Closer Encounters (HD Universe), Filthy Chicks (HD Universe), Filthy Chicks II, Let Me Bounce (HD Universe), Return of the Anaconda III
-- PÁGINAS NOVAS em "Organizations in GTA VI": Drug Observation Agency, Federal Investigation Bureau, Globopol, International Affairs Agency, Vice Squad
+- LACUNA em "Characters in GTA VI": a wiki tem e o app não: Dr. Nita
+- PÁGINAS NOVAS em "Gameplay in GTA VI": Brooks Boatworks, June Warehouse
+- PÁGINAS NOVAS em "Media in GTA VI": Recuerdos de un Hombre Horrible
+- PÁGINAS NOVAS em "Features in GTA VI": Restricted Areas
+- PÁGINAS NOVAS em "Organizations in GTA VI": East Carraway Police Department, Mutandis Corporation
 - PÁGINA MUDOU: "Fences" (revisão 2026-12-10). Rodar o gerador correspondente e conferir.
-- PÁGINA MUDOU: "Payday Loans" (revisão 2026-12-10). Rodar o gerador correspondente e conferir.
-- PÁGINA MUDOU: "Secrets and Easter Eggs in GTA VI" (revisão 2026-12-10). Rodar o gerador correspondente e conferir.
 
 ## Seções da gta.wiki sobre GTA VI (78 categorias)
 
@@ -19,7 +17,7 @@
 |---|---|---|
 | Animals in GTA VI | 54 | covered |
 | Beta changes in GTA VI | 13 | ignored |
-| Beta content in GTA VI | 57 | ignored |
+| Beta content in GTA VI | 58 | ignored |
 | Buildings in GTA VI | 29 | reference |
 | Buildings in GTA VI in Ambrosia | 5 | reference |
 | Buildings in GTA VI in Capri | 7 | reference |
@@ -30,7 +28,7 @@
 | Buildings in GTA VI in Liberty | 4 | reference |
 | Buildings in GTA VI in Lummox County | 6 | reference |
 | Buildings in GTA VI in Mariana County | 2 | reference |
-| Buildings in GTA VI in Port Gellhorn | 21 | reference |
+| Buildings in GTA VI in Port Gellhorn | 24 | reference |
 | Buildings in GTA VI in Vice Beach | 59 | reference |
 | Buildings in GTA VI in Vice City | 114 | reference |
 | Buildings in GTA VI in Vice-Dale County | 8 | reference |
@@ -39,14 +37,14 @@
 | Buildings in GTA VI in the 3D Universe | 1 | reference |
 | Buildings in GTA VI in the Grassrivers | 2 | reference |
 | Buildings in GTA VI in the Leonida Keys | 19 | reference |
-| Businesses in GTA VI | 644 | partial |
-| Characters in GTA VI | 300 | covered |
+| Businesses in GTA VI | 647 | partial |
+| Characters in GTA VI | 302 | covered |
 | Clothing in GTA VI | 19 | partial |
 | Downloadable content in GTA VI | 2 | partial |
-| Features in GTA VI | 2 | partial |
+| Features in GTA VI | 3 | partial |
 | GTA VI | 24 | ignored |
 | GTA VI Title Updates | 2 | **NOVA** |
-| Gameplay in GTA VI | 259 | partial |
+| Gameplay in GTA VI | 261 | partial |
 | Images of GTA VI | 0 | ignored |
 | Items in GTA VI | 25 | partial |
 | Locations in GTA VI | 26 | reference |
@@ -54,27 +52,27 @@
 | Locations in GTA VI in Ambrosia County | 1 | reference |
 | Locations in GTA VI in Kelly County | 12 | reference |
 | Locations in GTA VI in Leonard County | 12 | reference |
-| Locations in GTA VI in Leonida | 13 | reference |
+| Locations in GTA VI in Leonida | 14 | reference |
 | Locations in GTA VI in Liberty | 0 | reference |
 | Locations in GTA VI in Lummox County | 8 | reference |
 | Locations in GTA VI in Mariana County | 25 | reference |
 | Locations in GTA VI in Vice Beach | 8 | reference |
-| Locations in GTA VI in Vice City | 30 | reference |
+| Locations in GTA VI in Vice City | 31 | reference |
 | Locations in GTA VI in Vice-Dale County | 15 | reference |
 | Locations in GTA VI in Waning Sands | 1 | reference |
 | Locations in GTA VI in the 3D Universe | 4 | reference |
 | Maps of GTA VI | 0 | ignored |
-| Media in GTA VI | 110 | partial |
+| Media in GTA VI | 111 | partial |
 | Mission Transcripts in GTA VI | 1 | partial |
 | Navigation templates for GTA VI | 23 | ignored |
-| New content in GTA VI | 1796 | ignored |
+| New content in GTA VI | 1807 | ignored |
 | New pages on GTA VI | 0 | ignored |
-| Organizations in GTA VI | 90 | partial |
+| Organizations in GTA VI | 92 | partial |
 | Properties in GTA VI | 1 | partial |
-| Real-world people credited on GTA VI | 50 | ignored |
-| Returning content in GTA VI | 362 | ignored |
+| Real-world people credited on GTA VI | 96 | ignored |
+| Returning content in GTA VI | 363 | ignored |
 | Safehouses in GTA VI | 6 | **NOVA** |
-| Spoilers pertaining to GTA VI | 47 | ignored |
+| Spoilers pertaining to GTA VI | 49 | ignored |
 | Structures in GTA VI | 0 | reference |
 | Structures in GTA VI in Ambrosia | 3 | reference |
 | Structures in GTA VI in Capri | 0 | reference |
@@ -93,18 +91,17 @@
 | Structures in GTA VI in Waning Sands | 1 | reference |
 | Structures in GTA VI in the Leonida Keys | 10 | reference |
 | Upcoming content in GTA VI | 0 | ignored |
-| Vehicles in GTA VI | 354 | covered |
+| Vehicles in GTA VI | 355 | covered |
 | Weapons in GTA VI | 72 | covered |
 
 ## Mudou de tamanho desde o último dia
-- Businesses in GTA VI: 642 → 644
-- Characters in GTA VI: 298 → 300
-- Gameplay in GTA VI: 242 → 259
-- Items in GTA VI: 23 → 25
-- Media in GTA VI: 105 → 110
-- Organizations in GTA VI: 85 → 90
-- Vehicles in GTA VI: 351 → 354
-- Weapons in GTA VI: 75 → 72
+- Businesses in GTA VI: 644 → 647
+- Characters in GTA VI: 300 → 302
+- Features in GTA VI: 2 → 3
+- Gameplay in GTA VI: 259 → 261
+- Media in GTA VI: 110 → 111
+- Organizations in GTA VI: 90 → 92
+- Vehicles in GTA VI: 354 → 355
 
 ## Páginas vigiadas
 - Activities in GTA VI: ainda não existe
@@ -117,7 +114,7 @@
 - Gang Operations: existe (revisão 2026-12-10)
 - Hidden Packages: existe (revisão 2026-11-04)
 - Hobbies in GTA VI: ainda não existe
-- Missions in GTA VI: existe (revisão 2026-12-09)
+- Missions in GTA VI: existe (revisão 2026-12-10)
 - Optional Tasks: ainda não existe
 - Payday Loans: existe (revisão 2026-12-10)
 - Races in GTA VI: ainda não existe

@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-10T07:47:33Z",
- "n": 337,
- "n_new": 266,
+ "ts": "2026-12-11T07:42:41Z",
+ "n": 300,
+ "n_new": 237,
  "leads": [
   {
    "id": "6986039791",
@@ -9,10 +9,22 @@
    "subject": "Bulletproof Car",
    "topic": "veiculo",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "n_sources": 5,
+   "last_seen": "2026-12-10",
+   "n_sources": 7,
    "in_app": false,
    "sources": [
+    {
+     "site": "Video Games Chronicle",
+     "title": "GTA 6: All Bulletproof Car locations",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoSkdBQjZJNkRibEY2UkhBNGFmTkVpUmFXcEZyNE5SMmVscXlHbU5uSkd5NVNfMnhQYXlaOEhEdkNCblFhSlZpczMxYkc4TU9pTVlNM2J3cDdfM3lNY3NLY3YzWVRaTnl6VVBScmpxMGVkUFI2a2NOZzVJMktTMDA?oc=5",
+     "date": "2026-12-10"
+    },
+    {
+     "site": "Yahoo Tech",
+     "title": "How to get a bulletproof car in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DbnR3NW9RTWptMm84Y3daNHZjdjVsUHRxLU11Q3QyRjFGeHZoTXpVU2RZRk1QMTBPb0ZfencweUFfb1hIRmxtbGJkeF9VbjZuU28wQ1FpekNtM0RHby1TYnRVOVhmdGh3QkpnbTVUYV9FVlhZ?oc=5",
+     "date": "2026-12-10"
+    },
     {
      "site": "Insider Gaming",
      "title": "All Bulletproof Car Locations In GTA 6 & Where To Find Them",
@@ -35,12 +47,6 @@
      "site": "DualShockers",
      "title": "GTA 6: How to Get a Bulletproof Car",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50QjYtTGttMWpfb3JGYll6Ym8zY3E1QmV0UTV3M3o5SC1pRXBmYnZsMmtpMFJwN1NvX09EVE5PUFQ5cWFicW9vMmoxNE5uNUlyZWNXZjZSWUcxRUpocVdvRlpXcTdnMjNfUkIyTVRqSXh0Zw?oc=5",
-     "date": "2026-12-07"
-    },
-    {
-     "site": "YouTube · Vexies",
-     "title": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
-     "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
      "date": "2026-12-07"
     }
    ],
@@ -82,7 +88,7 @@
    "topic": "veiculo",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-09",
-   "n_sources": 4,
+   "n_sources": 3,
    "in_app": false,
    "sources": [
     {
@@ -102,12 +108,6 @@
      "title": "GTA 6: All Randy's Wish List car locations",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10SWY0UHQtVEFhaDQ3NUplcTk4LXpOY2Z4SllIQ1ZEbXNtdG1iaDRtMmV5LTBVQlBGV01NbTNSVmtNall1M3lzdm5CVGlFc05PSTd6Wm1obWRRUGJ1cmo4R2FmT0pIZUs0cUZXTWZaQTRJWjNFVFRVY2tWUDc4Zw?oc=5",
      "date": "2026-12-04"
-    },
-    {
-     "site": "Video Games Chronicle",
-     "title": "GTA 6: All Randy’s Wish List car locations",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMTM4MkotckN6dlZ5dUxSdHI0N21IWkNkd2NtU2ViZVJGYXVEYTY0RG9nR2ZaZWJJVzFuSkt2ZHh5WkxXd3VfR2gya2Z0R0pUODhGMmJwLVNTUDg1QXFhNGFiTG9vWWphYkplMGVZZ1E5MEJiM2NyczNFOGM0ZjFhWmtLbEZHUQ?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": [
@@ -136,72 +136,6 @@
      "title": "GTA 6 - Pegassi Toros - Randy's Wish List",
      "channel": "Trophy Tom",
      "url": "https://www.youtube.com/watch?v=Y_AfkhqmH6g",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "c886815983",
-   "key": "bulletprooforbulletresistant",
-   "subject": "Bulletproof (Or Bullet Resistant) Car",
-   "topic": "veiculo",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-08",
-   "n_sources": 4,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2w5emdNOGduVnJQOXhNUm42Ym5TeVFKQ3JqWmMtWHhGSm9fVlVMQXYwNXVNOUtFb1VZWmFqSWFxaVJ0eThOZThGSzdGYzFvaTdhZ0JoaXZ6VkRVbldoUXhVSVlQOC1oVDlRcno0VkxheHN4c1cwSExCaUttWUQwQ0Z4X2ZMQzN4?oc=5",
-     "date": "2026-12-08"
-    },
-    {
-     "site": "IGN India",
-     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEJLaWtnRC0tUlBnMUxvRnAycThvcmRKcnhQcEFNQ2djZTJJVU01QV8yWHFFUlNaOEFudS1kM2VTTmZHSEtmNVUzV2hTM25fM19mbzBaR2xMYVJyQUZuUTQ3aWRWMGtWXzVXQ1h5bDNiN0kxNVo5V01oWV9oemJnMERtTE04ZXdNSjZ3WjJGTFhabkZDU0tZUkVTLUFQZ0RNbnc?oc=5",
-     "date": "2026-12-08"
-    },
-    {
-     "site": "IGN Africa",
-     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWd1SHlBOHJJSUxNa2UyejdrWXRLSHVXNWJTSUFlN3ZvbTM1WFpERDM1Yk10dl9yRFQ1NWo0cWU3a0F4aFNhZldTd1ZHaVlkMUxBeGJpSFJfUkF3Sm9GS1hVUGpLcW5xaTdLMVBTcnY1WTczVG1vcmg2WmpIamJYM3dFcjFQRVJHYl9fWHByRjQ1NG03RUpaUlBpRHNfOXh1c0E?oc=5",
-     "date": "2026-12-08"
-    },
-    {
-     "site": "Yahoo Tech",
-     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmlYS2pRVmV4Ml83VW1vSTRDWjgxRmlFcmdaZDRRVjRydEhEUndNS1VKSnJDamYxeUVRVzFYNWs3bUpEZXJiUmcwN1JvS2xaZWV5UDQ3aUpGUFFxZUNEX3V3MmNRbkMzUVRoWmlvR1lCRXljZnNjdWJhTmU1M1ZBZEpUQnpLQQ?oc=5",
-     "date": "2026-12-08"
-    }
-   ],
-   "videos": [
-    {
-     "title": "Get GTA 6's RAREST Cars & 2 FULLY BULLETPROOF Vehicles EARLY With This SECRET Trick",
-     "channel": "Millzaa",
-     "url": "https://www.youtube.com/watch?v=Nl4MZxB6i1U",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
-     "channel": "Vexies",
-     "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "FREE Bullet Proof Car in GTA 6 (NOT CLICKBAIT)",
-     "channel": "Vexies",
-     "url": "https://www.youtube.com/watch?v=j6ekyVnshp0",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "How to Get BULLETPROOF Windows in GTA 6 🚗 Both Car Locations",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=6mivPhpFvtY",
      "official": false,
      "loc": true
     }
@@ -239,71 +173,60 @@
    "videos": []
   },
   {
-   "id": "fdcd340d18",
-   "key": "goodending",
-   "subject": "Good Ending",
-   "topic": "missao",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "id": "c886815983",
+   "key": "bulletprooforbulletresistant",
+   "subject": "Bulletproof (Or Bullet Resistant) Car",
+   "topic": "veiculo",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-08",
    "n_sources": 3,
    "in_app": false,
    "sources": [
     {
-     "site": "DualShockers",
-     "title": "GTA 6: How to Get the Good Ending",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NbV85NDU4d0cxSU5kNFBiNGpXTkFXSEcwc2tSLWlMYjRzQkFaWDB5T3ZPWWt2cEowTTFINDFOQUlRdnVTSE1oOF9uZU9BekZLVFF5Vm5oT0pKeUE?oc=5",
-     "date": "2026-12-06"
+     "site": "IGN",
+     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2w5emdNOGduVnJQOXhNUm42Ym5TeVFKQ3JqWmMtWHhGSm9fVlVMQXYwNXVNOUtFb1VZWmFqSWFxaVJ0eThOZThGSzdGYzFvaTdhZ0JoaXZ6VkRVbldoUXhVSVlQOC1oVDlRcno0VkxheHN4c1cwSExCaUttWUQwQ0Z4X2ZMQzN4?oc=5",
+     "date": "2026-12-08"
     },
     {
-     "site": "Polygon.com",
-     "title": "How to get the good ending in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSC1lSEFBWWNGOUtTN2Y2dEg3Xy1OenlMTFNFTWlsSWx1eGRWNkpjUDZBb0JfV20tTUpJWkhlQXNFYlN2OUliTWxaaHdFakdzMnFONFFVb2JURXE3VlFQMUhTdHlGWnV2cHljOE9vLWhHR3kwc3BsSnNscEk2VUlhUWZTOA?oc=5",
-     "date": "2026-12-03"
+     "site": "IGN India",
+     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEJLaWtnRC0tUlBnMUxvRnAycThvcmRKcnhQcEFNQ2djZTJJVU01QV8yWHFFUlNaOEFudS1kM2VTTmZHSEtmNVUzV2hTM25fM19mbzBaR2xMYVJyQUZuUTQ3aWRWMGtWXzVXQ1h5bDNiN0kxNVo5V01oWV9oemJnMERtTE04ZXdNSjZ3WjJGTFhabkZDU0tZUkVTLUFQZ0RNbnc?oc=5",
+     "date": "2026-12-08"
     },
     {
-     "site": "Radio Times",
-     "title": "GTA 6 endings explained: How to get the good ending",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oTmVMOVlFWUpEcENUQURoWlVtbVRrd2RMeU5pN0g4aE9EaUNNMUJYMFROUzduQXpodmQwQ1dLYXNlUjN4WlJ3SDl5OVRaWWNfVXJEVzNhQnJaUUY2VVRjOFNuM2wyQWJ4NVdB?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "3ed5757c51",
-   "key": "34luxurywatch",
-   "subject": "34 Luxury Watch",
-   "topic": "lugar",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-07",
-   "n_sources": 2,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "space4games",
-     "title": "GTA 6: All 34 Luxury Watch Locations, Safe Codes and Time Cheats",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TklhMWlrTHg0TTNsbEJoRHF0eU1hX3A2U190Q1gxWWlQb1dUX0FzdkFWN3hnb0ZxMjhPd2p2WXNxREU4ZWRFNG4wYWpHYWM1VmZrUWI5cFlFRnVhdG1HX2xFa0tyYW1OVFg2UFQ0djlSX1BZQXc?oc=5",
-     "date": "2026-12-07"
-    },
-    {
-     "site": "YouTube · EPICTREASURE",
-     "title": "GTA6 All 34 Luxury Watch Locations INCLUDING Map, Photo and OTHER COLLECTABLES!",
-     "url": "https://www.youtube.com/watch?v=8V30xNb7OV0",
-     "date": "2026-12-03"
+     "site": "Yahoo Tech",
+     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmlYS2pRVmV4Ml83VW1vSTRDWjgxRmlFcmdaZDRRVjRydEhEUndNS1VKSnJDamYxeUVRVzFYNWs3bUpEZXJiUmcwN1JvS2xaZWV5UDQ3aUpGUFFxZUNEX3V3MmNRbkMzUVRoWmlvR1lCRXljZnNjdWJhTmU1M1ZBZEpUQnpLQQ?oc=5",
+     "date": "2026-12-08"
     }
    ],
    "videos": [
     {
-     "title": "GTA6 All 34 Luxury Watch Locations INCLUDING Map, Photo and OTHER COLLECTABLES!",
-     "channel": "EPICTREASURE",
-     "url": "https://www.youtube.com/watch?v=8V30xNb7OV0",
+     "title": "Get GTA 6's RAREST Cars & 2 FULLY BULLETPROOF Vehicles EARLY With This SECRET Trick",
+     "channel": "Millzaa",
+     "url": "https://www.youtube.com/watch?v=Nl4MZxB6i1U",
      "official": false,
      "loc": true
     },
     {
-     "title": "How To Find ALL 34 LUXURY WATCH LOCATIONS in GTA 6! (Full Guide)",
-     "channel": "Imack Studios",
-     "url": "https://www.youtube.com/watch?v=ZbCHRYhjU7s",
+     "title": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
+     "channel": "Vexies",
+     "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "FREE Bullet Proof Car in GTA 6 (NOT CLICKBAIT)",
+     "channel": "Vexies",
+     "url": "https://www.youtube.com/watch?v=j6ekyVnshp0",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "How to Get BULLETPROOF Windows in GTA 6 🚗 Both Car Locations",
+     "channel": "Misleading",
+     "url": "https://www.youtube.com/watch?v=6mivPhpFvtY",
      "official": false,
      "loc": true
     }
@@ -549,6 +472,97 @@
    ]
   },
   {
+   "id": "ef516537b0",
+   "key": "andrewnodethrax",
+   "subject": "Andrew Node's Thrax",
+   "topic": "lugar",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 2,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "space4games",
+     "title": "GTA 6: All 15 No Flusher Tags and How to Get Andrew Node’s Thrax",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlEtYmxaR1dyQUhxLW9jQ3M5X1NSQWV5SG15cEZrNmcyS25OVFV1c2NQX3pYS2hGUWtfdkVUbmVJdVptMENlblhYdWVEN0J2aE1mODR6MEg5SUktYkVtT01vQlJvdzRwTlZfOTZIRHFEQUo4c3ZKZzFyX2tvd2h6aDA3LTNYVWVWcUE?oc=5",
+     "date": "2026-12-10"
+    },
+    {
+     "site": "GTA BOOM",
+     "title": "All 10 No Flusher Tag Locations in GTA 6 and How to Find Andrew Node’s Thrax",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyMjFINGdDdEV5Z3dyU0VrZWY2Tko0VE5KVUFtS0RLOXlDRjlBcktxUkhPNUF0MlFTbU9DWGxXblgzdGw1Yi1HMWNiZFR5cjJnODROdlR6Y1RYWkwyQVA3R0FaOE9EemNPdFhPeEJXNVlMUGp5WUNXak9NQTNlblE?oc=5",
+     "date": "2026-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "3d2008bf6c",
+   "key": "presidentialbunkerandbrainwashingmission",
+   "subject": "Presidential Bunker and brainwashing secret mission",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 2,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Windows Central",
+     "title": "How to complete the Presidential Bunker and brainwashing secret mission in GTA 6 to get a max focus buff",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdFh1bmFhWVVWQjlGRWx4djM5aDhoaW9SZ1plX1d6bjF4MGxBbU1venZON2hjMm02MXpoVmNVT0pGaFpTZDRSVEMwYVRsbHVuZElPNzdfM0FIRW1rMVdSdnNsWWFPNVgzZEM3WGVFTEl4NFJTSzgzS29MUU5fQV83NzU5WWhVYWN3S1N5UjBEb2tkN2l3TkliNGY2d09DQkJUQzRQTFhKZ1piMW9TSUNkcFQyUmxiV1JNazYweWd1M1B2cWJ5VTdmcmRKSGdMZGxTb0ZSS1plZ09yTUk5ck5CTnUtaE5abzFBV1dVTFJkUFE2QQ?oc=5",
+     "date": "2026-12-10"
+    },
+    {
+     "site": "Yahoo Tech",
+     "title": "How to complete the Presidential Bunker and brainwashing secret mission in GTA 6 to get a max focus buff",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1ptV2hfbUFNZEM2THl3R254MGg5MVpTeEpvRFlVMzNZX2hDV1IwUHB1MzZYWFdCazQ5SHVZa09neEFheGhYM21DTWdOSTRRRVc4dm1CeEphVDh1MDgzMWJYQU1WeldWVlhjbGc5WWl2NDlHak1iUDNqTi1TdFE3N3Q0RXZnbW9fd1p3NGxhc2JPMjZVdUd0ak9XVUluRTJKNElQSQ?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "c89be099c2",
+   "key": "fastandfurious",
+   "subject": "Fast And The Furious",
+   "topic": "easter_egg",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-11",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "JustWatch",
+     "title": "How 'GTA VI' Pays Tribute To Paul Walker With A 'Fast And The Furious' Easter Egg",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlo2cG1hSVZ1aS04RXRzQXNWZU83bnZzWEp4RmpUVGZVQ1k2SVZ6TWpsb3BEenZXYUR2STFwbnJ3XzdUQW9aQjdRNXRtU2EyejNnTEphajQ5eUdEaHIxNEIwamlCaHA4SEJicWtJR3d2MEtOOWExd3F1Q2dySjFQeE5xTE5VLTBKN2NXVHFxR2ZNZ3M?oc=5",
+     "date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Get Vin Diesel's Vehicles From The Fast And The Furious In GTA 6 (Dom Toretto's Charger R/T)",
+     "channel": "MrBossFTW",
+     "url": "https://www.youtube.com/watch?v=MPN66ko_8eU",
+     "official": false,
+     "loc": false
+    },
+    {
+     "title": "Get Brian O'Conner's iconic car from The Fast and The Furious in GTA 6! #gta6 #fastandfurious #car",
+     "channel": "IGN",
+     "url": "https://www.youtube.com/watch?v=1FnQfb9KjR8",
+     "official": false,
+     "loc": false
+    },
+    {
+     "title": "How To Get Paul Walker's Car From The Fast And The Furious In GTA 6 (Brian's Eclipse)",
+     "channel": "MrBossFTW",
+     "url": "https://www.youtube.com/watch?v=Z1OJcfGsVqw",
+     "official": false,
+     "loc": false
+    }
+   ]
+  },
+  {
    "id": "bc5e5cc7c5",
    "key": "redhulk",
    "subject": "Red Hulk",
@@ -616,6 +630,25 @@
    "videos": []
   },
   {
+   "id": "7951ac66aa",
+   "key": "dyepackjammer",
+   "subject": "Dye Pack Jammer",
+   "topic": "lugar",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-08",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Insider Gaming",
+     "title": "How to Get Dye Pack Jammer in GTA 6—Location Guide",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43OE15ZF94UmcydjhrZnBhYUU0MnUybDFUamR0bFhWcF9zU1Y5eXR6N1Q2M3BjaTBEWEhNTjRiS0xnbWk1aHJYOTluLWFLQVM2MEp2OGtNVzRDVzM4SHc?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "763ff2f30e",
    "key": "grottiitalirsx",
    "subject": "Grotti Itali RSX",
@@ -643,167 +676,20 @@
    ]
   },
   {
-   "id": "c89be099c2",
-   "key": "fastandfurious",
-   "subject": "Fast And Furious Car",
-   "topic": "veiculo",
+   "id": "39e2b49397",
+   "key": "portgellhornserialkiller",
+   "subject": "Port Gellhorn's Serial Killer",
+   "topic": "outro",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "Yahoo Tech",
-     "title": "How To Find GTA 6’s Fast And Furious Car",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92anVYVS0yRUk3VWRCYUVWTkFHeGdObTg4SFdPcU9hWlhiWGFnanF4NXd0Z01WVkNJbDR0S1JVQTJuS1lSWXRaeEg0VWFVbjdCNWs1U0RaN0ViQlJaVk9Fdy1aR1pWbXRtMjdIc0N4b3JZaGxiNHc?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How To Get Vin Diesel's Vehicles From The Fast And The Furious In GTA 6 (Dom Toretto's Charger R/T)",
-     "channel": "MrBossFTW",
-     "url": "https://www.youtube.com/watch?v=MPN66ko_8eU",
-     "official": false,
-     "loc": false
-    },
-    {
-     "title": "Get Brian O'Conner's iconic car from The Fast and The Furious in GTA 6! #gta6 #fastandfurious #car",
-     "channel": "IGN",
-     "url": "https://www.youtube.com/watch?v=1FnQfb9KjR8",
-     "official": false,
-     "loc": false
-    },
-    {
-     "title": "How To Get Paul Walker's Car From The Fast And The Furious In GTA 6 (Brian's Eclipse)",
-     "channel": "MrBossFTW",
-     "url": "https://www.youtube.com/watch?v=Z1OJcfGsVqw",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "01c824db9f",
-   "key": "illegaloperations",
-   "subject": "Illegal Operations",
-   "topic": "lugar",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-05",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Insider Gaming",
-     "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeG5EbWxNWmswZ1ZxalZDbzJ4b2NBRGZUNFVIbnZDOEhQbFQwV2ROcHlKc3YwT3ZvMmpVZXB2SGpfN0NvMVFKU1pYWndtQVN2bWdRbXpVUEJUR0tNbFZoUHVhXzZ6VjlLYnREcDEzTWJYa1Q3NGNZTFRjNkQzRzJBMU5hNlh4R2tPNmpv?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All Safe Codes In Illegal Operations Guide (Key Valuables)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=XIo5Rm7xq38",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 – All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=_bM4rxLlmp8",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6: What Are Illegal Operations?",
-     "channel": "IGN Guides",
-     "url": "https://www.youtube.com/watch?v=v-Dj82G0Nd8",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "c206b6f9a1",
-   "key": "gallivanterballerstd",
-   "subject": "Gallivanter Baller ST-D",
-   "topic": "veiculo",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "PC Gamer",
-     "title": "How to get the Gallivanter Baller ST-D in GTA 6 (Randy's wishlist)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYjl6Ul90SFQ5aEY3bzJpOWlxN1cyMUlCVlA4Q3BFeDRSV21XZHVZTURmdU16a1VFSEVSYW9ORkpCOUhNd1V3TmpCcUhfVExySGloMUc0dVFMNERiekRDNGtGLUJsQWZ2N1ctSzNXSlk4N2dldWducTBYUHVhaDRYeFZSTUpfWENiZzQtTld3?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - Gallivanter Baller ST-D Location Guide (Randy's Wish List)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=tAJXss3a14w",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "5621bf358b",
-   "key": "kingpinbowlingalleyrobberykeyvaluables",
-   "subject": "Kingpin Bowling Alley Robbery Key Valuables",
-   "topic": "lugar",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "All Kingpin Bowling Alley Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVBUWkxwanlVTkhudWVzaWFxbjlua2dpWkdObUpsaGJGUHBxRmtKcU1CQXdRV3I4SnNpdU1KSmxnb0NCTzB6Rzg2UGI3RzdCMi1kOF9uZUxMdVdwUDRwbE4tNXlScWZhbUNZWTd3d0NsOGRKZmQ2cFd6V0JtZGJIMnVR?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "5115f9cbab",
-   "key": "sabershippingyardrobberykeyvaluables",
-   "subject": "Saber Shipping Yard Robbery Key Valuables",
-   "topic": "lugar",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "All Saber Shipping Yard Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3RLNDU1NEJBdU1iS0xxQldkNUN3OFlVR1RMTHVLMUxoX3NHbUo2QllkbnJrVGZ1NDRRX21YcDBDQUNQWE9ZSGlaSWY5NXVTWFBxaGV1TU9YaDlUbUpSa2dHMkU4Q29oWHZYaDNNdFBjbW9EbHZCMC1uLWdFdnpPeEg1ckpkTEhEZ2pDSg?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "7951ac66aa",
-   "key": "dyepackjammer",
-   "subject": "Dye Pack Jammer",
-   "topic": "lugar",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-08",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Insider Gaming",
-     "title": "How to Get Dye Pack Jammer in GTA 6—Location Guide",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43OE15ZF94UmcydjhrZnBhYUU0MnUybDFUamR0bFhWcF9zU1Y5eXR6N1Q2M3BjaTBEWEhNTjRiS0xnbWk1aHJYOTluLWFLQVM2MEp2OGtNVzRDVzM4SHc?oc=5",
-     "date": "2026-12-08"
+     "site": "GameTyrant",
+     "title": "How to find Port Gellhorn's Serial Killer in Grand Theft Auto 6",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUU0azVmUmFIZjczRzk2MjFQNWoxTG0teFl4azhrMVROaXdHSTRYbE9xdUwyM2FWbThtTGpvNlBwRlQtX0NGYWdGeWx6aTV0eThxVmZZWmk3b09vVFRmSTI1MkpSVmw3eVJ0cERyMFJXWlRjLWxBamgxZENHS1FWU0syVkFONG45Wmt6eVpCVFJ6RzMy?oc=5",
+     "date": "2026-12-07"
     }
    ],
    "videos": []
@@ -826,67 +712,6 @@
     }
    ],
    "videos": []
-  },
-  {
-   "id": "7c4cd1d035",
-   "key": "ascotparagon",
-   "subject": "Ascot Paragon",
-   "topic": "veiculo",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-05",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "PC Gamer",
-     "title": "How to get the Ascot Paragon in GTA 6 (Randy's wishlist)",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnY4N25BcEJ4b3J3SnU0T0xqMHktdFhvaFMyZ0xrLUpvUWJQaVdXR05QVVhKaXY2Rk81dWY1d3BycmtQRHVVOVlpSGNaQWR4WVdsb3VMc0phVUVvWXdwUVlhOHg2WGJ4bkxBR0M0OFRaRk1aY25kQThwVW1UWXpGV3Z3?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to Get Ascot Paragon in GTA 6! (Secret Gold Bentley Continental GT Location)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=wR_TtQEMWkA",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - Ascot Paragon - Randy's Wish List",
-     "channel": "Trophy Tom",
-     "url": "https://www.youtube.com/watch?v=AK9VlmzZkGg",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "9583164071",
-   "key": "buckinghamwindsordrop",
-   "subject": "Buckingham Windsor Drop",
-   "topic": "veiculo",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "PC Gamer",
-     "title": "How to get the Buckingham Windsor Drop in GTA 6 (Randy's wishlist)",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOG1NYURTaGktQlhSYUJtMjQ2dFpEaVVvVzZWS1VsNUV1TzRtQVJkUno3SzE3SEFUN21NRW9PWlN5ejhmaWw4RjJ2bFY1SDJEcTdBRmxJQlVZQ0szOUVPTlZoZnhIZUxOaFhzUjZlaTdaVUZTdVN0eWFiSHRBUHJUTmlSV3U3V1FCR1pxSGpKRQ?oc=5",
-     "date": "2026-12-07"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - Buckingham Windsor Drop Location Guide (Randy's Wish List)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=QpOeEmOFr0c",
-     "official": false,
-     "loc": true
-    }
-   ]
   },
   {
    "id": "76d9fc21a3",
@@ -950,68 +775,74 @@
    ]
   },
   {
-   "id": "2374ca6b73",
-   "key": "fastest",
-   "subject": "Fastest Car",
+   "id": "9583164071",
+   "key": "buckinghamwindsordrop",
+   "subject": "Buckingham Windsor Drop",
    "topic": "veiculo",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "Mobalytics",
-     "title": "How to Get the Fastest Car in Grand Theft Auto 6",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWhuaFNkdVNuUXV5empOR2gyUGZZUkEzaTY5Sm1Nd0RfMnN1ZWRxcUd3ckxnWXJGVmNlQkRZU3BaODRDNFJpY0cwckJPblZhX0ROM0QyTlBHc25HcXpBV3pmR0dlWEtud1JMSlZ3SUpxanVSTTc0c1FYSkZkVV9pUDJFZlpHeE1VUnc?oc=5",
-     "date": "2026-12-03"
+     "site": "PC Gamer",
+     "title": "How to get the Buckingham Windsor Drop in GTA 6 (Randy's wishlist)",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOG1NYURTaGktQlhSYUJtMjQ2dFpEaVVvVzZWS1VsNUV1TzRtQVJkUno3SzE3SEFUN21NRW9PWlN5ejhmaWw4RjJ2bFY1SDJEcTdBRmxJQlVZQ0szOUVPTlZoZnhIZUxOaFhzUjZlaTdaVUZTdVN0eWFiSHRBUHJUTmlSV3U3V1FCR1pxSGpKRQ?oc=5",
+     "date": "2026-12-07"
     }
    ],
    "videos": [
     {
-     "title": "GTA 6: How to Find (and Own) the Fastest Car (Truffade Thrax)",
-     "channel": "IGN",
-     "url": "https://www.youtube.com/watch?v=V8Bre5CAcsk",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "The Fastest Way to Rob South Lombank Ocean Beach in GTA 6 ($200K In 2 Minutes)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=VGIVUffWV0w",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "The Fastest Way to Rob Lombank Ocean Beach in GTA 6 ($100K In 1 Minute 49 Seconds)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=PFfy6JhngJg",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "The Fastest Way to Rob Fleeca Tequesta in GTA 6 ($100K In 1 Minute 44 Seconds)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=N_5UyrKAGbc",
+     "title": "GTA 6 - Buckingham Windsor Drop Location Guide (Randy's Wish List)",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=QpOeEmOFr0c",
      "official": false,
      "loc": true
     }
    ]
   },
   {
-   "id": "d27e98979a",
-   "key": "janjakgaragerobberykeyvaluables",
-   "subject": "Janjak's Garage Robbery Key Valuables",
+   "id": "d2c0bef880",
+   "key": "1010murals",
+   "subject": "1010 Murals",
+   "topic": "veiculo",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GamesRadar+",
+     "title": "Where to find the 1010 Murals in GTA 6 to get a unique Grotti Cheetah and free garage",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acFBPYWVFc0lBQ2s3TWY1RjFCT04yaGVWVlc2QzBpRnVUNDV5VnBrOF9wLWxocFJfZUR3VVBRbno2VHd4N0lUVTZiOGYtOGJaS0pkeUdYZXhwdFNkUFgwNXNabU1hZ1hTTFptRU5PV3NTdUhiR0gw?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - All 1010 Murals Locations",
+     "channel": "PowerPyx",
+     "url": "https://www.youtube.com/watch?v=mu_VCQKeXvM",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "5115f9cbab",
+   "key": "sabershippingyardrobberykeyvaluables",
+   "subject": "Saber Shipping Yard Robbery Key Valuables",
    "topic": "lugar",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
      "site": "Mobalytics",
-     "title": "All Janjak's Garage Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONVAtMnhLdEdVakdPUW5mdEhFRGF0c25VdTgxUnJaTXphV25DM3hZX0gzSmo3OFFWRnhCc05oSFB0aG53ZUgyVnRoT3R5bUZFWHV1V3N1LWJ3blROT08xRmV6eDRuYk95NzJxQXVBYUg2OElHaU9BQnJLdGlZbThUVEoxQU85Zw?oc=5",
-     "date": "2026-12-03"
+     "title": "All Saber Shipping Yard Robbery Key Valuables Locations - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3RLNDU1NEJBdU1iS0xxQldkNUN3OFlVR1RMTHVLMUxoX3NHbUo2QllkbnJrVGZ1NDRRX21YcDBDQUNQWE9ZSGlaSWY5NXVTWFBxaGV1TU9YaDlUbUpSa2dHMkU4Q29oWHZYaDNNdFBjbW9EbHZCMC1uLWdFdnpPeEg1ckpkTEhEZ2pDSg?oc=5",
+     "date": "2026-12-04"
     }
    ],
    "videos": []
@@ -1219,48 +1050,34 @@
    ]
   },
   {
-   "id": "5fa3f339c4",
-   "key": "tommyvercetti",
-   "subject": "Tommy Vercetti",
-   "topic": "easter_egg",
+   "id": "3ed5757c51",
+   "key": "34luxurywatch",
+   "subject": "34 Luxury Watch",
+   "topic": "lugar",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-09",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "Mobalytics",
-     "title": "GTA 6 Tommy Vercetti Easter Egg Location and Guide",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWW9rMGVyTTVKXzI5c1RRcDdwcC1GY19PY1ZneFYtdmt1b250aTR1bkl1bTVBblIzaHMwUTNpZk8wNFRrX3p0MlJObXplVUtOLVdQN0hobENIeUFwOTdNa2RzSGhWd1Nsc2h5VGZnMVE4V01JVHpUVnZaZW4zc3hSWExLd1ZmeE9Gc3c?oc=5",
-     "date": "2026-12-03"
+     "site": "space4games",
+     "title": "GTA 6: All 34 Luxury Watch Locations, Safe Codes and Time Cheats",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TklhMWlrTHg0TTNsbEJoRHF0eU1hX3A2U190Q1gxWWlQb1dUX0FzdkFWN3hnb0ZxMjhPd2p2WXNxREU4ZWRFNG4wYWpHYWM1VmZrUWI5cFlFRnVhdG1HX2xFa0tyYW1OVFg2UFQ0djlSX1BZQXc?oc=5",
+     "date": "2026-12-09"
     }
    ],
    "videos": [
     {
-     "title": "GTA 6 How to teleport to Vice City & Play as Tommy Vercetti Easter Egg Guide! #GTA6 #GrandTheftAuto",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=MYnzI5i6O3U",
+     "title": "GTA6 All 34 Luxury Watch Locations INCLUDING Map, Photo and OTHER COLLECTABLES!",
+     "channel": "EPICTREASURE",
+     "url": "https://www.youtube.com/watch?v=8V30xNb7OV0",
      "official": false,
      "loc": true
     },
     {
-     "title": "GTA 6 - Full Teleport To 1980s Vice City Easter Egg Gameplay The Tommy Vercetti Cameo",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=ZgZ0ymulXIc",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "How to Play as Tommy Vercetti in GTA 6 (Vice City Easter Egg Shirt & Bike Guide Secret Location)",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=PjyhEqejWV8",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - The Secret Tommy Vercetti Playable Easter Egg (Vice City Shirt Unlock)",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=4RmZfkI61hw",
+     "title": "How To Find ALL 34 LUXURY WATCH LOCATIONS in GTA 6! (Full Guide)",
+     "channel": "Imack Studios",
+     "url": "https://www.youtube.com/watch?v=ZbCHRYhjU7s",
      "official": false,
      "loc": true
     }
@@ -1286,84 +1103,23 @@
    "videos": []
   },
   {
-   "id": "b4c30bd2b2",
-   "key": "auntieplaceandgetvanessagrowler",
-   "subject": "Auntie's Place and get Vanessa's Growler",
-   "topic": "outro",
+   "id": "fdcd340d18",
+   "key": "goodending",
+   "subject": "Good Ending",
+   "topic": "missao",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "Rock Paper Shotgun",
-     "title": "Where to find Auntie's Place and get Vanessa's Growler in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYnZVZTFsVEdBZldndmNEb2lFck1WXzNYdXhwTWFOdjFkTG1NLVBnaS1RYjJ1UkVkWkx0dEtFeG5CMG84SllfN0VLQjRfX2pZWDh6VTlOQ2VFbDBFcE5PaXhsaWpoZy00TWV5YXd3bFRDQ2p2VFlaMXNfQTBvemE4UC02Ulo?oc=5",
-     "date": "2026-12-03"
+     "site": "DualShockers",
+     "title": "GTA 6: How to Get the Good Ending",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NbV85NDU4d0cxSU5kNFBiNGpXTkFXSEcwc2tSLWlMYjRzQkFaWDB5T3ZPWWt2cEowTTFINDFOQUlRdnVTSE1oOF9uZU9BekZLVFF5Vm5oT0pKeUE?oc=5",
+     "date": "2026-12-06"
     }
    ],
    "videos": []
-  },
-  {
-   "id": "a512081af3",
-   "key": "pegassiinfernusforrandy",
-   "subject": "Pegassi Infernus for Randy",
-   "topic": "veiculo",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "How to find a GTA 6 Pegassi Infernus for Randy",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfeVZsQ1NwUHNVci1ka29QN0RqR3RPYW54Y2xNWTB2T2k3UW1lR3JjRXFnakRIMGtCNUduXzdHeUZyQXBMYjd3R1UyRUlZMWdFMnVCSTh3TXZVZWpTVkU1N0ozczF3VGJwSVdRVzBqMTQ2RFZxY1I4VE90YTRQUQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - How To Steal The Pegassi Infernus For Randy Without Alerting The Police",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=4nT4phngbkU",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "9aea060d03",
-   "key": "karincontender",
-   "subject": "Karin Contender",
-   "topic": "veiculo",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Polygon.com",
-     "title": "Where to find the Karin Contender in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnFCWm1RTVRPZThHcW9KQWNkN3dUdlBIUThxQXZlbzVLX0E5Y3RDYlZUWjB1akp3bFM4b1NwVEtwWlpmcGN5YWwybE50NERVOU52b0FQQlE4cy1EZ0F3WVpoLTlwR1YwcWt6TWZzcUFKUXZZQWpSUVVKU29fOTV4NjlrV04wcjVLcG4ycG1zcw?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to Find SECRET Karin Contender Truck Location in GTA 6 (Easy Steps)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=upqzarCeE_k",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "HOW TO GET THE KARIN CONTENDER LOCATION GTA 6!",
-     "channel": "Imack Studios",
-     "url": "https://www.youtube.com/watch?v=-1K3CqAgRp0",
-     "official": false,
-     "loc": true
-    }
-   ]
   },
   {
    "id": "7544fe53c4",
@@ -1391,25 +1147,6 @@
      "loc": true
     }
    ]
-  },
-  {
-   "id": "c38633c2fb",
-   "key": "arthurmorgancowboyhat",
-   "subject": "Arthur Morgan's Cowboy Hat",
-   "topic": "roupa",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GameTyrant",
-     "title": "Where to Find Arthur Morgan's Cowboy Hat in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk12STZvLXF2ekNxV09XLWZlVkxnZFk3cHRDQ25oMUUyamgwdDJXc2tCdTNCeGhkaUZsbzZyOVRQQVlxYkhRbTBySGNLY3BQQi02RnJub2dNbVpZTTFocnVzNGxXdzBTYWdLV1ZPeE5XcmFpVGh2em5mV3ZMRFJkMDl3?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "a9c2785818",
@@ -1456,25 +1193,6 @@
      "loc": true
     }
    ]
-  },
-  {
-   "id": "cd7e4cc688",
-   "key": "1010muralssnapmaticpost",
-   "subject": "1010 Murals Snapmatic Post",
-   "topic": "colecionavel",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "How to Unlock the 1010 Murals Snapmatic Post in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUHF2dzRZUTMtRENNaEJEdGJsMWxHNS1lNHZER01fVEVxX0hFQVZ4MWZ6M2xQcUtSVU9ueVRMaVE3T3Brd1ExZmNaTUZKVy1NOHIyX25McElZSjZHanpZNW1FaEVPbjl1QkNaODdYcVNFbDRFRkJuLUU1T0V6c0l2Q1l4SXRjZw?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "2a24137204",
@@ -1529,25 +1247,6 @@
      "loc": true
     }
    ]
-  },
-  {
-   "id": "8998cf4dd5",
-   "key": "paulwalkergreenmitsubishieclipse",
-   "subject": "Paul Walker's Green Mitsubishi Eclipse",
-   "topic": "outro",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "How to Get Paul Walker's Green Mitsubishi Eclipse in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JYzV3TTFqeWtuVlJUd2x5VW1DU29MN0NlZlktb3ZjWWx5ZEJjSS1IMjhXbjdRb1lDa3pKUkxHMmo0Ty05X1NtREVkMEwtUVBzWlVsMlN5T2pYdTNTQ2t1T3ZiNnQ0dW80VEc2aTJuNHd1TXJnekNqdmpSUlY?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "f9a0ff596c",
@@ -1683,73 +1382,6 @@
    "videos": []
   },
   {
-   "id": "8129077ab1",
-   "key": "magazinestyle",
-   "subject": "Magazine Style",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Push Square",
-     "title": "GTA 6: All Magazine Style Locations",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbS16cGZwcXotdVBsU01NSmVDajFJcjZRZWo5d0dDUFE5WEc2U3hWRm9iV0JjeVE2amQyZllNZ3Z2UVMxS2dKMEgtVjFOalJ0ckMzZ3B0OEpxLThoajdocFdZQXByczdEalBaamNueWsxQQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "All 15 Lucia's Magazine Style Locations in GTA 6",
-     "channel": "JFL VIDEOS",
-     "url": "https://www.youtube.com/watch?v=gEecx8h6LTM",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "All 13 Jason's Magazine Style Locations in GTA 6",
-     "channel": "JFL VIDEOS",
-     "url": "https://www.youtube.com/watch?v=jmiT3mevv98",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - All Jason's Magazine Styles Locations Guide (Unlock Facial Hair & Hairstyles)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=pvjbP5wPoDs",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - All Lucia's Magazine Styles Locations Guide (Unlock Makeup & Hairstyles)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=pesPYIHWITw",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "af62bc07fa",
-   "key": "jasonvapidganadoback",
-   "subject": "Jason's Vapid Ganado Back",
-   "topic": "veiculo",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "destroy all fanboys!",
-     "title": "GTA 6: How to Get Jason's Vapid Ganado Back",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN2xmRVYtd3lma0lFU05vVzh5WUxFMjJSejcxQVk0SUZ3LTNNcTBGaGd2c0JsWlRBMFNVcXV3SnB4cWgzTVZVaklmQXkxQnBXc2xPcEJTOWJyR1VJZ2VXLS1yeXhJcmtFclJMZUN1X1F6eFN6VTNRLUxqemt3RVRyQXlVM0pXOXZxcXZVcXBQSXhteEE?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "58bfa8cb31",
    "key": "15wreck",
    "subject": "15 Wreck",
@@ -1764,44 +1396,6 @@
      "title": "GTA 6 Wyman's Classic Cars Guide Reveals All 15 Wreck Locations and Five Unlockable Vehicles",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDdOcVdfU3F2cVFnQjdGdGoxeDR3bEZleWg0R1d4c05oNUZyX0NCal9ROXNFT1hsNksxSDRJM09PUjg5ZGtfUTlrdEtCVkoxbS0zdE9FSVdnZDhieWhoYlQzRWFTNllkTi1COG5JSmtKOWsxV1ZpaTl3UFVtV21OQWlGbFpMVmxBX1pyX1VhZW5Ja2ZwYzhWY3AyWG1pVFdtQ0V1b0VWNWpzNGNwN0RLeFFPZHU1VUlD?oc=5",
      "date": "2026-12-10"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "0e47537851",
-   "key": "tonymontanashirtand",
-   "subject": "Tony Montana shirt and car",
-   "topic": "veiculo",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "How to get Tony Montana shirt and car in GTA 6 (Scarface easter egg location)",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWhDd3VGandZdEVvU3VFVUJYN2d3eS15S2JfZ2lBSVJjVlY5X0ZLVTZyTF9KdUxCb3JMZk1GRDd4V0VsT2F0TEdjd2xxYlFkS2xLSF9UcE5nU1drcExtZG1LeFBMbG5vSGU1ZmlzNzdsdzREQ1RGektlcVBESUJsdzR6azQyVzUwZVBFdm42ZDNUWFRIelgxVWtzRE9Gdw?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "18025c7f9b",
-   "key": "itforbrethuntingquest",
-   "subject": "It for Bret's Hunting Quest",
-   "topic": "missao",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "Nile Monitor GTA 6 Location – Where to Find It for Bret’s Hunting Quest",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PMXQwd1kyZnU3RHFzNTJ5eHZHUklQV243d2JBVW12RzhDZzlNSDVYcl8yNDlFaDFoZW9MNVdpVHZiOEJOZEZkN21qMVFCcmxVdzRndjRKTU94NjVrSkpwa2RyZGNqUEFaVnMxVg?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": []
@@ -1824,321 +1418,6 @@
     }
    ],
    "videos": []
-  },
-  {
-   "id": "e309a6d4bc",
-   "key": "iatedestemidodocartel",
-   "subject": "Iate Destemido do cartel",
-   "topic": "outro",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "República DG",
-     "title": "GTA 6 – Onde encontrar o Iate Destemido do cartel",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHo1b21mR05zWFYzZ3ZiMkl5UnJ4NW5BVFZBN2xacllYQmY0WFlOS0RINlAxVF9ldkE0azQ4OWM2RzNlSHhpVmVwOXVPY25XemhNMkplWHpTOWpjTHFnTnVRVjFDNWNxRnF1NFp5VlZKSm92azA3LVVNbzVpcG1OTQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "b251566ddb",
-   "key": "11animaleslegendariosde",
-   "subject": "11 animales legendarios de",
-   "topic": "outro",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Hobbyconsolas",
-     "title": "Dónde encontrar los 11 animales legendarios de GTA 6: localización y recompensas que puedes ganar",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRTBBT2tIQ0p3X3duak9vbmctMlR3UWdDSTZfYUt4VjRBeC1FWDFxZUFZRDQzRzBCaU9DeC1HenV6M3o1MGtYMTh4VnVvOEUwV3RqYzY1dnZTSTVLdkJpZE4tSlc3UU9PdGNJTm1Mc25tU0doTTFSaTlmUTd3VTBLUDMwWTZVT01uZERRc3JXZVNnS2dxR1N0RU96TXBnX0RCVWUzVnR0WWwtaEtyTGdhYWZGYmVoYjhyQkxIWGNnWjUyNkZyWDQ2cHZOQTRhczZGUEJfd1VEYWVnUzMxV09JWlVn?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "faa6da0718",
-   "key": "77chopperstandout",
-   "subject": "7/7 Chopper - Standout Vehicle",
-   "topic": "veiculo",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · Trophy Tom",
-     "title": "GTA 6 - All 7/7 Chopper - Standout Vehicle Locations",
-     "url": "https://www.youtube.com/watch?v=JbosGQpLyWI",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All 7/7 Chopper - Standout Vehicle Locations",
-     "channel": "Trophy Tom",
-     "url": "https://www.youtube.com/watch?v=JbosGQpLyWI",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "d22b08b9e7",
-   "key": "17watchesforjason",
-   "subject": "17 watches for Jason",
-   "topic": "outro",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · Misleading",
-     "title": "How to find all 17 watches for Jason in GTA 6 ⌚",
-     "url": "https://www.youtube.com/watch?v=IqH8bPx2g3A",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to find all 17 watches for Jason in GTA 6 ⌚",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=IqH8bPx2g3A",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "fbcef41498",
-   "key": "17watchesforlucia",
-   "subject": "17 watches for Lucia",
-   "topic": "outro",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · Misleading",
-     "title": "How to find all 17 watches for Lucia in GTA 6 ⌚",
-     "url": "https://www.youtube.com/watch?v=yDI-5l54N9o",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to find all 17 watches for Lucia in GTA 6 ⌚",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=yDI-5l54N9o",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "21906ad532",
-   "key": "rarecustomprogenemerus",
-   "subject": "RARE Custom Progen Emerus",
-   "topic": "lugar",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How to Get the RARE Custom Progen Emerus Location in GTA 6! (EASY STEPS)",
-     "url": "https://www.youtube.com/watch?v=IgZRMb8rSt0",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to Get the RARE Custom Progen Emerus Location in GTA 6! (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=IgZRMb8rSt0",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "3be4c6a300",
-   "key": "rarecustomgrotticarbonizzare",
-   "subject": "RARE Custom Grotti Carbonizzare",
-   "topic": "veiculo",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How to Get the RARE Custom Grotti Carbonizzare Location in GTA 6! (EASY STEPS)",
-     "url": "https://www.youtube.com/watch?v=f8ZOWQYhL7w",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to Get the RARE Custom Grotti Carbonizzare Location in GTA 6! (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=f8ZOWQYhL7w",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "1cb67ff495",
-   "key": "rarecustompegassitempesta",
-   "subject": "RARE Custom Pegassi Tempesta",
-   "topic": "veiculo",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How to Get the RARE Custom Pegassi Tempesta Location in GTA 6! (EASY STEPS)",
-     "url": "https://www.youtube.com/watch?v=UQrop3yi29s",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to Get the RARE Custom Pegassi Tempesta Location in GTA 6! (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=UQrop3yi29s",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "419e5cdc94",
-   "key": "getkilltelligencetshirt",
-   "subject": "& Get Killtelligence T-Shirt",
-   "topic": "roupa",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How to Unlock & Get Killtelligence T-Shirt in GTA 6 (EASY STEPS)",
-     "url": "https://www.youtube.com/watch?v=54ItMznUdL8",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to Unlock & Get Killtelligence T-Shirt in GTA 6 (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=54ItMznUdL8",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "10ad7fffb4",
-   "key": "gulfcoastboxturtle",
-   "subject": "Gulf Coast Box Turtle",
-   "topic": "lugar",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How & Where to Find Gulf Coast Box Turtle Location in GTA 6 (EASY STEPS)",
-     "url": "https://www.youtube.com/watch?v=fVqT3VLK1Ok",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How & Where to Find Gulf Coast Box Turtle Location in GTA 6 (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=fVqT3VLK1Ok",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "909cf235a5",
-   "key": "bretturtleshellsandiguanagenesmission",
-   "subject": "Bret's Turtle Shells and Iguana Genes Mission",
-   "topic": "missao",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How to Complete Bret's Turtle Shells and Iguana Genes Mission in GTA 6 (ALL 3 Animal Locations)",
-     "url": "https://www.youtube.com/watch?v=joSjF-SyLIc",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How to Complete Bret's Turtle Shells and Iguana Genes Mission in GTA 6 (ALL 3 Animal Locations)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=joSjF-SyLIc",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "fd6586b7cf",
-   "key": "westernnightblade",
-   "subject": "- Western Nightblade",
-   "topic": "veiculo",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · HarryNinetyFour",
-     "title": "GTA 6 - Western Nightblade Location Guide (Steal Vehicles for Moses)",
-     "url": "https://www.youtube.com/watch?v=epbCUFIv23I",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - Western Nightblade Location Guide (Steal Vehicles for Moses)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=epbCUFIv23I",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "How To Get The WESTERN NIGHTBLADE In GTA 6",
-     "channel": "How to Everything",
-     "url": "https://www.youtube.com/watch?v=-WJsISO3Eg0",
-     "official": false,
-     "loc": true
-    }
-   ]
   },
   {
    "id": "3c812ea9e2",
@@ -2192,333 +1471,6 @@
     }
    ],
    "videos": []
-  },
-  {
-   "id": "92b5d1b2ed",
-   "key": "ofbestcarsingame",
-   "subject": "of the Best Cars in the Game",
-   "topic": "veiculo",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "Ocelot Jugular GTA 6 Location – Where to Find One of the Best Cars in the Game",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84bkRGMDBYcmdVVHk3NFp5cW1oN2NNM0Z4Z2ExS2hUSkxnYUx0TEZFUHFVUEhRU0owVzRlMTJuSnUxTktPX2hLSzZVbVVwUFlOVmQ4b0ZjVUVSOEFrSG5TWHpZY25WMFNKWDBfTlBISQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "0b30a92138",
-   "key": "offroadtruck",
-   "subject": "Off-Road Truck",
-   "topic": "lugar",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "Truth and Justice Caracara GTA 6 Location – Where to Find the Best Off-Road Truck",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KZnZsUDRFaTR4YlFuS2lEMmo4YzNFSkU4aGlJelhNQlVqLUhIajJuMkxmYl9ReXN0Y2doV01fNmVGbGhxNXNQUTBfVjB5ckJtX2U2Y0xjLVl6TGlvSjRaeEFoX0pCQWVpR0hOamg4eGVoM2c2NzZZcmk4eWpIMzg?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "a302b84ac8",
-   "key": "makeupmagazine",
-   "subject": "makeup magazine",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Polygon.com",
-     "title": "All makeup magazine locations for Lucia in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1maGl6NFVYTklIcEgzTTRHeklva2RFLUl3OURPejhycmZkMFJ3MG9tMDdrNFIxMmZzSzU2dnZscnZ5RmVsa1NvN1lDa2hjSnJTN01PUFJNNjJZV0dvMjVaX2Q2NG5vYkRmNDBsQUdTRU10cXd3?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "1dec364989",
-   "key": "themforfree",
-   "subject": "them for free",
-   "topic": "arma",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Eurogamer.net",
-     "title": "GTA 6 best guns and where to find them for free",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IWTFXUC1zZHhKaDR2SXRwWkFOYWVVaVRDQmRRVFpfZ3loT3Vyck16VDF4VzExaEJ3aHNSc2VFN2d1dktmeXFhRGZ6MmJSLTFMYjY4cjF5Smp3VldkbVRQVlV2YVNqUQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "f6a08bce2a",
-   "key": "10acrossleonida",
-   "subject": "10 Across Leonida",
-   "topic": "lugar",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "HotCars",
-     "title": "GTA 6 Hot Rod Locations: Where To Find All 10 Across Leonida",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVktQWnNPRFlMTGxiY2pCY1lMOHhOaTJ5Q1FJbFUydlh1TUoxd1d6V0g5TVpIYmJXVWFyaF9uUjJBWG1vTmtFaEIyLWxsRG8xR3IwMGZVREYxQmV4?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "0505f07781",
-   "key": "hurricanesthunderstormsrain",
-   "subject": "Hurricanes, Thunderstorms & Rain",
-   "topic": "outro",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Insider Gaming",
-     "title": "How to Get Hurricanes, Thunderstorms & Rain in GTA 6—All Weather Conditions, Explained",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hY1NaYXF0QzN6bUE2NldTS1RUS0FPV0M0RDB2VEV5Ui1iS3FYdjVlSlhMdFRqSHNIWmQ0dGswTWlhN29nXzRvdmx2bklwdmFVLVNyU3J0UjB6cVdoTHdDVVFpV0RtR2FNMUE?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "a36ecb6912",
-   "key": "13sportscars",
-   "subject": "13 Sports Cars",
-   "topic": "veiculo",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "How to get all 13 Sports Cars in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZczUtcDI2YkwwSmM3aFhxNXlwSnBEbDZKN1NQZERBVk8yWFQyLV9ZZk4zVTVVZENNVEJEQmJqeno4aW82dlRGWlM0TEdPNGwwSzFnS1VxTUs0bnNHMDY0?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "2fed58208c",
-   "key": "furrymission",
-   "subject": "Furry mission",
-   "topic": "missao",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Radio Times",
-     "title": "How to start the GTA 6 Furry mission explained",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeWlhT1NGcDYycVIzdGtyWDVMRzlMaWZDX3VZUll6cTZGZmc1Vld3NWQ5SUZWNnJMYUwtaXNOTFFfVjRaZHd2YjBORFd1cEJnZzQ4UFlqS29xQ2N2VW9iVDVPZlRheUJ5anpLbTlLWFBROVA0LXYyZXpWWGxpRGdHVg?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - The FURRY MANHUNT Random Event (Night, Lucia)",
-     "channel": "How to Everything",
-     "url": "https://www.youtube.com/watch?v=Wy58xy7nLXs",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 Lets You Rescue Furries From the Police | Random Furry Encounter 4K",
-     "channel": "IGN",
-     "url": "https://www.youtube.com/watch?v=KemsW4_lzDs",
-     "official": false,
-     "loc": false
-    },
-    {
-     "title": "GTA 6 Lets You Rescue Furries From the Police | Random Furry Encounter 4K",
-     "channel": "IGN Guides",
-     "url": "https://www.youtube.com/watch?v=7LEXzKB2wV0",
-     "official": false,
-     "loc": false
-    },
-    {
-     "title": "SonicFox and other real-life Furries have responded to the Furry storyline in GTA 6. #gta6 #furry",
-     "channel": "IGN",
-     "url": "https://www.youtube.com/watch?v=TVVpjTesZ6U",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "9628b2993d",
-   "key": "san4sanrobbery",
-   "subject": "San4San Robbery",
-   "topic": "lugar",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "KeenGamer",
-     "title": "GTA 6: All San4San Robbery Locations, Safe Codes, and Loot",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0NsWkhWMWJwVFk3anJaNk9fUDlqOTA1VWNTMnMxNGItM1pKTTBKb0JWRmsyY0VSS3J4ZUNnby1kUV91N3BKNEJ5Y1FhZGlrNjZvTUUzeHRCOUsxRXREQWVnT1FkRzlUWW43Uzc2MFkyZ0RlNWhoOU0yLTNYZHpzV3hHZ2dMQ2VUMDNpbzZCOHpmTWN1Z1BvUDMyNzFyTkk?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "11be0f6f11",
-   "key": "jasonvapidganadoafterchapter1",
-   "subject": "Jason's Vapid Ganado After Chapter 1",
-   "topic": "veiculo",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "TheGamer",
-     "title": "Grand Theft Auto 6: How To Get Jason's Vapid Ganado After Chapter 1",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTk5qWFRncW5fc2ZpQi1yQmJFQzZwUmI5V1Z6YkUySDV6LUUwUk5zSEtzYlJFWm5Xb2dCby1zU3hQWkJfY1o2ZzBXbFRGUWdXaVRyQVo2cXJTMkxrU3Z6cHc4cmpveGJxNUxNMm91dnc0eGxqOXBRUllQS254SzdZbC1iaExBQmRSSEJhQ0FqVFNXQWlXcGI2WUlORHY3dw?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "0d2e9f33f1",
-   "key": "laperletraphouseillegaloperation",
-   "subject": "La Perle Trap House Illegal Operation",
-   "topic": "lugar",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "KeenGamer",
-     "title": "GTA 6 – How to Complete La Perle Trap House Illegal Operation",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXdmbkdrZUQwSkhFSENxaDd5aTdoVmJRbl90TFhjS0JjbnlPQ29OR18tVmR5SXBVczFEbFcwN0RGTk5wME5vb01QZTJzWmxiSmh2ZVJfYVg2U0lEUzVaMUNhb29FekxJaWZpM0p1N3NZV0ItNDNuNkNoMG8yUDBiYVltZWJTZlpuMkFDSmxSTjZkSmVuVElVUURmU2N3RzNHQjdpMA?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6: La Perle Trap House | Illegal Operation Walkthrough & All Key Valuables",
-     "channel": "IGN Guides",
-     "url": "https://www.youtube.com/watch?v=1PGx848-H40",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "52d48236b6",
-   "key": "findcarsforwyman",
-   "subject": "Find Cars for Wyman",
-   "topic": "veiculo",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · PowerPyx",
-     "title": "GTA 6 - All Find Cars for Wyman Locations (Transgressor, Riata, Mamba, Reynolds, Deviant)",
-     "url": "https://www.youtube.com/watch?v=KZVy8tMgLyo",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All Find Cars for Wyman Locations (Transgressor, Riata, Mamba, Reynolds, Deviant)",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=KZVy8tMgLyo",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "228ea12983",
-   "key": "53magazine",
-   "subject": "53 Magazine",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · JFL VIDEOS",
-     "title": "All 53 Magazine Locations in GTA 6",
-     "url": "https://www.youtube.com/watch?v=iV9izRRnV6g",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "All 53 Magazine Locations in GTA 6",
-     "channel": "JFL VIDEOS",
-     "url": "https://www.youtube.com/watch?v=iV9izRRnV6g",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "25ae98d5f4",
-   "key": "blackhoodieforjasongta6gtavi",
-   "subject": "BLACK HOODIE For Jason #GTA6 #GTAVI",
-   "topic": "outro",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · EPICTREASURE",
-     "title": "GTA 6 HOW TO GET THIS BLACK HOODIE For Jason #GTA6 #GTAVI",
-     "url": "https://www.youtube.com/watch?v=LuuxABk8ZPU",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 HOW TO GET THIS BLACK HOODIE For Jason #GTA6 #GTAVI",
-     "channel": "EPICTREASURE",
-     "url": "https://www.youtube.com/watch?v=LuuxABk8ZPU",
-     "official": false,
-     "loc": true
-    }
-   ]
   },
   {
    "id": "feb051e448",
@@ -2885,33 +1837,6 @@
    ]
   },
   {
-   "id": "ed3f9d1f88",
-   "key": "luciabunnypajamasunlockhurricanes",
-   "subject": "Lucia's Bunny Pajamas & Unlock Hurricanes",
-   "topic": "outro",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · LunarGaming",
-     "title": "GTA 6 - How To Get Lucia's Bunny Pajamas & Unlock Hurricanes",
-     "url": "https://www.youtube.com/watch?v=CTPHg-W02Cc",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - How To Get Lucia's Bunny Pajamas & Unlock Hurricanes",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=CTPHg-W02Cc",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "aa36e816bc",
    "key": "mylittle",
    "subject": "My Little",
@@ -2950,6 +1875,25 @@
    "videos": []
   },
   {
+   "id": "d7b7b7a00b",
+   "key": "serialkillerghost",
+   "subject": "Serial Killer's ghost",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-04",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "escorenews.com",
+     "title": "How to find Serial Killer's ghost in GTA 6. Location and how to trigger Alvan's Easter egg scene in GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDNWNWIxYzM1S1c1b2RKWjB1SVdXTVlxaUlIbFNWektuaDVOZ3AwM2NkcVRWVXM2QkNqN0pUbUVvSXN6QnB4MkJQa0xjd3NqSnRPMnJXRDhFMTUyeVNmZExnbzcxOWJmUE1oSE1PYlFmTEV3NUl4ZWU4eU5WSmo4QkRmeHJHWmhybHZVekduYTZGQWFFUms1S2U2V2pRbkN3bkl0Y3NoajNLLVQ4U3huOHdyeUtjSjFxaTA0d29LRFgxU2FkbHNZRDdLVnJPZHZMRjBEWFNJNm8tQ2Ria1E?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "64d3ae29d4",
    "key": "framptonislandsbunkercodehowtoopenbunker",
    "subject": "Frampton Islands Bunker Code —  How to open the bunker",
@@ -2982,25 +1926,6 @@
      "site": "Insider Gaming",
      "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16b3h5Ym1RZE5aZzg1VDYwaE9oUnJlMUt0S1gwdnNNZEs4V2ZEVHZ5dmRZVEFfb2Z0M2d0R0VzNGdlSVVjQUxhaDRpUkxKeS00d3Juc0FHTS1jNUFQMmRadE93dWs?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "d7b7b7a00b",
-   "key": "serialkillerghost",
-   "subject": "Serial Killer's ghost",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "escorenews.com",
-     "title": "How to find Serial Killer's ghost in GTA 6. Location and how to trigger Alvan's Easter egg scene in GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDNWNWIxYzM1S1c1b2RKWjB1SVdXTVlxaUlIbFNWektuaDVOZ3AwM2NkcVRWVXM2QkNqN0pUbUVvSXN6QnB4MkJQa0xjd3NqSnRPMnJXRDhFMTUyeVNmZExnbzcxOWJmUE1oSE1PYlFmTEV3NUl4ZWU4eU5WSmo4QkRmeHJHWmhybHZVekduYTZGQWFFUms1S2U2V2pRbkN3bkl0Y3NoajNLLVQ4U3huOHdyeUtjSjFxaTA0d29LRFgxU2FkbHNZRDdLVnJPZHZMRjBEWFNJNm8tQ2Ria1E?oc=5",
      "date": "2026-12-04"
     }
    ],
@@ -3200,97 +2125,6 @@
    "videos": []
   },
   {
-   "id": "fbcf81f12d",
-   "key": "jasonganadogarageforfree",
-   "subject": "Jason's Ganado Car & Garage for Free",
-   "topic": "veiculo",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "How to Unlock Jason's Ganado Car & Garage for Free in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVNsOElFRF9Tb0VNZDgtQkdnaWJRRnJ6aVBYUnRmdzJqNndocUt5cUU4RmVIU0dvZFg1TTNQNFJab3JHS0Q2Q0tmZDNFc3Ezb2dseUpxNnF0MzdObXY0QlYtaHc2WVV4T3NWbkFybmNVVXhpT3dPMkluZDRXVnBJR3RnMUdaaTJT?oc=5",
-     "date": "2026-12-05"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "5f654afe74",
-   "key": "chaseelfurro",
-   "subject": "Chase el furro",
-   "topic": "outro",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Diario AS",
-     "title": "Dónde encontrar a Chase el furro en GTA 6: guía del encuentro aleatorio y cómo conseguir su arma única",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNGR4eFNhR2Jvcm9oa0hxOWlIbWNSVWk3a2s4dml5Sm9VYjVEV3l5TWhJNzZtWF9WRmQwQUc1VDNJVkl5V3lrWUZtdm55eFBBb21Lbmdva2Z2alJ4dDdTSTNLSEc3cE9rZmRwSDBBcTJhOUhjYkFTRElBeENnR1pueUx4Tkg3Z0dfSjRvVXY3TFVDRkQxVS1XbUlvdjR5M0F0ZGRhTlU3Q0RVdDk4WHhHMF9XUFY1MkthZGVvRUpDclRnRWZ6YVJ4WmNJTlF0SFVyWlVuWGhSeGlEeFAyelk0QlA4X19Jd9IB-gFBVV95cUxQVkFwV0ZjVGhkLU53MldRNF9XWkNvYzl6djIwV1lycElpV2RSS0JIOFhraDVhdW00TnVleS15aWxSZlI1TGtIeVJEdm4yNWtCS0kxbkYtajFzcnJia1RFTUQ0LVZxX3ROYzNjaUtYNTZocl9qelRNSzRLV3lkWmJoRXlrWVZEOGlOMmp6QkZHdDR2OE1SRXpaR3VCWXMzSUtaYXNaTTJZaVJvYWpLSEM4UzlIcDk4OVFnMnZQOUhoSDItYmlhb1N3dWstdVV5NWxVUFJyYUpLcUwtNFhFSUROWVVIUEdUYUlpdFZSeDBDd3V5eVVjUUlIOFl3?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "3176bf18eb",
-   "key": "perfectheist",
-   "subject": "Perfect Heist",
-   "topic": "missao",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "How To Do A Perfect Heist in GTA 6 - IGN",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmNyLWhUU1lJam5tajJZYUNPWVZqa2lxWHlQREFlelFBSy1WRjNNaXNLcmtLbHRKaXBDaTNiV0ZzNUFyTkROaG81OTM5aURGZHZUV3E4LVZsakRCSUxhenNyZGJ3aGM3OXNJelRhTnFVRjlLdUpSeXk5U214UjljRzNyb0g4RXFSRDdBOG5uaDl4VE1rRTN0T255dw?oc=5",
-     "date": "2026-12-05"
-    }
-   ],
-   "videos": [
-    {
-     "title": "Go through the back door! Here's how to pull off the perfect heist in GTA 6! #gta6 #bank #ign",
-     "channel": "IGN",
-     "url": "https://www.youtube.com/watch?v=HVxn_RlsQHA",
-     "official": false,
-     "loc": false
-    },
-    {
-     "title": "You Can Actually Save Nicole & Raul If You Pull Off The Perfect Heist In GTA 6! (Alternative Ending)",
-     "channel": "MrBossFTW",
-     "url": "https://www.youtube.com/watch?v=i21HqYrUKkk",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "8645c3a73b",
-   "key": "variouschapter3finalmissionendings",
-   "subject": "Various Chapter 3 Final Mission Endings",
-   "topic": "missao",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IGN Nordic",
-     "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPelJhVmNVR2t4Y2ljNmNwNXl5V29ma1ZmRUZNV0J0Z3JwZmpicXFvUVNZQ0xLU095X3JpbEdsaHVSazU0ZVJtOTJzMVNraHV4TzBCNUlIUUFjUV9sbUpMa0g4b2ZWSXk5dUxtaFl0RWQwdkx6Nm1IOHJUSURrWWJIZ2pybWV2anA3TWNCSWpVUERsN045UnNYRlgyQWJXN19YNUtsM0hyWUljemdhRU04X0JXdVZBYkdmbDBCMkw5Szl2TWhxdjZNcURXYWlsdWI1ZnJZNnkzSEowY2dRVG9DOVNkVzA?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "fce6609ff0",
    "key": "matchingtattoosforluciaandjason",
    "subject": "matching tattoos for Lucia and Jason",
@@ -3310,19 +2144,38 @@
    "videos": []
   },
   {
-   "id": "d3570ff412",
-   "key": "catalinanumber",
-   "subject": "Catalina's number",
-   "topic": "atividade",
+   "id": "fbcf81f12d",
+   "key": "jasonganadogarageforfree",
+   "subject": "Jason's Ganado Car & Garage for Free",
+   "topic": "veiculo",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Mobalytics",
+     "title": "How to Unlock Jason's Ganado Car & Garage for Free in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVNsOElFRF9Tb0VNZDgtQkdnaWJRRnJ6aVBYUnRmdzJqNndocUt5cUU4RmVIU0dvZFg1TTNQNFJab3JHS0Q2Q0tmZDNFc3Ezb2dseUpxNnF0MzdObXY0QlYtaHc2WVV4T3NWbkFybmNVVXhpT3dPMkluZDRXVnBJR3RnMUdaaTJT?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "8645c3a73b",
+   "key": "variouschapter3finalmissionendings",
+   "subject": "Various Chapter 3 Final Mission Endings",
+   "topic": "missao",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-04",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "escorenews.com",
-     "title": "Can you date or cheat with Gym Girl in GTA 6. How to get Catalina's number in GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2VCNEhMaVRDbW1mQ1BrR3NCMm9IbnhqaDRUbVJqdHZpMUlraUNCVENDMzVnMGIwbGlJYmFGczQ5N1JOZ0hfaUlkV2ZiUk1MTDYwTF81Nkx5cWhOWG5LZm9JZ1BiM2FaaEJCUGd4LTBybEVsYkYtejVsVDdya0F4ek14Slp2eXJBSkluNmY5WEZXSzhHbDViRnlYRGlQRS01T0Etckw1ZXR4N2tQR3ZBOGdwMW45RVNiUnJxT2dncF8?oc=5",
+     "site": "IGN",
+     "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYUM4d3ZSYlZoWnlWdF83VFFOSGNZVjJBc0xQcFQxS2ZqWVJjd2pnMzVtSWFuMXBEbU9jWlNVUk03SXdEMWhSeXhxU3FJU0hnVFRmbWkyMHd6RUtIbVJnUTg5NzlxZWZRdEpTM04ySDh2THFEcTV2dWVsT1BmS0VFXy1zdGZpQUZqbGFaY19vREV3azZOc2F2dFBManAzQmFWNWlSS054ZWZJS1FvcWZEVjQ1a0h5STJMUXJuclh6UHE1V240eXlKYlFnU0pEeE5RLWc5Zm5vaHlKZmRlazktTGcwUQ?oc=5",
      "date": "2026-12-04"
     }
    ],
@@ -3342,6 +2195,25 @@
      "site": "KeenGamer",
      "title": "GTA 6: All M7 Robbery Locations, Safe Code, and Loot",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbU5sdUF6d25TU2x5Y1lmaHhhcnhHWFBWTU83aGRGU1hoZ19lZ3JDeFZVbFBTSkhCUnhJUnFfX3YzTnRBLWdwNExFSWl6T0Q0VmRJd3UteTRCMkR0VlMwVFl2S2QtX193Qm9uSFdWRDctMHRfZ2hfZDRBa0d5NU5TRzNwVmMwb19ibHRRdUhkX19haW1iVFpF?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "5f654afe74",
+   "key": "chaseelfurro",
+   "subject": "Chase el furro",
+   "topic": "outro",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-04",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Diario AS",
+     "title": "Dónde encontrar a Chase el furro en GTA 6: guía del encuentro aleatorio y cómo conseguir su arma única",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNGR4eFNhR2Jvcm9oa0hxOWlIbWNSVWk3a2s4dml5Sm9VYjVEV3l5TWhJNzZtWF9WRmQwQUc1VDNJVkl5V3lrWUZtdm55eFBBb21Lbmdva2Z2alJ4dDdTSTNLSEc3cE9rZmRwSDBBcTJhOUhjYkFTRElBeENnR1pueUx4Tkg3Z0dfSjRvVXY3TFVDRkQxVS1XbUlvdjR5M0F0ZGRhTlU3Q0RVdDk4WHhHMF9XUFY1MkthZGVvRUpDclRnRWZ6YVJ4WmNJTlF0SFVyWlVuWGhSeGlEeFAyelk0QlA4X19Jd9IB-gFBVV95cUxQVkFwV0ZjVGhkLU53MldRNF9XWkNvYzl6djIwV1lycElpV2RSS0JIOFhraDVhdW00TnVleS15aWxSZlI1TGtIeVJEdm4yNWtCS0kxbkYtajFzcnJia1RFTUQ0LVZxX3ROYzNjaUtYNTZocl9qelRNSzRLV3lkWmJoRXlrWVZEOGlOMmp6QkZHdDR2OE1SRXpaR3VCWXMzSUtaYXNaTTJZaVJvYWpLSEM4UzlIcDk4OVFnMnZQOUhoSDItYmlhb1N3dWstdVV5NWxVUFJyYUpLcUwtNFhFSUROWVVIUEdUYUlpdFZSeDBDd3V5eVVjUUlIOFl3?oc=5",
      "date": "2026-12-04"
     }
    ],
@@ -3704,25 +2576,6 @@
      "loc": true
     }
    ]
-  },
-  {
-   "id": "f3b4c4b590",
-   "key": "robotdoll",
-   "subject": "Robot Doll",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "NoobFeed",
-     "title": "Grand Theft Auto 6 Guide | How to Find Robot Doll Easter Egg",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GWnVmZG9haUhnOFBVYThUM2xuekFhUGhGV3ZBZW03SFpJc1hnZUJHbzc1NGpoZFZDZy05VGFQQ0NlTE9OX25sNjFscUtYbjhSS3JlT2FCMHZUUWV2d2JmeUwyS29ESzFnM3lUUGZR?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "fe6c484542",
@@ -4115,7 +2968,7 @@
      "site": "Push Square",
      "title": "GTA 6: All Bret's Hunting Target Deck Locations",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0FtSFpSNjRIV2xucUlVTUJfS3hxQ3BxQk82UUlETWY3Q3VFMkxTUHIyYW5qU1Y0cl8xTzJkZGFpLWwxWlRtaG12Qks1d3FuaUtvZEM1S19JbHhMdkUyZ3lxckhoNHFFNjF1VC1pVUZvLWFJRmhBdnU4QkFqdWtxZA?oc=5",
-     "date": "2026-12-09"
+     "date": "2026-12-08"
     }
    ],
    "videos": []
@@ -4200,25 +3053,6 @@
      "title": "What is the Best Truck in GTA 6? How to Get The Vapid Truth & Justice Caracara & Where to Find It",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3kwZVFRWkxONnFkN1dNUS0taVVOYTAxaEhOQUlaQk5ia0hGR1NEQWdtMXNjc25ldjFnZDlRREZjQjE3VHVKU0Y5djVQaFAyR1ZWeWg0Y0s3OVJMdWVidEJEdjc1enl2aE1nMUdobnBELXFEZzNvazM4V0VMdGNmaS1RSHlQNUdWRDJwbEo4R3F0b1hBTHhkQUlCbkZXNjlLWEVRMkhTRkhBdmhnelRwTWIwVVdVbTlrRDJ4N2tydUR2Tk9iUFI1WmN3?oc=5",
      "date": "2026-12-06"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "abaacc001f",
-   "key": "m7operations",
-   "subject": "M7 Operations",
-   "topic": "lugar",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "All M7 Operations in GTA 6: Locations, safe codes, and rewards",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWpWdnE0bW1fdTR4X2xhMjVCU3M0OHI4b3BSeUZJZmdrdkpPZnpOcUxWeHl1ajVlQW9WejBGR1JFaEZxcjQ2TGM4MUVzT0dCUnFMRTJ2VUZKUFR0eERHUUZvWW1JLWFCanJuNlRaVWtwRkhYOHhJZHJFaVJsSFBGY1RHOXJ4cFkzYjlSVg?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": []
@@ -4462,7 +3296,7 @@
    "subject": "Permanent Stat Upgrades —",
    "topic": "lugar",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-11",
    "n_sources": 1,
    "in_app": false,
    "sources": [
@@ -4470,7 +3304,7 @@
      "site": "Mobalytics",
      "title": "GTA 6 All Permanent Stat Upgrades: Guide and Locations",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbC1ySVRyTTN3SXFYOEFJamIyYmdQVVIzNkVEbWM4WEY3dUdiWEJ3M3UxcVR3V3NrTk5sODR4dExMUU5hMk5Ga0hnUVczWkk3d3ZYdEtGTkVPS05aTkw5Tmtmal8tSzFPaDliR1d4X08zbnhxWlVyU05iSXQwdUJfSlNubnAtbW8?oc=5",
-     "date": "2026-12-07"
+     "date": "2026-12-11"
     }
    ],
    "videos": [
@@ -4522,25 +3356,6 @@
    "videos": []
   },
   {
-   "id": "fd43932bb8",
-   "key": "transportvehicles",
-   "subject": "6 Transport Vehicles",
-   "topic": "outro",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-07",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "GTA 6: How to get all 6 Transport Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocE5qR3BIQ0hKS24tTEhTWWtLX243Y2FUZDVIQUtMSVdnUkdQUDRSRDdiaXFjTEhJU2RYaDQxMHRlVEY2MF9wZzU3S0c1ZndHNm11anJ6UmVPQWdUTzJHb0EwTnJXTVFq?oc=5",
-     "date": "2026-12-07"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "ef0a4da805",
    "key": "nilemonitors",
    "subject": "Nile monitors",
@@ -4554,6 +3369,25 @@
      "site": "Radio Times",
      "title": "GTA 6 Nile monitor location: Where to find Nile monitors explained",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuRXJScmRlVGVPdDdCd20xazNiZFlMNU9Ydk9FbjVuX1VmUzZNV0NwOXR3c0k5V3JQbEl3VWV3WnRTYVo3MXJBdXdZTTkzb0ZTd0hkbWlfVG9IVnNxY3laOUhGaGI1QnZQd3FIOWFIMnVGVVIwSFIwZG4wWGtYdw?oc=5",
+     "date": "2026-12-07"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "fd43932bb8",
+   "key": "transportvehicles",
+   "subject": "6 Transport Vehicles",
+   "topic": "outro",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-07",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Rock Paper Shotgun",
+     "title": "GTA 6: How to get all 6 Transport Vehicles",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocE5qR3BIQ0hKS24tTEhTWWtLX243Y2FUZDVIQUtMSVdnUkdQUDRSRDdiaXFjTEhJU2RYaDQxMHRlVEY2MF9wZzU3S0c1ZndHNm11anJ6UmVPQWdUTzJHb0EwTnJXTVFq?oc=5",
      "date": "2026-12-07"
     }
    ],
@@ -4598,25 +3432,6 @@
    "videos": []
   },
   {
-   "id": "d5e0dd50cd",
-   "key": "ghostbustersinchapter2",
-   "subject": "'Ghostbusters' Car In Chapter 2",
-   "topic": "veiculo",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-07",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "ScreenRant",
-     "title": "GTA 6: How To Get The Secret 'Ghostbusters' Car In Chapter 2",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44NkNMWC1UQWRacmtMMkdqR00zdzE3MlUzd1dhTHJwTnl6QUhCY0VOUUJJSXJHUjBzNmdTbGxFazR0VW5NenVrUGdNWVV3NUtIMDZxX2VHck9wamQzYjNUeU1nVF8xdU9GaDh1VFR6a2VDSHJPeFUzSg?oc=5",
-     "date": "2026-12-07"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "65d18da612",
    "key": "14vans",
    "subject": "14 Vans",
@@ -4630,6 +3445,25 @@
      "site": "Rock Paper Shotgun",
      "title": "How to get all 14 Vans in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VUUJ3b3BONTA5RFZNVml3RlBJbEpBWERmMVhJdy1ObVhEcHJJNEZ4Y2pLeTRVdWdqM3BOTklSbVpUTHlBT2IwazJaYm1XbGpvTGN1S1dR?oc=5",
+     "date": "2026-12-07"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "d5e0dd50cd",
+   "key": "ghostbustersinchapter2",
+   "subject": "'Ghostbusters' Car In Chapter 2",
+   "topic": "veiculo",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-07",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "ScreenRant",
+     "title": "GTA 6: How To Get The Secret 'Ghostbusters' Car In Chapter 2",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44NkNMWC1UQWRacmtMMkdqR00zdzE3MlUzd1dhTHJwTnl6QUhCY0VOUUJJSXJHUjBzNmdTbGxFazR0VW5NenVrUGdNWVV3NUtIMDZxX2VHck9wamQzYjNUeU1nVF8xdU9GaDh1VFR6a2VDSHJPeFUzSg?oc=5",
      "date": "2026-12-07"
     }
    ],
@@ -4707,44 +3541,6 @@
      "title": "How to get Franklin's motorcycle in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55RmNhMTNoQ194cUdCeXkyc1hWRUFzYVB5MmpHYV9TY0dlNGN2UURvSEtCclJsRTJXeHZJQjVZM2w5TGFkNDM0TDlqS2VSVXpheW9GcGtESWJQcW1MRUdUdFZrYmpOMmhLZkpCbG96dFNjbVQ3QlE?oc=5",
      "date": "2026-12-07"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "a06e2e9134",
-   "key": "freegnometattoo",
-   "subject": "free Gnome tattoo",
-   "topic": "roupa",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "GTA 6 Gnome village location: How to get free Gnome tattoo",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSUNWWS1MS2tzakhQNlczTXpWdzZOelNmWHNwc3k0OUpvc2lJanVKczVMV0IxR3U4emlDVTdTNTBsQi1hUHdJcXhtU3p3TzRzVld1VUpvMngyejZZTndjTzB3SzBaZW0wdVBsNDZoUWI0WDdlZmJwNDhPdHhabnhSUEp4MkJRbTd4RzdnZHFsSQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "659500c7a8",
-   "key": "chameleonnissanskylinegtr",
-   "subject": "Chameleon Nissan Skyline GT-R",
-   "topic": "veiculo",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "Where to find Chameleon Nissan Skyline GT-R in GTA 6 (Annis Elegy)",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTdoWUpDOXJ6X0hHaC1DcGdXRlFIUWIxX3ZkZXJUSkctS0VHeTR3VnRDUGg4SnhjNVBTOGxoS3VNcHVRMGRWOVRKRWVUNk0wN0dFMmZDXzRLQlh2SjBseThvRkpWUkc5YktXZHoyeS1zcjliWmJzd29BMWxxUGdYVnVLejRFeVRZMzZiOTFoRE1IMFhB?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": []
@@ -5335,6 +4131,25 @@
    "videos": []
   },
   {
+   "id": "85a71b2a9e",
+   "key": "franklinbike",
+   "subject": "Franklin's Bike",
+   "topic": "veiculo",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "KeenGamer",
+     "title": "GTA 6: How to Get Franklin’s Bike",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MenBKbVhwaW9tRjd5dUpEdlVIUXhhV1VNQkZGZktzS1ZxVlN6c1NZeGMzYWo3RXVjX0JmaGF5X3lqemNmd2ZidFBQZkx0bjBSYWYyUUJTNFhHcmh0ZWlXdTVvYm0teTVfQThCU2xQZ1FUMkMtOEU0b0pEQ1VsX3M?oc=5",
+     "date": "2026-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "4698232de3",
    "key": "mostcreepy",
    "subject": "Most Creepy",
@@ -5386,25 +4201,6 @@
      "site": "Radio Times",
      "title": "GTA 6 best trucks: Where to find the best off-road vehicles and 4x4s",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Pb0dBdGc4c1BpYWVOa0QtVnRZdVBzQWZCVkU1cU5qLUFmUXdfTzJDU0JVTjhWMmkxZzRKY29DYnlnVUZ4d01RSkZGS1NDdlJkQXJESnA5RmxwZlZFdkkxSF9sY1NzU2tnUHVlbE5RVXE?oc=5",
-     "date": "2026-12-08"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "0dc254cbde",
-   "key": "eyedwillieautoshop",
-   "subject": "Eyed Willie's Auto Shop",
-   "topic": "outro",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-08",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Eurogamer.net",
-     "title": "Where to find One Eyed Willie's Auto Shop in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zYzkzZlNvb2xwSDg4OUNqc19XczI4eEdPcDAwalJQZ1ZTSWQyQUtrV1ZFX2pMSEJDQms5QzQ2Uy02c2pJNmd0dHZDUE5HQjFnaW5CbVMtVDlDb280MUhpZVZDQnpzZFYt?oc=5",
      "date": "2026-12-08"
     }
    ],
@@ -5487,25 +4283,6 @@
    "videos": []
   },
   {
-   "id": "efe9667988",
-   "key": "truffadeandrewnodethraxandits",
-   "subject": "Truffade Andrew Node's Thrax and its Locations -",
-   "topic": "veiculo",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-08",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "How to Get the Truffade Andrew Node's Thrax and its Locations - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82SjVJdHhTd1pHamgtckk1a2VFMWM0Q0NOaW9rNEZNNUlzYVpwRTNMb3ZWT0J0bWE2Q0R2UnZUbTUzcGE3WDdHQXB5cEQ2a0Z5SmpQdGh2RUxydlZ3V3UxajNCOWU1Z2x0VldMeGl4WQ?oc=5",
-     "date": "2026-12-08"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "8d98d18e57",
    "key": "snapmaticanimals",
    "subject": "Snapmatic Animals",
@@ -5539,25 +4316,6 @@
      "title": "GTA 6: How to Find and Kill Satan",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sWUxsSnoxRkMySXpqUmRrRFRSMnV3MVRYV0h5Qm5FQ3J4RERnT1NLVm05c1FVQUo5bFZjdnJrMFpYSEtsOTN4MDZ0RTZIbXl0NnNLSnBQQlJYbkNlTGFXOFU4Uk1Zem1ubUV6ZEhUbGVHNmpvOGJpVXlIY2c?oc=5",
      "date": "2026-12-08"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "85a71b2a9e",
-   "key": "franklinbike",
-   "subject": "Franklin's Bike",
-   "topic": "veiculo",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "KeenGamer",
-     "title": "GTA 6: How to Get Franklin’s Bike",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MenBKbVhwaW9tRjd5dUpEdlVIUXhhV1VNQkZGZktzS1ZxVlN6c1NZeGMzYWo3RXVjX0JmaGF5X3lqemNmd2ZidFBQZkx0bjBSYWYyUUJTNFhHcmh0ZWlXdTVvYm0teTVfQThCU2xQZ1FUMkMtOEU0b0pEQ1VsX3M?oc=5",
-     "date": "2026-12-09"
     }
    ],
    "videos": []
@@ -5666,44 +4424,6 @@
    "videos": []
   },
   {
-   "id": "ed9f7f7fb6",
-   "key": "stephenkingiconichorror",
-   "subject": "Stephen King's Iconic Horror Car",
-   "topic": "veiculo",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-09",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "GTA 6 Christine Easter Egg – Where to Find Stephen King’s Iconic Horror Car",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeTBSTFQ3eUVtTnVpMFlkeS1PaXZZb0Q0amN1WjN0SmhWTXRnV1hHZnVkR2hnQ3ZFV1BhV1p1cE04dzd4U0Y4Nkx4WGhGYjlZZU1hWUVJcnZYVldXdkdNdEFBSEhuT01BMEUxMzh4TTk0U2ZRSVVhR1EzSVc0SDBqTnVUUTBHOEVjbTROZVREaVJfenFzYW9WVkN2d0pGRWh0d0E1cWJkcDM?oc=5",
-     "date": "2026-12-09"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "f97916df36",
-   "key": "andtriggerscarface",
-   "subject": "and Trigger the Scarface",
-   "topic": "veiculo",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-09",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Insider Gaming",
-     "title": "How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlRPeFkwZGdraE9aQmpIQUtybHlEb2RSUk5kY1U5cGlUNnNpUE1kUEs0QWg1ejN1RnV5TU41NzNXbkp1UWw4dlZCbTNGMHNRV1hxZVFoRVMwY1ROallMaWJwVHpDcWtLWFFqc0lvQ0RBLW02QkdyS3RxZ0tsSERWRURDcUctelVTSUItellKY3NZLWxQcFdNUHNaRGFMcWtWbU5pWU94QjNZYTNCYmhyR3E4R1ZHVWh1U1FjVklPdmt6SGhK?oc=5",
-     "date": "2026-12-09"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "3675c17e9a",
    "key": "craziest",
    "subject": "Craziest",
@@ -5729,6 +4449,44 @@
      "loc": true
     }
    ]
+  },
+  {
+   "id": "f97916df36",
+   "key": "andtriggerscarface",
+   "subject": "and Trigger the Scarface",
+   "topic": "veiculo",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-09",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Insider Gaming",
+     "title": "How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlRPeFkwZGdraE9aQmpIQUtybHlEb2RSUk5kY1U5cGlUNnNpUE1kUEs0QWg1ejN1RnV5TU41NzNXbkp1UWw4dlZCbTNGMHNRV1hxZVFoRVMwY1ROallMaWJwVHpDcWtLWFFqc0lvQ0RBLW02QkdyS3RxZ0tsSERWRURDcUctelVTSUItellKY3NZLWxQcFdNUHNaRGFMcWtWbU5pWU94QjNZYTNCYmhyR3E4R1ZHVWh1U1FjVklPdmt6SGhK?oc=5",
+     "date": "2026-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "ed9f7f7fb6",
+   "key": "stephenkingiconichorror",
+   "subject": "Stephen King's Iconic Horror Car",
+   "topic": "veiculo",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-09",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "VICE",
+     "title": "GTA 6 Christine Easter Egg – Where to Find Stephen King’s Iconic Horror Car",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeTBSTFQ3eUVtTnVpMFlkeS1PaXZZb0Q0amN1WjN0SmhWTXRnV1hHZnVkR2hnQ3ZFV1BhV1p1cE04dzd4U0Y4Nkx4WGhGYjlZZU1hWUVJcnZYVldXdkdNdEFBSEhuT01BMEUxMzh4TTk0U2ZRSVVhR1EzSVc0SDBqTnVUUTBHOEVjbTROZVREaVJfenFzYW9WVkN2d0pGRWh0d0E1cWJkcDM?oc=5",
+     "date": "2026-12-09"
+    }
+   ],
+   "videos": []
   },
   {
    "id": "fc030bbe16",
@@ -5902,25 +4660,6 @@
    "videos": []
   },
   {
-   "id": "12de40752c",
-   "key": "gallivanterballerstdandits",
-   "subject": "Gallivanter Baller ST-D and its Locations -",
-   "topic": "lugar",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-08",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "Where to Find the Gallivanter Baller ST-D and its Locations - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JU2J0SzFycFdsUDhMeXdSN1Frb0F1ZEZXN1ZfbEVwb0QxUzlnbXJRenZIdjlzMU9OanhBWDBUME9hWDMxLVFhVVdHNG9RT3BIcmZwTFN3?oc=5",
-     "date": "2026-12-08"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "fa43ed2211",
    "key": "ufoquestline",
    "subject": "UFO Questline",
@@ -5940,25 +4679,6 @@
    "videos": []
   },
   {
-   "id": "c7b9ed566e",
-   "key": "satireinpostsatireworld",
-   "subject": "satire in a post-satire world",
-   "topic": "outro",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Yahoo Tech",
-     "title": "Rockstar wanted GTA 6 \"to be funny,\" but had to work out \"how to find satire in a post-satire world\"",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDNFM0ZwRVRqNUdfaDZPMTItUXU2NXVnR2pRLTJEUElnTXctcXhjTzJCU1NpX2RBb002R2s0Y3hRUmFFaVZDck0wcmw2THRTQjNUdTdTRjZidVd1T2ZGVkdSSThTTXp4MXVjZlVEcy1FRVd1dDdvVWs1TGhMU0s3ZlVWanl5UmFz?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "d302d5c05f",
    "key": "beastchinobulletproof",
    "subject": "Beast Chino Bulletproof Car",
@@ -5973,25 +4693,6 @@
      "title": "How to get Beast Chino Bulletproof Car GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pb3ZtZVNqakpyM1I2MHBZSEQ0d0I2TUkwUFRuU29DRXNZWHhpa1RwdnQ5UnJsOVBhU01OeXhqeWpVUQ?oc=5",
      "date": "2026-12-09"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "f829f5f38e",
-   "key": "pfistergrowlerandits",
-   "subject": "Pfister Growler and its Locations -",
-   "topic": "veiculo",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-08",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "How to Get the Pfister Growler and its Locations - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPbzUtT2s2ZkFsWGJpNWlCYmR6MkVzdFQyV1k1NGRpRk95RzNmbVB3Z1d4WW05TWtlc053U201aXNnUktlZXpIbnJQdVMzYmwt?oc=5",
-     "date": "2026-12-08"
     }
    ],
    "videos": []
@@ -6144,25 +4845,6 @@
      "title": "GTA 6 Gliding Man easter egg: All locations and mystery explored",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0VIM25NODFaWFhVNUdVSGQzd1hSaW1Ram9rZ1BkeGtxcHR6WWZHVzUzYmhDOGpHYmJPbFg4R2lielh0bHdvRnhVQXhVVHc4ckVDVkhYRVh4d1hhdDNHc21DcEg1djdZM0tZSmsyNUR0cGp6U1hQLTcweVJ6aFJiRWVBS2lCQ0c1dUdlNEd3RjM5MjVkbGc?oc=5",
      "date": "2026-12-04"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "6a96c5f5be",
-   "key": "cigarettescigarsvapesandjoints",
-   "subject": "Cigarettes, Cigars, Vapes, and Joints",
-   "topic": "outro",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-07",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GameRant",
-     "title": "How to Get Cigarettes, Cigars, Vapes, and Joints in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXhwY01rNTlkYnBySW5oR3lrclRiQzUtQVYtZ0Z0VExtMURTSExlVGZHS3QxcXUtTFpZV3hVeHV1ZEF3VGtUSGhURXF0MXpaTzZvVGRVWWFwd3Y1UTFMSTFmNmRkUkVRUXlNNWNSdEZzdW5EdHZjeXFtQ3FLc0x5YVdlNnI4QVBn?oc=5",
-     "date": "2026-12-07"
     }
    ],
    "videos": []
@@ -6641,13 +5323,458 @@
    ]
   },
   {
+   "id": "6e9b6a8ae7",
+   "key": "rhearipley",
+   "subject": "Rhea Ripley",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "VICE",
+     "title": "Is Rhea Ripley in GTA 6? Rumored WWE Easter Egg Explained",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50TU9wOFpZcndPLVJ0T0Rhc3Zzd1ZnYkVqZ0czQ1ExS3Q5UFRvT3JNdEFtdTVsYzIzem91ampNQlYtRVI1V0syRFpUQmxieVBzLVotUFI4Ukd6bDVPOEpJbVBZSmphN0RWczM3QzgzZDFzMDA0dTFLc1VGMA?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "baf58bfa87",
+   "key": "kylequestmckittrickfarm",
+   "subject": "Kyle Quest (McKittrick Farm)",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Mobalytics",
+     "title": "GTA 6 Kyle Quest (McKittrick Farm) Easter Egg Guide and Location",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLRVM3cEV1LXdSc2lSLUYzT2V0bmxRU25Kd3huSWxUel80S0pVZkxOU1UzRHFiT1poYzUtNUdqOGlkSEN5TjJpSFg4bkI1NkR6Mm4xVHZBZGRNT09zU0pZVG8xeU91UWpCRENMWnp5WTJ5dFhTZTFCZEd5b3U?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "c78292ca6c",
+   "key": "silenthillinchapter3",
+   "subject": "Silent Hill Easter Egg In Chapter 3",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "ScreenRant",
+     "title": "GTA 6: How To Unlock The Secret Silent Hill Easter Egg In Chapter 3",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQanNYYjZiRzZ4YmlOSEJtVy1GMk1wNVAyZWMyWTZ4X25vZmdySlRyUXJDeDg3ekZ5WmNOai03cUFuNUFHdzZpZ3JuaGRKazlnVkEzUFFMTlpVX2xReHJabVFzUzZVemFwZjdvd3FENjhKaUgxemU1Nm5teFREcnBKOVNvdw?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "69596e015b",
+   "key": "marioluigihatsinvisibleblock",
+   "subject": "Mario Luigi Hats Invisible Block",
+   "topic": "lugar",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "stupidDOPE",
+     "title": "GTA VI Mario Luigi Hats Invisible Block Location Guide",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX3ZfMWRFc083ZklvSjBlNGtGdUM5OWxHRmtlY195NkFDZGhSLTQxNFo0NVlIN0dnTmhOZm1UMWR5ZFFaOXJEc1g3NU5vSnNDN0R4YlFwTmY2WGRFcGNoeFl1aDA5Q25xY001U1RlRjJxNXJ1TElVeE15dTVuendick50Q3NnZ2M1VlFhV1hFek91QURfYjkweFFJeVZNZjhEUVVsdHJHSkJMbnMxaEZLWUdTbm83Y0lUbmtaRmxFTS00a1NyWjBnNA?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "a7db7ea421",
+   "key": "bighousedrink",
+   "subject": "Big House Drink",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-06",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "NoobFeed",
+     "title": "Grand Theft Auto 6 Guide | How to Find Big House Drink Easter Egg",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BQW9mUzczT3dYeF9qV3FSVVI4U0VwZmhscmhtdy1mNjdhTFRSbzN5MkJBMVVDWFU2SFQzU3lvQW92cTRaME9Tcm45Y1diUDdDY291b2tVUFR4Tl9VRWIzdjFsbUp4amZPeDNjTElaMHBiaHV3?oc=5",
+     "date": "2026-12-06"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "c7763eab3c",
+   "key": "findlibertycity",
+   "subject": "Find Liberty City",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Wisevoter",
+     "title": "GTA 6 Players Find Liberty City Easter Egg on Millport Cargo Ship",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTlqZVZoa1d0OHJwMXRXdnh0S29QMmVLemRJT1dlNUFZNW8yd0JwYjhtdWdqY2lrV2lrbVJHdGt6VWNpVEswbkktbEhZUGltaXhaaVdfanZiV3dtelF4M3RfZ2lwZkNDeDgwQk9KWkJpSWN6YVR3T0lqMlRfbmo0cWI3VDhvdw?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "8487d31c1e",
+   "key": "raresedan",
+   "subject": "Rare Sedan",
+   "topic": "veiculo",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "VICE",
+     "title": "Benefactor Schafter S GTA 6 Location – How to Find the Rare Sedan",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SU0xSQVI4OGwwTm1GNVRkRS15NEd4eDBNemRGSi1xczJyMFY0UFhHRjBLd0tJcGU1NDE3bl9PUGdNeDhVSUNCS1d3eENSUm5EZzNYXzg4NUtnUjNLQXRsQzJsWkFiYnNhU1Z2OHdUdWJjNFZpWjlqWg?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "b556f43fc7",
+   "key": "freeprivatejet",
+   "subject": "Free Private Jet",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "SVG",
+     "title": "How To Get A Free Private Jet In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQUd2NmZPVVBlS0ExNDQ4S3ZCQ29Ca2REa0RXSVd4UW5uWG9fSTQ3QmFlbFJTVDlNOTA5bi1KYTIxVFktQWFRNmxORjQtUG1xMVVteFpLU3FTNllqYkZSWF9qVVB0SHBQT3AxYkJB?oc=5",
+     "date": "2026-12-11"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "cfb1790453",
+   "key": "andcompleteindustrialweedgrowillegaloperation",
+   "subject": "and Complete the Industrial Weed Grow Illegal Operation",
+   "topic": "lugar",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Insider Gaming",
+     "title": "How to Find and Complete the Industrial Weed Grow Illegal Operation in GTA 6—Location & All Key Valuables",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hbUk2NnpnenNaSXhveG03VXlRQlNwTFhBamJMNWt2dlMwSmtOMXQ4anZPOWVWQnBRaGg1b2llRGZSWk16aFlWSXZJQWdSczYwVzNqdGp2ZDc5N0dRaUN0NFZYWFFMaGpITnktd0haT0FCRGItaUZ3YThEMEY?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "d9ec8c65c6",
+   "key": "definitiveeditiontrilogyhouse",
+   "subject": "Definitive Edition Trilogy House",
+   "topic": "lugar",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-07",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IMDb",
+     "title": "How to Find the Definitive Edition Trilogy House in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lbGhlYko5SDk0VVhwbWhadTBVMW5laTFpYmw0Q29vWE8xdzZyc0g3MjFQYjZIM21qNlU1Y2lKMnhuS3JGcFMzRTEtaE5jVHdlUWdjZWlLc1I2clBnaVkwQl93UmcyTTQ?oc=5",
+     "date": "2026-12-07"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "f53feb8233",
+   "key": "staminaupgrade",
+   "subject": "Stamina Upgrade",
+   "topic": "missao",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GTA BOOM",
+     "title": "GTA 6 Hazardous Materials Walkthrough and How to Get the Stamina Upgrade",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zUFVxY2NkVzQ5Y0w4TGRTQ05nZHJDbWxKM1NORU9KYmJ4WVlzNkc1WVBHMlZzajZhbFJFMnpOWWEyTzlVVnZld2ZDb3pqRV92QXBqVkR4eTlsV1R0UXBONnN1S3BDNUVHM3hxRjQ3NUhsZGFj?oc=5",
+     "date": "2026-12-11"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "d25930b238",
+   "key": "pegassivitelloandits",
+   "subject": "Pegassi Vitello and its Locations -",
+   "topic": "veiculo",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-08",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "Where to Find the Pegassi Vitello and its Locations - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QbGZ2Wi1BVUlMT2JVWW5xNkJqLTdkM3NnTTItclhDNWZoNXpmNWJOU0N0aUxRZkR0TkhtcENGWmhvazVZcDcwemxrUEdHTmU0?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "63b18fc57e",
+   "key": "kingpintrophyshotguninchapter2",
+   "subject": "Kingpin Trophy & Shotgun In Chapter 2",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "ScreenRant",
+     "title": "GTA 6: How To Get The Secret Kingpin Trophy & Shotgun In Chapter 2",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU1J4VVJfek5PRmdOeFB0V1A3cXRUem9OdU10SjV4Z1BEMXdYMXN1YjgzUUo2ZlYzandKU09tVU04RXE1eGxIbjluLWxva1FrRkk4RXo5WjlYSUdTd0dHVmNuZUxzMkVjSnBtVy1ucFZqdGxpWHkwVjFhdWdITWdSRWViamxIYVpPMnV5WVBieHlTNnFM?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "406beb290d",
+   "key": "onlybulletproofdodgechallenger",
+   "subject": "Only Bulletproof Dodge Challenger",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "HotCars",
+     "title": "GTA 6: How To Get The Only Bulletproof Dodge Challenger",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHBqM0FmeUlLN0kxTkVZUmZKYW9XNEU5U0FfT21qR3lpX0ZEbklGbE5sanByVHFBYy0yRk92ekViMm5RMW9kcEZSTkhhT1Q1bkJHWFBZaWoySnZOV3RseThIRUNPOTgwR0hzeVBSbi1xaEJkN2daeUZET0trbVBKUg?oc=5",
+     "date": "2026-12-11"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "42531106df",
+   "key": "huntersandgethunterlaird350",
+   "subject": "Hunters and Get the Hunter's Laird 350",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-09",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GTA BOOM",
+     "title": "Where to Find the Hunters and Get the Hunter's Laird 350 in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EcXVZeG9mR1M2cjlGRHBBa3ZSTF91d1NGTTBITzlxbzFSTzVmYmdONEtUejZyb0QxVC14UURoMjY3WnVEQS1ZWWdHSTc1dnM4aTFnS25fTm9LR1BqQ0ZodGxLdUZhOG95MDVjdmtsYV96cXc?oc=5",
+     "date": "2026-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "973a04b682",
+   "key": "moregarages",
+   "subject": "more garages",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Radio Times",
+     "title": "How to get more garages in GTA 6 explained",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbllLaDR6Qmc3WUhlc0tRMm1IVWlJV2RBcVY1eko3VTkyaks0MXgzc29lQU9NTUJwR0swZFhIc01SeW5INndQeWluSDlfeUpuNW5MalNCUnJaRVlCajdvbVBqdGRHV2x3dkdzamw5bUxkQm11eVY5c0lBN29XSGNkZg?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "c615a0f409",
+   "key": "intovaults",
+   "subject": "Into Vaults -",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-04",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "Big Bank Robbery Strategies and How to Get Into Vaults - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVk5ZM0RBOWlpYWhoTHBhWHVJWjZkNklqYzVkYjF5MDhWOVVxcnVHdE1Hbi1GMzloUFNFcFkxNVdtczJjZ0R5eGlFNV9yakRyQmJMY0t1V1NJa1hKaUN6ei1PNURRUVFMbFNseWNXMkNCRWk2QVhaMXFLdjMzUXJNT2MwSXFzNURsT0dzc3NKSQ?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "d53c3bc130",
+   "key": "ascotparagonforrandy",
+   "subject": "Ascot Paragon for Randy",
+   "topic": "veiculo",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-09",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GamesRadar+",
+     "title": "Where to find a GTA 6 Ascot Paragon for Randy",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbFU1SmhEU3hmbENpaTMzTVNPaVUtU3dXYTRPMkNGdEpxZjFBSjNORkw0M05fWm81cUY4dmpSQ3ZQVW1vTGxnVnlMc3ZtYUdCTFN0UzN3bVZDX25ZZnB6c040RWo2ZF9Ic2ZvQk1FdGtjNEZfVThQUDN3?oc=5",
+     "date": "2026-12-09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "ef4ba4d038",
+   "key": "nutriaecaaroanimal",
+   "subject": "Nutria e caçar o animal",
+   "topic": "animal",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-08",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "games.gg",
+     "title": "GTA 6: onde encontrar o Nutria e caçar o animal",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDFEbTJWaW9fRzNia3RFbTZYckE1UjJXNzRGcXRvRUlZR3ExSW1JYzRGTkFkckZVMmpFd25JczBfYUtiM2hFbDJ6WFVNWmtPcElsLTdMMThrY3RnSk1DM3A5Zlk2dEhaVzNQSjlGTmtMR05Dd3Zwb29LYm0zN09xejZYNVBvQjA?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "bdf7bc4ad4",
+   "key": "descarface",
+   "subject": "easter egg de Scarface",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Hobbyconsolas",
+     "title": "Dónde encontrar el easter egg de Scarface en GTA 6 para conseguir una ametralladora, camisa y coche únicos",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLXNaNjNIdDF0RjJCSnJhUlpJcjlXdnU0RmJMYjBJSGpGdFViMFZFaHNEb09lWkFVRTZUdGxWTXVUZF84c0N0dmhJSkNYb1c1bHFWaEdkdzRBWk1mR0pyMWNLeWhnbGRHQkNGc3FjOF9ZU2tfMmJSelFmNnc0N1lwMTlqSnVQX21CR2tTd3NHckVNeTVackNzbWFiTkpxcjZIUlVHS0YwVVp5S3FTOWtXQnhlclBwTHNxMHI0UUpBcTZzaDloV1ZQWFNQamoxNUswX01OUEF3U1A4NzZORk16NnZWaXY3QQ?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "c97dba16de",
+   "key": "ritafortuneteller",
+   "subject": "Rita the Fortune Teller",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "KeenGamer",
+     "title": "GTA 6: How to Find Rita the Fortune Teller",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGwwZmpYT1JzdjdfN3IxVHB6blJkZ3NTZkxZcldfX2tvWk90U2ZBV3pmTEU2ZHpzYi0tdzZJSTdJdHNNdE9RaEJoR3VkYlV5Z0JvT2paNWs2RWk3aktJOHpYMy1tcnVmR3lwdzJmNTdDOEZWX2Y2TktmOUN2NTdvVTllWUNBSWFyenpHQw?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "5499f97b1e",
+   "key": "ycmoconseguirlosvehculosmsrpidosdeljuego",
+   "subject": "y cómo conseguir los vehículos más rápidos del juego",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Hobbyconsolas",
+     "title": "Los mejores coches de GTA 6: dónde encontrar y cómo conseguir los vehículos más rápidos del juego",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZUMzUUYtMDB3OC1yZU1wZDFSc3lwWW1yRVhxSDRTdnV0VDZtNDBqZEprdFBxSndWdmZLaUl5eHpWUkZKZnoyS01yVmktekdfNUdMTmlySWFSZ0tjaWJ5dEFjM1luWXE2WDY1djI0WVIzbG1FOENzQjktQXgwS1ZVM2VkTjE2aWNMOWVMQUw0TGdiZEgtYjY2aWMxNHk2V0pGTWZVRmJLOGhVemlKc0dZZU14YWxnRnpNY2RwVVlhUUE2aU80VVRpTTBTSDZ6eS1qeVFKNTZScVdNNjJw?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "0e0d4526d6",
+   "key": "moddedoutfitscars",
+   "subject": "MODDED Outfits & Cars",
+   "topic": "veiculo",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · Misleading",
+     "title": "How to Get MODDED Outfits & Cars in GTA 6 for FREE",
+     "url": "https://www.youtube.com/watch?v=0fnjHl8kKbI",
+     "date": "2026-12-11"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How to Get MODDED Outfits & Cars in GTA 6 for FREE",
+     "channel": "Misleading",
+     "url": "https://www.youtube.com/watch?v=0fnjHl8kKbI",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
    "id": "7fd86b25e0",
    "key": "satan",
    "subject": "Satan",
    "topic": "easter_egg",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-07",
-   "n_sources": 3,
+   "n_sources": 2,
    "in_app": true,
    "sources": [
     {
@@ -6661,12 +5788,6 @@
      "title": "Where to find Satan in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IUDBabmhPdENTeTVkeWJxTG8yVTJrSkRuM2VUd0FNN3M5bVNuYkZTLUkzX1Q3UkRoM2twbjVsTVVudGltaDNJQ2YxMXNNZmVzcUNZd2hTVkJmV3liV0oxYg?oc=5",
      "date": "2026-12-04"
-    },
-    {
-     "site": "The Tab",
-     "title": "Where to find Satan in GTA 6 – plus how to defeat him and four things you get in reward",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVN4MFpLd285THFlR1U4cEFTXzk2TVU5Y09STVo0SXZ4ZE5GRDJGNmRCTHlUZEk1ZmY5ZDBNcGVIQjZQUUp5dEdXN2k5MUc5NUNZQV96V2sxLVEzNGRoX3FrdGt0emJraENPSmQ5VG82cVhCYUstT0t0eFVoT212ZXJpWmZMSkxxSHJ6Qk1KMGs4UDJfWHBhVndMakRrRGc3NkNOVjRQNFpkM3ZJREswamduVFlTUQ?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": [
@@ -6701,13 +5822,85 @@
    ]
   },
   {
-   "id": "884772655f",
-   "key": "truffadethrax",
-   "subject": "Truffade Thrax -",
+   "id": "98910a6e9a",
+   "key": "them",
+   "subject": "Them)",
    "topic": "veiculo",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-09",
-   "n_sources": 3,
+   "n_sources": 2,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "Radio Times",
+     "title": "GTA 6 cheat codes: Full list of cheats and how to unlock them all",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sODZFVHN6ejRMV2tCN3J5ZnBzeHBfZlhVSkNoaW9PWWFlV1hGQm8xZVJUQWhJdzUyVkc1THlvb2tGMlZjbFZrTzV5ZVZ2ckNqNU15Q0JSQ01iYl83Z05HQzBLWThLNHAxcmo4OG8zdk5td2Y2YVVITUdR?oc=5",
+     "date": "2026-12-08"
+    },
+    {
+     "site": "VICE",
+     "title": "5 Best Sports Cars in GTA 6 for Winning Street Races (And Where to Find Them)",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG9DUi05alg4a0FYUWZNZlNmQkdiNzN5aGZwcWktXy1uTERrWjZCWkd5WjJ5cThoTWFwZklsME5jVWJrc0VleVhjR1RhRzJkNFVCVjZ4WlJxSzl0UDB3dU51cEFaVTZCcWRhYVlDRU02a1dVMnBKU191QXpLWWRLeWZYMkdRbFdxck9LeHRqWFViNEttTXp2Vmt6VXJidzJOTGt0YXZoWWdYWmFw?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "3eef774021",
+   "key": "1010mural",
+   "subject": "1010 Mural",
+   "topic": "colecionavel",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-09",
+   "n_sources": 2,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "space4games",
+     "title": "GTA 6: All 1010 Mural Locations and the Cheetah Garage Code",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2t4WEQ5cWdCYVN2aEM4VmVMZXpfXzdlamVtM1oxLURWOGpOYlJzeFhINDdtLTJBTTVmU0QwQnhxNmVpTHROV2xqTnBEalZQTGhzVEVLNVIybUtCUXY3WmdaY0lHSU40eFpVOXZUTVZZdDhVdS1pMWxLbnJkTEg1REhiY3J4TkFtQVdPVw?oc=5",
+     "date": "2026-12-09"
+    },
+    {
+     "site": "YouTube · EPICTREASURE",
+     "title": "GTA6 ALL 1010 Mural Locations EASY NO MESS GUIDE! #GTA6",
+     "url": "https://www.youtube.com/watch?v=zkOJ2gG6w4E",
+     "date": "2026-12-08"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA6 ALL 1010 Mural Locations EASY NO MESS GUIDE! #GTA6",
+     "channel": "EPICTREASURE",
+     "url": "https://www.youtube.com/watch?v=zkOJ2gG6w4E",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 - Free 1010 Grotti Supercar (MISSABLE) & Garage - All 1010 Mural Locations Guide",
+     "channel": "Maka91Productions",
+     "url": "https://www.youtube.com/watch?v=pQtcdmYhUgE",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 - All 1010 Murals Locations",
+     "channel": "PowerPyx",
+     "url": "https://www.youtube.com/watch?v=mu_VCQKeXvM",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "884772655f",
+   "key": "truffadethrax",
+   "subject": "Truffade Thrax",
+   "topic": "veiculo",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-09",
+   "n_sources": 2,
    "in_app": true,
    "sources": [
     {
@@ -6721,12 +5914,6 @@
      "title": "HOW TO GET TRUFFADE THRAX LOCATION GTA 6!",
      "url": "https://www.youtube.com/watch?v=uOegrWAyr1Y",
      "date": "2026-12-08"
-    },
-    {
-     "site": "IGN",
-     "title": "How to Get the Truffade Thrax - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzbHB1OUktc1ZKWVo2QW8tNk5qQ25jNlBzbDZFMUFUUF9kczZkaklyay1PVDc1bXFmWDk4eGx1WE9JQ2liakRvUm0wVTVTUQ?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": [
@@ -6761,29 +5948,44 @@
    ]
   },
   {
-   "id": "98910a6e9a",
-   "key": "them",
-   "subject": "Them)",
-   "topic": "veiculo",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-09",
+   "id": "2212fb1c53",
+   "key": "kittylitterlab",
+   "subject": "kitty litter lab",
+   "topic": "lugar",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-10",
    "n_sources": 2,
    "in_app": true,
    "sources": [
     {
-     "site": "Radio Times",
-     "title": "GTA 6 cheat codes: Full list of cheats and how to unlock them all",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sODZFVHN6ejRMV2tCN3J5ZnBzeHBfZlhVSkNoaW9PWWFlV1hGQm8xZVJUQWhJdzUyVkc1THlvb2tGMlZjbFZrTzV5ZVZ2ckNqNU15Q0JSQ01iYl83Z05HQzBLWThLNHAxcmo4OG8zdk5td2Y2YVVITUdR?oc=5",
-     "date": "2026-12-08"
+     "site": "Polygon.com",
+     "title": "All kitty litter lab locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MNzFFekRDWXVSUlE4b2U0Z0FiMVQ0Z0xnNEtLeVZVNjgzN202bHpwU1VXZnNuQlBzb2h4Z3l1dnlPa1B1NV9VNzBkTzNCYzZtZXk1b0dfMjNKaUlPNFI3em9yZDlueHFS?oc=5",
+     "date": "2026-12-10"
     },
     {
-     "site": "VICE",
-     "title": "5 Best Sports Cars in GTA 6 for Winning Street Races (And Where to Find Them)",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG9DUi05alg4a0FYUWZNZlNmQkdiNzN5aGZwcWktXy1uTERrWjZCWkd5WjJ5cThoTWFwZklsME5jVWJrc0VleVhjR1RhRzJkNFVCVjZ4WlJxSzl0UDB3dU51cEFaVTZCcWRhYVlDRU02a1dVMnBKU191QXpLWWRLeWZYMkdRbFdxck9LeHRqWFViNEttTXp2Vmt6VXJidzJOTGt0YXZoWWdYWmFw?oc=5",
+     "site": "GamesRadar+",
+     "title": "All GTA 6 Kitty Litter lab locations",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95M0hRcWVGOGQ5Q2tyQVRYNlVfOVJ6NmhVTERHcnE4NmcwNmpRQnpIUTlrTmhRN1FFelgyUGpkcmFHQUU1QlZCcXRDM0lQOEFkc1MwS2U0YmRFcEF2aXJ1cndZV2FzZWVMRTZVbjBteS1ibzVQcF9JOVhyY2JSbVU?oc=5",
      "date": "2026-12-04"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "title": "GTA 6 Mission #42 - Kitty Litter Labs (Chapter 3) [Full Walkthrough - PS5 4K]",
+     "channel": "GTA Series Videos",
+     "url": "https://www.youtube.com/watch?v=IX29eCLrXus",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "All 20 Kitty Litter Lab Locations in GTA 6",
+     "channel": "JFL VIDEOS",
+     "url": "https://www.youtube.com/watch?v=_SS2y1jzxzQ",
+     "official": false,
+     "loc": true
+    }
+   ]
   },
   {
    "id": "4af444d1be",
@@ -6852,6 +6054,31 @@
    ]
   },
   {
+   "id": "119c825e4a",
+   "key": "devilropegauntlet",
+   "subject": "Devil's Rope Gauntlet",
+   "topic": "veiculo",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
+   "n_sources": 2,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "PC Gamer",
+     "title": "How to get the Devil's Rope Gauntlet in GTA 6 (Bulletproof standout car)",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dmY5VnVxYmtVMTlwZXBmR3dzek9CWkR3WEUwLU9VdjFadVc3Y05LQlctZW02YUVmdVd6dmMxdC1mWWpEa292bGpkT1F4WkNPRGxXeC1ISW93RHo2RkdoNUJwUG42aUZIY19ma2Jldm02c05tRHpnYkdJVi1DeU0?oc=5",
+     "date": "2026-12-11"
+    },
+    {
+     "site": "VICE",
+     "title": "Is There a Bullet Proof Car in GTA 6? Where to Find the Devil’s Rope Gauntlet",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OV2lmeWJpSDFSUWxUVXJOSzhBa0VlNW5TQTVnTV9JVTV0WXJwYi1LZXI4d05VQzZzbktwOUQ1MjI0S3otV0tNU3hRbTBUbzZnV1d4V3hVX1dyQXNWN2d1eWV2eWxrQU5kd1VybDYtTFM?oc=5",
+     "date": "2026-12-07"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "85fef9172a",
    "key": "meditationspot",
    "subject": "meditation spot",
@@ -6893,115 +6120,82 @@
    ]
   },
   {
-   "id": "880629dce5",
-   "key": "arthurmorganhat",
-   "subject": "Arthur Morgan's Hat",
-   "topic": "roupa",
+   "id": "3ac6e80c12",
+   "key": "bravadobanshee",
+   "subject": "Bravado Banshee -",
+   "topic": "veiculo",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "PlayDayOne",
-     "title": "How to Get Arthur Morgan’s Hat in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ubmdId1FjQjhXX1VzOG45Q3NtRXczekYtS3REbDdwT3lZTGxsbGM2SXNFd1RyWTJJTEtHMXZvVmMzczN5bmx3SF80ZHNmZFhRX21rbWNLS2ZXcS1abjVCYlVwb1R4ZF95SzJHYkZhblFmeDZQMFB2dHJ3?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "d00a4e56fa",
-   "key": "bunker",
-   "subject": "bunker",
-   "topic": "outro",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Radio Times",
-     "title": "How to unlock hurricanes in GTA 6: Where to find the bunker",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHZJNHg4T1dEX3p6LTlFeHR3SWVxU0Q2UEhXRlJXNHRWcTdZbjFmVjhTV252amo2Mmt1XzlkbUZhdjREd0FRZWFBNVpVeEVMRUkwWk9kWnNRZTR5RE5zSHJfRTVweTZxNFNQZWNuck5iMXN2QmRRNmRVQmpDQ0tsTEJB?oc=5",
-     "date": "2026-12-03"
+     "site": "IGN",
+     "title": "Where to Find the Bravado Banshee - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuMXF3T0JjYTRlMEotN1N6Sk56LUpOMjNjVC1KcldtRjBRVjNicjRfeXdhamhWX3dPZkpxa3ZuemlfY0Z2WTFTczB6SU9NNmFv?oc=5",
+     "date": "2026-12-08"
     }
    ],
    "videos": [
     {
-     "title": "GTA 6 INSANE Gruesome SECRET BUNKER with Conspiracy Machine Pistol & RPG  LOCATION Walkthrough",
-     "channel": "EPICTREASURE",
-     "url": "https://www.youtube.com/watch?v=utZ4PRjaU74",
+     "title": "GTA 6 - Bravado Banshee - Randy's Wish List",
+     "channel": "Trophy Tom",
+     "url": "https://www.youtube.com/watch?v=S4IJBOTVlDY",
      "official": false,
      "loc": true
     },
     {
-     "title": "How to Lose 6 Stars in GTA 6! Secret Bunker Escape",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=qcE3xgEszyc",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - Finding President Russo's Secret Bunker & Free Tank Easter Egg Guide",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=QidWFcrawKY",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "How To Open Freddie's Secret Bunker in GTA 6! North Leonard County Location (Crib Tour)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=E3Md6O2cUh8",
+     "title": "GTA 6 - Bravado Banshee Location Guide (Randy's Wish List)",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=_3HEth1ZsJM",
      "official": false,
      "loc": true
     }
    ]
   },
   {
-   "id": "1d37bd6819",
-   "key": "collectiblecards",
-   "subject": "Collectible Cards",
-   "topic": "colecionavel",
+   "id": "7d0bc72d6e",
+   "key": "skunkape",
+   "subject": "skunk ape",
+   "topic": "easter_egg",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-08",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "YouTube · HarryNinetyFour",
-     "title": "GTA 6 - America's Next Top Hooker - All Collectible Cards Locations Guide",
-     "url": "https://www.youtube.com/watch?v=Ov1xCj8f9OA",
-     "date": "2026-12-03"
+     "site": "GamesRadar+",
+     "title": "GTA 6 bigfoot questline walkthrough and how to find the skunk ape",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXZCNURtZ016QXJ5XzhtdGRncVZtNFlLM3BhNThERlRVYkRxTnd2QWpKVzljMDhVSVFrV2lwWEZKMGZ6Unc1dllDUS1NYl8zMUNzMzkwMnFjNzdVZDZLU1VzcVRrMTJBbkZKWkFHWDRKR3ZhMG95dTU3czYydFNieENVZDh2VlJmS3VCUkp3OA?oc=5",
+     "date": "2026-12-08"
     }
    ],
    "videos": [
     {
-     "title": "GTA 6 - Jack of Hearts Dancers - All Collectible Cards Locations Guide",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=j2ak9fljpNY",
+     "title": "Skunk Ape Jumpscares Lucia at the Binoculars in GTA 6 (Bigfoot Easter Egg)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=8_i8D7LQV6E",
      "official": false,
      "loc": true
     },
     {
-     "title": "GTA 6 - America's Next Top Hooker - All Collectible Cards Locations Guide",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=Ov1xCj8f9OA",
+     "title": "How To COMPLETE Skunk Ape (BIGFOOT) Secret Mission Location in GTA 6! (Full Tutorial)",
+     "channel": "KingAlexHD",
+     "url": "https://www.youtube.com/watch?v=T_X2GqF9l3M",
      "official": false,
      "loc": true
     },
     {
-     "title": "GTA 6 - ED Comic Universe - All Collectible Cards Locations Guide",
+     "title": "GTA 6 - Kirk's Skunk Ape (Bigfoot) Questline Walkthrough - All Endings",
      "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=ci3XigPinnM",
+     "url": "https://www.youtube.com/watch?v=hHFtpEXFcKo",
      "official": false,
      "loc": true
     },
     {
-     "title": "GTA 6 - Vice City Manatees - All Collectible Cards Locations Guide",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=CGU1kPRB08g",
+     "title": "GTA 6 - Kirk Stranger & Freaks Questline - Search for the Skunk Ape (Hunting Mr. Mangrove Bigfoot)",
+     "channel": "PowerPyx",
+     "url": "https://www.youtube.com/watch?v=9HccTBD_HOo",
      "official": false,
      "loc": true
     }
@@ -7124,9 +6318,9 @@
    ]
   },
   {
-   "id": "3eef774021",
-   "key": "1010mural",
-   "subject": "1010 Mural",
+   "id": "1d37bd6819",
+   "key": "collectiblecards",
+   "subject": "Collectible Cards",
    "topic": "colecionavel",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-08",
@@ -7134,31 +6328,38 @@
    "in_app": true,
    "sources": [
     {
-     "site": "YouTube · EPICTREASURE",
-     "title": "GTA6 ALL 1010 Mural Locations EASY NO MESS GUIDE! #GTA6",
-     "url": "https://www.youtube.com/watch?v=zkOJ2gG6w4E",
+     "site": "YouTube · HarryNinetyFour",
+     "title": "GTA 6 - Jack of Hearts Dancers - All Collectible Cards Locations Guide",
+     "url": "https://www.youtube.com/watch?v=j2ak9fljpNY",
      "date": "2026-12-08"
     }
    ],
    "videos": [
     {
-     "title": "GTA6 ALL 1010 Mural Locations EASY NO MESS GUIDE! #GTA6",
-     "channel": "EPICTREASURE",
-     "url": "https://www.youtube.com/watch?v=zkOJ2gG6w4E",
+     "title": "GTA 6 - The Legends of Ratface - All Collectible Cards Locations Guide",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=T83Js2EGffI",
      "official": false,
      "loc": true
     },
     {
-     "title": "GTA 6 - Free 1010 Grotti Supercar (MISSABLE) & Garage - All 1010 Mural Locations Guide",
-     "channel": "Maka91Productions",
-     "url": "https://www.youtube.com/watch?v=pQtcdmYhUgE",
+     "title": "GTA 6 - Jack of Hearts Dancers - All Collectible Cards Locations Guide",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=j2ak9fljpNY",
      "official": false,
      "loc": true
     },
     {
-     "title": "GTA 6 - All 1010 Murals Locations",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=mu_VCQKeXvM",
+     "title": "GTA 6 - America's Next Top Hooker - All Collectible Cards Locations Guide",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=Ov1xCj8f9OA",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 - ED Comic Universe - All Collectible Cards Locations Guide",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=ci3XigPinnM",
      "official": false,
      "loc": true
     }
@@ -7218,88 +6419,6 @@
    "videos": []
   },
   {
-   "id": "2212fb1c53",
-   "key": "kittylitterlab",
-   "subject": "Kitty Litter lab",
-   "topic": "lugar",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "All GTA 6 Kitty Litter lab locations",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95M0hRcWVGOGQ5Q2tyQVRYNlVfOVJ6NmhVTERHcnE4NmcwNmpRQnpIUTlrTmhRN1FFelgyUGpkcmFHQUU1QlZCcXRDM0lQOEFkc1MwS2U0YmRFcEF2aXJ1cndZV2FzZWVMRTZVbjBteS1ibzVQcF9JOVhyY2JSbVU?oc=5",
-     "date": "2026-12-04"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 Mission #42 - Kitty Litter Labs (Chapter 3) [Full Walkthrough - PS5 4K]",
-     "channel": "GTA Series Videos",
-     "url": "https://www.youtube.com/watch?v=IX29eCLrXus",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "All 20 Kitty Litter Lab Locations in GTA 6",
-     "channel": "JFL VIDEOS",
-     "url": "https://www.youtube.com/watch?v=_SS2y1jzxzQ",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "cae56215a8",
-   "key": "hunting",
-   "subject": "Hunting",
-   "topic": "atividade",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-05",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "How to Unlock Hunting in Grand Theft Auto 6",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zMGJLOTRYYWNOZ1l1eXVmMUtUMnFoY3p5TGJ5b0FCNGdpM1k5ZUhXU21XeVBpUjlheGU4c051VzRZNVBoWDVfaWxVZnZWeGd6cnVhZElwYkJNQmJaeTJMaDk0X28yNFFtSUhPTTJkbUhobmJSWXBTdFlB?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All Bret's Target Decks - All Animal Locations for Bret's Hunting Missions",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=fLnYD-Lxhfo",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "How to Buy Hunting Sniper Rifle in GTA 6! (Bret Vogel Mission & Location)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=XA3bs2kAxT4",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "Find GTA 6’s LEGENDARY Black Bear! Map + Hunting Guide",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=lsh520kFfg8",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "How to Unlock Legendary Hunting in GTA 6! (Snapmatic Buck)",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=9GPTuA76GKg",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "34d53385e1",
    "key": "hoop",
    "subject": "Hoop",
@@ -7319,57 +6438,79 @@
    "videos": []
   },
   {
-   "id": "b7a364d566",
-   "key": "starwantedlevel",
-   "subject": "6-Star Wanted Level",
-   "topic": "outro",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "id": "5bd4bf68d6",
+   "key": "ending",
+   "subject": "Every Ending",
+   "topic": "missao",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-10",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "IMDb",
-     "title": "GTA 6: How to Get a 6-Star Wanted Level",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SMDNUSWNpWC1TN3FhTW10SEJpWVZDZ0hyeHJvUUFJZV8yWGltQ0RRY2g4Ymw1Y2liVDZ1R0o4MHBTS3piWi1Gb0M2Q3F1WXNBeTVWWldsblJqUTdsdFE2RERjdlV5cUE?oc=5",
-     "date": "2026-12-06"
+     "site": "Video Games Chronicle",
+     "title": "GTA 6 All Endings Explained: How to Get Every Ending",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2JzeHhqX0FCWVRFem1vQkVCQUhXaVZGMUIyazY2ZHNtMUpDYndRc0tqZUZfQTFSUDV5YmczT2pjZXVuR1JRbThQdjVJMG5FZmlmTGV0bEhwQ0tLQVMzUUdIYmRNWG5IWC1aQklzeTJsUGlSZUxQanFrSC1wOTEzMFJtZmwwRGpGYzYtRjhoVDNBTk5TNFc2ZE1R?oc=5",
+     "date": "2026-12-10"
     }
    ],
    "videos": [
     {
-     "title": "How To ESCAPE 6 STAR WANTED LEVEL In GTA 6 EVERY TIME!",
-     "channel": "MrDalekJD",
-     "url": "https://www.youtube.com/watch?v=2WjtFaBKW4g",
+     "title": "GTA 6 - ALL 18 Endings Breakdown (Complete/Most Accurate Version)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=OVg4lvmqa5g",
      "official": false,
      "loc": true
     },
     {
-     "title": "GTA 6 Six Star Wanted Level Gameplay Is Wild",
-     "channel": "GameSpot",
-     "url": "https://www.youtube.com/watch?v=mD0_i0ddQTg",
+     "title": "GTA 6 - ALL 16 Endings Story Explained (Jason & Lucia Cutscenes)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=apXEuJWtV6M",
      "official": false,
-     "loc": false
+     "loc": true
+    },
+    {
+     "title": "GTA 6 2 Secret Endings: Jason Escapes With Rocco & Niko, Lucia Raises Tomas #gta6 #grandtheftauto6",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=oOLjPTiOnzM",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 - Kirk's Skunk Ape (Bigfoot) Questline Walkthrough - All Endings",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=hHFtpEXFcKo",
+     "official": false,
+     "loc": true
     }
    ]
   },
   {
-   "id": "5042d14666",
-   "key": "shop",
-   "subject": "shop",
-   "topic": "lugar",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-03",
+   "id": "47790ba3cc",
+   "key": "gauntlethellfire",
+   "subject": "Gauntlet Hellfire -",
+   "topic": "outro",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-10",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "Sportskeeda",
-     "title": "Where to buy chains in GTA 6: All shop locations",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nb3czZkZlYzY4ZUt6NG51ck1ORVgxbDE4Tk1MSGZjTmhhUmhUY1drY1c3N2RBRnpIa0NJbHVGSFlMLXlRQnF1dHlpOUxldTZsUGFPOXJnRGIzaVA2QVVSdUFCSE8wakNpOFUwS20wMTRocFJzTXNwamtHUE5rZw?oc=5",
-     "date": "2026-12-03"
+     "site": "IGN",
+     "title": "Where to Find the Gauntlet Hellfire - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dnFBMURNYXFfMGh4TUV4R1h3ckdjYlJhRmx0NF9XcWNYNXphMlcxMWw5bU41Z3FINktOQVhnbDNBRWs4djhXV3dwMFE0NHhPZkNmOG5BaGw5LU9qRlN6aVFuYzZGMmhNbTFBbzFkSU1oYTI2NFE?oc=5",
+     "date": "2026-12-10"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "title": "GTA 6 - Bravado Gauntlet Hellfire - Randy's Wish List",
+     "channel": "Trophy Tom",
+     "url": "https://www.youtube.com/watch?v=iIE8eHX1qqk",
+     "official": false,
+     "loc": true
+    }
+   ]
   },
   {
    "id": "8fd0790096",
@@ -7430,9 +6571,9 @@
    "in_app": true,
    "sources": [
     {
-     "site": "PlayStation LifeStyle",
+     "site": "ComingSoon.net",
      "title": "GTA 6’s Alien Easter Egg Takes a Horrifying Turn Nobody Expected",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHNWVG9CN3JmUVh2TWRCME85WGpsMWYzU19QOVBJOXZ1ZmE2OGV2Q3c3bnVlZGlia0JfTW1OazRRdGxGSjhGS1dRN2twR0VqWlE3TTNhNmxDbUg3XzNYN3VzbGhIUVp4SzB4cDhrbG14NWtuQlRvT1dQZWZZSEFfYVVhZkF6OFByMDVTVNIBkgFBVV95cUxPSU81NTFVS3pLUEZvdXdGT0hESlFpcGsxOGk3d0VaeXBOS29wVGpGMWhIX2ktWkp4a2lkVVA0ejFxZVhDaTZpTDJBSjRXUlRsZDFDY2NJQmxBc29yN191YnZPLU9LMW9NTXFGMFlZU3MwY1lod1BoSTkydnFHMXFQdVFMVzJ6RS1TZWItWjNsNG1IZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSkVQRWppV1VUVTRMY0xFR21HVDU2aDhveGVnLTVTNUxuc2ZkS1Q5WDRKZC1pTkd2M2ppQW1kQl9SNmViNDBhVDVrYjFLRjRjRTVQb1lFajh3QjFrVVhXMDd0SGRDQ3FHeEREMzV3Z0Q4Q2NEOUlnWTFGbFd2MjJuVzloVVpqczA3TlHSAY8BQVVfeXFMTURvMk1ETzU2dDdQV29CSWV0MWFicUdZM3lSNEczMERqMzByOURrOFFDa0lmX3FmZTZjVC1SdlVfdmVaY0NRRzk3S1p0bW0zUXRqcTVldjVUQkl5Rl9BSmpxbnRJdG5maTZJRHVZTUF2N1dEWUNXNmdfdGRDMFpxNTN5T0pfeWFYZV9xN29ZZFU?oc=5",
      "date": "2026-12-07"
     }
    ],
@@ -7516,25 +6657,6 @@
    ]
   },
   {
-   "id": "63b5704bf8",
-   "key": "giantcrab",
-   "subject": "Giant Crab",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "GTA 6 Giant Crab Easter Egg Guide (Map Location)",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVlN4dks2MFRQdWF2UVp2SDZzcGdpTHJNRFBneGJHUkxIR0VpNGdOajcwcWZCeGljZkVIWC1hejRHY3RIWDFCeUlpV1ppTDRXS1FUd1pXQXpqd1pZMDh6b3FQVUd3dFdiSUducEdYNWZUWXRaRndqRlZhUmFlSXB6TEpaT3g?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "44445a39e4",
    "key": "clyde",
    "subject": "Clyde",
@@ -7581,253 +6703,6 @@
    "videos": []
   },
   {
-   "id": "ad51c701ef",
-   "key": "penumbraff",
-   "subject": "Penumbra FF",
-   "topic": "outro",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "simRacer.es",
-     "title": "Mitsubishi Eclipse de Fast & Furious en GTA 6: dónde encontrar el Penumbra FF",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDlzdzU2VF91cG9rMXZxM2dRTFdDVnpnSnZ4RVU5bnE4MUZYdzVZVUxwMmFaLU5jMTQ4UXBwdzhxSGxaYWF0N29uS0tYUGRPRVpzd0xBbEJ4WVhoNDRGUnhtcWZjbVNoUTZueHIyZkh4Q0pXZHFpNldEUlNQdi14S0Q2VmFsckY5UVUtaTVvcHdLajhlYS1DVEJrYw?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "613b6e90b2",
-   "key": "videogame",
-   "subject": "Video Game",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "DualShockers",
-     "title": "10 Best Video Game References in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50aWtuREJNUV9KS08wN3laSThLTDFzRWp1UkV0ZHZqRnFibG1WZzJGdXVYV19BYlhubFNYWFd1Q1R1Wk5veTdvelA3aHlIQXFPWm5xOEMxdlRjbkhlbm9uemtpZ2RUZTlzcDctRXBaSXFZRVk?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 Has The Best Public Transit In Video Game History",
-     "channel": "GameSpot",
-     "url": "https://www.youtube.com/watch?v=UvwBy38kaq0",
-     "official": false,
-     "loc": false
-    },
-    {
-     "title": "GTA 6 has 4 in-game video games",
-     "channel": "IGN",
-     "url": "https://www.youtube.com/watch?v=MrMywwK_v-E",
-     "official": false,
-     "loc": false
-    },
-    {
-     "title": "GTA 6 Has In-Game Video Games",
-     "channel": "GameSpot",
-     "url": "https://www.youtube.com/watch?v=RZhaYgJbSgc",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "d45c329c90",
-   "key": "bottcherbuzzard",
-   "subject": "Bottcher Buzzard",
-   "topic": "veiculo",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "All GTA 6 Helicopter Locations – Where to Find Bottcher Buzzard",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIaVp3enhhWGtIOUhoZ2Vwc19UaTNXd3RkRnp2MkpVSVZHRHpQLXJ5bWc1ak1zc2lhMWRnaVIyRXdrandiVmczTEwxT205dkJ4WElyU0t2UlA0YmdXMi1JSjdwTW9DSXRod3FJ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "a7737c6b19",
-   "key": "stickybombs",
-   "subject": "Sticky Bombs",
-   "topic": "lugar",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Insider Gaming",
-     "title": "How to Get Sticky Bombs in GTA 6—Unlock, Location, and More",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxbjB6SUxFN2w1Rko4RnpUTXByNmNCaFBhNnB6bzhkWFBHU0pxX21UVmNEYnZ0VktFRE8zWDcwUTJMemNTeHJZT1I1UDRXZU9LSWlpLXdfdFBYd2drbTZ2cEdMRTR5SUhMc0tjOVAtVQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "20ec0269e1",
-   "key": "baddriversidequest",
-   "subject": "Bad Driver side quest",
-   "topic": "missao",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "escorenews.com",
-     "title": "How to unlock Bad Driver side quest in GTA 6. Should you Kill or Spare Felipe choice guide to GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSWQ3WGVwbzU5NXlRMkgxR3JPZWhscE5ILU1qZVJzM1owdV9wcUNUamFoaWNNZVJfdzhnZ3pIOHhROS1ndWJuTUlDWDFwWUktU2lHaF9hTG1TRk9saUJ5UldYaXIxOVhfdm13NWJsbUM3dVp5Z0lVdk9NZWxuQmliQ3lpMzc5MTdXQi1BcjBKY3htZEVIY2lEajlPeGRwbTN2X0FibUhVMzhGTlhCb3o4NUdjS0NCa1VfWjFaMDRET3c3eUdSZHF6RE42Z0ExbzBZblEtSXJR?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "5a309b8495",
-   "key": "leonidablackbobcat",
-   "subject": "Leonida Black Bobcat",
-   "topic": "lugar",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How & Where to Find Leonida Black Bobcat Location in GTA 6 (EASY STEPS)",
-     "url": "https://www.youtube.com/watch?v=s7gcgiBdMlM",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How & Where to Find Leonida Black Bobcat Location in GTA 6 (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=s7gcgiBdMlM",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "63d0c572a3",
-   "key": "blueaxanthiciguana",
-   "subject": "Blue Axanthic Iguana",
-   "topic": "lugar",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "YouTube · KingAlexHD",
-     "title": "How & Where to Find Blue Axanthic Iguana Location in GTA 6 (EASY STEPS)",
-     "url": "https://www.youtube.com/watch?v=F3B8pbJHUpE",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How & Where to Find Blue Axanthic Iguana Location in GTA 6 (EASY STEPS)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=F3B8pbJHUpE",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "ee9428a41e",
-   "key": "hydeisland",
-   "subject": "Hyde Island",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "How to Start Hyde Island GTA 6 Quest – SAW Easter Egg Location",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sOGRXbzhCR2FYNDc5RjRCSktKZXRNMGdpbHF4d2tpUDZtNzJpTHVEd1VIMUdPOGlrZnhmZU5OOFd1MGVPLUd0OEEzdXJOWXB2M2VCWXh1aTktbE4wRlRRTWdvd01oT3hXQk14RzVfbnM0QlRFaFZCQ19QVGRMOGc?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "0ce0cb683d",
-   "key": "wild",
-   "subject": "Wild",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "ComingSoon.net",
-     "title": "Wild GTA 6 Easter Egg Gives Jason & Lucia a Massive Relationship Boost",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2NUc1hNOHEzM2M0NzJac0xQX1MzM1ktN0M0OUZvazFHWnpPLW9pbDZJT3Z1WVlEOHlhQlVxN3hqZmxwWWFLYWp5ZVFuT2RXbzhJbjZvWnJEcUFMeV9ZR2l5T0xrRm5iN200VjdTTXd2MHpyREdWN19sdlBZQUI4dWx6MkpJUXhTV3RIUi1UT0RabVJYa1ZLatIBngFBVV95cUxQYXdEb2hXTlFNeHJEQU9LRXNqVkg0RUh0bHhhbF9Cc29XVkFCejV6M2tadnJkck40VlVxeUQxSWp0NUN2UnZUMDFWNVlXUVNYZnVNMFplNTVhSVV0UWgwSUhyQk5GT2pLSGp3OUg1ZTdZbjhVZklFLXNGaUhJN0UwaU9OQlFWNklFUEF0N0wtQ29hRWwzazY3allSZ21udw?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "bea2591a0e",
-   "key": "backrooms",
-   "subject": "Backrooms",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "NoobFeed",
-     "title": "Grand Theft Auto 6 Guide | How to Find Backrooms Easter Egg",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRa1JnMl84dFNuMktiR2dWZTRldTBnUUNwd0FHbEZBeURGSjZWWXFrcDVCN041YlpiNXZLYlpwSmh6N2ZwX0tQZzVDNllsenhKT0ZnWGt3V2NOSWtBaFJCdDhzWWEzS0tpWFNsbQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "8a7e9676b9",
-   "key": "sandblastedcliffhanger",
-   "subject": "Sandblasted Cliffhanger",
-   "topic": "veiculo",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "Best Dirt Bike in GTA 6 – Where to Find the Sandblasted Cliffhanger",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tMGcxdUZCaHc5azRIUTd0ZTNqdF95UGh1SEY3dTUzZVdXTWJJNVIxaHhiS3JEdjAyYjduMVN6U2tYUGZzSFQyd3pyd2owTmwzVHdlNWg2cUs2NXdQdWtuVGo2STJucjQ?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "de4bedce64",
    "key": "race",
    "subject": "Race",
@@ -7842,44 +6717,6 @@
      "title": "All Race Locations in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IVUsyOFR2UXdJX2p1di1CLW1EM1NGOXliWlR6ZzI2YWl3eXl4RHNTeG0wRW5keG45VUJndnljNEo1dzF4N3NUc2hubm1lSVU?oc=5",
      "date": "2026-12-08"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "ddcb4be462",
-   "key": "puzzle",
-   "subject": "puzzle",
-   "topic": "missao",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Video Games Chronicle",
-     "title": "GTA 6 Fresh Evidence walkthrough: How to complete the puzzle",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZDVJaWdmX25JbzdoOWZUdEVVQXQ1RWVGejRpbndwcmU1bEhTYkxnWjAzbzlmTVFreUswOUdYTVFHTXA4NWViZXlkTWhpalBTZ2FnOFVGQmY0T0t3MVZzSXUzaUhvV1dzaHJrbjdLaGZVLVhMNndocFM1NHVrMWJBNXc2T3FLY0staVFROEgtLUFMU1lmajdHU0x1QjdzUW16YmFUMw?oc=5",
-     "date": "2026-12-03"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "328851758e",
-   "key": "dogisland",
-   "subject": "Dog Island",
-   "topic": "veiculo",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "escorenews.com",
-     "title": "Where to find Dog Island Easter egg in GTA 6. How to meet Jetski Dog in GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVFDM3ZTNWh0VlVSUFFRdnRGMHhDNFNzMllFaTZCdnBHc2E4bElnNFhMMXp3Y3NPQXREUFlYbnR3Q1E0VDI1MWh4VHRFWmU4OExIOG1lZGdzSG55c2RaUW01QXF4dmdGZHRSQlVyeDZydmZZTTBNWnBwUWpnYVM5bDBXaW4zb1VOcnBQZk9VRFV6Z0VaT0VuYjBfSW01VTYtUGxZZWJiSXB6SVJWRG1ud3VINm1tbWRX?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": []
@@ -8051,6 +6888,13 @@
      "url": "https://www.youtube.com/watch?v=NbNpDrja1AQ",
      "official": false,
      "loc": true
+    },
+    {
+     "title": "Here's Why You SHOULD Actually Save The Ghost Girl In GTA 6! (SECRET Outcome)",
+     "channel": "MrBossFTW",
+     "url": "https://www.youtube.com/watch?v=qkhDQQXr8JE",
+     "official": false,
+     "loc": false
     }
    ]
   },
@@ -8281,23 +7125,52 @@
    ]
   },
   {
-   "id": "4ebd63bc98",
-   "key": "oneeyedwillie",
-   "subject": "One-Eyed Willie's",
-   "topic": "veiculo",
+   "id": "94b19a105f",
+   "key": "movie",
+   "subject": "Movie",
+   "topic": "easter_egg",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "GamesRadar+",
-     "title": "Where to find One-Eyed Willie's in GTA 6 for unique vehicle customizations",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLSW9McjBibWphbV90Zk1JTlR6M01GMFl3LXpELWFCeGxmYkFORjZPdEtmMTVKcU02WUdJejlYY2ppeVI0OHotUGl1VVlhTXE4NFphMmY1bmZHa3lDZ2dIY09JVTQ0ZjlmeENEb0o3NHR3X2dYTHFzS2FTcGIwUQ?oc=5",
-     "date": "2026-12-03"
+     "site": "DualShockers",
+     "title": "9 Best Movie References in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mRU9tTGRBeUk2NkE0QV80WmFNcG4zN250cG1uSjhyV3R4cGpURk1Qcm9sY1VIdmtFUDhpZ3hKZjVmVnNnUGIzSGlHSkpKSGpSN0tIaVF6QXI1QXYxbWtyT3V6NUsxSzgtZl82YQ?oc=5",
+     "date": "2026-12-05"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "title": "GTA 6: All In-Game TV Shows & Movies 4K (UPDATED Full Movie)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=saFHpEbgOjE",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6: All In-Game Reality TV Shows & Movies 4K (Full Movie)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=O9NwkBxIHDY",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6: All In-Game TV Shows & Movies 4K (Full Movie)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=RH9wmbJiB74",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "Lucia Helps Cisco Destroy Scam Movie Producers in GTA 6 Mission 56 Gameplay 4k (Grand Theft Auto 6)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=GfmVcNcNQkE",
+     "official": false,
+     "loc": true
+    }
+   ]
   },
   {
    "id": "2117bf276c",
@@ -8346,25 +7219,6 @@
    ]
   },
   {
-   "id": "119c825e4a",
-   "key": "devilropegauntlet",
-   "subject": "Devil's Rope Gauntlet",
-   "topic": "veiculo",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-07",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "Is There a Bullet Proof Car in GTA 6? Where to Find the Devil’s Rope Gauntlet",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OV2lmeWJpSDFSUWxUVXJOSzhBa0VlNW5TQTVnTV9JVTV0WXJwYi1LZXI4d05VQzZzbktwOUQ1MjI0S3otV0tNU3hRbTBUbzZnV1d4V3hVX1dyQXNWN2d1eWV2eWxrQU5kd1VybDYtTFM?oc=5",
-     "date": "2026-12-07"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "8f51b2f282",
    "key": "hellspawncomshot12",
    "subject": "Hellspawn Comshot 12 -",
@@ -8411,25 +7265,6 @@
    "videos": []
   },
   {
-   "id": "1484aa3ca0",
-   "key": "drmerle",
-   "subject": "Dr Merle",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-06",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Mobalytics",
-     "title": "GTA 6 Dr Merle Easter Egg Guide (Map Location)",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlg3RWw2Mzgxa25LcVFmeHBJQUNMREF3NTdJQ1BKUWtrQjc0Z2hRQnU3NUE5YnJvekNFN19Ba3dJVHZiVzZfSGxaNjU0cjNLVV9URF8xTTlXM195UHR2OUh1X2tJemdOZk9tQUczVWxYRWtQdnAwWHEzV0l3cE9GUldn?oc=5",
-     "date": "2026-12-06"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "4c9d17e529",
    "key": "mushroomtrip",
    "subject": "Mushroom Trip",
@@ -8443,6 +7278,25 @@
      "site": "Gadget Bridge",
      "title": "How to Find the Mushroom Trip Easter Egg in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGFiM0Rpd0ZnQ1o1OWh5Uy0zUTVxaVVldXhITEFPTkNxSWlXZHY0QnBCdl84V1lxWTJydVFrWHg3WW02TjJJekhON3EtcnpfUmgzZ3paeDZrRU9kSWFuYmpIc2pkeVhtVUxLNmNzQzF3YWxOdDZRVGc0dW85SlAzUG56M1VMUdIBiwFBVV95cUxOTFEtQ2FsZ1R6VXFxR0MtZVhzTWZBbXQtZWp1alFEcjB1am5EdEdBdHpFd29RT1RhYkg4Njl0aVpuTzJjMFBxaG5tYXpoX1pjWjdMOFlyMlhrYlNqdXRvQmVxa2VENEx6aUV0X1lqT1pVTDlpbXlVM1REd1RhNXRvVUc1NlZobjRIZGpv?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "0dc254cbde",
+   "key": "eyedwillieautoshop",
+   "subject": "Eyed Willie's Auto Shop",
+   "topic": "outro",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-08",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "Eurogamer.net",
+     "title": "Where to find One Eyed Willie's Auto Shop in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zYzkzZlNvb2xwSDg4OUNqc19XczI4eEdPcDAwalJQZ1ZTSWQyQUtrV1ZFX2pMSEJDQms5QzQ2Uy02c2pJNmd0dHZDUE5HQjFnaW5CbVMtVDlDb280MUhpZVZDQnpzZFYt?oc=5",
      "date": "2026-12-08"
     }
    ],
@@ -8463,25 +7317,6 @@
      "title": "How to get DWNPLY's car in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPeXhZV2NfU2xiTXQ0MWVLZlFINTl6R3BoN3lNX0ZDS2REXzBKSnN4cUZuVUhFSDNsNGlGWGxXcDdFemU1Z1d1OHVLN25GR2xRQkdUT2JtMW02YXE5NWdzMmVn?oc=5",
      "date": "2026-12-08"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "d8536c8906",
-   "key": "blackeagleimportkalinga",
-   "subject": "Black Eagle Import Kalinga -",
-   "topic": "outro",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-03",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "How to Get the Black Eagle Import Kalinga - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85ZW5Hc0xXNnpHaGlMemZGQVpZS05jSzNIWFpVT1JSc21LUlB0b3VRUFFvNDVXYnhTUEMwUDVOeThnLVdKYXJiaDhneGl4dkJyN1kxWjNlemJPeWU1V20tdnFua1g0THd0Ync?oc=5",
-     "date": "2026-12-03"
     }
    ],
    "videos": []
@@ -8567,25 +7402,6 @@
    "videos": []
   },
   {
-   "id": "3a9a14cbfc",
-   "key": "twinlaird350",
-   "subject": "Twin's Laird 350 -",
-   "topic": "outro",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-09",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "How to Get Twin's Laird 350 - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQdWZCNFNpNnpUeGJCQm5XVlNNOEZzZlIyaDlBc1JLajVKRjI5SXZYMHI0X0Nmck1hSHBYTWYyVkI1d2I2MDFLeTFFMmt2Nlo3dHh4X1BrRE14ZHhkTUhN?oc=5",
-     "date": "2026-12-09"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "e9263a5e66",
    "key": "forrandy",
    "subject": "For Randy -",
@@ -8634,45 +7450,278 @@
    ]
   },
   {
-   "id": "819bd9cc3c",
-   "key": "pttyoungink17",
-   "subject": "PTT Youngin$ K17 -",
+   "id": "3a9a14cbfc",
+   "key": "twinlaird350",
+   "subject": "Twin's Laird 350 -",
    "topic": "outro",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-09",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
      "site": "IGN",
-     "title": "How to Get the PTT Youngin$ K17 - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnWWNFdVlzMkhSVVp5V0FGenp0Uy02ZGJWNldPMEQ5ajU4NTRld1NRdXJtU2ZnaWVlZl8wYVBlek0xUDh0WS1EREpuNmFVRkd5UDRFWFpNekxYbmxQ?oc=5",
-     "date": "2026-12-03"
+     "title": "How to Get Twin's Laird 350 - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQdWZCNFNpNnpUeGJCQm5XVlNNOEZzZlIyaDlBc1JLajVKRjI5SXZYMHI0X0Nmck1hSHBYTWYyVkI1d2I2MDFLeTFFMmt2Nlo3dHh4X1BrRE14ZHhkTUhN?oc=5",
+     "date": "2026-12-09"
     }
    ],
    "videos": []
   },
   {
-   "id": "71dc642dfb",
-   "key": "magazinesbooksandcomics",
-   "subject": "Magazines, Books and Comics",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-10",
+   "id": "5670f50c18",
+   "key": "overandout",
+   "subject": "Over and Out",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "GTA BOOM",
+     "title": "How to Complete Over and Out in GTA 6 and Earn the Full $20,000",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQMnd2NUZoYU9WMmxYdDdzUy1wWERYTE81TlNBTDFqQnozNGZzZWp3WC16WGg1SFhMYkhONXQ1cHNkREpmY2tpbS05SDZ4YnZkUW1NNXoxVWl5clZ6RTdGNE8wTkVIVF82U1Y4?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "5d7b9ea162",
+   "key": "applesaucebobcat",
+   "subject": "Applesauce Bobcat",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "Shacknews",
+     "title": "How to get the Applesauce Bobcat in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51bUQzNmQ4Tm10TXAxLTJteVA1d1c3Smt6OHdtZVFxSUFXUlIzNjZaOERPbnlIVFNIdXBmZ29ETE9MQUpsRUdRaHpGbnNCTjQzTjIyQ3R4eW1qeGR1NDRKNGE0UnpXR0ZSR0JRc2EyZ1VSM214VDNwakZtQQ?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "198b2fb3a8",
+   "key": "emeraldzombiebobber",
+   "subject": "Emerald Zombie Bobber",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "Shacknews",
+     "title": "How to get the Emerald Zombie Bobber in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFg2UC1Pamo4Z0FUMTRRWHNVZVVGd1ZFS3BfYVFTUlZoclppdThMMThwSlQxTDNCcEpqai1ZWmYzSlpwZjA0NWxKQkpFRWxhOVRhY1MtNmthMk1EcThDRlNGR0dfQmg2R0h1M0t4UkprM2F4cENPTGxEWmlHNUtDejhn?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "e55de54b25",
+   "key": "conspiracisttype9",
+   "subject": "Conspiracist Type 9 -",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "How to Get the Conspiracist Type 9 - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wdkV4MDVhMWtReW5od1pTakQ5TVdUdndEZHlSZl95dW9DdnFFNEZ2aEd6RElzWWJyODJNSjAtY08xejlKb1BWRFpnYndOd2JjVTA2Xzd6WVU5dmMzazJCZA?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "1d247979e2",
+   "key": "darknitedrifter",
+   "subject": "Darknite Drifter -",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-08",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "How to Get the Darknite Drifter - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOT2s4ZktPQU9BWHdNUW1TZzhMOEJ2V3dubHB3dFFNdnFSRG5Va0ZCcnl0M3pKUFRFRm5GRUdhVmVLRC1BYXZacURDak9ManFrM19CUVptcXM5R1VY?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "9b227b8235",
+   "key": "yagoelegy",
+   "subject": "Yago's Elegy",
+   "topic": "missao",
+   "first_seen": "2026-12-11",
    "last_seen": "2026-12-07",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "Eurogamer.net",
-     "title": "All Magazines, Books and Comics locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lZnU3WDhSYmxHQ0MxOGhmZ0JZaWNjWmlsVjFaTllVYkVrMGU3b2tMSm1xNUdQbEotWWdVeG1DUVJtR2tvX0xUeHRkaG9zQ09Pa21VTHpXN05ndmVrMGFrZnF5UFpWLTVWWUtwSE9fWjFSbG9nODVN?oc=5",
+     "site": "GTA BOOM",
+     "title": "GTA 6 Brother to Brother Walkthrough: How to Get Yago’s Elegy",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LU1pBLXI4cC1CXzdEbVdHVXh3SlNYVjl0S09rTGVBNF9YMldkWDlKWlA5OHdETmJZaUdFTUcwekpNR3BUVVJ1bm1YTzhIY293akRNeVgzM3dFSXJsV2xWUmVfeElGbjRsaTl5dWJfb1JWczA?oc=5",
      "date": "2026-12-07"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "feb7c5ff6f",
+   "key": "russo1922",
+   "subject": "Russo's 1922 -",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-07",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "How to Get Russo's 1922 - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wTE5VTmJ6UGo5V3Z2TzBKclppb0NzN2tyNHM3elBjLWRIc29zbFFHTTZSdGJmVGdDV2NWSmF2OXNLZ01Wcm5HYmh5c3ZhcTZQX0E0b1dxNWlRZw?oc=5",
+     "date": "2026-12-07"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "fcc9b05abd",
+   "key": "serialkillersidequest",
+   "subject": "serial killer side quest",
+   "topic": "missao",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-10",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "Shacknews",
+     "title": "How to start the serial killer side quest in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lbVR5ajJYOEdCaVZsSm12QXdQWHF5VFB5bjNNRkFrQ1ZsemNJZjQ4NVV2T3hjZkpMT0pCVk9MVTZRcUU5LXllYU5Dd3pSNWsxbnltUGJNV25IdmFlTFdPQ0ppanE1MG1NUFMyTGMza3Z4QkJUblI0Wkp4X3E?oc=5",
+     "date": "2026-12-10"
+    }
+   ],
+   "videos": [
+    {
+     "title": "The Most Evil Serial Killer In GTA 6",
+     "channel": "T5G",
+     "url": "https://www.youtube.com/watch?v=Ba7CQ9iRHTY",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 Jason Catches Mandy's Serial Killer Evidence Cutscenes",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=pstmeVG0LL4",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "SECRET SERIAL KILLER KAREN EASTER EGG IN GTA 6! 🔪😱",
+     "channel": "MrDalekJD",
+     "url": "https://www.youtube.com/watch?v=lcnFAuIkODE",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "I Hunted the WORST Serial Killers in GTA 6...",
+     "channel": "Vexies",
+     "url": "https://www.youtube.com/watch?v=W-GdU1i9JDE",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "a38719beaf",
+   "key": "monstertrucks",
+   "subject": "Monster Trucks",
+   "topic": "outro",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-07",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "GameRant",
+     "title": "Where to Find Monster Trucks in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTlQzZ1pzejRXSHNRLW5YeUtyYWtwYWJRWk9TV09xVmlpWXNRYjQwVnk2U1VkZmduU3FTTmEyOWpxQTRNQ042eEIzSGFPYzBoRnNDNkJFTDRTMkkyTTJKeVVMRngxaEdYN181Zzh1Z3k?oc=5",
+     "date": "2026-12-07"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "73688919d0",
+   "key": "drmerlequest",
+   "subject": "Dr Merle Quest",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-06",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "Mobalytics",
+     "title": "GTA 6 Dr Merle Quest Easter Egg Guide (Map Location)",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlg3RWw2Mzgxa25LcVFmeHBJQUNMREF3NTdJQ1BKUWtrQjc0Z2hRQnU3NUE5YnJvekNFN19Ba3dJVHZiVzZfSGxaNjU0cjNLVV9URF8xTTlXM195UHR2OUh1X2tJemdOZk9tQUczVWxYRWtQdnAwWHEzV0l3cE9GUldn?oc=5",
+     "date": "2026-12-06"
     }
    ],
    "videos": []
   }
  ],
  "videos": [
+  {
+   "id": "T83Js2EGffI",
+   "title": "GTA 6 - The Legends of Ratface - All Collectible Cards Locations Guide",
+   "channel": "HarryNinetyFour",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=T83Js2EGffI",
+   "published": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "0fnjHl8kKbI",
+   "title": "How to Get MODDED Outfits & Cars in GTA 6 for FREE",
+   "channel": "Misleading",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=0fnjHl8kKbI",
+   "published": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "DHBsKDpLvyg",
+   "title": "I Bet You Didn't Know You Could Do THIS In GTA 6!",
+   "channel": "MrDalekJD",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=DHBsKDpLvyg",
+   "published": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
   {
    "id": "bur_PxttQTc",
    "title": "Secret ways to boost your stats in GTA 6",
@@ -8703,7 +7752,7 @@
    "url": "https://www.youtube.com/watch?v=_3X0yuwJO2I",
    "published": "2026-12-10",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -8791,7 +7840,7 @@
    "url": "https://www.youtube.com/watch?v=y_aGIaPj0Zg",
    "published": "2026-12-10",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -8802,7 +7851,7 @@
    "url": "https://www.youtube.com/watch?v=saFHpEbgOjE",
    "published": "2026-12-10",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -8835,7 +7884,128 @@
    "url": "https://www.youtube.com/watch?v=Q2Hq4s99HyQ",
    "published": "2026-12-10",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "j2WMYmcuoYg",
+   "title": "GTA 6: Buck Me | Gameplay Walkthrough (4K)",
+   "channel": "IGN Guides",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=j2WMYmcuoYg",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": false
+  },
+  {
+   "id": "LhTpmOBBv24",
+   "title": "GTA 6: Clean Up After Donnie | Gameplay Walkthrough",
+   "channel": "IGN Guides",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=LhTpmOBBv24",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": false
+  },
+  {
+   "id": "qkhDQQXr8JE",
+   "title": "Here's Why You SHOULD Actually Save The Ghost Girl In GTA 6! (SECRET Outcome)",
+   "channel": "MrBossFTW",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=qkhDQQXr8JE",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": false
+  },
+  {
+   "id": "uzOhXTF1cnw",
+   "title": "This GTA 6 Update Is HUGE - Multiplayer Release Date, Purchasing Properties, Online Lobbies & MORE!",
+   "channel": "MrBossFTW",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=uzOhXTF1cnw",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": false
+  },
+  {
+   "id": "SbWFe5adxys",
+   "title": "GTA 6 Walkthrough Gameplay Part 22 - COMPANY PROPERTY (GRAND THEFT AUTO 6)",
+   "channel": "theRadBrad",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=SbWFe5adxys",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": false
+  },
+  {
+   "id": "jfDY9qRSMp0",
+   "title": "11 SECRET GTA 6 Cars You're NOT Supposed to Have (Rare Spawns + Locked Cars)",
+   "channel": "Caspahz",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=jfDY9qRSMp0",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "OVg4lvmqa5g",
+   "title": "GTA 6 - ALL 18 Endings Breakdown (Complete/Most Accurate Version)",
+   "channel": "TheGamingRevolution",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=OVg4lvmqa5g",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "HWEMQE6i1_M",
+   "title": "I Robbed GTA 6's HARDEST Gang Hideouts UNDETECTED (No Kills, No Cops)",
+   "channel": "Millzaa",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=HWEMQE6i1_M",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "SvddR5hHDvo",
+   "title": "BEAT THIS SECRET GENTRIFIER BOSS FOR RARE WRESTLING MASK IN GTA 6! 😮",
+   "channel": "MrDalekJD",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=SvddR5hHDvo",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "Qc7N6sq1uJk",
+   "title": "Go To This SECRET GARAGE in GTA 6 To Get Jason's Chapter 1 Car BACK!",
+   "channel": "MrDalekJD",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=Qc7N6sq1uJk",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "loc": true
+  },
+  {
+   "id": "6zydtX4eOc0",
+   "title": "GTA 6 UNLIMITED MONEY GLITCH IS BACK: NEW BAG DUPLICATION METHOD! 💰",
+   "channel": "MrDalekJD",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=6zydtX4eOc0",
+   "published": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -8846,7 +8016,7 @@
    "url": "https://www.youtube.com/watch?v=NlD573zixUo",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -8857,7 +8027,7 @@
    "url": "https://www.youtube.com/watch?v=7X_9-GtPPwQ",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -8868,7 +8038,7 @@
    "url": "https://www.youtube.com/watch?v=X_aQyH7nq8U",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -8879,7 +8049,7 @@
    "url": "https://www.youtube.com/watch?v=u0iO1SdSYlw",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -8890,7 +8060,7 @@
    "url": "https://www.youtube.com/watch?v=QYuWbJooIBM",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -8901,7 +8071,7 @@
    "url": "https://www.youtube.com/watch?v=Dn5U_l1rCRc",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -8945,7 +8115,7 @@
    "url": "https://www.youtube.com/watch?v=4bGsTKeO6ns",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9077,7 +8247,7 @@
    "url": "https://www.youtube.com/watch?v=R4vmjPSuMBw",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9088,7 +8258,7 @@
    "url": "https://www.youtube.com/watch?v=7zMhqqJnuEE",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9099,7 +8269,7 @@
    "url": "https://www.youtube.com/watch?v=IVDbibm_MlU",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9110,7 +8280,7 @@
    "url": "https://www.youtube.com/watch?v=vL6kkwZr6WE",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9121,7 +8291,7 @@
    "url": "https://www.youtube.com/watch?v=F0G4NiSrEMo",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9132,7 +8302,7 @@
    "url": "https://www.youtube.com/watch?v=KcRkPltO_dI",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9143,7 +8313,7 @@
    "url": "https://www.youtube.com/watch?v=QHnGSr_tgt4",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9154,7 +8324,7 @@
    "url": "https://www.youtube.com/watch?v=HA_UlUmOxdU",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9165,7 +8335,7 @@
    "url": "https://www.youtube.com/watch?v=z0RJzURqX8A",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9176,7 +8346,7 @@
    "url": "https://www.youtube.com/watch?v=j_pPAz45AWA",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9187,7 +8357,7 @@
    "url": "https://www.youtube.com/watch?v=OAt8wYq0FI4",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9198,7 +8368,7 @@
    "url": "https://www.youtube.com/watch?v=7rFRGYwQ1AU",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9209,7 +8379,7 @@
    "url": "https://www.youtube.com/watch?v=CxOeH6t0mNA",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9220,7 +8390,7 @@
    "url": "https://www.youtube.com/watch?v=3cHE_TNCExU",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9231,7 +8401,7 @@
    "url": "https://www.youtube.com/watch?v=w4thZ8ZbU4c",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9242,7 +8412,7 @@
    "url": "https://www.youtube.com/watch?v=B6ggPAw57DQ",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9319,7 +8489,7 @@
    "url": "https://www.youtube.com/watch?v=odkqRS0vbzE",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9341,7 +8511,7 @@
    "url": "https://www.youtube.com/watch?v=VmMFjXy9fbk",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9352,7 +8522,7 @@
    "url": "https://www.youtube.com/watch?v=3CwgNhQbplA",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9385,7 +8555,7 @@
    "url": "https://www.youtube.com/watch?v=5M50cZC8SV0",
    "published": "2026-12-08",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9407,7 +8577,7 @@
    "url": "https://www.youtube.com/watch?v=j2ak9fljpNY",
    "published": "2026-12-08",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9451,7 +8621,7 @@
    "url": "https://www.youtube.com/watch?v=PR9WXems1eM",
    "published": "2026-12-08",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9528,7 +8698,7 @@
    "url": "https://www.youtube.com/watch?v=A4cvj0POG4c",
    "published": "2026-12-08",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9561,7 +8731,7 @@
    "url": "https://www.youtube.com/watch?v=3QsZqCdP37E",
    "published": "2026-12-08",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9572,7 +8742,7 @@
    "url": "https://www.youtube.com/watch?v=ABSzwu76I2A",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9583,7 +8753,7 @@
    "url": "https://www.youtube.com/watch?v=qCeqN8lnKeI",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9594,7 +8764,7 @@
    "url": "https://www.youtube.com/watch?v=wlgjUzuzgb4",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9605,7 +8775,7 @@
    "url": "https://www.youtube.com/watch?v=qgFpW66Z3WE",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9627,7 +8797,7 @@
    "url": "https://www.youtube.com/watch?v=9k8sz9OMOQ8",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9638,7 +8808,7 @@
    "url": "https://www.youtube.com/watch?v=YHxpcx7VeBU",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9649,7 +8819,7 @@
    "url": "https://www.youtube.com/watch?v=hUOXwr1fJ6E",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -9836,7 +9006,7 @@
    "url": "https://www.youtube.com/watch?v=Umfi7YQht6M",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9869,7 +9039,7 @@
    "url": "https://www.youtube.com/watch?v=Nl4MZxB6i1U",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9880,7 +9050,7 @@
    "url": "https://www.youtube.com/watch?v=sChtlUGbTMI",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9891,7 +9061,7 @@
    "url": "https://www.youtube.com/watch?v=GGWQyPEebA0",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -9946,7 +9116,7 @@
    "url": "https://www.youtube.com/watch?v=BFi48UNo5Q8",
    "published": "2026-12-07",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10001,7 +9171,7 @@
    "url": "https://www.youtube.com/watch?v=ZfsubmiEFaQ",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10023,7 +9193,7 @@
    "url": "https://www.youtube.com/watch?v=OxQXz7hAjhc",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10034,7 +9204,7 @@
    "url": "https://www.youtube.com/watch?v=f7pnQl1baIk",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10089,7 +9259,7 @@
    "url": "https://www.youtube.com/watch?v=DXSRBoZcxbY",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10133,7 +9303,7 @@
    "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10144,7 +9314,7 @@
    "url": "https://www.youtube.com/watch?v=j6ekyVnshp0",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10210,7 +9380,7 @@
    "url": "https://www.youtube.com/watch?v=dieW2pm5VHk",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10221,7 +9391,7 @@
    "url": "https://www.youtube.com/watch?v=Twcp0t3MDg0",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10232,7 +9402,7 @@
    "url": "https://www.youtube.com/watch?v=DrjxSwcjXi0",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10243,7 +9413,7 @@
    "url": "https://www.youtube.com/watch?v=tlljaxtarYs",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10254,7 +9424,7 @@
    "url": "https://www.youtube.com/watch?v=lurTjZ4ESUc",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10309,7 +9479,7 @@
    "url": "https://www.youtube.com/watch?v=FXZkuKEHpxs",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10331,7 +9501,7 @@
    "url": "https://www.youtube.com/watch?v=TZG8qb8srMM",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10342,7 +9512,7 @@
    "url": "https://www.youtube.com/watch?v=l-QF64Xzjqw",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10408,7 +9578,7 @@
    "url": "https://www.youtube.com/watch?v=-Zq822xoVA0",
    "published": "2026-12-06",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10540,7 +9710,7 @@
    "url": "https://www.youtube.com/watch?v=-tsgWcK-NbU",
    "published": "2026-12-06",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10562,7 +9732,7 @@
    "url": "https://www.youtube.com/watch?v=guZu5sY3yxg",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10573,7 +9743,7 @@
    "url": "https://www.youtube.com/watch?v=wX-q0as_NE8",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10661,7 +9831,7 @@
    "url": "https://www.youtube.com/watch?v=-9xbM9K_YUk",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10672,7 +9842,7 @@
    "url": "https://www.youtube.com/watch?v=ht7qjRbBy24",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10683,7 +9853,7 @@
    "url": "https://www.youtube.com/watch?v=VT-C7pfDHTk",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10738,7 +9908,7 @@
    "url": "https://www.youtube.com/watch?v=IvABmf-VB_o",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -10760,7 +9930,7 @@
    "url": "https://www.youtube.com/watch?v=EFnbWmWoMWc",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10771,7 +9941,7 @@
    "url": "https://www.youtube.com/watch?v=1pBC_jyxWz8",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10782,7 +9952,7 @@
    "url": "https://www.youtube.com/watch?v=9OGP6uTw3Ic",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10793,7 +9963,7 @@
    "url": "https://www.youtube.com/watch?v=q7v687lWV30",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10804,7 +9974,7 @@
    "url": "https://www.youtube.com/watch?v=8qb4_-rnmnE",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10815,7 +9985,7 @@
    "url": "https://www.youtube.com/watch?v=lGAxJFIDxKk",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -10859,7 +10029,7 @@
    "url": "https://www.youtube.com/watch?v=z0v7TMGEHV4",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11013,7 +10183,7 @@
    "url": "https://www.youtube.com/watch?v=mNzQU79PXNc",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11024,7 +10194,7 @@
    "url": "https://www.youtube.com/watch?v=wM4t0Jn1Qp0",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11101,7 +10271,7 @@
    "url": "https://www.youtube.com/watch?v=dROEAw1I2rs",
    "published": "2026-12-05",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11112,7 +10282,7 @@
    "url": "https://www.youtube.com/watch?v=jf_G-C9K5kw",
    "published": "2026-12-05",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11123,7 +10293,7 @@
    "url": "https://www.youtube.com/watch?v=miJHLuAZoDk",
    "published": "2026-12-05",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11332,7 +10502,7 @@
    "url": "https://www.youtube.com/watch?v=2sRZX0G5oCE",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -11343,7 +10513,7 @@
    "url": "https://www.youtube.com/watch?v=NlreIQJ4_3s",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -11376,7 +10546,7 @@
    "url": "https://www.youtube.com/watch?v=3Tze_L_AxC4",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -11420,7 +10590,7 @@
    "url": "https://www.youtube.com/watch?v=bPqYXFl83f8",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11475,7 +10645,7 @@
    "url": "https://www.youtube.com/watch?v=kNJwS3j2mBA",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11497,7 +10667,7 @@
    "url": "https://www.youtube.com/watch?v=_xdet198xgg",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11607,7 +10777,7 @@
    "url": "https://www.youtube.com/watch?v=Q1ueTRIAWYA",
    "published": "2026-12-04",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11827,7 +10997,7 @@
    "url": "https://www.youtube.com/watch?v=R9NPiqr7wZA",
    "published": "2026-12-04",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -11937,7 +11107,7 @@
    "url": "https://www.youtube.com/watch?v=Ntx318aFhSo",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -11981,7 +11151,7 @@
    "url": "https://www.youtube.com/watch?v=2g8ztydgSAg",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -11992,7 +11162,7 @@
    "url": "https://www.youtube.com/watch?v=D0tDAVERy34",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -12223,7 +11393,7 @@
    "url": "https://www.youtube.com/watch?v=cIaqMw5X6to",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -12245,7 +11415,7 @@
    "url": "https://www.youtube.com/watch?v=XQyaFrZmoZg",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -12377,7 +11547,7 @@
    "url": "https://www.youtube.com/watch?v=EreLumcRgBQ",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -12388,7 +11558,7 @@
    "url": "https://www.youtube.com/watch?v=djrlATDJE_s",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -12916,7 +12086,7 @@
    "url": "https://www.youtube.com/watch?v=zhEIzMEvu0k",
    "published": "2026-12-03",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -13015,7 +12185,7 @@
    "url": "https://www.youtube.com/watch?v=eN6a_iY0ujc",
    "published": "2026-12-03",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -13026,7 +12196,7 @@
    "url": "https://www.youtube.com/watch?v=OjId8AHbBQc",
    "published": "2026-12-03",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -13378,7 +12548,7 @@
    "url": "https://www.youtube.com/watch?v=I_rGmiJVqCs",
    "published": "2026-12-02",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -13829,7 +12999,7 @@
    "url": "https://www.youtube.com/watch?v=SFPkJznh6Lc",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -14181,7 +13351,7 @@
    "url": "https://www.youtube.com/watch?v=mKy_oqGtUAg",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -14555,7 +13725,7 @@
    "url": "https://www.youtube.com/watch?v=durdqwLvI_o",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -14566,7 +13736,7 @@
    "url": "https://www.youtube.com/watch?v=B0XneSsJAxQ",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -14896,7 +14066,7 @@
    "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15094,7 +14264,7 @@
    "url": "https://www.youtube.com/watch?v=ucDAx-Yltg0",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15105,7 +14275,7 @@
    "url": "https://www.youtube.com/watch?v=sgedvTfyg94",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15116,7 +14286,7 @@
    "url": "https://www.youtube.com/watch?v=11CQOcxH2qE",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15369,7 +14539,7 @@
    "url": "https://www.youtube.com/watch?v=QPBgswPtv2c",
    "published": "2026-11-30",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15380,7 +14550,7 @@
    "url": "https://www.youtube.com/watch?v=pFiNvV8etO8",
    "published": "2026-11-30",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15699,7 +14869,7 @@
    "url": "https://www.youtube.com/watch?v=QD7HuF_ad7g",
    "published": "2026-11-30",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15710,7 +14880,7 @@
    "url": "https://www.youtube.com/watch?v=d0EzFbV1A_A",
    "published": "2026-11-30",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15831,7 +15001,7 @@
    "url": "https://www.youtube.com/watch?v=FYZ89Li1U38",
    "published": "2026-11-30",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -15930,7 +15100,7 @@
    "url": "https://www.youtube.com/watch?v=N-FMQeQ4Ue0",
    "published": "2026-11-30",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -15941,7 +15111,7 @@
    "url": "https://www.youtube.com/watch?v=W-GdU1i9JDE",
    "published": "2026-11-30",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -16007,7 +15177,7 @@
    "url": "https://www.youtube.com/watch?v=CKpB32pYUZs",
    "published": "2026-11-30",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -16425,7 +15595,7 @@
    "url": "https://www.youtube.com/watch?v=gL_Ld45F0SQ",
    "published": "2026-11-29",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -16799,7 +15969,7 @@
    "url": "https://www.youtube.com/watch?v=h9jCqWzR7JY",
    "published": "2026-11-29",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -17129,7 +16299,7 @@
    "url": "https://www.youtube.com/watch?v=vZ4S0SHtXJ0",
    "published": "2026-11-28",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -17756,7 +16926,7 @@
    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
    "published": "2026-11-28",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -17767,7 +16937,7 @@
    "url": "https://www.youtube.com/watch?v=BdZf5W529SQ",
    "published": "2026-11-28",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -18163,7 +17333,7 @@
    "url": "https://www.youtube.com/watch?v=XUPaBn0zVyA",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -18174,7 +17344,7 @@
    "url": "https://www.youtube.com/watch?v=hYFgTPQ4IA8",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -18185,7 +17355,7 @@
    "url": "https://www.youtube.com/watch?v=BzJv0JtEkCM",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -18427,7 +17597,7 @@
    "url": "https://www.youtube.com/watch?v=Q33cWIov_dw",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -18438,7 +17608,7 @@
    "url": "https://www.youtube.com/watch?v=RxeajXRD2N4",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -18449,7 +17619,7 @@
    "url": "https://www.youtube.com/watch?v=TgXf67OVvqE",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -18460,7 +17630,7 @@
    "url": "https://www.youtube.com/watch?v=_oJoSbeBZHU",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -19461,7 +18631,7 @@
    "url": "https://www.youtube.com/watch?v=6wY8QmounXk",
    "published": "2026-11-26",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -19868,7 +19038,7 @@
    "url": "https://www.youtube.com/watch?v=x3fK4U9ywrY",
    "published": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -20264,7 +19434,7 @@
    "url": "https://www.youtube.com/watch?v=vLBOsP_WLU8",
    "published": "2026-11-25",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -21331,7 +20501,7 @@
    "url": "https://www.youtube.com/watch?v=JuaQSOm4-d4",
    "published": "2026-11-24",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -23135,7 +22305,7 @@
    "url": "https://www.youtube.com/watch?v=BMCmlKOfrTc",
    "published": "2026-11-23",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -23146,7 +22316,7 @@
    "url": "https://www.youtube.com/watch?v=8hQqKFpxO0Q",
    "published": "2026-11-23",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -24389,7 +23559,7 @@
    "url": "https://www.youtube.com/watch?v=_LtKKNuG3YQ",
    "published": "2026-11-21",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": true
   },
   {
@@ -25148,7 +24318,7 @@
    "url": "https://www.youtube.com/watch?v=T95WGWkx7P0",
    "published": "2026-11-19",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25302,7 +24472,7 @@
    "url": "https://www.youtube.com/watch?v=w8QF27_F8ME",
    "published": "2026-11-19",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25489,7 +24659,7 @@
    "url": "https://www.youtube.com/watch?v=pNioyTHk7k4",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25500,7 +24670,7 @@
    "url": "https://www.youtube.com/watch?v=lleSyT4HJ54",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25511,7 +24681,7 @@
    "url": "https://www.youtube.com/watch?v=xiDIyTTc_20",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25522,7 +24692,7 @@
    "url": "https://www.youtube.com/watch?v=zWSc0G1xjK0",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25533,7 +24703,7 @@
    "url": "https://www.youtube.com/watch?v=fYn6I2bQ0F8",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25544,7 +24714,7 @@
    "url": "https://www.youtube.com/watch?v=5X1biOaulk4",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25555,7 +24725,7 @@
    "url": "https://www.youtube.com/watch?v=oUNeCZEngM8",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25632,7 +24802,7 @@
    "url": "https://www.youtube.com/watch?v=TIPlpDAsfWo",
    "published": "2026-11-10",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25643,7 +24813,7 @@
    "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
    "published": "2026-11-10",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25654,7 +24824,7 @@
    "url": "https://www.youtube.com/watch?v=AvBcfBrBl60",
    "published": "2026-11-10",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25753,7 +24923,7 @@
    "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
    "published": "2026-10-15",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25764,7 +24934,7 @@
    "url": "https://www.youtube.com/watch?v=icy-lhqJhMQ",
    "published": "2026-10-15",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25786,7 +24956,7 @@
    "url": "https://www.youtube.com/watch?v=MJOrsRRa9GM",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25797,7 +24967,7 @@
    "url": "https://www.youtube.com/watch?v=53C6gUqRpK4",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25808,7 +24978,7 @@
    "url": "https://www.youtube.com/watch?v=mAfR_ybf5WM",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25819,7 +24989,7 @@
    "url": "https://www.youtube.com/watch?v=L-9NI3mHZVo",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25830,7 +25000,7 @@
    "url": "https://www.youtube.com/watch?v=GVTE_MuInQg",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25841,7 +25011,7 @@
    "url": "https://www.youtube.com/watch?v=Xzxv75FjMJk",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25852,7 +25022,7 @@
    "url": "https://www.youtube.com/watch?v=tJbzMqJGH4k",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   },
   {
@@ -25863,7 +25033,7 @@
    "url": "https://www.youtube.com/watch?v=YmzCydc4qOk",
    "published": "2026-08-06",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "loc": false
   }
  ]

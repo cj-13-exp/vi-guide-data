@@ -1,31 +1,31 @@
 {
  "format": 1,
- "generated": "2026-12-10T07:50:41Z",
+ "generated": "2026-12-11T07:45:42Z",
  "files": {
   "data": {
    "globals": [
     "ATLAS_PLACES",
     "OFF_DATA"
    ],
-   "sha256": "c8162d7d4eab82ef08984a3475667498a31b516f99a9808212d40c25bcbea252",
-   "bytes": 371138,
-   "count": 6049
+   "sha256": "54e8a4726a03c1ecf0cffd3efdb8515c184c94b0059e52c3bfed55a2fed412ee",
+   "bytes": 383625,
+   "count": 6242
   },
   "wiki": {
    "globals": [
     "WIKI"
    ],
-   "sha256": "4f479d09d4792da1c8d7c68f5e31915274c88bf3d80cb399496ab0c5a136263a",
-   "bytes": 76365,
-   "count": 709
+   "sha256": "5c538c49a0e60a1cea1d825b506db17f1e39a9847b515544c55b54705e650e10",
+   "bytes": 76983,
+   "count": 713
   },
   "photos": {
    "globals": [
     "PLACE_PHOTOS"
    ],
-   "sha256": "104615ceab59ed39d6a82b2408dcc7f25b0958e16f29ad2876cb83309e02aa32",
-   "bytes": 8665,
-   "count": 1134
+   "sha256": "2f91f236938a9272b7381c2e36f3c25a2e3b48a8380db9f8f2d82879c7590bef",
+   "bytes": 9108,
+   "count": 1191
   },
   "wiki2": {
    "globals": [
@@ -65,18 +65,18 @@
    "globals": [
     "MISSIONS"
    ],
-   "sha256": "37b69aa7cc6d6ea6cc1f7c94ecc500d8a61fc16077bea8b6d55ae0e74f8c783e",
-   "bytes": 33742,
-   "count": 188
+   "sha256": "f8917fddabd6cb1d4fb81e6fb503db2ca34bed7f769b6205cc70f2466f03b1ce",
+   "bytes": 34042,
+   "count": 190
   },
   "wiki3": {
    "globals": [
     "GVD",
     "WIKI3"
    ],
-   "sha256": "0c4df14a088419fde851bb84f05b21041379c64d03842d3b535e6819dfcd2eeb",
-   "bytes": 32836,
-   "count": 191
+   "sha256": "51cc3975f035d052f2547604be439069daccd5e0cd4b49b2ee3c2d234cb90299",
+   "bytes": 32987,
+   "count": 193
   },
   "ref": {
    "globals": [
@@ -98,9 +98,9 @@
    "globals": [
     "IGP"
    ],
-   "sha256": "598b8b5794a28a402e14f79d08bdf2b4306be71a3df884356831fa5cbede724f",
-   "bytes": 35794,
-   "count": 852
+   "sha256": "a80ea953a42ee282c79cedd13b7367586424e3ca02c237d941ee6a88b6ca2a66",
+   "bytes": 36043,
+   "count": 857
   },
   "official": {
    "globals": [

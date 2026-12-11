@@ -6,8 +6,8 @@
 },
 "fastandfurious": {
 "first": "2026-11-24",
-"last": "2026-12-03",
-"subject": "Fast And Furious Car"
+"last": "2026-12-11",
+"subject": "Fast And The Furious"
 },
 "hydeislandmanhunt": {
 "first": "2026-11-24",
@@ -217,7 +217,7 @@
 "truffadethrax": {
 "first": "2026-11-24",
 "last": "2026-12-09",
-"subject": "Truffade Thrax -"
+"subject": "Truffade Thrax"
 },
 "stripclubs": {
 "first": "2026-11-24",
@@ -236,8 +236,8 @@
 },
 "portgellhornserialkiller": {
 "first": "2026-11-24",
-"last": "2026-12-01",
-"subject": "Port Gellhorn Serial Killer"
+"last": "2026-12-07",
+"subject": "Port Gellhorn's Serial Killer"
 },
 "treeeffigiesforskunkapemission": {
 "first": "2026-11-24",
@@ -276,8 +276,8 @@
 },
 "bravadobanshee": {
 "first": "2026-11-24",
-"last": "2026-12-04",
-"subject": "Bravado Banshee"
+"last": "2026-12-08",
+"subject": "Bravado Banshee -"
 },
 "pinkporsche": {
 "first": "2026-11-24",
@@ -1186,7 +1186,7 @@
 },
 "sabershippingyardrobberykeyvaluables": {
 "first": "2026-11-24",
-"last": "2026-12-03",
+"last": "2026-12-04",
 "subject": "Saber Shipping Yard Robbery Key Valuables"
 },
 "illegalgoodsstorerobberykeyvaluables": {
@@ -1236,7 +1236,7 @@
 },
 "1010mural": {
 "first": "2026-11-24",
-"last": "2026-12-08",
+"last": "2026-12-09",
 "subject": "1010 Mural"
 },
 "ultimateeditionrewards": {
@@ -1406,7 +1406,7 @@
 },
 "1010murals": {
 "first": "2026-11-24",
-"last": "2026-12-02",
+"last": "2026-12-10",
 "subject": "1010 Murals"
 },
 "celltower": {
@@ -1596,7 +1596,7 @@
 },
 "collectiblecards": {
 "first": "2026-11-24",
-"last": "2026-12-03",
+"last": "2026-12-08",
 "subject": "Collectible Cards"
 },
 "gym": {
@@ -2006,8 +2006,8 @@
 },
 "kittylitterlab": {
 "first": "2026-11-25",
-"last": "2026-12-04",
-"subject": "Kitty Litter lab"
+"last": "2026-12-10",
+"subject": "kitty litter lab"
 },
 "palmerfishingwarehouserobberykeyvaluable": {
 "first": "2026-11-25",
@@ -3126,7 +3126,7 @@
 },
 "34luxurywatch": {
 "first": "2026-11-26",
-"last": "2026-12-07",
+"last": "2026-12-09",
 "subject": "34 Luxury Watch"
 },
 "fastestsportbike": {
@@ -3386,8 +3386,8 @@
 },
 "ending": {
 "first": "2026-11-27",
-"last": "2026-11-26",
-"subject": "Ending"
+"last": "2026-12-10",
+"subject": "Every Ending"
 },
 "bfbandito": {
 "first": "2026-11-27",
@@ -3516,8 +3516,8 @@
 },
 "gauntlethellfire": {
 "first": "2026-11-27",
-"last": "2026-11-22",
-"subject": "Gauntlet Hellfire Car"
+"last": "2026-12-10",
+"subject": "Gauntlet Hellfire -"
 },
 "dearthurmorgandereddead2": {
 "first": "2026-11-27",
@@ -6746,7 +6746,7 @@
 },
 "permanentstatupgrades": {
 "first": "2026-12-08",
-"last": "2026-12-07",
+"last": "2026-12-11",
 "subject": "Permanent Stat Upgrades —"
 },
 "collateralkidnapper": {
@@ -6756,7 +6756,7 @@
 },
 "devilropegauntlet": {
 "first": "2026-12-08",
-"last": "2026-12-07",
+"last": "2026-12-11",
 "subject": "Devil's Rope Gauntlet"
 },
 "nilemonitors": {
@@ -6876,7 +6876,7 @@
 },
 "bulletproof": {
 "first": "2026-12-08",
-"last": "2026-12-08",
+"last": "2026-12-10",
 "subject": "Bulletproof Car"
 },
 "drmerle": {
@@ -7373,5 +7373,180 @@
 "first": "2026-12-10",
 "last": "2026-12-08",
 "subject": "CAR In Game For Escaping Police"
+},
+"rhearipley": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Rhea Ripley"
+},
+"kylequestmckittrickfarm": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Kyle Quest (McKittrick Farm)"
+},
+"silenthillinchapter3": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Silent Hill Easter Egg In Chapter 3"
+},
+"marioluigihatsinvisibleblock": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Mario Luigi Hats Invisible Block"
+},
+"bighousedrink": {
+"first": "2026-12-11",
+"last": "2026-12-06",
+"subject": "Big House Drink"
+},
+"findlibertycity": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Find Liberty City"
+},
+"raresedan": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Rare Sedan"
+},
+"freeprivatejet": {
+"first": "2026-12-11",
+"last": "2026-12-11",
+"subject": "Free Private Jet"
+},
+"andcompleteindustrialweedgrowillegaloperation": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "and Complete the Industrial Weed Grow Illegal Operation"
+},
+"definitiveeditiontrilogyhouse": {
+"first": "2026-12-11",
+"last": "2026-12-07",
+"subject": "Definitive Edition Trilogy House"
+},
+"staminaupgrade": {
+"first": "2026-12-11",
+"last": "2026-12-11",
+"subject": "Stamina Upgrade"
+},
+"andrewnodethrax": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Andrew Node's Thrax"
+},
+"pegassivitelloandits": {
+"first": "2026-12-11",
+"last": "2026-12-08",
+"subject": "Pegassi Vitello and its Locations -"
+},
+"overandout": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Over and Out"
+},
+"presidentialbunkerandbrainwashingmission": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Presidential Bunker and brainwashing secret mission"
+},
+"kingpintrophyshotguninchapter2": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Kingpin Trophy & Shotgun In Chapter 2"
+},
+"onlybulletproofdodgechallenger": {
+"first": "2026-12-11",
+"last": "2026-12-11",
+"subject": "Only Bulletproof Dodge Challenger"
+},
+"applesaucebobcat": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Applesauce Bobcat"
+},
+"emeraldzombiebobber": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Emerald Zombie Bobber"
+},
+"huntersandgethunterlaird350": {
+"first": "2026-12-11",
+"last": "2026-12-09",
+"subject": "Hunters and Get the Hunter's Laird 350"
+},
+"moregarages": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "more garages"
+},
+"conspiracisttype9": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Conspiracist Type 9 -"
+},
+"darknitedrifter": {
+"first": "2026-12-11",
+"last": "2026-12-08",
+"subject": "Darknite Drifter -"
+},
+"yagoelegy": {
+"first": "2026-12-11",
+"last": "2026-12-07",
+"subject": "Yago's Elegy"
+},
+"intovaults": {
+"first": "2026-12-11",
+"last": "2026-12-04",
+"subject": "Into Vaults -"
+},
+"russo1922": {
+"first": "2026-12-11",
+"last": "2026-12-07",
+"subject": "Russo's 1922 -"
+},
+"serialkillersidequest": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "serial killer side quest"
+},
+"ascotparagonforrandy": {
+"first": "2026-12-11",
+"last": "2026-12-09",
+"subject": "Ascot Paragon for Randy"
+},
+"monstertrucks": {
+"first": "2026-12-11",
+"last": "2026-12-07",
+"subject": "Monster Trucks"
+},
+"nutriaecaaroanimal": {
+"first": "2026-12-11",
+"last": "2026-12-08",
+"subject": "Nutria e caçar o animal"
+},
+"descarface": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "easter egg de Scarface"
+},
+"drmerlequest": {
+"first": "2026-12-11",
+"last": "2026-12-06",
+"subject": "Dr Merle Quest"
+},
+"ritafortuneteller": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "Rita the Fortune Teller"
+},
+"ycmoconseguirlosvehculosmsrpidosdeljuego": {
+"first": "2026-12-11",
+"last": "2026-12-10",
+"subject": "y cómo conseguir los vehículos más rápidos del juego"
+},
+"moddedoutfitscars": {
+"first": "2026-12-11",
+"last": "2026-12-11",
+"subject": "MODDED Outfits & Cars"
 }
 }
