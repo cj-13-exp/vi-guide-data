@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-11",
+ "ts": "2026-12-12",
  "kinds": [
   {
    "kind": "missions",
    "total": 184,
-   "with_video": 178,
+   "with_video": 179,
    "sample": [
     {
      "item": "Prologue",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 344,
-   "with_video": 169,
+   "total": 348,
+   "with_video": 184,
    "sample": [
     {
      "item": "015A",
@@ -1245,6 +1245,12 @@
    "channel": "Gamerpillar",
    "url": "https://www.youtube.com/watch?v=OeUnj0vAGA0"
   },
+  "m:missing-person": {
+   "id": "9ghxq2sC1f0",
+   "title": "GTA 6: Gellhorn's Missing Tourists Walkthrough | Missing Person Guide",
+   "channel": "IGN",
+   "url": "https://www.youtube.com/watch?v=9ghxq2sC1f0"
+  },
   "m:nova-auto-junkyard": {
    "id": "iBcE0hU5qBQ",
    "title": "GTA 6 - Nova Auto Junkyard All Key Valuables & Safe Code Locations Guide",
@@ -1377,6 +1383,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=65P-h_3S6oE"
   },
+  "v:aphid": {
+   "id": "Y6bew1s-GnA",
+   "title": "GTA 6 – Bravado Aphid Location 🚗 | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=Y6bew1s-GnA"
+  },
   "v:arcturus": {
    "id": "hAJNB7AqfxU",
    "title": "GTA 6 – ‘93 Dundreary Arcturus Location 🚗 | Vehicle Location Guide #GTA6",
@@ -1473,6 +1485,12 @@
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=k8FCp0a8ujQ"
   },
+  "v:blast": {
+   "id": "dhQrBNX4JFE",
+   "title": "How to Find SECRET Mer-Can Blast (Can-Am Defender) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=dhQrBNX4JFE"
+  },
   "v:blistacompact": {
    "id": "hKQ-3AVj95Y",
    "title": "GTA Vice City – Blista Compact Car Location | Where To Find The Blista Compact For Sunshine Autos",
@@ -1502,6 +1520,12 @@
    "title": "GTA 6 - Spec Ops Boomazoom - Standout Vehicle Location (Swamp Style 8/10)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=TjBHQryvE1w"
+  },
+  "v:boxville": {
+   "id": "yjCQ99qi5ZQ",
+   "title": "GTA 6 - Cherry Popper Boxville - Standout Vehicle Location (Topper 1/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=yjCQ99qi5ZQ"
   },
   "v:brigade": {
    "id": "wHXDlBsvlGk",
@@ -1736,6 +1760,12 @@
    "title": "GTA 6 How to Find Bottcher Duster Location Guide - Grand Theft Auto VI",
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=V-z02CwS1kg"
+  },
+  "v:emancipatorstallion": {
+   "id": "qcV8PZnAez0",
+   "title": "GTA 6 – HOW TO GET THE EMANCIPATOR STALLION Early! (Unique Vehicle Guide)",
+   "channel": "Mic Fury",
+   "url": "https://www.youtube.com/watch?v=qcV8PZnAez0"
   },
   "v:emerus": {
    "id": "hmWLirRHM48",
@@ -2025,6 +2055,12 @@
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=tpqLQlIvP2g"
   },
+  "v:lacewingmaverick": {
+   "id": "j6Zjox0IPBk",
+   "title": "GTA 6 - Lacewing Maverick - Standout Vehicle Location (Law & Order 4/5)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=j6Zjox0IPBk"
+  },
   "v:landstalkerxl": {
    "id": "4mv3luDHOxE",
    "title": "How to Find SECRET Dundreary Landstalker XL (Lincoln Navigator) Location in GTA 6! (EASY STEPS)",
@@ -2163,17 +2199,77 @@
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=-WJsISO3Eg0"
   },
+  "v:nimbe": {
+   "id": "a1L_FRLhSeU",
+   "title": "How to Find SECRET Nagasaki Nimbe Scooter Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=a1L_FRLhSeU"
+  },
+  "v:nimbus": {
+   "id": "iA3VaRUxgQg",
+   "title": "GTA 6 How to Find Lapwing Nimbus Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=iA3VaRUxgQg"
+  },
+  "v:novak": {
+   "id": "zlxka08Irh8",
+   "title": "How to find All 34 Luxury Watch Locations in GTA 6 guide (Crowex, B&G, Novak Laurent watch)",
+   "channel": "Wizzite",
+   "url": "https://www.youtube.com/watch?v=zlxka08Irh8"
+  },
+  "v:outlaw": {
+   "id": "5wKITOxp03s",
+   "title": "How to Find SECRET Mer-Can Outlaw (Can-Am Maverick) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=5wKITOxp03s"
+  },
+  "v:pmp700": {
+   "id": "Rb2XuL27uMg",
+   "title": "How to Find SECRET Chrysler 300 (Schyster PMP 700) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=Rb2XuL27uMg"
+  },
+  "v:parkland": {
+   "id": "6UaXDqHN8Bc",
+   "title": "GTA 6 - Declasse Ghosts Exposed Parkland - Standout Vehicle Location (Leonida Man 16/30)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=6UaXDqHN8Bc"
+  },
+  "v:patriotmilspec": {
+   "id": "EM3gzJFMp78",
+   "title": "GTA 6: How to Claim the FREE Patriot Mil-Spec Hummer!",
+   "channel": "Amo Jonez",
+   "url": "https://www.youtube.com/watch?v=EM3gzJFMp78"
+  },
   "v:penumbra": {
    "id": "muA5KYBzbm0",
    "title": "GTA 6 - Party Girl Penumbra - Standout Vehicle Location (Girlypop 9/16)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=muA5KYBzbm0"
   },
+  "v:penumbraff": {
+   "id": "kN4vYK6bkDI",
+   "title": "GTA 6 - Paul Walker Car - Unique Car Location (Maibatsu '97 Penumbra FF)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=kN4vYK6bkDI"
+  },
+  "v:phantomcustom": {
+   "id": "OqT2Mruwfhg",
+   "title": "GTA 6 – ‘81 Jobuilt Phantom Custom Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=OqT2Mruwfhg"
+  },
   "v:phoenix": {
    "id": "nF3zax-BvM8",
    "title": "How to Get SECRET 1977 Pontiac Firebird Location in GTA 6! (Imponte '77 Phoenix)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=nF3zax-BvM8"
+  },
+  "v:policelowline": {
+   "id": "HlOWHcFmPgo",
+   "title": "GTA 6 – Vapid Police Lowline Location 🚓 | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=HlOWHcFmPgo"
   },
   "v:ragno": {
    "id": "ZyYrrz5WC0w",

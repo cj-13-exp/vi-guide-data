@@ -966,7 +966,14 @@
 "date": "2026-12-03"
 },
 "m:missing-person": {
-"tried": "2026-12-04"
+"video": {
+"id": "9ghxq2sC1f0",
+"title": "GTA 6: Gellhorn's Missing Tourists Walkthrough | Missing Person Guide",
+"channel": "IGN",
+"url": "https://www.youtube.com/watch?v=9ghxq2sC1f0"
+},
+"how": "busca",
+"date": "2026-12-12"
 },
 "m:painkiller-supplier": {
 "video": {
@@ -1935,7 +1942,7 @@
 "date": "2026-11-26"
 },
 "m:rafa-s-kidnapping": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "m:fresh-evidence": {
 "video": {
@@ -3925,7 +3932,7 @@
 "date": "2026-12-03"
 },
 "v:allandertaxi": {
-"tried": "2026-12-03"
+"tried": "2026-12-12"
 },
 "v:ambulance": {
 "video": {
@@ -3938,10 +3945,17 @@
 "date": "2026-12-03"
 },
 "v:ambulancetruck": {
-"tried": "2026-12-03"
+"tried": "2026-12-12"
 },
 "v:aphid": {
-"tried": "2026-12-03"
+"video": {
+"id": "Y6bew1s-GnA",
+"title": "GTA 6 – Bravado Aphid Location 🚗 | Vehicle Location Guide",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=Y6bew1s-GnA"
+},
+"how": "busca",
+"date": "2026-12-12"
 },
 "v:arcturus": {
 "video": {
@@ -4004,10 +4018,10 @@
 "date": "2026-12-03"
 },
 "v:bmx": {
-"tried": "2026-12-03"
+"tried": "2026-12-12"
 },
 "v:bagga": {
-"tried": "2026-12-03"
+"tried": "2026-12-12"
 },
 "v:benson": {
 "video": {
@@ -4213,16 +4227,16 @@
 "date": "2026-12-04"
 },
 "w:w22": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:500": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:aml205": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:amlc2": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:bison1800": {
 "video": {
@@ -4235,7 +4249,7 @@
 "date": "2026-12-04"
 },
 "v:bison1800police": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:bison3800": {
 "video": {
@@ -4258,16 +4272,23 @@
 "date": "2026-12-04"
 },
 "v:bison900monstertruck": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:bison900police": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:blast": {
-"tried": "2026-12-04"
+"video": {
+"id": "dhQrBNX4JFE",
+"title": "How to Find SECRET Mer-Can Blast (Can-Am Defender) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=dhQrBNX4JFE"
+},
+"how": "busca",
+"date": "2026-12-12"
 },
 "v:blastpolice": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:blistacompact": {
 "video": {
@@ -4280,7 +4301,7 @@
 "date": "2026-12-04"
 },
 "v:boattrailer": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:bobcat500": {
 "video": {
@@ -4303,10 +4324,17 @@
 "date": "2026-12-04"
 },
 "v:boxtrailer": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:boxville": {
-"tried": "2026-12-04"
+"video": {
+"id": "yjCQ99qi5ZQ",
+"title": "GTA 6 - Cherry Popper Boxville - Standout Vehicle Location (Topper 1/6)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=yjCQ99qi5ZQ"
+},
+"how": "busca",
+"date": "2026-12-12"
 },
 "v:brigade": {
 "video": {
@@ -4322,10 +4350,10 @@
 "tried": "2026-12-04"
 },
 "v:buffalostx": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:buffalostxpursuit": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:buzzardpolice": {
 "video": {
@@ -4368,7 +4396,7 @@
 "date": "2026-12-04"
 },
 "v:caddyk102": {
-"tried": "2026-12-04"
+"tried": "2026-12-12"
 },
 "v:caracara4x4": {
 "video": {
@@ -5467,5 +5495,143 @@
 },
 "how": "canal",
 "date": "2026-12-11"
+},
+"v:boattrailer2axle": {
+"tried": "2026-12-12"
+},
+"v:emancipatorstallion": {
+"video": {
+"id": "qcV8PZnAez0",
+"title": "GTA 6 – HOW TO GET THE EMANCIPATOR STALLION Early! (Unique Vehicle Guide)",
+"channel": "Mic Fury",
+"url": "https://www.youtube.com/watch?v=qcV8PZnAez0"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:l20spolice": {
+"tried": "2026-12-12"
+},
+"v:lacewingmaverick": {
+"video": {
+"id": "j6Zjox0IPBk",
+"title": "GTA 6 - Lacewing Maverick - Standout Vehicle Location (Law & Order 4/5)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=j6Zjox0IPBk"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:nepa": {
+"tried": "2026-12-12"
+},
+"v:nimbe": {
+"video": {
+"id": "a1L_FRLhSeU",
+"title": "How to Find SECRET Nagasaki Nimbe Scooter Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=a1L_FRLhSeU"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:nimbus": {
+"video": {
+"id": "iA3VaRUxgQg",
+"title": "GTA 6 How to Find Lapwing Nimbus Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=iA3VaRUxgQg"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:novak": {
+"video": {
+"id": "zlxka08Irh8",
+"title": "How to find All 34 Luxury Watch Locations in GTA 6 guide (Crowex, B&G, Novak Laurent watch)",
+"channel": "Wizzite",
+"url": "https://www.youtube.com/watch?v=zlxka08Irh8"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:outlaw": {
+"video": {
+"id": "5wKITOxp03s",
+"title": "How to Find SECRET Mer-Can Outlaw (Can-Am Maverick) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=5wKITOxp03s"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:pmp700": {
+"video": {
+"id": "Rb2XuL27uMg",
+"title": "How to Find SECRET Chrysler 300 (Schyster PMP 700) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=Rb2XuL27uMg"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:packer": {
+"tried": "2026-12-12"
+},
+"v:paragonr": {
+"tried": "2026-12-12"
+},
+"v:parkland": {
+"video": {
+"id": "6UaXDqHN8Bc",
+"title": "GTA 6 - Declasse Ghosts Exposed Parkland - Standout Vehicle Location (Leonida Man 16/30)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=6UaXDqHN8Bc"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:patriotmilspec": {
+"video": {
+"id": "EM3gzJFMp78",
+"title": "GTA 6: How to Claim the FREE Patriot Mil-Spec Hummer!",
+"channel": "Amo Jonez",
+"url": "https://www.youtube.com/watch?v=EM3gzJFMp78"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:penumbraff": {
+"video": {
+"id": "kN4vYK6bkDI",
+"title": "GTA 6 - Paul Walker Car - Unique Car Location (Maibatsu '97 Penumbra FF)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=kN4vYK6bkDI"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:phantomcustom": {
+"video": {
+"id": "OqT2Mruwfhg",
+"title": "GTA 6 – ‘81 Jobuilt Phantom Custom Location 🚗 | Vehicle Location Guide #GTA6",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=OqT2Mruwfhg"
+},
+"how": "busca",
+"date": "2026-12-12"
+},
+"v:policebike": {
+"tried": "2026-12-12"
+},
+"v:policelowline": {
+"video": {
+"id": "HlOWHcFmPgo",
+"title": "GTA 6 – Vapid Police Lowline Location 🚓 | Vehicle Location Guide",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=HlOWHcFmPgo"
+},
+"how": "busca",
+"date": "2026-12-12"
 }
 }

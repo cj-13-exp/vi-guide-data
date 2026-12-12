@@ -1,711 +1,431 @@
 {
- "ts": "2026-12-11T07:38:45Z",
- "since": "2026-12-10T07:44:28Z",
+ "ts": "2026-12-12T07:20:15Z",
+ "since": "2026-12-11T07:38:45Z",
  "pages": [
   {
-   "title": "Aaron Morton",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 658,
-   "url": "https://gta.wiki/wiki/Aaron_Morton"
-  },
-  {
-   "title": "Abraham Lim",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 706,
-   "url": "https://gta.wiki/wiki/Abraham_Lim"
-  },
-  {
-   "title": "Annie Henk",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 614,
-   "url": "https://gta.wiki/wiki/Annie_Henk"
-  },
-  {
-   "title": "Anthony Ruiz",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 729,
-   "url": "https://gta.wiki/wiki/Anthony_Ruiz"
-  },
-  {
-   "title": "Barzin Akhavan",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 633,
-   "url": "https://gta.wiki/wiki/Barzin_Akhavan"
-  },
-  {
-   "title": "Bobby Moynihan",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 920,
-   "url": "https://gta.wiki/wiki/Bobby_Moynihan"
-  },
-  {
-   "title": "Brad Carter",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 874,
-   "url": "https://gta.wiki/wiki/Brad_Carter"
-  },
-  {
-   "title": "Brad Fleischer",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 709,
-   "url": "https://gta.wiki/wiki/Brad_Fleischer"
-  },
-  {
-   "title": "Brendan Sagalow",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 611,
-   "url": "https://gta.wiki/wiki/Brendan_Sagalow"
-  },
-  {
-   "title": "Brooks Boatworks",
-   "thumb": "https://gta.wiki/images/thumb/BrooksBoatworks-GTAVI-IllicitOperations.png/320px-BrooksBoatworks-GTAVI-IllicitOperations.png?51933",
-   "image": "BrooksBoatworks-GTAVI-IllicitOperations.png",
-   "created": "2026-12-10",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Port Gellhorn",
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 4361,
-   "url": "https://gta.wiki/wiki/Brooks_Boatworks"
-  },
-  {
-   "title": "Carl Palmer",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 779,
-   "url": "https://gta.wiki/wiki/Carl_Palmer"
-  },
-  {
-   "title": "Christine Spang",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 674,
-   "url": "https://gta.wiki/wiki/Christine_Spang"
-  },
-  {
-   "title": "David Stishan",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 586,
-   "url": "https://gta.wiki/wiki/David_Stishan"
-  },
-  {
-   "title": "East Carraway Police Department",
+   "title": "Alexander Avain",
    "thumb": "",
    "image": "",
    "created": "2026-12-11",
-   "group": "organizacao",
-   "cats": [
-    "Organizations in GTA VI",
-    "Spoilers pertaining to GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1549,
-   "url": "https://gta.wiki/wiki/East_Carraway_Police_Department"
-  },
-  {
-   "title": "Edwina Rai",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 710,
-   "url": "https://gta.wiki/wiki/Edwina_Rai"
-  },
-  {
-   "title": "El Jefe",
-   "thumb": "https://gta.wiki/images/thumb/GuardiaBoss-GTAVI-Portrait.png/320px-GuardiaBoss-GTAVI-Portrait.png?40060",
-   "image": "GuardiaBoss-GTAVI-Portrait.png",
-   "created": "2026-12-10",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2735,
-   "url": "https://gta.wiki/wiki/El_Jefe"
-  },
-  {
-   "title": "Elaine Del Valle",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
+   "map_points": 3,
+   "xy": [
+    -757.0,
+    1244.0
    ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 728,
-   "url": "https://gta.wiki/wiki/Elaine_Del_Valle"
+   "in_app": true,
+   "size": 2678,
+   "url": "https://gta.wiki/wiki/Alexander_Avain"
   },
   {
-   "title": "Gellhorn Redoubt",
+   "title": "Ali Zeidan",
    "thumb": "",
    "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -854.0,
+    1516.0
+   ],
+   "in_app": true,
+   "size": 1695,
+   "url": "https://gta.wiki/wiki/Ali_Zeidan"
+  },
+  {
+   "title": "Alvin Orlowski",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -982.0,
+    1488.0
+   ],
+   "in_app": true,
+   "size": 1843,
+   "url": "https://gta.wiki/wiki/Alvin_Orlowski"
+  },
+  {
+   "title": "Andre Stevenson",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -44.0,
+    4015.0
+   ],
+   "in_app": true,
+   "size": 1736,
+   "url": "https://gta.wiki/wiki/Andre_Stevenson"
+  },
+  {
+   "title": "Angel Cienfuegos",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1201.0,
+    2971.0
+   ],
+   "in_app": true,
+   "size": 2502,
+   "url": "https://gta.wiki/wiki/Angel_Cienfuegos"
+  },
+  {
+   "title": "Anne Florence",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    1186.0,
+    -1507.0
+   ],
+   "in_app": true,
+   "size": 2432,
+   "url": "https://gta.wiki/wiki/Anne_Florence"
+  },
+  {
+   "title": "Anthony Poke II",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    1980.0,
+    2230.0
+   ],
+   "in_app": true,
+   "size": 2586,
+   "url": "https://gta.wiki/wiki/Anthony_Poke_II"
+  },
+  {
+   "title": "Anthony Ross",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -623.0,
+    1134.0
+   ],
+   "in_app": true,
+   "size": 2458,
+   "url": "https://gta.wiki/wiki/Anthony_Ross"
+  },
+  {
+   "title": "Antoine Bello",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1135.0,
+    -774.0
+   ],
+   "in_app": true,
+   "size": 1736,
+   "url": "https://gta.wiki/wiki/Antoine_Bello"
+  },
+  {
+   "title": "Armando Ibarra Jr.",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    644.0,
+    -2162.0
+   ],
+   "in_app": true,
+   "size": 1850,
+   "url": "https://gta.wiki/wiki/Armando_Ibarra_Jr."
+  },
+  {
+   "title": "Asher Rodriguez",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -955.0,
+    -1091.0
+   ],
+   "in_app": true,
+   "size": 1872,
+   "url": "https://gta.wiki/wiki/Asher_Rodriguez"
+  },
+  {
+   "title": "Atonga Alaalatoa",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1656.0,
+    2760.0
+   ],
+   "in_app": true,
+   "size": 1833,
+   "url": "https://gta.wiki/wiki/Atonga_Alaalatoa"
+  },
+  {
+   "title": "Ayokunumi Kasimu",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -6841.0,
+    3618.0
+   ],
+   "in_app": true,
+   "size": 1784,
+   "url": "https://gta.wiki/wiki/Ayokunumi_Kasimu"
+  },
+  {
+   "title": "B'ryan Barnett",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -632.0,
+    1295.0
+   ],
+   "in_app": true,
+   "size": 2513,
+   "url": "https://gta.wiki/wiki/B%27ryan_Barnett"
+  },
+  {
+   "title": "Beck R. Heffer",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -2573.0,
+    -3521.0
+   ],
+   "in_app": true,
+   "size": 2454,
+   "url": "https://gta.wiki/wiki/Beck_R._Heffer"
+  },
+  {
+   "title": "Belpoint Lighthouse",
+   "thumb": "https://gta.wiki/images/thumb/BelpointLighthouse-GTAVI-WAiNKLocation.png/320px-BelpointLighthouse-GTAVI-WAiNKLocation.png?43cb9",
+   "image": "BelpointLighthouse-GTAVI-WAiNKLocation.png",
    "created": "2026-12-11",
    "group": "lugar",
    "cats": [
-    "Buildings in GTA VI in Port Gellhorn"
+    "Structures in GTA VI in Mariana County"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1447,
-   "url": "https://gta.wiki/wiki/Gellhorn_Redoubt"
-  },
-  {
-   "title": "Hiram Delgado",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
+   "map_points": 1,
+   "xy": [
+    -7977.0,
+    -500.0
    ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 609,
-   "url": "https://gta.wiki/wiki/Hiram_Delgado"
-  },
-  {
-   "title": "Hood Brat",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 744,
-   "url": "https://gta.wiki/wiki/Hood_Brat"
-  },
-  {
-   "title": "J. Eddie Martinez",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 815,
-   "url": "https://gta.wiki/wiki/J._Eddie_Martinez"
-  },
-  {
-   "title": "Jake Ventimiglia",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 686,
-   "url": "https://gta.wiki/wiki/Jake_Ventimiglia"
-  },
-  {
-   "title": "Jariko Denman",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 854,
-   "url": "https://gta.wiki/wiki/Jariko_Denman"
-  },
-  {
-   "title": "Jordan J. Adams",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 617,
-   "url": "https://gta.wiki/wiki/Jordan_J._Adams"
-  },
-  {
-   "title": "June Warehouse",
-   "thumb": "https://gta.wiki/images/thumb/JuneWarehouse-GTAVI-IllicitOperations.png/320px-JuneWarehouse-GTAVI-IllicitOperations.png?ff3a7",
-   "image": "JuneWarehouse-GTAVI-IllicitOperations.png",
-   "created": "2026-12-10",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Port Gellhorn",
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
    "in_app": true,
-   "size": 2488,
-   "url": "https://gta.wiki/wiki/June_Warehouse"
+   "size": 2191,
+   "url": "https://gta.wiki/wiki/Belpoint_Lighthouse"
   },
   {
-   "title": "Kelly Grago",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 646,
-   "url": "https://gta.wiki/wiki/Kelly_Grago"
-  },
-  {
-   "title": "Krissy Celess",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 734,
-   "url": "https://gta.wiki/wiki/Krissy_Celess"
-  },
-  {
-   "title": "Lisa Emery",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 812,
-   "url": "https://gta.wiki/wiki/Lisa_Emery"
-  },
-  {
-   "title": "Mallory Wu",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 839,
-   "url": "https://gta.wiki/wiki/Mallory_Wu"
-  },
-  {
-   "title": "Massi Pregoni",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 863,
-   "url": "https://gta.wiki/wiki/Massi_Pregoni"
-  },
-  {
-   "title": "Michael Jai White",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 727,
-   "url": "https://gta.wiki/wiki/Michael_Jai_White"
-  },
-  {
-   "title": "Mike Forbs",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 602,
-   "url": "https://gta.wiki/wiki/Mike_Forbs"
-  },
-  {
-   "title": "Mutandis Corporation",
+   "title": "Bill Norton",
    "thumb": "",
    "image": "",
    "created": "2026-12-11",
-   "group": "organizacao",
+   "group": "personagem",
    "cats": [
-    "Organizations in GTA VI"
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
+   "map_points": 1,
+   "xy": [
+    -1966.0,
+    -2054.0
+   ],
    "in_app": true,
-   "size": 6226,
-   "url": "https://gta.wiki/wiki/Mutandis_Corporation"
+   "size": 1726,
+   "url": "https://gta.wiki/wiki/Bill_Norton"
   },
   {
-   "title": "Naiqui Macabroad",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 703,
-   "url": "https://gta.wiki/wiki/Naiqui_Macabroad"
-  },
-  {
-   "title": "Nick Pupo",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 697,
-   "url": "https://gta.wiki/wiki/Nick_Pupo"
-  },
-  {
-   "title": "Oksana Grishina",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 838,
-   "url": "https://gta.wiki/wiki/Oksana_Grishina"
-  },
-  {
-   "title": "Orlagh Cassidy",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 997,
-   "url": "https://gta.wiki/wiki/Orlagh_Cassidy"
-  },
-  {
-   "title": "Rafi Silver",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 668,
-   "url": "https://gta.wiki/wiki/Rafi_Silver"
-  },
-  {
-   "title": "Recuerdos de un Hombre Horrible",
+   "title": "Blake Balls",
    "thumb": "",
    "image": "",
    "created": "2026-12-11",
-   "group": "midia",
+   "group": "personagem",
    "cats": [
-    "Media in GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1621,
-   "url": "https://gta.wiki/wiki/Recuerdos_de_un_Hombre_Horrible"
+   "map_points": 3,
+   "xy": [
+    -1172.0,
+    7148.0
+   ],
+   "in_app": true,
+   "size": 2497,
+   "url": "https://gta.wiki/wiki/Blake_Balls"
   },
   {
-   "title": "Roger Wayne",
+   "title": "Branko Roncevic",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 599,
-   "url": "https://gta.wiki/wiki/Roger_Wayne"
+   "map_points": 1,
+   "xy": [
+    -912.0,
+    1218.0
+   ],
+   "in_app": true,
+   "size": 1728,
+   "url": "https://gta.wiki/wiki/Branko_Roncevic"
   },
   {
-   "title": "Roselyn Sanchez",
+   "title": "Brucie Goosen",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 814,
-   "url": "https://gta.wiki/wiki/Roselyn_Sanchez"
+   "map_points": 1,
+   "xy": [
+    552.0,
+    -561.0
+   ],
+   "in_app": true,
+   "size": 1833,
+   "url": "https://gta.wiki/wiki/Brucie_Goosen"
   },
   {
-   "title": "Salvador Cortes",
+   "title": "Bryson Powers",
    "thumb": "",
    "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    2206.0,
+    1222.0
+   ],
+   "in_app": true,
+   "size": 1719,
+   "url": "https://gta.wiki/wiki/Bryson_Powers"
+  },
+  {
+   "title": "CO Wilson",
+   "thumb": "https://gta.wiki/images/thumb/COWilson-GTAVI-Portrait.png/320px-COWilson-GTAVI-Portrait.png?315aa",
+   "image": "COWilson-GTAVI-Portrait.png",
    "created": "2026-12-11",
    "group": "personagem",
    "cats": [
@@ -716,184 +436,685 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1777,
-   "url": "https://gta.wiki/wiki/Salvador_Cortes"
+   "size": 1301,
+   "url": "https://gta.wiki/wiki/CO_Wilson"
   },
   {
-   "title": "Sebastian Montañez",
+   "title": "Carl Kasey",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2332.0,
+    -5926.0
+   ],
+   "in_app": true,
+   "size": 1691,
+   "url": "https://gta.wiki/wiki/Carl_Kasey"
+  },
+  {
+   "title": "Charlie Spears",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1252.0,
+    23.0
+   ],
+   "in_app": true,
+   "size": 1732,
+   "url": "https://gta.wiki/wiki/Charlie_Spears"
+  },
+  {
+   "title": "Christian Delgado",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2534.0,
+    -4588.0
+   ],
+   "in_app": true,
+   "size": 1863,
+   "url": "https://gta.wiki/wiki/Christian_Delgado"
+  },
+  {
+   "title": "Christian Freeman",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6334.0,
+    3968.0
+   ],
+   "in_app": true,
+   "size": 2578,
+   "url": "https://gta.wiki/wiki/Christian_Freeman"
+  },
+  {
+   "title": "Christian Yee",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6348.0,
+    -194.0
+   ],
+   "in_app": true,
+   "size": 2560,
+   "url": "https://gta.wiki/wiki/Christian_Yee"
+  },
+  {
+   "title": "Christoph Schulz",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -213.0,
+    402.0
+   ],
+   "in_app": true,
+   "size": 1758,
+   "url": "https://gta.wiki/wiki/Christoph_Schulz"
+  },
+  {
+   "title": "Cruzair",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1778,
+   "url": "https://gta.wiki/wiki/Cruzair"
+  },
+  {
+   "title": "D'Angelou Miles",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    257.0,
+    4001.0
+   ],
+   "in_app": true,
+   "size": 1865,
+   "url": "https://gta.wiki/wiki/D%27Angelou_Miles"
+  },
+  {
+   "title": "Dartanyon Pearson",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2830.0,
+    -6215.0
+   ],
+   "in_app": true,
+   "size": 1827,
+   "url": "https://gta.wiki/wiki/Dartanyon_Pearson"
+  },
+  {
+   "title": "Delord Nathan Alford",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2049.0,
+    3791.0
+   ],
+   "in_app": true,
+   "size": 1786,
+   "url": "https://gta.wiki/wiki/Delord_Nathan_Alford"
+  },
+  {
+   "title": "Demario Richardson",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1320.0,
+    -896.0
+   ],
+   "in_app": true,
+   "size": 2630,
+   "url": "https://gta.wiki/wiki/Demario_Richardson"
+  },
+  {
+   "title": "Dimitri Petrov",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1294.0,
+    3156.0
+   ],
+   "in_app": true,
+   "size": 1863,
+   "url": "https://gta.wiki/wiki/Dimitri_Petrov"
+  },
+  {
+   "title": "Duke King",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -4270.0,
+    -859.0
+   ],
+   "in_app": true,
+   "size": 2480,
+   "url": "https://gta.wiki/wiki/Duke_King"
+  },
+  {
+   "title": "Dylan Ezequiel Mack Jr.",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -225.0,
+    432.0
+   ],
+   "in_app": true,
+   "size": 2795,
+   "url": "https://gta.wiki/wiki/Dylan_Ezequiel_Mack_Jr."
+  },
+  {
+   "title": "Elias Delgado",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -5018.0,
+    -3067.0
+   ],
+   "in_app": true,
+   "size": 2486,
+   "url": "https://gta.wiki/wiki/Elias_Delgado"
+  },
+  {
+   "title": "Ellie Burke",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -3254.0,
+    4059.0
+   ],
+   "in_app": true,
+   "size": 2428,
+   "url": "https://gta.wiki/wiki/Ellie_Burke"
+  },
+  {
+   "title": "Emancipator Stallion",
+   "thumb": "https://gta.wiki/images/thumb/EmancipatorStallion-GTAVI-FrontQuarter.webp/320px-EmancipatorStallion-GTAVI-FrontQuarter.webp?6d85e",
+   "image": "EmancipatorStallion-GTAVI-FrontQuarter.webp",
+   "created": "2026-12-11",
+   "group": "veiculo",
+   "cats": [
+    "Vehicles in GTA VI"
    ],
    "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 639,
-   "url": "https://gta.wiki/wiki/Sebastian_Monta%C3%B1ez"
+   "in_app": true,
+   "size": 1110,
+   "url": "https://gta.wiki/wiki/Emancipator_Stallion"
   },
   {
-   "title": "Serge Didenko",
+   "title": "Emma Croydon",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 586,
-   "url": "https://gta.wiki/wiki/Serge_Didenko"
+   "map_points": 3,
+   "xy": [
+    151.0,
+    3565.0
+   ],
+   "in_app": true,
+   "size": 2441,
+   "url": "https://gta.wiki/wiki/Emma_Croydon"
   },
   {
-   "title": "Sergio Castellitto",
+   "title": "Garth Buxton",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 832,
-   "url": "https://gta.wiki/wiki/Sergio_Castellitto"
+   "map_points": 1,
+   "xy": [
+    -4747.0,
+    -3336.0
+   ],
+   "in_app": true,
+   "size": 1825,
+   "url": "https://gta.wiki/wiki/Garth_Buxton"
   },
   {
-   "title": "Sierra Katow",
+   "title": "Georgie Macklerath",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 780,
-   "url": "https://gta.wiki/wiki/Sierra_Katow"
+   "map_points": 3,
+   "xy": [
+    -136.0,
+    -3307.0
+   ],
+   "in_app": true,
+   "size": 2521,
+   "url": "https://gta.wiki/wiki/Georgie_Macklerath"
   },
   {
-   "title": "Spenser Granese",
+   "title": "Gerry Northgate",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 684,
-   "url": "https://gta.wiki/wiki/Spenser_Granese"
+   "map_points": 1,
+   "xy": [
+    2159.0,
+    -703.0
+   ],
+   "in_app": true,
+   "size": 1760,
+   "url": "https://gta.wiki/wiki/Gerry_Northgate"
   },
   {
-   "title": "Sunrise Premium Autos",
-   "thumb": "https://gta.wiki/images/thumb/SunrisePremiumAutos-GTAVI.png/320px-SunrisePremiumAutos-GTAVI.png?fc7bf",
-   "image": "SunrisePremiumAutos-GTAVI.png",
-   "created": "2026-12-10",
-   "group": "lugar",
+   "title": "Ghost Lady (GTA VI)",
+   "thumb": "https://gta.wiki/images/thumb/GhostLady-GTAVI-CloseUp.png/320px-GhostLady-GTAVI-CloseUp.png?daa3c",
+   "image": "GhostLady-GTAVI-CloseUp.png",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Locations in GTA VI in Vice City"
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1464,
-   "url": "https://gta.wiki/wiki/Sunrise_Premium_Autos"
+   "size": 4191,
+   "url": "https://gta.wiki/wiki/Ghost_Lady_%28GTA_VI%29"
   },
   {
-   "title": "Taryn Manning",
+   "title": "Gouwan Marcus",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 765,
-   "url": "https://gta.wiki/wiki/Taryn_Manning"
+   "map_points": 1,
+   "xy": [
+    -6437.0,
+    -64.0
+   ],
+   "in_app": true,
+   "size": 1731,
+   "url": "https://gta.wiki/wiki/Gouwan_Marcus"
   },
   {
-   "title": "Taylor Novak",
+   "title": "Harold Toye",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 785,
-   "url": "https://gta.wiki/wiki/Taylor_Novak"
+   "map_points": 3,
+   "xy": [
+    -5654.0,
+    6755.0
+   ],
+   "in_app": true,
+   "size": 2418,
+   "url": "https://gta.wiki/wiki/Harold_Toye"
   },
   {
-   "title": "Tifané Williams",
+   "title": "Ian Harris",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 635,
-   "url": "https://gta.wiki/wiki/Tifan%C3%A9_Williams"
+   "map_points": 3,
+   "xy": [
+    2180.0,
+    686.0
+   ],
+   "in_app": true,
+   "size": 2433,
+   "url": "https://gta.wiki/wiki/Ian_Harris"
   },
   {
-   "title": "Tommy Rice",
+   "title": "Ichiro Yamada",
    "thumb": "",
    "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "created": "2026-12-11",
+   "group": "personagem",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Characters in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 810,
-   "url": "https://gta.wiki/wiki/Tommy_Rice"
+   "map_points": 3,
+   "xy": [
+    549.0,
+    1057.0
+   ],
+   "in_app": true,
+   "size": 2544,
+   "url": "https://gta.wiki/wiki/Ichiro_Yamada"
   },
   {
-   "title": "Valkyrie (police)",
-   "thumb": "https://gta.wiki/images/thumb/PoliceValkyrie-GTAVI-FrontQuarter-NOOSE.png/320px-PoliceValkyrie-GTAVI-FrontQuarter-NOOSE.png?20bd1",
-   "image": "PoliceValkyrie-GTAVI-FrontQuarter-NOOSE.png",
-   "created": "2026-12-10",
+   "title": "Jacob Schneeman",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1428.0,
+    1044.0
+   ],
+   "in_app": true,
+   "size": 1764,
+   "url": "https://gta.wiki/wiki/Jacob_Schneeman"
+  },
+  {
+   "title": "James Bowery",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    1841.0,
+    223.0
+   ],
+   "in_app": true,
+   "size": 2514,
+   "url": "https://gta.wiki/wiki/James_Bowery"
+  },
+  {
+   "title": "John Morgan",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    17.0,
+    3784.0
+   ],
+   "in_app": true,
+   "size": 2407,
+   "url": "https://gta.wiki/wiki/John_Morgan"
+  },
+  {
+   "title": "Juan Carlos Garcia",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -675.0,
+    -171.0
+   ],
+   "in_app": true,
+   "size": 1862,
+   "url": "https://gta.wiki/wiki/Juan_Carlos_Garcia"
+  },
+  {
+   "title": "Jude Flores",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2593.0,
+    -5938.0
+   ],
+   "in_app": true,
+   "size": 1710,
+   "url": "https://gta.wiki/wiki/Jude_Flores"
+  },
+  {
+   "title": "Julian Cruz",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6854.0,
+    3880.0
+   ],
+   "in_app": true,
+   "size": 2403,
+   "url": "https://gta.wiki/wiki/Julian_Cruz"
+  },
+  {
+   "title": "Julian Hall",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2760.0,
+    908.0
+   ],
+   "in_app": true,
+   "size": 1718,
+   "url": "https://gta.wiki/wiki/Julian_Hall"
+  },
+  {
+   "title": "Kyle Lewicki",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6424.0,
+    4201.0
+   ],
+   "in_app": true,
+   "size": 2419,
+   "url": "https://gta.wiki/wiki/Kyle_Lewicki"
+  },
+  {
+   "title": "L20S (police)",
+   "thumb": "https://gta.wiki/images/thumb/PoliceL20S-GTAVI-FrontQuarter.png/320px-PoliceL20S-GTAVI-FrontQuarter.png?1cc36",
+   "image": "PoliceL20S-GTAVI-FrontQuarter.png",
+   "created": "2026-12-11",
    "group": "veiculo",
    "cats": [
     "Vehicles in GTA VI"
@@ -902,35 +1123,235 @@
    "returning": false,
    "map_points": 1,
    "xy": [
-    -2851.0,
-    4319.0
+    -5216.0,
+    -3289.0
    ],
    "in_app": true,
-   "size": 2583,
-   "url": "https://gta.wiki/wiki/Valkyrie_%28police%29"
+   "size": 3052,
+   "url": "https://gta.wiki/wiki/L20S_%28police%29"
   },
   {
-   "title": "Victor Almanzar",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-10",
-   "group": "outro",
+   "title": "Lacewing Maverick",
+   "thumb": "https://gta.wiki/images/thumb/LacewingMaverick-GTAVI-FrontQuarter.png/320px-LacewingMaverick-GTAVI-FrontQuarter.png?63b8e",
+   "image": "LacewingMaverick-GTAVI-FrontQuarter.png",
+   "created": "2026-12-11",
+   "group": "veiculo",
    "cats": [
-    "Real-world people credited on GTA VI"
+    "Vehicles in GTA VI"
    ],
-   "new_content": false,
+   "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 682,
-   "url": "https://gta.wiki/wiki/Victor_Almanzar"
+   "in_app": true,
+   "size": 2483,
+   "url": "https://gta.wiki/wiki/Lacewing_Maverick"
   },
   {
-   "title": "Victoria Lee Parella",
+   "title": "Lalo Velasco",
    "thumb": "",
    "image": "",
    "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -3157.0,
+    4030.0
+   ],
+   "in_app": true,
+   "size": 2548,
+   "url": "https://gta.wiki/wiki/Lalo_Velasco"
+  },
+  {
+   "title": "Lamont Berry",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1345.0,
+    274.0
+   ],
+   "in_app": true,
+   "size": 1828,
+   "url": "https://gta.wiki/wiki/Lamont_Berry"
+  },
+  {
+   "title": "Leon Correo",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1373.0,
+    -2333.0
+   ],
+   "in_app": true,
+   "size": 2446,
+   "url": "https://gta.wiki/wiki/Leon_Correo"
+  },
+  {
+   "title": "Leroy Rook",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -4575.0,
+    -3233.0
+   ],
+   "in_app": true,
+   "size": 2401,
+   "url": "https://gta.wiki/wiki/Leroy_Rook"
+  },
+  {
+   "title": "Lev Volkov",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -839.0,
+    1396.0
+   ],
+   "in_app": true,
+   "size": 2563,
+   "url": "https://gta.wiki/wiki/Lev_Volkov"
+  },
+  {
+   "title": "Lupin Juarez",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2167.0,
+    -5277.0
+   ],
+   "in_app": true,
+   "size": 1770,
+   "url": "https://gta.wiki/wiki/Lupin_Juarez"
+  },
+  {
+   "title": "Maleek Rivers",
+   "thumb": "https://gta.wiki/images/thumb/MaleekRivers-GTAVI-Portrait.png/320px-MaleekRivers-GTAVI-Portrait.png?d5852",
+   "image": "MaleekRivers-GTAVI-Portrait.png",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -2569.0,
+    4246.0
+   ],
+   "in_app": true,
+   "size": 2667,
+   "url": "https://gta.wiki/wiki/Maleek_Rivers"
+  },
+  {
+   "title": "Manniken Stills",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -4275.0,
+    -354.0
+   ],
+   "in_app": true,
+   "size": 1764,
+   "url": "https://gta.wiki/wiki/Manniken_Stills"
+  },
+  {
+   "title": "Mario Rugama",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1269.0,
+    6357.0
+   ],
+   "in_app": true,
+   "size": 2550,
+   "url": "https://gta.wiki/wiki/Mario_Rugama"
+  },
+  {
+   "title": "Mateo Caballero",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -4464.0,
+    3908.0
+   ],
+   "in_app": true,
+   "size": 2449,
+   "url": "https://gta.wiki/wiki/Mateo_Caballero"
+  },
+  {
+   "title": "Michael McDonald",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-12",
    "group": "outro",
    "cats": [
     "Real-world people credited on GTA VI"
@@ -940,8 +1361,536 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 956,
-   "url": "https://gta.wiki/wiki/Victoria_Lee_Parella"
+   "size": 1795,
+   "url": "https://gta.wiki/wiki/Michael_McDonald"
+  },
+  {
+   "title": "My Only Vice",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2601,
+   "url": "https://gta.wiki/wiki/My_Only_Vice"
+  },
+  {
+   "title": "Nicky McVee",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1311.0,
+    -1889.0
+   ],
+   "in_app": true,
+   "size": 2444,
+   "url": "https://gta.wiki/wiki/Nicky_McVee"
+  },
+  {
+   "title": "Noah Marcus",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    613.0,
+    1221.0
+   ],
+   "in_app": true,
+   "size": 2588,
+   "url": "https://gta.wiki/wiki/Noah_Marcus"
+  },
+  {
+   "title": "Oskar Wolff",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    1545.0,
+    1601.0
+   ],
+   "in_app": true,
+   "size": 2427,
+   "url": "https://gta.wiki/wiki/Oskar_Wolff"
+  },
+  {
+   "title": "Otis Adams",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -864.0,
+    -112.0
+   ],
+   "in_app": true,
+   "size": 2403,
+   "url": "https://gta.wiki/wiki/Otis_Adams"
+  },
+  {
+   "title": "Reggie Pierce",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1552.0,
+    1150.0
+   ],
+   "in_app": true,
+   "size": 1737,
+   "url": "https://gta.wiki/wiki/Reggie_Pierce"
+  },
+  {
+   "title": "Remy Herbert",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1140.0,
+    207.0
+   ],
+   "in_app": true,
+   "size": 2575,
+   "url": "https://gta.wiki/wiki/Remy_Herbert"
+  },
+  {
+   "title": "Renata Vasquez",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -2206.0,
+    -2307.0
+   ],
+   "in_app": true,
+   "size": 2486,
+   "url": "https://gta.wiki/wiki/Renata_Vasquez"
+  },
+  {
+   "title": "Ricardo Zamudio",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2759.0,
+    746.0
+   ],
+   "in_app": true,
+   "size": 1858,
+   "url": "https://gta.wiki/wiki/Ricardo_Zamudio"
+  },
+  {
+   "title": "Rion Yapa",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -915.0,
+    885.0
+   ],
+   "in_app": true,
+   "size": 2622,
+   "url": "https://gta.wiki/wiki/Rion_Yapa"
+  },
+  {
+   "title": "Riquezas Keys",
+   "thumb": "https://gta.wiki/images/thumb/RiquezasKeys-GTAVI-Overview.png/320px-RiquezasKeys-GTAVI-Overview.png?c53ca",
+   "image": "RiquezasKeys-GTAVI-Overview.png",
+   "created": "2026-12-12",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Mariana County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1499,
+   "url": "https://gta.wiki/wiki/Riquezas_Keys"
+  },
+  {
+   "title": "Riquezas Keys Radome",
+   "thumb": "https://gta.wiki/images/thumb/RiquezasKeysRadome-GTAVI-WAiNKLocation.png/320px-RiquezasKeysRadome-GTAVI-WAiNKLocation.png?a1e3b",
+   "image": "RiquezasKeysRadome-GTAVI-WAiNKLocation.png",
+   "created": "2026-12-11",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in Mariana County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -8083.0,
+    -6803.0
+   ],
+   "in_app": true,
+   "size": 2719,
+   "url": "https://gta.wiki/wiki/Riquezas_Keys_Radome"
+  },
+  {
+   "title": "Robbie Stine",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -249.0,
+    -2547.0
+   ],
+   "in_app": true,
+   "size": 2564,
+   "url": "https://gta.wiki/wiki/Robbie_Stine"
+  },
+  {
+   "title": "Sammy Woodsworth",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -6480.0,
+    3620.0
+   ],
+   "in_app": true,
+   "size": 1765,
+   "url": "https://gta.wiki/wiki/Sammy_Woodsworth"
+  },
+  {
+   "title": "Seo-Jun Kim",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    1436.0,
+    1068.0
+   ],
+   "in_app": true,
+   "size": 1862,
+   "url": "https://gta.wiki/wiki/Seo-Jun_Kim"
+  },
+  {
+   "title": "Steven Kendricks",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    1893.0,
+    573.0
+   ],
+   "in_app": true,
+   "size": 1849,
+   "url": "https://gta.wiki/wiki/Steven_Kendricks"
+  },
+  {
+   "title": "Sue Prettyman",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1740.0,
+    -1878.0
+   ],
+   "in_app": true,
+   "size": 1749,
+   "url": "https://gta.wiki/wiki/Sue_Prettyman"
+  },
+  {
+   "title": "Taylor Blanc",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1679.0,
+    -2180.0
+   ],
+   "in_app": true,
+   "size": 1845,
+   "url": "https://gta.wiki/wiki/Taylor_Blanc"
+  },
+  {
+   "title": "Tayson Briggs",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1349.0,
+    -676.0
+   ],
+   "in_app": true,
+   "size": 1832,
+   "url": "https://gta.wiki/wiki/Tayson_Briggs"
+  },
+  {
+   "title": "Thien Trinh",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -5482.0,
+    6899.0
+   ],
+   "in_app": true,
+   "size": 2507,
+   "url": "https://gta.wiki/wiki/Thien_Trinh"
+  },
+  {
+   "title": "Thunder Lee",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1137.0,
+    2717.0
+   ],
+   "in_app": true,
+   "size": 1699,
+   "url": "https://gta.wiki/wiki/Thunder_Lee"
+  },
+  {
+   "title": "Tusi Taufua",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1186.0,
+    7621.0
+   ],
+   "in_app": true,
+   "size": 2453,
+   "url": "https://gta.wiki/wiki/Tusi_Taufua"
+  },
+  {
+   "title": "Ulysses Whitlock",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6892.0,
+    286.0
+   ],
+   "in_app": true,
+   "size": 2497,
+   "url": "https://gta.wiki/wiki/Ulysses_Whitlock"
+  },
+  {
+   "title": "Vice City Heights",
+   "thumb": "https://gta.wiki/images/thumb/BaysideApartments-GTAVI-Exterior.png/320px-BaysideApartments-GTAVI-Exterior.png?30202",
+   "image": "BaysideApartments-GTAVI-Exterior.png",
+   "created": "2026-12-11",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Vice City"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -479.0,
+    1226.0
+   ],
+   "in_app": true,
+   "size": 3428,
+   "url": "https://gta.wiki/wiki/Vice_City_Heights"
+  },
+  {
+   "title": "Voyager",
+   "thumb": "https://gta.wiki/images/thumb/Voyager-GTAVI-FrontQuarter.png/320px-Voyager-GTAVI-FrontQuarter.png?19f31",
+   "image": "Voyager-GTAVI-FrontQuarter.png",
+   "created": "2026-12-11",
+   "group": "veiculo",
+   "cats": [
+    "Vehicles in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1506,
+   "url": "https://gta.wiki/wiki/Voyager"
+  },
+  {
+   "title": "Washington Island",
+   "thumb": "https://gta.wiki/images/thumb/WashingtonIsland-GTAVI.jpeg/320px-WashingtonIsland-GTAVI.jpeg?b179b",
+   "image": "WashingtonIsland-GTAVI.jpeg",
+   "created": "2026-12-11",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Vice Beach"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1371,
+   "url": "https://gta.wiki/wiki/Washington_Island"
+  },
+  {
+   "title": "Wenyen Deng",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-11",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -5135.0,
+    -3525.0
+   ],
+   "in_app": true,
+   "size": 1866,
+   "url": "https://gta.wiki/wiki/Wenyen_Deng"
   }
  ]
 }
