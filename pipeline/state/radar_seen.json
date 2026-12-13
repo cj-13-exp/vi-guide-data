@@ -256,8 +256,8 @@
 },
 "cars": {
 "first": "2026-11-24",
-"last": "2026-11-30",
-"subject": "cars"
+"last": "2026-12-12",
+"subject": "Cars"
 },
 "keycloner": {
 "first": "2026-11-24",
@@ -361,7 +361,7 @@
 },
 "buckinghamwindsordrop": {
 "first": "2026-11-24",
-"last": "2026-12-07",
+"last": "2026-12-12",
 "subject": "Buckingham Windsor Drop"
 },
 "theminleonida": {
@@ -541,8 +541,8 @@
 },
 "gallivanterballerstd": {
 "first": "2026-11-24",
-"last": "2026-12-04",
-"subject": "Gallivanter Baller ST-D"
+"last": "2026-12-11",
+"subject": "- Gallivanter Baller ST-D"
 },
 "skunkapeeffigytree": {
 "first": "2026-11-24",
@@ -581,7 +581,7 @@
 },
 "illegaloperations": {
 "first": "2026-11-24",
-"last": "2026-12-05",
+"last": "2026-12-13",
 "subject": "Illegal Operations"
 },
 "finalchapterbikerhideoutrobberykeyvaluable": {
@@ -736,7 +736,7 @@
 },
 "them": {
 "first": "2026-11-24",
-"last": "2026-12-09",
+"last": "2026-12-11",
 "subject": "them all"
 },
 "yourback": {
@@ -1841,8 +1841,8 @@
 },
 "bunker": {
 "first": "2026-11-24",
-"last": "2026-12-03",
-"subject": "bunker"
+"last": "2026-12-12",
+"subject": "Bunker"
 },
 "teenagemutantninjaturtles": {
 "first": "2026-11-25",
@@ -1866,8 +1866,8 @@
 },
 "vicecity": {
 "first": "2026-11-25",
-"last": "2026-11-25",
-"subject": "Vice City"
+"last": "2026-12-12",
+"subject": "ALL Vice City"
 },
 "tvshow": {
 "first": "2026-11-25",
@@ -2416,7 +2416,7 @@
 },
 "20kittylitterlab": {
 "first": "2026-11-25",
-"last": "2026-12-01",
+"last": "2026-12-11",
 "subject": "20 Kitty Litter Lab"
 },
 "freesupercars": {
@@ -3151,8 +3151,8 @@
 },
 "benefactordubsta": {
 "first": "2026-11-26",
-"last": "2026-12-03",
-"subject": "Benefactor Dubsta"
+"last": "2026-12-13",
+"subject": "- Benefactor Dubsta"
 },
 "ubermachtcypher": {
 "first": "2026-11-26",
@@ -4371,7 +4371,7 @@
 },
 "creepiest": {
 "first": "2026-11-29",
-"last": "2026-11-28",
+"last": "2026-12-13",
 "subject": "Creepiest"
 },
 "invincibleterminatorstranger": {
@@ -4566,8 +4566,8 @@
 },
 "wyman": {
 "first": "2026-11-30",
-"last": "2026-11-30",
-"subject": "Wyman Car"
+"last": "2026-12-11",
+"subject": "Wyman's Car"
 },
 "20jewelrystore": {
 "first": "2026-11-30",
@@ -5886,7 +5886,7 @@
 },
 "insane": {
 "first": "2026-12-03",
-"last": "2026-12-02",
+"last": "2026-12-11",
 "subject": "INSANE"
 },
 "forfireworksshow": {
@@ -6611,7 +6611,7 @@
 },
 "yourownprivatejetforfreepermanently": {
 "first": "2026-12-06",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "subject": "Your Own PRIVATE JET For FREE PERMANENTLY"
 },
 "maxpayne": {
@@ -7096,7 +7096,7 @@
 },
 "franklinbike": {
 "first": "2026-12-09",
-"last": "2026-12-09",
+"last": "2026-12-13",
 "subject": "Franklin's Bike"
 },
 "vehculoespecialdereddeadredemption2": {
@@ -7668,5 +7668,195 @@
 "first": "2026-12-12",
 "last": "2026-12-11",
 "subject": "After Discovering This"
+},
+"finish": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Finish"
+},
+"focusbuff": {
+"first": "2026-12-13",
+"last": "2026-12-11",
+"subject": "Focus Buff"
+},
+"trump": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Trump"
+},
+"recentlydiscovered": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Recently Discovered"
+},
+"spacedebrisfor": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Space Debris For The"
+},
+"patrioticcat": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Patriotic Cat"
+},
+"freeinchapter4": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Free Supercar in Chapter 4"
+},
+"arthurmorganhatinportgellhorn": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Arthur Morgan's Hat In Port Gellhorn"
+},
+"camera": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Camera"
+},
+"andcompletelaketallalokohouse": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "and Complete Lake Tallaloko House"
+},
+"karin85futoandits": {
+"first": "2026-12-13",
+"last": "2026-12-08",
+"subject": "Karin 85 Futo and its Locations -"
+},
+"cigarimportfront": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Cigar Import Front"
+},
+"yagostreetraces": {
+"first": "2026-12-13",
+"last": "2026-12-07",
+"subject": "Yago's Street Races"
+},
+"candyfish": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Candy Fish"
+},
+"backyardwrestlingringinhamlet": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Backyard Wrestling Ring In Hamlet"
+},
+"firetower": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "fire tower"
+},
+"goldblammerandgetawayonemiliolectro": {
+"first": "2026-12-13",
+"last": "2026-12-09",
+"subject": "Gold Blammer and Get Away on Emilio's Lectro"
+},
+"kodakblackplaylistinvicecity": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Kodak Black's Secret Playlist In Vice City"
+},
+"bankvaultrobberies": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Bank Vault Robberies"
+},
+"perfectcartelheist": {
+"first": "2026-12-13",
+"last": "2026-12-11",
+"subject": "perfect Cartel Heist"
+},
+"chromiumw10": {
+"first": "2026-12-13",
+"last": "2026-12-10",
+"subject": "Chromium W-10 -"
+},
+"free95grotticheetah": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "free '95 Grotti Cheetah supercar"
+},
+"intomilitarybaseatmilezeroairstation": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Into The Military Base At Mile Zero Air Station"
+},
+"brainwashingmission": {
+"first": "2026-12-13",
+"last": "2026-12-06",
+"subject": "Brainwashing Mission"
+},
+"kentonquestsandtreasure": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Kenton Quests and Treasure"
+},
+"36rightwingamericaherocard": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "36 Right Wing —  America's Hero Card"
+},
+"iconictoyotaae86drift": {
+"first": "2026-12-13",
+"last": "2026-12-10",
+"subject": "ICONIC Toyota AE86 Drift Car"
+},
+"dirtbike": {
+"first": "2026-12-13",
+"last": "2026-12-10",
+"subject": "Dirt Bike"
+},
+"luciabikininowgtavi": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "LUCIA BIKINI NOW! #GTAVI"
+},
+"goodendingtrueendingendings": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Good Ending (True Ending) & All Endings"
+},
+"13racechallengegoldmedals": {
+"first": "2026-12-13",
+"last": "2026-12-11",
+"subject": "13 Race Challenge Gold Medals /"
+},
+"rainamesarare": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Raina's Mesa SECRET RARE Car"
+},
+"freecrawler": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Free Crawler)"
+},
+"grottiitalirandywishlist2spawn": {
+"first": "2026-12-13",
+"last": "2026-12-13",
+"subject": "Grotti Itali (Randy's Wishlist) 2 Spawn"
+},
+"tattoostyles": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Tattoo Styles)"
+},
+"drequanrarewidebodygwagondubstamissable": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Dre'Quan's Rare Widebody G-Wagon Dubsta (MISSABLE)"
+},
+"raregunsforfree": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "Rare Guns For Free)"
+},
+"office": {
+"first": "2026-12-13",
+"last": "2026-12-12",
+"subject": "OFFICE"
 }
 }

@@ -2045,7 +2045,7 @@
 "date": "2026-11-27"
 },
 "m:call-valentina-back": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "m:sunset": {
 "video": {
@@ -2194,49 +2194,49 @@
 "date": "2026-11-27"
 },
 "e:ufo-abduction": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:alien-rescue": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:belville-house": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:movie-car": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:cool-dog": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:dexter-apartment": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:giant-crab": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:leonidan-monument": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:demon-ritual": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:talking-parrots": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:mount-chiliad-nod": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:red-dead-novel": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:liberty-city-memoir": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:arthur-hat": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "e:michael-yacht": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "m:the-last-mile-passing-the-torch": {
 "video": {
@@ -4565,7 +4565,7 @@
 "date": "2026-12-05"
 },
 "v:coquetted10pursuit": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "v:crake": {
 "video": {
@@ -4591,7 +4591,7 @@
 "date": "2026-12-05"
 },
 "v:cruiserbike": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "v:d7700": {
 "video": {
@@ -4604,10 +4604,10 @@
 "date": "2026-12-05"
 },
 "v:dh7ironmule": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "v:daltonislandferry": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "v:dashound": {
 "video": {
@@ -4620,7 +4620,7 @@
 "date": "2026-12-05"
 },
 "v:delmar": {
-"tried": "2026-12-05"
+"tried": "2026-12-13"
 },
 "m:bring-out-the-chimp": {
 "video": {
@@ -5633,5 +5633,146 @@
 },
 "how": "busca",
 "date": "2026-12-12"
+},
+"w:compactgrenadelauncher": {
+"video": {
+"id": "u-jkHhU_B_w",
+"title": "GTA 6 Grenade Launcher Location, Where to Buy Compact Grenade Launcher Weapon Ammunation",
+"channel": "Kibbles Gaming",
+"url": "https://www.youtube.com/watch?v=u-jkHhU_B_w"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"w:m249": {
+"tried": "2026-12-13"
+},
+"w:m60": {
+"tried": "2026-12-13"
+},
+"v:applesaucebobcat": {
+"video": {
+"id": "_eE4C75oVW4",
+"title": "GTA 6 - How To Find The SECRET Declasse Applesauce Bobcat (Chevrolet 3100)",
+"channel": "EverythingGaming",
+"url": "https://www.youtube.com/watch?v=_eE4C75oVW4"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:flamingobobcat": {
+"video": {
+"id": "BnvLFMeabAc",
+"title": "GTA 6 - Declasse Flamingo Bobcat Location (Standout Vehicles Locations)",
+"channel": "rAAZWiki",
+"url": "https://www.youtube.com/watch?v=BnvLFMeabAc"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:gradyslamvan": {
+"tried": "2026-12-13"
+},
+"v:policemaverick": {
+"tried": "2026-12-13"
+},
+"v:policemaverickcivilian": {
+"tried": "2026-12-13"
+},
+"v:policemontagne": {
+"video": {
+"id": "IrDIjFGwxdY",
+"title": "GTA 6 – Vapid Police Montagne Location 🚓 | Vehicle Location Guide",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=IrDIjFGwxdY"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:policeriot": {
+"video": {
+"id": "UTPed7gl2yU",
+"title": "How to Find SECRET Brute Police Riot SWAT Truck Location in GTA 6 (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=UTPed7gl2yU"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:pontoon": {
+"video": {
+"id": "O8MiFYmhufk",
+"title": "GTA 6 How to Find Hulls Pontoon Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=O8MiFYmhufk"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:primo": {
+"video": {
+"id": "hY0VqIKYjGo",
+"title": "How to Find & Get Albany Primo in GTA 6! (Car Location – Easy Steps)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=hY0VqIKYjGo"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:pumper": {
+"video": {
+"id": "ix4YJrOeYqM",
+"title": "How to Find SECRET Green Fire Truck (MTL Pumper) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=ix4YJrOeYqM"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:raiden": {
+"video": {
+"id": "X4CFIqGG4po",
+"title": "How to Find SECRET Tesla Model S (Coil Raiden) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=X4CFIqGG4po"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:rebel": {
+"video": {
+"id": "-dXn1PlN0I8",
+"title": "GTA 6 - Cheshire Rebel - Standout Vehicle Location (Demolition Derby 2/6)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=-dXn1PlN0I8"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:reblagts": {
+"video": {
+"id": "dGd57BwZoik",
+"title": "How to Find the SECRET Übermacht Rebla GTS (BMW X5) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=dGd57BwZoik"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:reclaimer": {
+"video": {
+"id": "2JDvsruighk",
+"title": "GTA 6 Vapid '70 Reclaimer Location! How to Get & Keep It (Ford F-250)",
+"channel": "DogManX",
+"url": "https://www.youtube.com/watch?v=2JDvsruighk"
+},
+"how": "busca",
+"date": "2026-12-13"
+},
+"v:reclaimer1970": {
+"tried": "2026-12-13"
+},
+"v:reefclipperii": {
+"tried": "2026-12-13"
 }
 }

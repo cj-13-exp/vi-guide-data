@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12",
+ "ts": "2026-12-13",
  "kinds": [
   {
    "kind": "missions",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 348,
-   "with_video": 184,
+   "total": 351,
+   "with_video": 195,
    "sample": [
     {
      "item": "015A",
@@ -89,8 +89,8 @@
   },
   {
    "kind": "weapons",
-   "total": 71,
-   "with_video": 31,
+   "total": 74,
+   "with_video": 32,
    "sample": [
     {
      "item": "AZ1200",
@@ -111,6 +111,12 @@
      "url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
     },
     {
+     "item": "Compact Grenade Launcher",
+     "title": "GTA 6 Grenade Launcher Location, Where to Buy Compact Grenade Launcher Weapon Ammunation",
+     "channel": "Kibbles Gaming",
+     "url": "https://www.youtube.com/watch?v=u-jkHhU_B_w"
+    },
+    {
      "item": "Drifter",
      "title": "GTA 6 - Drifter Elegy - Standout Vehicle Location (Street Racer 5/16)",
      "channel": "Trophy Tom",
@@ -121,12 +127,6 @@
      "title": "GTA 6 - Flasher Flare Gun Location",
      "channel": "AGXG",
      "url": "https://www.youtube.com/watch?v=qwyCTX1q3Ng"
-    },
-    {
-     "item": "Flashlight",
-     "title": "How To Get & Use Flashlight in GTA 6 | Full Guide",
-     "channel": "GPSOLVED",
-     "url": "https://www.youtube.com/watch?v=MZcFv44uE5Q"
     }
    ]
   },
@@ -1389,6 +1389,12 @@
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=Y6bew1s-GnA"
   },
+  "v:applesaucebobcat": {
+   "id": "_eE4C75oVW4",
+   "title": "GTA 6 - How To Find The SECRET Declasse Applesauce Bobcat (Chevrolet 3100)",
+   "channel": "EverythingGaming",
+   "url": "https://www.youtube.com/watch?v=_eE4C75oVW4"
+  },
   "v:arcturus": {
    "id": "hAJNB7AqfxU",
    "title": "GTA 6 – ‘93 Dundreary Arcturus Location 🚗 | Vehicle Location Guide #GTA6",
@@ -1820,6 +1826,12 @@
    "title": "GTA 6 How to Find 99 Jack Sheepe Fieldmaster Location Guide - Grand Theft Auto VI",
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=Qj5OkRABRSo"
+  },
+  "v:flamingobobcat": {
+   "id": "BnvLFMeabAc",
+   "title": "GTA 6 - Declasse Flamingo Bobcat Location (Standout Vehicles Locations)",
+   "channel": "rAAZWiki",
+   "url": "https://www.youtube.com/watch?v=BnvLFMeabAc"
   },
   "v:flatdeck": {
    "id": "M_JpuCtrVWM",
@@ -2271,17 +2283,71 @@
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=HlOWHcFmPgo"
   },
+  "v:policemontagne": {
+   "id": "IrDIjFGwxdY",
+   "title": "GTA 6 – Vapid Police Montagne Location 🚓 | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=IrDIjFGwxdY"
+  },
+  "v:policeriot": {
+   "id": "UTPed7gl2yU",
+   "title": "How to Find SECRET Brute Police Riot SWAT Truck Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=UTPed7gl2yU"
+  },
+  "v:pontoon": {
+   "id": "O8MiFYmhufk",
+   "title": "GTA 6 How to Find Hulls Pontoon Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=O8MiFYmhufk"
+  },
+  "v:primo": {
+   "id": "hY0VqIKYjGo",
+   "title": "How to Find & Get Albany Primo in GTA 6! (Car Location – Easy Steps)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=hY0VqIKYjGo"
+  },
+  "v:pumper": {
+   "id": "ix4YJrOeYqM",
+   "title": "How to Find SECRET Green Fire Truck (MTL Pumper) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=ix4YJrOeYqM"
+  },
   "v:ragno": {
    "id": "ZyYrrz5WC0w",
    "title": "How To Get The TACI RAGNO In GTA 6",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=ZyYrrz5WC0w"
   },
+  "v:raiden": {
+   "id": "X4CFIqGG4po",
+   "title": "How to Find SECRET Tesla Model S (Coil Raiden) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=X4CFIqGG4po"
+  },
   "v:rancher": {
    "id": "RM4OQzQ0dUo",
    "title": "GTA 6 - Red Apple Orchard Rancher - Unique Standout Vehicle Location",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=RM4OQzQ0dUo"
+  },
+  "v:rebel": {
+   "id": "-dXn1PlN0I8",
+   "title": "GTA 6 - Cheshire Rebel - Standout Vehicle Location (Demolition Derby 2/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=-dXn1PlN0I8"
+  },
+  "v:reblagts": {
+   "id": "dGd57BwZoik",
+   "title": "How to Find the SECRET Übermacht Rebla GTS (BMW X5) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=dGd57BwZoik"
+  },
+  "v:reclaimer": {
+   "id": "2JDvsruighk",
+   "title": "GTA 6 Vapid '70 Reclaimer Location! How to Get & Keep It (Ford F-250)",
+   "channel": "DogManX",
+   "url": "https://www.youtube.com/watch?v=2JDvsruighk"
   },
   "v:riata": {
    "id": "KZVy8tMgLyo",
@@ -2432,6 +2498,12 @@
    "title": "GTA 6 How To Get The Best Legendary Shotgun Early - Unpacked Comshot 12  Combat Shotgun Location",
    "channel": "Sofa Supastar Gaming",
    "url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
+  },
+  "w:compactgrenadelauncher": {
+   "id": "u-jkHhU_B_w",
+   "title": "GTA 6 Grenade Launcher Location, Where to Buy Compact Grenade Launcher Weapon Ammunation",
+   "channel": "Kibbles Gaming",
+   "url": "https://www.youtube.com/watch?v=u-jkHhU_B_w"
   },
   "w:drifter": {
    "id": "prnECFDQKdk",
