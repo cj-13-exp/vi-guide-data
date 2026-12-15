@@ -2359,61 +2359,61 @@
 "date": "2026-11-28"
 },
 "e:starlet-love-fist": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:hyde-island-hunt": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:port-gellhorn-killer": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:sos-island": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:crashed-glider": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:kalaga-shed": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:rocket-bunker": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:president-bunkers": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:basketball-hoop": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:north-fort-law": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:stock-305-poster": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:big-smoke-cigar": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:area-69-stickers": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:macca-gator": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:phil-ammunation": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:grotti-hare": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:piggsy-tattoo": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:camhedz": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "e:uncle-jacks-liquor": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "h:thesirenchest": {
 "video": {
@@ -2496,7 +2496,7 @@
 "date": "2026-12-06"
 },
 "h:pawncity": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "h:icegemdiamondswatches": {
 "video": {
@@ -2725,7 +2725,7 @@
 "date": "2026-12-08"
 },
 "h:akoyajewelers": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "h:marshal": {
 "video": {
@@ -2868,7 +2868,7 @@
 "date": "2026-11-29"
 },
 "h:m7compound": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "h:weedgrow": {
 "video": {
@@ -2951,7 +2951,14 @@
 "date": "2026-12-02"
 },
 "h:sound4sondstudio": {
-"tried": "2026-12-07"
+"video": {
+"id": "ItqrquPKAhs",
+"title": "GTA 6 - Sound4Sond Studio Robbery | All Valuables (Stealth / Non-Lethal)",
+"channel": "RAMBRO plays",
+"url": "https://www.youtube.com/watch?v=ItqrquPKAhs"
+},
+"how": "busca",
+"date": "2026-12-15"
 },
 "h:southsidetraphouse": {
 "video": {
@@ -4673,10 +4680,10 @@
 "date": "2026-12-06"
 },
 "v:dinghy": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "v:docktrailer": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "v:dodo": {
 "video": {
@@ -4689,7 +4696,7 @@
 "date": "2026-12-06"
 },
 "v:dominator1965": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "v:dominatorbuggy": {
 "video": {
@@ -4702,7 +4709,7 @@
 "date": "2026-12-06"
 },
 "v:dominatorgt": {
-"tried": "2026-12-06"
+"tried": "2026-12-15"
 },
 "m:the-final-flush": {
 "video": {
@@ -4755,10 +4762,17 @@
 "date": "2026-12-07"
 },
 "w:machete": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:cutterpredator": {
-"tried": "2026-12-07"
+"video": {
+"id": "t8AqNZuzJhs",
+"title": "GTA 6 - Lure Predator Cutter Predator - PS5 Free Roam Gameplay",
+"channel": "GrinchBlox",
+"url": "https://www.youtube.com/watch?v=t8AqNZuzJhs"
+},
+"how": "busca",
+"date": "2026-12-15"
 },
 "v:dorado": {
 "video": {
@@ -4781,10 +4795,10 @@
 "date": "2026-12-07"
 },
 "v:dozer": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:dump": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:duster": {
 "video": {
@@ -4797,10 +4811,10 @@
 "date": "2026-12-07"
 },
 "v:duster300h": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:elegyretrocustom": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:emperor": {
 "video": {
@@ -4813,7 +4827,7 @@
 "date": "2026-12-07"
 },
 "v:endurexracebike": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:enduro": {
 "video": {
@@ -4846,7 +4860,7 @@
 "date": "2026-12-07"
 },
 "v:faction": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:fane": {
 "video": {
@@ -4869,7 +4883,7 @@
 "date": "2026-12-07"
 },
 "v:flatbedtrailer": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:flatdeck": {
 "video": {
@@ -4892,10 +4906,10 @@
 "date": "2026-12-07"
 },
 "v:fortuneboat": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:freighttrailer": {
-"tried": "2026-12-07"
+"tried": "2026-12-15"
 },
 "v:freighttrain": {
 "video": {
@@ -5774,5 +5788,41 @@
 },
 "v:reefclipperii": {
 "tried": "2026-12-13"
+},
+"m:casa-guardia": {
+"video": {
+"id": "gP3btRn1rNU",
+"title": "GTA 6 - Casa Guardia All Key Valuables & Safe Code Locations Guide",
+"channel": "HarryNinetyFour",
+"url": "https://www.youtube.com/watch?v=gP3btRn1rNU"
+},
+"how": "canal",
+"date": "2026-12-15"
+},
+"m:stash-house": {
+"video": {
+"id": "rxQa5yMpt78",
+"title": "GTA 6: Stash House | Illegal Operation Walkthrough & All Key Valuables",
+"channel": "IGN Guides",
+"url": "https://www.youtube.com/watch?v=rxQa5yMpt78"
+},
+"how": "canal",
+"date": "2026-12-15"
+},
+"w:lmg6": {
+"video": {
+"id": "We7sqBog0Ig",
+"title": "FREE Legendary LMG in GTA 6! (Best Weapon) Mercenary LMG 6 Location",
+"channel": "Caspahz",
+"url": "https://www.youtube.com/watch?v=We7sqBog0Ig"
+},
+"how": "canal",
+"date": "2026-12-15"
+},
+"m:randy-s-wish-list": {
+"tried": "2026-12-15"
+},
+"w:combatmg": {
+"tried": "2026-12-15"
 }
 }

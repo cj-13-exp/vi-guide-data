@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-13T21:04:52Z",
+ "generated": "2026-12-15T00:27:34Z",
  "files": {
   "data": {
    "globals": [
@@ -15,9 +15,9 @@
    "globals": [
     "WIKI"
    ],
-   "sha256": "dad0710e3f5c8cce27b986a079b070aece956fee6869a0ba1f8dce9f9ba53a4d",
-   "bytes": 88338,
-   "count": 822
+   "sha256": "14ad9beb57b30a3cafdbfc10b5abd2280b281bf054f0d5974b1a87e33964f5aa",
+   "bytes": 89044,
+   "count": 829
   },
   "photos": {
    "globals": [
@@ -65,18 +65,18 @@
    "globals": [
     "MISSIONS"
    ],
-   "sha256": "7bb49f5863a812af8abb09f3eaf4600555e396b18661a0b9a4b72baa1c3a2128",
-   "bytes": 34037,
-   "count": 190
+   "sha256": "92f18c77f20dae5f44edfccb8629337485dc7b298cd409b783f1d31bbe10f78f",
+   "bytes": 34470,
+   "count": 193
   },
   "wiki3": {
    "globals": [
     "GVD",
     "WIKI3"
    ],
-   "sha256": "9c29ffdacbbcc6db56616d52f4e2f545ddaebde3560ca340fd10ba3ae9ab0480",
-   "bytes": 33464,
-   "count": 199
+   "sha256": "c7faa082fc541f6bd69e9a635e1d7eebd56bf484481737fef251d67c94e55c84",
+   "bytes": 33641,
+   "count": 201
   },
   "ref": {
    "globals": [
@@ -98,9 +98,9 @@
    "globals": [
     "IGP"
    ],
-   "sha256": "b443fb611ab6494063e5df9472b6915962610a038189d085a1a49f93668be5da",
-   "bytes": 37362,
-   "count": 887
+   "sha256": "a0c4b6c1b436d379b7eca09e02fb33f16a34c605c0f2773c9ea7600f55faace6",
+   "bytes": 37754,
+   "count": 897
   },
   "official": {
    "globals": [
@@ -123,8 +123,8 @@
     "HEISTS",
     "LAYERS"
    ],
-   "sha256": "bc68b1344a0910ab8ce42e266ad40ef16b85c68a206e8d96501407708620d165",
-   "bytes": 280683,
+   "sha256": "c4b9fa56c352ab95c816b7b67cc737480cc9e226bffb0d4ea611714a005842ca",
+   "bytes": 280126,
    "count": 4049
   },
   "gbinfo": {

@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-13",
+ "ts": "2026-12-15",
  "kinds": [
   {
    "kind": "missions",
-   "total": 184,
-   "with_video": 179,
+   "total": 187,
+   "with_video": 181,
    "sample": [
     {
      "item": "Prologue",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 351,
-   "with_video": 195,
+   "total": 354,
+   "with_video": 196,
    "sample": [
     {
      "item": "015A",
@@ -90,7 +90,7 @@
   {
    "kind": "weapons",
    "total": 74,
-   "with_video": 32,
+   "with_video": 33,
    "sample": [
     {
      "item": "AZ1200",
@@ -195,7 +195,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 73,
+   "with_video": 74,
    "sample": [
     {
      "item": "The Siren's Chest",
@@ -1185,6 +1185,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=qEceBVG43lE"
   },
+  "m:casa-guardia": {
+   "id": "gP3btRn1rNU",
+   "title": "GTA 6 - Casa Guardia All Key Valuables & Safe Code Locations Guide",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=gP3btRn1rNU"
+  },
   "m:check-in-with-kenton": {
    "id": "nOkKt-moTHc",
    "title": "CHECK IN WITH KENTON - Side Mission (Grand Theft Auto 6)",
@@ -1286,6 +1292,12 @@
    "title": "GTA 6 - Tyrone's Final Mission Walkthrough (Spin on This! Trophy Guide)",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=6ILipDmaYhc"
+  },
+  "m:stash-house": {
+   "id": "rxQa5yMpt78",
+   "title": "GTA 6: Stash House | Illegal Operation Walkthrough & All Key Valuables",
+   "channel": "IGN Guides",
+   "url": "https://www.youtube.com/watch?v=rxQa5yMpt78"
   },
   "m:the-final-flush": {
    "id": "IestpXKg0eg",
@@ -1682,6 +1694,12 @@
    "title": "GTA 6 Steal the Crawler for Moses Guide / Walkthrough, How to Get 82' Canis Crawler",
    "channel": "Kibbles Gaming",
    "url": "https://www.youtube.com/watch?v=kLTJOxmjeAA"
+  },
+  "v:cutterpredator": {
+   "id": "t8AqNZuzJhs",
+   "title": "GTA 6 - Lure Predator Cutter Predator - PS5 Free Roam Gameplay",
+   "channel": "GrinchBlox",
+   "url": "https://www.youtube.com/watch?v=t8AqNZuzJhs"
   },
   "v:cypher": {
    "id": "ttxt_hfB1Mo",
@@ -2565,6 +2583,12 @@
    "channel": "Fittest Gamers",
    "url": "https://www.youtube.com/watch?v=CJFXX6d-Tls"
   },
+  "w:lmg6": {
+   "id": "We7sqBog0Ig",
+   "title": "FREE Legendary LMG in GTA 6! (Best Weapon) Mercenary LMG 6 Location",
+   "channel": "Caspahz",
+   "url": "https://www.youtube.com/watch?v=We7sqBog0Ig"
+  },
   "w:laird350": {
    "id": "91rcA4zjg74",
    "title": "GTA 6 - Where to Find the Legendary Sniper Rifle / Hunter's Laird 350",
@@ -3140,6 +3164,12 @@
    "title": "GTA 6: La Perle Trap House | Illegal Operation Walkthrough & All Key Valuables",
    "channel": "IGN Guides",
    "url": "https://www.youtube.com/watch?v=1PGx848-H40"
+  },
+  "h:sound4sondstudio": {
+   "id": "ItqrquPKAhs",
+   "title": "GTA 6 - Sound4Sond Studio Robbery | All Valuables (Stealth / Non-Lethal)",
+   "channel": "RAMBRO plays",
+   "url": "https://www.youtube.com/watch?v=ItqrquPKAhs"
   },
   "h:janjakgarage": {
    "id": "28H41l0KP4E",

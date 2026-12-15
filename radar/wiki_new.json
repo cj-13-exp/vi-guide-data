@@ -1,84 +1,29 @@
 {
- "ts": "2026-12-13T20:58:22Z",
- "since": "2026-12-12T07:20:15Z",
+ "ts": "2026-12-15T00:21:01Z",
+ "since": "2026-12-13T20:58:22Z",
  "pages": [
   {
-   "title": "Alan Caputo",
-   "thumb": "https://gta.wiki/images/thumb/AlanCaputo-GTAVI-Portrait.png/320px-AlanCaputo-GTAVI-Portrait.png?a1494",
-   "image": "AlanCaputo-GTAVI-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2860,
-   "url": "https://gta.wiki/wiki/Alan_Caputo"
-  },
-  {
-   "title": "Applesauce Bobcat",
-   "thumb": "https://gta.wiki/images/thumb/ApplesauceBobcat-GTAVI-FrontQuarter.png/320px-ApplesauceBobcat-GTAVI-FrontQuarter.png?fb2c8",
-   "image": "ApplesauceBobcat-GTAVI-FrontQuarter.png",
-   "created": "2026-12-13",
-   "group": "veiculo",
-   "cats": [
-    "Returning content in GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2478,
-   "url": "https://gta.wiki/wiki/Applesauce_Bobcat"
-  },
-  {
-   "title": "Belville Fire Station",
-   "thumb": "https://gta.wiki/images/thumb/BelvilleFireStation-GTAVI-Front.png/320px-BelvilleFireStation-GTAVI-Front.png?b2edb",
-   "image": "BelvilleFireStation-GTAVI-Front.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Leonard County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -989.0,
-    2827.0
-   ],
-   "in_app": false,
-   "size": 1611,
-   "url": "https://gta.wiki/wiki/Belville_Fire_Station"
-  },
-  {
-   "title": "Big Pine",
+   "title": "Alderney Shore",
    "thumb": "",
    "image": "",
    "created": "2026-12-13",
-   "group": "lugar",
+   "group": "outro",
    "cats": [
-    "Locations in GTA VI in Mariana County"
+    "Spoilers pertaining to GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 2991,
-   "url": "https://gta.wiki/wiki/Big_Pine"
+   "in_app": false,
+   "size": 1477,
+   "url": "https://gta.wiki/wiki/Alderney_Shore"
   },
   {
-   "title": "Blend Coffee House",
-   "thumb": "https://gta.wiki/images/thumb/BlendCoffeeHouse-GTAVI-Exterior.jpg/320px-BlendCoffeeHouse-GTAVI-Exterior.jpg?71c00",
-   "image": "BlendCoffeeHouse-GTAVI-Exterior.jpg",
-   "created": "2026-12-13",
+   "title": "Brewtiful Coffee Co.",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
    "group": "empresa",
    "cats": [
     "Businesses in GTA VI"
@@ -88,229 +33,275 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 3411,
-   "url": "https://gta.wiki/wiki/Blend_Coffee_House"
+   "size": 3853,
+   "url": "https://gta.wiki/wiki/Brewtiful_Coffee_Co."
   },
   {
-   "title": "Bodies of Water in GTA VI",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-13",
+   "title": "Casa Guardia",
+   "thumb": "https://gta.wiki/images/thumb/CasaGuardia-GTAVI-IllicitOperations.png/320px-CasaGuardia-GTAVI-IllicitOperations.png?7aa00",
+   "image": "CasaGuardia-GTAVI-IllicitOperations.png",
+   "created": "2026-12-14",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Vice City",
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3018,
+   "url": "https://gta.wiki/wiki/Casa_Guardia"
+  },
+  {
+   "title": "Christmas House",
+   "thumb": "https://gta.wiki/images/thumb/ChristmasHouse-GTAVI.png/320px-ChristmasHouse-GTAVI.png?77c20",
+   "image": "ChristmasHouse-GTAVI.png",
+   "created": "2026-12-14",
    "group": "outro",
    "cats": [],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 2383,
-   "url": "https://gta.wiki/wiki/Bodies_of_Water_in_GTA_VI"
+   "in_app": true,
+   "size": 2359,
+   "url": "https://gta.wiki/wiki/Christmas_House"
   },
   {
-   "title": "Bonanza Giant",
-   "thumb": "https://gta.wiki/images/thumb/BonanzaGiant-GTAVI-WAiNKLocation.png/320px-BonanzaGiant-GTAVI-WAiNKLocation.png?fed66",
-   "image": "BonanzaGiant-GTAVI-WAiNKLocation.png",
+   "title": "Downtown Periscope",
+   "thumb": "https://gta.wiki/images/thumb/DowntownPeriscope-GTAVI-WAiNKLocation.png/320px-DowntownPeriscope-GTAVI-WAiNKLocation.png?016d2",
+   "image": "DowntownPeriscope-GTAVI-WAiNKLocation.png",
    "created": "2026-12-13",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Lummox County"
+    "Structures in GTA VI in Vice City"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 1,
    "xy": [
-    -4122.0,
-    8147.0
+    -332.0,
+    -324.0
    ],
    "in_app": true,
-   "size": 1853,
-   "url": "https://gta.wiki/wiki/Bonanza_Giant"
+   "size": 1904,
+   "url": "https://gta.wiki/wiki/Downtown_Periscope"
   },
   {
-   "title": "Cassie the Pillar",
-   "thumb": "https://gta.wiki/images/thumb/CassiethePillar-GTAVI-Portrait.png/320px-CassiethePillar-GTAVI-Portrait.png?3b734",
-   "image": "CassiethePillar-GTAVI-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
+   "title": "Goodwin",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
+   "group": "empresa",
    "cats": [
-    "Characters in GTA VI"
+    "Businesses in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1793,
-   "url": "https://gta.wiki/wiki/Cassie_the_Pillar"
+   "size": 1451,
+   "url": "https://gta.wiki/wiki/Goodwin"
   },
   {
-   "title": "Dodo Cullen",
-   "thumb": "https://gta.wiki/images/thumb/Cullen-GTAVI-Portrait.png/320px-Cullen-GTAVI-Portrait.png?e234c",
-   "image": "Cullen-GTAVI-Portrait.png",
-   "created": "2026-12-13",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1822,
-   "url": "https://gta.wiki/wiki/Dodo_Cullen"
-  },
-  {
-   "title": "Dodo Jeremy",
-   "thumb": "https://gta.wiki/images/thumb/JeremyDodo-GTAVI-Portrait.png/320px-JeremyDodo-GTAVI-Portrait.png?beeea",
-   "image": "JeremyDodo-GTAVI-Portrait.png",
-   "created": "2026-12-13",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2444,
-   "url": "https://gta.wiki/wiki/Dodo_Jeremy"
-  },
-  {
-   "title": "Dodo Jess",
-   "thumb": "https://gta.wiki/images/thumb/JessDodo-GTAVI-Portrait.png/320px-JessDodo-GTAVI-Portrait.png?beeea",
-   "image": "JessDodo-GTAVI-Portrait.png",
-   "created": "2026-12-13",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1854,
-   "url": "https://gta.wiki/wiki/Dodo_Jess"
-  },
-  {
-   "title": "Dodo Noah",
-   "thumb": "https://gta.wiki/images/thumb/NoahDodo-GTAVI-Portrait.png/320px-NoahDodo-GTAVI-Portrait.png?3c065",
-   "image": "NoahDodo-GTAVI-Portrait.png",
-   "created": "2026-12-13",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2814,
-   "url": "https://gta.wiki/wiki/Dodo_Noah"
-  },
-  {
-   "title": "Dodo Rosebud",
-   "thumb": "https://gta.wiki/images/thumb/RosebudDodo-GTAVI-Portrait.png/320px-RosebudDodo-GTAVI-Portrait.png?3b597",
-   "image": "RosebudDodo-GTAVI-Portrait.png",
-   "created": "2026-12-13",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2989,
-   "url": "https://gta.wiki/wiki/Dodo_Rosebud"
-  },
-  {
-   "title": "Emerald Springs State Park",
-   "thumb": "https://gta.wiki/images/thumb/EmeraldSprings-GTAVI-AnExtendedLook.png/320px-EmeraldSprings-GTAVI-AnExtendedLook.png?d7de1",
-   "image": "EmeraldSprings-GTAVI-AnExtendedLook.png",
-   "created": "2026-12-12",
+   "title": "Goose Key Carcass",
+   "thumb": "https://gta.wiki/images/thumb/GooseKeyCarcass-GTAVI-WAiNKCuriosity.png/320px-GooseKeyCarcass-GTAVI-WAiNKCuriosity.png?0f5c4",
+   "image": "GooseKeyCarcass-GTAVI-WAiNKCuriosity.png",
+   "created": "2026-12-15",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Leonida"
+    "Locations in GTA VI in Mariana County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -6619.0,
+    -5803.0
+   ],
+   "in_app": true,
+   "size": 1852,
+   "url": "https://gta.wiki/wiki/Goose_Key_Carcass"
+  },
+  {
+   "title": "Haymarket at Ocean Beach",
+   "thumb": "https://gta.wiki/images/thumb/HaymarketAtOceanBeach-GTAVI.png/320px-HaymarketAtOceanBeach-GTAVI.png?2f455",
+   "image": "HaymarketAtOceanBeach-GTAVI.png",
+   "created": "2026-12-14",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Vice Beach"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 2582,
-   "url": "https://gta.wiki/wiki/Emerald_Springs_State_Park"
+   "size": 2026,
+   "url": "https://gta.wiki/wiki/Haymarket_at_Ocean_Beach"
   },
   {
-   "title": "City of Vice Fire Rescue Station No. 3",
-   "thumb": "https://gta.wiki/images/thumb/VCFRHQ-GTAVI-Front.png/320px-VCFRHQ-GTAVI-Front.png?fbb76",
-   "image": "VCFRHQ-GTAVI-Front.png",
-   "created": "",
+   "title": "Hung Carbon RS",
+   "thumb": "https://gta.wiki/images/thumb/HungCarbonRS-GTAVI-FrontQuarter.webp/320px-HungCarbonRS-GTAVI-FrontQuarter.webp?a9046",
+   "image": "HungCarbonRS-GTAVI-FrontQuarter.webp",
+   "created": "2026-12-14",
+   "group": "veiculo",
+   "cats": [
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 894,
+   "url": "https://gta.wiki/wiki/Hung_Carbon_RS"
+  },
+  {
+   "title": "ImageFactory",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 964,
+   "url": "https://gta.wiki/wiki/ImageFactory"
+  },
+  {
+   "title": "Jaylah",
+   "thumb": "https://gta.wiki/images/thumb/Jaylah-GTAVI-Portrait.png/320px-Jaylah-GTAVI-Portrait.png?d089c",
+   "image": "Jaylah-GTAVI-Portrait.png",
+   "created": "2026-12-14",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1455,
+   "url": "https://gta.wiki/wiki/Jaylah"
+  },
+  {
+   "title": "La Medusa",
+   "thumb": "https://gta.wiki/images/thumb/LaMedusa-GTAVI-Overview.jpg/320px-LaMedusa-GTAVI-Overview.jpg?ade89",
+   "image": "LaMedusa-GTAVI-Overview.jpg",
+   "created": "2026-12-14",
    "group": "lugar",
    "cats": [
-    "Buildings in GTA VI in Vice-Dale County",
+    "Buildings in GTA VI in the Leonida Keys",
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4242,
+   "url": "https://gta.wiki/wiki/La_Medusa"
+  },
+  {
+   "title": "Leif Åland",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3386,
+   "url": "https://gta.wiki/wiki/Leif_%C3%85land"
+  },
+  {
+   "title": "Leonida Point",
+   "thumb": "https://gta.wiki/images/thumb/LeonidaPoint-GTAVI-West.png/320px-LeonidaPoint-GTAVI-West.png?34f23",
+   "image": "LeonidaPoint-GTAVI-West.png",
+   "created": "2026-12-14",
+   "group": "lugar",
+   "cats": [
     "Buildings in GTA VI in Vice City"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 1,
-   "xy": [
-    -1561.0,
-    -10.0
-   ],
-   "in_app": false,
-   "size": 2559,
-   "url": "https://gta.wiki/wiki/City_of_Vice_Fire_Rescue_Station_No._3"
-  },
-  {
-   "title": "City of Vice Fire Rescue Station No. 9",
-   "thumb": "https://gta.wiki/images/thumb/VCFR9-GTAVI-Front.png/320px-VCFR9-GTAVI-Front.png?398f3",
-   "image": "VCFR9-GTAVI-Front.png",
-   "created": "",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -803.0,
-    1745.0
-   ],
-   "in_app": false,
-   "size": 2490,
-   "url": "https://gta.wiki/wiki/City_of_Vice_Fire_Rescue_Station_No._9"
-  },
-  {
-   "title": "Farmer Scrumpy's Apple Orchard",
-   "thumb": "https://gta.wiki/images/thumb/FarmerScrumpy%27sAppleOrchard-GTAVI-WAiNKLocation.png/320px-FarmerScrumpy%27sAppleOrchard-GTAVI-WAiNKLocation.png?3ecb2",
-   "image": "FarmerScrumpy'sAppleOrchard-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5843.0,
-    5262.0
-   ],
+   "map_points": 0,
+   "xy": null,
    "in_app": true,
-   "size": 3624,
-   "url": "https://gta.wiki/wiki/Farmer_Scrumpy%27s_Apple_Orchard"
+   "size": 1888,
+   "url": "https://gta.wiki/wiki/Leonida_Point"
   },
   {
-   "title": "Flamingo Bobcat",
-   "thumb": "https://gta.wiki/images/thumb/FlamingoBobcat-GTAVI-FrontQuarter.png/320px-FlamingoBobcat-GTAVI-FrontQuarter.png?a99e6",
-   "image": "FlamingoBobcat-GTAVI-FrontQuarter.png",
-   "created": "2026-12-12",
+   "title": "Leonida State College",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3173,
+   "url": "https://gta.wiki/wiki/Leonida_State_College"
+  },
+  {
+   "title": "Marv",
+   "thumb": "https://gta.wiki/images/thumb/Marv-GTAVI-Portrait.png/320px-Marv-GTAVI-Portrait.png?a5312",
+   "image": "Marv-GTAVI-Portrait.png",
+   "created": "2026-12-14",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2095,
+   "url": "https://gta.wiki/wiki/Marv"
+  },
+  {
+   "title": "NADA",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1933,
+   "url": "https://gta.wiki/wiki/NADA"
+  },
+  {
+   "title": "Rainbow Ripple L20S",
+   "thumb": "https://gta.wiki/images/thumb/RainbowRippleL20S-GTAVI-FrontQuarter.png/320px-RainbowRippleL20S-GTAVI-FrontQuarter.png?df7f3",
+   "image": "RainbowRippleL20S-GTAVI-FrontQuarter.png",
+   "created": "2026-12-14",
    "group": "veiculo",
    "cats": [
     "Returning content in GTA VI",
@@ -321,458 +312,83 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2750,
-   "url": "https://gta.wiki/wiki/Flamingo_Bobcat"
+   "size": 3032,
+   "url": "https://gta.wiki/wiki/Rainbow_Ripple_L20S"
   },
   {
-   "title": "Frogswater",
+   "title": "Randy's Wish List",
+   "thumb": "https://gta.wiki/images/thumb/LeonidaAutoWorld-GTAVI-WantedBoard.png/320px-LeonidaAutoWorld-GTAVI-WantedBoard.png?ebc41",
+   "image": "LeonidaAutoWorld-GTAVI-WantedBoard.png",
+   "created": "2026-12-14",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3610,
+   "url": "https://gta.wiki/wiki/Randy%27s_Wish_List"
+  },
+  {
+   "title": "Sea of Coronado",
    "thumb": "",
    "image": "",
-   "created": "2026-12-12",
+   "created": "2026-12-14",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1980,
-   "url": "https://gta.wiki/wiki/Frogswater"
-  },
-  {
-   "title": "Gator Shack",
-   "thumb": "https://gta.wiki/images/thumb/GatorShack-GTAVI-Exterior.jpg/320px-GatorShack-GTAVI-Exterior.jpg?8ed1c",
-   "image": "GatorShack-GTAVI-Exterior.jpg",
-   "created": "2026-12-13",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2894,
-   "url": "https://gta.wiki/wiki/Gator_Shack"
-  },
-  {
-   "title": "Gellhorn Fun Fair",
-   "thumb": "https://gta.wiki/images/thumb/GellhornFunFair-GTAVI-WAiNKLocation.png/320px-GellhornFunFair-GTAVI-WAiNKLocation.png?0f49f",
-   "image": "GellhornFunFair-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6535.0,
-    3212.0
-   ],
-   "in_app": true,
-   "size": 2721,
-   "url": "https://gta.wiki/wiki/Gellhorn_Fun_Fair"
-  },
-  {
-   "title": "Grady's Slamvan",
-   "thumb": "https://gta.wiki/images/thumb/Grady%27sSlamvan-GTAVI-FrontQuarter.png/320px-Grady%27sSlamvan-GTAVI-FrontQuarter.png?5e289",
-   "image": "Grady'sSlamvan-GTAVI-FrontQuarter.png",
-   "created": "2026-12-13",
-   "group": "veiculo",
-   "cats": [
-    "Returning content in GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2570,
-   "url": "https://gta.wiki/wiki/Grady%27s_Slamvan"
-  },
-  {
-   "title": "Grassrivers Cafe & Deli",
-   "thumb": "https://gta.wiki/images/thumb/GrassriversCafeandDeli-GTAVI-Exterior.jpg/320px-GrassriversCafeandDeli-GTAVI-Exterior.jpg?57b53",
-   "image": "GrassriversCafeandDeli-GTAVI-Exterior.jpg",
-   "created": "2026-12-12",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 3244,
-   "url": "https://gta.wiki/wiki/Grassrivers_Cafe_%26_Deli"
-  },
-  {
-   "title": "Grassrivers National Park",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Leonida"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 2550,
-   "url": "https://gta.wiki/wiki/Grassrivers_National_Park"
-  },
-  {
-   "title": "Grayson Assembly",
-   "thumb": "https://gta.wiki/images/thumb/GraysonAssembly-GTAVI-WAiNKLocation.png/320px-GraysonAssembly-GTAVI-WAiNKLocation.png?c02c5",
-   "image": "GraysonAssembly-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5508.0,
-    6867.0
-   ],
-   "in_app": true,
-   "size": 2507,
-   "url": "https://gta.wiki/wiki/Grayson_Assembly"
-  },
-  {
-   "title": "Grayson Cairns",
-   "thumb": "https://gta.wiki/images/thumb/GraysonCairns-GTAVI-WAiNKLocation.png/320px-GraysonCairns-GTAVI-WAiNKLocation.png?a3e39",
-   "image": "GraysonCairns-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Landmarks in GTA VI",
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4259.0,
-    6344.0
-   ],
-   "in_app": true,
-   "size": 2254,
-   "url": "https://gta.wiki/wiki/Grayson_Cairns"
-  },
-  {
-   "title": "Hoffman Observatory",
-   "thumb": "https://gta.wiki/images/thumb/HoffmanObservatory-GTAVI-WAiNKLocation.png/320px-HoffmanObservatory-GTAVI-WAiNKLocation.png?a37ec",
-   "image": "HoffmanObservatory-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4426.0,
-    5358.0
-   ],
-   "in_app": true,
-   "size": 2827,
-   "url": "https://gta.wiki/wiki/Hoffman_Observatory"
-  },
-  {
-   "title": "Howe Dairy Farm's Big Udder",
-   "thumb": "https://gta.wiki/images/thumb/HoweDairyFarm%27sBigUdder-GTAVI-WAiNKLocation.png/320px-HoweDairyFarm%27sBigUdder-GTAVI-WAiNKLocation.png?ac32c",
-   "image": "HoweDairyFarm'sBigUdder-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5046.0,
-    3387.0
-   ],
-   "in_app": true,
-   "size": 2015,
-   "url": "https://gta.wiki/wiki/Howe_Dairy_Farm%27s_Big_Udder"
-  },
-  {
-   "title": "Joe Laurino",
-   "thumb": "https://gta.wiki/images/thumb/JoeLaurino-GTAVI-Portrait.png/320px-JoeLaurino-GTAVI-Portrait.png?3b734",
-   "image": "JoeLaurino-GTAVI-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1596,
-   "url": "https://gta.wiki/wiki/Joe_Laurino"
-  },
-  {
-   "title": "Kalaga Lookout",
-   "thumb": "https://gta.wiki/images/thumb/KalagaLookout-GTAVI-WAiNKLocation.png/320px-KalagaLookout-GTAVI-WAiNKLocation.png?cf1e8",
-   "image": "KalagaLookout-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Landmarks in GTA VI",
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4109.0,
-    6427.0
-   ],
-   "in_app": true,
-   "size": 2320,
-   "url": "https://gta.wiki/wiki/Kalaga_Lookout"
-  },
-  {
-   "title": "Kelly County Fire Rescue Station No. 65",
-   "thumb": "https://gta.wiki/images/thumb/KCFRStation65-GTAVI-Front.png/320px-KCFRStation65-GTAVI-Front.png?81b1e",
-   "image": "KCFRStation65-GTAVI-Front.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice-Dale County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4531.0,
-    234.0
-   ],
-   "in_app": false,
-   "size": 1960,
-   "url": "https://gta.wiki/wiki/Kelly_County_Fire_Rescue_Station_No._65"
-  },
-  {
-   "title": "La Madre Cafeteria",
-   "thumb": "https://gta.wiki/images/thumb/LaMadreCafeteria-GTAVI-Exterior.jpg/320px-LaMadreCafeteria-GTAVI-Exterior.jpg?4cf33",
-   "image": "LaMadreCafeteria-GTAVI-Exterior.jpg",
-   "created": "2026-12-13",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
+    "Locations in GTA VI"
    ],
    "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 3845,
-   "url": "https://gta.wiki/wiki/La_Madre_Cafeteria"
-  },
-  {
-   "title": "Lawton Co. Paper Mill",
-   "thumb": "https://gta.wiki/images/thumb/LawtonCoPaperMill-GTAVI-WAiNKLocation.png/320px-LawtonCoPaperMill-GTAVI-WAiNKLocation.png?01dd0",
-   "image": "LawtonCoPaperMill-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4076.0,
-    7392.0
-   ],
-   "in_app": true,
-   "size": 2980,
-   "url": "https://gta.wiki/wiki/Lawton_Co._Paper_Mill"
-  },
-  {
-   "title": "Lori (The Tyrone Show)",
-   "thumb": "https://gta.wiki/images/thumb/Lori-GTAVI-TheTyroneShow-Portrait.png/320px-Lori-GTAVI-TheTyroneShow-Portrait.png?10e26",
-   "image": "Lori-GTAVI-TheTyroneShow-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2592,
-   "url": "https://gta.wiki/wiki/Lori_%28The_Tyrone_Show%29"
-  },
-  {
-   "title": "Lummox Emergency Services Station 69",
-   "thumb": "https://gta.wiki/images/thumb/LESStation69-GTAVI-Front.png/320px-LESStation69-GTAVI-Front.png?8c0e3",
-   "image": "LESStation69-GTAVI-Front.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2430.0,
-    7926.0
-   ],
-   "in_app": true,
-   "size": 1758,
-   "url": "https://gta.wiki/wiki/Lummox_Emergency_Services_Station_69"
-  },
-  {
-   "title": "Manifest Canyon",
-   "thumb": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-MountKalaga-SS4.jpg/320px-OfficialScreenshots-GTAVI-PromotionalWebsite-MountKalaga-SS4.jpg?f9352",
-   "image": "OfficialScreenshots-GTAVI-PromotionalWebsite-MountKalaga-SS4.jpg",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2778,
-   "url": "https://gta.wiki/wiki/Manifest_Canyon"
-  },
-  {
-   "title": "Mason Hughes",
-   "thumb": "https://gta.wiki/images/thumb/MasonHughes-GTAVI-Portrait.png/320px-MasonHughes-GTAVI-Portrait.png?68002",
-   "image": "MasonHughes-GTAVI-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1184,
-   "url": "https://gta.wiki/wiki/Mason_Hughes"
-  },
-  {
-   "title": "Mason Porter Fire Station",
-   "thumb": "https://gta.wiki/images/thumb/MasonPorterFireStation-GTAVI-Front.png/320px-MasonPorterFireStation-GTAVI-Front.png?8b93f",
-   "image": "MasonPorterFireStation-GTAVI-Front.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Ambrosia"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2279.0,
-    3859.0
-   ],
    "in_app": false,
-   "size": 1655,
-   "url": "https://gta.wiki/wiki/Mason_Porter_Fire_Station"
+   "size": 842,
+   "url": "https://gta.wiki/wiki/Sea_of_Coronado"
   },
   {
-   "title": "Megan the Pillar",
-   "thumb": "https://gta.wiki/images/thumb/MeganthePillar-GTAVI-Portrait.png/320px-MeganthePillar-GTAVI-Portrait.png?3b734",
-   "image": "MeganthePillar-GTAVI-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1746,
-   "url": "https://gta.wiki/wiki/Megan_the_Pillar"
-  },
-  {
-   "title": "Mile Zero Fire Station",
-   "thumb": "https://gta.wiki/images/thumb/MileZeroAirStation-GTAVI-FireStation.png/320px-MileZeroAirStation-GTAVI-FireStation.png?e86f6",
-   "image": "MileZeroAirStation-GTAVI-FireStation.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in the Leonida Keys"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6692.0,
-    -6658.0
-   ],
-   "in_app": false,
-   "size": 2004,
-   "url": "https://gta.wiki/wiki/Mile_Zero_Fire_Station"
-  },
-  {
-   "title": "Mo (The Tyrone Show)",
-   "thumb": "https://gta.wiki/images/thumb/Mo-GTAVI-TheTyroneShow-Portrait.png/320px-Mo-GTAVI-TheTyroneShow-Portrait.png?10e26",
-   "image": "Mo-GTAVI-TheTyroneShow-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1801,
-   "url": "https://gta.wiki/wiki/Mo_%28The_Tyrone_Show%29"
-  },
-  {
-   "title": "Natalie the Pillar",
-   "thumb": "https://gta.wiki/images/thumb/NataliethePillar-GTAVI-Portrait.png/320px-NataliethePillar-GTAVI-Portrait.png?1e6c1",
-   "image": "NataliethePillar-GTAVI-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1598,
-   "url": "https://gta.wiki/wiki/Natalie_the_Pillar"
-  },
-  {
-   "title": "National Park Preservation Service",
+   "title": "Spin-Itch!",
    "thumb": "",
    "image": "",
-   "created": "2026-12-12",
+   "created": "2026-12-14",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3763,
+   "url": "https://gta.wiki/wiki/Spin-Itch%21"
+  },
+  {
+   "title": "Stash House",
+   "thumb": "https://gta.wiki/images/thumb/KoltsStashHouse-GTAVI-IllicitOperations.png/320px-KoltsStashHouse-GTAVI-IllicitOperations.png?054ae",
+   "image": "KoltsStashHouse-GTAVI-IllicitOperations.png",
+   "created": "2026-12-14",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn",
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2458,
+   "url": "https://gta.wiki/wiki/Stash_House"
+  },
+  {
+   "title": "Tennis Association of America",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
    "group": "organizacao",
    "cats": [
     "Organizations in GTA VI"
@@ -782,357 +398,32 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1595,
-   "url": "https://gta.wiki/wiki/National_Park_Preservation_Service"
+   "size": 2191,
+   "url": "https://gta.wiki/wiki/Tennis_Association_of_America"
   },
   {
-   "title": "North Kelly County",
-   "thumb": "",
-   "image": "",
+   "title": "Thirsty Grouse",
+   "thumb": "https://gta.wiki/images/thumb/ThirstyGrouse-GTAVI-FrontQuarter.png/320px-ThirstyGrouse-GTAVI-FrontQuarter.png?c40f4",
+   "image": "ThirstyGrouse-GTAVI-FrontQuarter.png",
    "created": "2026-12-13",
-   "group": "lugar",
+   "group": "veiculo",
    "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2353,
-   "url": "https://gta.wiki/wiki/North_Kelly_County"
-  },
-  {
-   "title": "Old Goliath",
-   "thumb": "https://gta.wiki/images/thumb/OldGoliath-GTAVI-WAiNKLocation.png/320px-OldGoliath-GTAVI-WAiNKLocation.png?1a86b",
-   "image": "OldGoliath-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Landmarks in GTA VI",
-    "Locations in GTA VI in Ambrosia"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3356.0,
-    4247.0
-   ],
-   "in_app": true,
-   "size": 2725,
-   "url": "https://gta.wiki/wiki/Old_Goliath"
-  },
-  {
-   "title": "Outlaw's Cabin",
-   "thumb": "https://gta.wiki/images/thumb/Outlaw%27sCabin-GTAVI-WAiNKLocation.png/320px-Outlaw%27sCabin-GTAVI-WAiNKLocation.png?8e857",
-   "image": "Outlaw'sCabin-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3556.0,
-    8151.0
-   ],
-   "in_app": true,
-   "size": 2934,
-   "url": "https://gta.wiki/wiki/Outlaw%27s_Cabin"
-  },
-  {
-   "title": "Pelican Valley Observation Tower",
-   "thumb": "https://gta.wiki/images/thumb/PelicanValleyObservationTower-GTAVI-WAiNKLocation.png/320px-PelicanValleyObservationTower-GTAVI-WAiNKLocation.png?3179f",
-   "image": "PelicanValleyObservationTower-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3748.0,
-    -2710.0
-   ],
-   "in_app": true,
-   "size": 2932,
-   "url": "https://gta.wiki/wiki/Pelican_Valley_Observation_Tower"
-  },
-  {
-   "title": "Pelican Valley Visitor Center",
-   "thumb": "https://gta.wiki/images/thumb/PelicanValleyVisitorCenter-GTAVI-Overview.png/320px-PelicanValleyVisitorCenter-GTAVI-Overview.png?8a72a",
-   "image": "PelicanValleyVisitorCenter-GTAVI-Overview.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in the Grassrivers",
-    "Landmarks in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3823.0,
-    -2649.0
-   ],
-   "in_app": false,
-   "size": 3017,
-   "url": "https://gta.wiki/wiki/Pelican_Valley_Visitor_Center"
-  },
-  {
-   "title": "Port Gellhorn Fire Station",
-   "thumb": "https://gta.wiki/images/thumb/PortGellhornFireStation-GTAVI-Front.png/320px-PortGellhornFireStation-GTAVI-Front.png?109ff",
-   "image": "PortGellhornFireStation-GTAVI-Front.png",
-   "created": "2026-12-12",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Port Gellhorn"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6242.0,
-    3060.0
-   ],
-   "in_app": false,
-   "size": 2062,
-   "url": "https://gta.wiki/wiki/Port_Gellhorn_Fire_Station"
-  },
-  {
-   "title": "Sky Ride",
-   "thumb": "https://gta.wiki/images/thumb/SkyRide-GTAVI-WAiNKLocation.png/320px-SkyRide-GTAVI-WAiNKLocation.png?601e6",
-   "image": "SkyRide-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3914.0,
-    2967.0
-   ],
-   "in_app": true,
-   "size": 1978,
-   "url": "https://gta.wiki/wiki/Sky_Ride"
-  },
-  {
-   "title": "South Kelly County",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1897,
-   "url": "https://gta.wiki/wiki/South_Kelly_County"
-  },
-  {
-   "title": "South Leonard County",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Leonard County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2911,
-   "url": "https://gta.wiki/wiki/South_Leonard_County"
-  },
-  {
-   "title": "Stacy (The Tyrone Show)",
-   "thumb": "https://gta.wiki/images/thumb/Stacy-GTAVI-TheTyroneShow-Portrait.png/320px-Stacy-GTAVI-TheTyroneShow-Portrait.png?10e26",
-   "image": "Stacy-GTAVI-TheTyroneShow-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3400,
-   "url": "https://gta.wiki/wiki/Stacy_%28The_Tyrone_Show%29"
-  },
-  {
-   "title": "TIIN",
-   "thumb": "https://gta.wiki/images/thumb/TIIN-GTAVI-Advertisement.png/320px-TIIN-GTAVI-Advertisement.png?53399",
-   "image": "TIIN-GTAVI-Advertisement.png",
-   "created": "2026-12-13",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1019,
-   "url": "https://gta.wiki/wiki/TIIN"
-  },
-  {
-   "title": "Tallaloko Amphitheater",
-   "thumb": "https://gta.wiki/images/thumb/TallalokoAmphitheater-GTAVI-WAiNKLocation.png/320px-TallalokoAmphitheater-GTAVI-WAiNKLocation.png?830f5",
-   "image": "TallalokoAmphitheater-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2485.0,
-    7052.0
-   ],
-   "in_app": true,
-   "size": 2267,
-   "url": "https://gta.wiki/wiki/Tallaloko_Amphitheater"
-  },
-  {
-   "title": "Tucker's Citrus Farms Water Tower",
-   "thumb": "https://gta.wiki/images/thumb/Tucker%27sWaterTower-GTAVI-WAiNKLocation.png/320px-Tucker%27sWaterTower-GTAVI-WAiNKLocation.png?da983",
-   "image": "Tucker'sWaterTower-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3914.0,
-    2967.0
-   ],
-   "in_app": true,
-   "size": 2435,
-   "url": "https://gta.wiki/wiki/Tucker%27s_Citrus_Farms_Water_Tower"
-  },
-  {
-   "title": "Tyrone (The Tyrone Show)",
-   "thumb": "https://gta.wiki/images/thumb/Tyrone-GTAVI-TheTyroneShow-Portrait.png/320px-Tyrone-GTAVI-TheTyroneShow-Portrait.png?10e26",
-   "image": "Tyrone-GTAVI-TheTyroneShow-Portrait.png",
-   "created": "2026-12-12",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2302,
-   "url": "https://gta.wiki/wiki/Tyrone_%28The_Tyrone_Show%29"
-  },
-  {
-   "title": "Tyrone Ewing",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-12",
-   "group": "outro",
-   "cats": [
-    "Real-world people credited on GTA VI"
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
    ],
    "new_content": false,
-   "returning": false,
+   "returning": true,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 668,
-   "url": "https://gta.wiki/wiki/Tyrone_Ewing"
-  },
-  {
-   "title": "Unidentified Building",
-   "thumb": "https://gta.wiki/images/thumb/UnidentifiedBuilding-GTAVI-WAiNKLocation.png/320px-UnidentifiedBuilding-GTAVI-WAiNKLocation.png?5777b",
-   "image": "UnidentifiedBuilding-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Leonard County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    132.0,
-    5295.0
-   ],
    "in_app": true,
-   "size": 5119,
-   "url": "https://gta.wiki/wiki/Unidentified_Building"
+   "size": 2726,
+   "url": "https://gta.wiki/wiki/Thirsty_Grouse"
   },
   {
-   "title": "Vice-Dale County Fire Rescue Station No. 35",
-   "thumb": "https://gta.wiki/images/thumb/VCFR35-GTAVI-Front.png/320px-VCFR35-GTAVI-Front.png?8552a",
-   "image": "VCFR35-GTAVI-Front.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice-Dale County",
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    558.0,
-    -573.0
-   ],
-   "in_app": false,
-   "size": 2674,
-   "url": "https://gta.wiki/wiki/Vice-Dale_County_Fire_Rescue_Station_No._35"
-  },
-  {
-   "title": "Vice-Dale County Fire Rescue VCIA Station",
-   "thumb": "https://gta.wiki/images/thumb/VDFRVCIA-GTAVI-Front.png/320px-VDFRVCIA-GTAVI-Front.png?ab241",
-   "image": "VDFRVCIA-GTAVI-Front.png",
-   "created": "2026-12-13",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice-Dale County",
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3137.0,
-    -583.0
-   ],
-   "in_app": false,
-   "size": 2609,
-   "url": "https://gta.wiki/wiki/Vice-Dale_County_Fire_Rescue_VCIA_Station"
-  },
-  {
-   "title": "Vivi's Vegan Deli & Bakery",
-   "thumb": "https://gta.wiki/images/thumb/VivisVeganDeli-GTAVI-Exterior.jpg/320px-VivisVeganDeli-GTAVI-Exterior.jpg?43ec6",
-   "image": "VivisVeganDeli-GTAVI-Exterior.jpg",
-   "created": "2026-12-13",
+   "title": "Tinkerbush",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-14",
    "group": "empresa",
    "cats": [
     "Businesses in GTA VI"
@@ -1141,66 +432,26 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 3780,
-   "url": "https://gta.wiki/wiki/Vivi%27s_Vegan_Deli_%26_Bakery"
+   "in_app": false,
+   "size": 939,
+   "url": "https://gta.wiki/wiki/Tinkerbush"
   },
   {
-   "title": "Wild Hog Point Radar Base",
-   "thumb": "https://gta.wiki/images/thumb/WildHogPointRadarBase-GTAVI-WAiNKLocation.png/320px-WildHogPointRadarBase-GTAVI-WAiNKLocation.png?2656a",
-   "image": "WildHogPointRadarBase-GTAVI-WAiNKLocation.png",
-   "created": "2026-12-12",
+   "title": "Wonder Whale (statue)",
+   "thumb": "https://gta.wiki/images/thumb/WonderWhale-GTAVI-Statue.jpg/320px-WonderWhale-GTAVI-Statue.jpg?fec53",
+   "image": "WonderWhale-GTAVI-Statue.jpg",
+   "created": "2026-12-14",
    "group": "lugar",
    "cats": [
-    "Buildings in GTA VI in Kelly County"
+    "Structures in GTA VI in the Leonida Keys"
    ],
    "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -7500.0,
-    3260.0
-   ],
-   "in_app": true,
-   "size": 2582,
-   "url": "https://gta.wiki/wiki/Wild_Hog_Point_Radar_Base"
-  },
-  {
-   "title": "Yuma Taco",
-   "thumb": "https://gta.wiki/images/thumb/YumaTaco-GTAVI-Exterior.jpg/320px-YumaTaco-GTAVI-Exterior.jpg?48e6a",
-   "image": "YumaTaco-GTAVI-Exterior.jpg",
-   "created": "2026-12-13",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 3111,
-   "url": "https://gta.wiki/wiki/Yuma_Taco"
-  },
-  {
-   "title": "Vice Beach Fire Station",
-   "thumb": "https://gta.wiki/images/thumb/VBFD-GTAVI-Front.png/320px-VBFD-GTAVI-Front.png?46782",
-   "image": "VBFD-GTAVI-Front.png",
-   "created": "",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    1503.0,
-    1652.0
-   ],
    "in_app": false,
-   "size": 1958,
-   "url": "https://gta.wiki/wiki/Vice_Beach_Fire_Station"
+   "size": 1953,
+   "url": "https://gta.wiki/wiki/Wonder_Whale_%28statue%29"
   }
  ]
 }
