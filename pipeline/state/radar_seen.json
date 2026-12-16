@@ -556,7 +556,7 @@
 },
 "snapgun": {
 "first": "2026-11-24",
-"last": "2026-12-07",
+"last": "2026-12-12",
 "subject": "Snap Gun"
 },
 "dwnplysneakersandgetthemforfree": {
@@ -571,7 +571,7 @@
 },
 "fastest": {
 "first": "2026-11-24",
-"last": "2026-12-14",
+"last": "2026-12-15",
 "subject": "Fastest Car"
 },
 "vapid55stainer": {
@@ -651,8 +651,8 @@
 },
 "tank": {
 "first": "2026-11-24",
-"last": "2026-11-20",
-"subject": "Tank"
+"last": "2026-12-15",
+"subject": "tank"
 },
 "kingpinbowlingsafecode": {
 "first": "2026-11-24",
@@ -1041,8 +1041,8 @@
 },
 "serialkiller": {
 "first": "2026-11-24",
-"last": "2026-12-01",
-"subject": "Serial Killer"
+"last": "2026-12-15",
+"subject": "serial killer"
 },
 "holdofthem": {
 "first": "2026-11-24",
@@ -1596,7 +1596,7 @@
 },
 "collectiblecards": {
 "first": "2026-11-24",
-"last": "2026-12-08",
+"last": "2026-12-11",
 "subject": "Collectible Cards"
 },
 "gym": {
@@ -2006,7 +2006,7 @@
 },
 "kittylitterlab": {
 "first": "2026-11-25",
-"last": "2026-12-12",
+"last": "2026-12-13",
 "subject": "kitty litter lab"
 },
 "palmerfishingwarehouserobberykeyvaluable": {
@@ -2121,8 +2121,8 @@
 },
 "luchadormask": {
 "first": "2026-11-25",
-"last": "2026-11-20",
-"subject": "luchador mask"
+"last": "2026-12-15",
+"subject": "Luchador Mask"
 },
 "dailydrivermission": {
 "first": "2026-11-25",
@@ -2746,7 +2746,7 @@
 },
 "lossantoscorkerscollectiblecard": {
 "first": "2026-11-26",
-"last": "2026-11-25",
+"last": "2026-12-15",
 "subject": "Los Santos Corkers Collectible Card"
 },
 "projectrumba": {
@@ -3126,7 +3126,7 @@
 },
 "34luxurywatch": {
 "first": "2026-11-26",
-"last": "2026-12-09",
+"last": "2026-12-14",
 "subject": "34 Luxury Watch"
 },
 "fastestsportbike": {
@@ -3386,8 +3386,8 @@
 },
 "ending": {
 "first": "2026-11-27",
-"last": "2026-12-14",
-"subject": "ending"
+"last": "2026-12-15",
+"subject": "Ending"
 },
 "bfbandito": {
 "first": "2026-11-27",
@@ -3596,7 +3596,7 @@
 },
 "itforrandywishlist": {
 "first": "2026-11-28",
-"last": "2026-12-06",
+"last": "2026-12-15",
 "subject": "It for Randy's Wishlist"
 },
 "shop": {
@@ -6246,7 +6246,7 @@
 },
 "ghostgirl": {
 "first": "2026-12-05",
-"last": "2026-12-12",
+"last": "2026-12-15",
 "subject": "ghost girl"
 },
 "31forwainkapp": {
@@ -6877,7 +6877,7 @@
 "bulletproof": {
 "first": "2026-12-08",
 "last": "2026-12-10",
-"subject": "Bulletproof Car"
+"subject": "bulletproof car"
 },
 "drmerle": {
 "first": "2026-12-08",
@@ -7097,7 +7097,7 @@
 "franklinbike": {
 "first": "2026-12-09",
 "last": "2026-12-13",
-"subject": "Franklin's Bike"
+"subject": "“Franklin's Bike”"
 },
 "vehculoespecialdereddeadredemption2": {
 "first": "2026-12-09",
@@ -8143,5 +8143,195 @@
 "first": "2026-12-15",
 "last": "2026-12-14",
 "subject": "Fastest Motorcycle (4 Best Bikes & Spawn Locations)"
+},
+"russobunker": {
+"first": "2026-12-16",
+"last": "2026-12-13",
+"subject": "Russo Bunker"
+},
+"3sniperriflesin": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "3 Sniper Rifles in the"
+},
+"killerkarenin": {
+"first": "2026-12-16",
+"last": "2026-12-14",
+"subject": "Killer Karen Easter egg in GTA  —"
+},
+"dslrcamerapermanentitem": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "'GTA 6' DSLR Camera, A Permanent Item"
+},
+"snapmaticblackbear": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Snapmatic Black Bear"
+},
+"feedjumbogator": {
+"first": "2026-12-16",
+"last": "2026-12-12",
+"subject": "& Feed Jumbo the Gator"
+},
+"snapmaticbuck": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Snapmatic Buck"
+},
+"warehousenearjasonhouseandmakeeasymoney": {
+"first": "2026-12-16",
+"last": "2026-12-12",
+"subject": "Warehouse Near Jason's House And Make Easy Money"
+},
+"5throwbackstandoutvehicles": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "5 Throwback Standout Vehicles"
+},
+"hauntedmarbellehotelinvicecity": {
+"first": "2026-12-16",
+"last": "2026-12-12",
+"subject": "Haunted Marbelle Hotel In Vice City"
+},
+"7chopperstandoutvehicles": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "7 Chopper Standout Vehicles"
+},
+"androbbankvaults": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "and Rob Bank Vaults"
+},
+"marabuntagrandetype9": {
+"first": "2026-12-16",
+"last": "2026-12-10",
+"subject": "Marabunta Grande Type 9 -"
+},
+"uniqueshotgunvariants": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Unique Shotgun Variants"
+},
+"lossantospaniccollectiblecards": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Los Santos Panic Collectible Cards"
+},
+"libertycitywrathcollectiblecards": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Liberty City Wrath Collectible Cards"
+},
+"five1010murals": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "five 1010 Murals"
+},
+"pegassicharredtorosforfreelegendarysilencedsmg": {
+"first": "2026-12-16",
+"last": "2026-12-12",
+"subject": "Pegassi Charred Toros for FREE! + A Legendary Silenced SMG"
+},
+"togetdeal": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "to get a deal"
+},
+"tsunamizorrussoatpeacockestates": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Tsunami Zorrusso at Peacock Estates"
+},
+"midlifecrisisvf5": {
+"first": "2026-12-16",
+"last": "2026-12-14",
+"subject": "Midlife Crisis VF5 -"
+},
+"reachunreachableledgemacalistergoldmine": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Reach The UnReachable Ledge MacAlister Gold Mine"
+},
+"tsunamizorrusso": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Tsunami Zorrusso"
+},
+"domcharger": {
+"first": "2026-12-16",
+"last": "2026-12-13",
+"subject": "Dom's Charger"
+},
+"tieuplooseends": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Tie Up Loose Ends"
+},
+"juttingcliffmeditationspot": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Jutting Cliff meditation spot"
+},
+"johnnysilverhand": {
+"first": "2026-12-16",
+"last": "2026-12-13",
+"subject": "Johnny Silverhand's Outfit & Car"
+},
+"hollowearthmystery": {
+"first": "2026-12-16",
+"last": "2026-12-13",
+"subject": "Hollow Earth Mystery"
+},
+"grandtheftautomadmax": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Grand Theft Auto 6 —  Mad Max Vehicle"
+},
+"grandtheftauto72tulip": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Grand Theft Auto 6 —  72 Tulip"
+},
+"jacked": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Jacked"
+},
+"weaponvariants": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Weapon Variants"
+},
+"finalchapterrobbery": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Final Chapter Robbery"
+},
+"bikerhideoutillegaloperation": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Biker Hideout Illegal Operation"
+},
+"canismesaoffroadjeepeasysteps": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"subject": "Canis Mesa! (Off-Road Jeep Location & Easy Steps)"
+},
+"schyster85woodland": {
+"first": "2026-12-16",
+"last": "2026-12-16",
+"subject": "Schyster '85 Woodland"
+},
+"bankheist": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Bank Heist"
+},
+"securitytruckrobbankeasysteps": {
+"first": "2026-12-16",
+"last": "2026-12-15",
+"subject": "Security Truck Location & Rob the Bank! (EASY STEPS)"
 }
 }
