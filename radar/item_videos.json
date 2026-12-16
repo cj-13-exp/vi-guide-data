@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 359,
-   "with_video": 209,
+   "total": 358,
+   "with_video": 235,
    "sample": [
     {
      "item": "015A",
@@ -2445,11 +2445,29 @@
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=_eX8V5QKY_c"
   },
+  "v:s23ccs": {
+   "id": "a_R_bYLRPo0",
+   "title": "GTA 6 How to Find Bombora S23 CCS Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=a_R_bYLRPo0"
+  },
   "v:sfb1000": {
    "id": "tbws101uGGg",
    "title": "How to Get Nagasaki SFB 1000 in GTA 6! (Secret Kawasaki Ninja ZX-10R Location)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=tbws101uGGg"
+  },
+  "v:sanchez": {
+   "id": "4Xmp8a1mC14",
+   "title": "GTA 6 - Sunset Sanchez - Standout Vehicle Location (Mudder 3/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=4Xmp8a1mC14"
+  },
+  "v:sandkingxl": {
+   "id": "8xAgQ0SoPWg",
+   "title": "Everyone Says This Is the BEST Truck in GTA 6! Vapid Sandking XL Location & Customization",
+   "channel": "CREATIVE1_ GAMING",
+   "url": "https://www.youtube.com/watch?v=8xAgQ0SoPWg"
   },
   "v:sandkingxt": {
    "id": "4LgnwUNL2gc",
@@ -2463,11 +2481,53 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=8jy850qN3M4"
   },
+  "v:schafterv12": {
+   "id": "jEHoYuDi62U",
+   "title": "GTA 6 – Benefactor Schafter V12 Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=jEHoYuDi62U"
+  },
+  "v:schutzen": {
+   "id": "jMOCf_JqcVg",
+   "title": "How to Find SECRET Mercedes-Maybach (Benefactor Schutzen) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=jMOCf_JqcVg"
+  },
+  "v:scorcher": {
+   "id": "FKLZVxCZqSo",
+   "title": "GTA 6 - Candyman Scorcher - Standout Vehicle Location (Pedal Power 1/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=FKLZVxCZqSo"
+  },
+  "v:seaenchantress": {
+   "id": "uEs0hjGnBTE",
+   "title": "GTA 6 How to Find Hulls Sea Enchantress Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=uEs0hjGnBTE"
+  },
   "v:seasparrow": {
    "id": "hy04vxJUOMo",
    "title": "GTA 6 - Bogskimmer Sea Sparrow - Standout Vehicle Location (Swamp Style 2/10)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=hy04vxJUOMo"
+  },
+  "v:seacab": {
+   "id": "VY6JEDY8Wp8",
+   "title": "GTA 6 How to Find Hulls Seacab Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=VY6JEDY8Wp8"
+  },
+  "v:seashark": {
+   "id": "ZBlMv-1Aeto",
+   "title": "HOW TO GET THE SEASHARK HYDROBLAST in GTA 6! (SECRET JETSKI LOCATION)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=ZBlMv-1Aeto"
+  },
+  "v:sedna": {
+   "id": "DDJ6SRPn43I",
+   "title": "GTA 6 How to Find Seashark Sedna Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=DDJ6SRPn43I"
   },
   "v:shamal": {
    "id": "cIaqMw5X6to",
@@ -2475,11 +2535,53 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=cIaqMw5X6to"
   },
+  "v:shasa": {
+   "id": "AGgHDI64P8c",
+   "title": "GTA 6 How to Find Calder Shasa Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=AGgHDI64P8c"
+  },
+  "v:shifter": {
+   "id": "FH0m1RpW3lA",
+   "title": "GTA 6 - How To Get The Best Vans For Robberies (Vapid Shifter Location & 10 Bag Storage)",
+   "channel": "LunarGaming",
+   "url": "https://www.youtube.com/watch?v=FH0m1RpW3lA"
+  },
+  "v:slamvan": {
+   "id": "osHY4zspfyI",
+   "title": "GTA 6 - Rocket Slamvan - Standout Vehicle Location (Hot Rods 9/10)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=osHY4zspfyI"
+  },
+  "v:sojourn": {
+   "id": "Nd7CHG1vmvA",
+   "title": "GTA 6 How to Find Bravado Sojourn - Vans #8 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=Nd7CHG1vmvA"
+  },
   "v:sovereign": {
    "id": "JDXm4P_jWT0",
    "title": "GTA 6 - Driveshaft Sovereign - Standout Vehicle Location (Driveshaft Famous 5/8)",
    "channel": "Trophy Tom",
    "url": "https://www.youtube.com/watch?v=JDXm4P_jWT0"
+  },
+  "v:speedo": {
+   "id": "pbBkpAzQzk0",
+   "title": "How to Get Rosebud's Speedo Van in GTA 6! (Special Vehicle Location)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=pbBkpAzQzk0"
+  },
+  "v:spritz": {
+   "id": "jZX6aF9Z5aM",
+   "title": "GTA 6: THE NEW BENEFACTOR SPRITZ (MERCEDES-BENZ SPRINTER) – 100% EXACT LOCATION! CAN YOU OWN IT?",
+   "channel": "VRSGAMEE",
+   "url": "https://www.youtube.com/watch?v=jZX6aF9Z5aM"
+  },
+  "v:squalo": {
+   "id": "caWAl2xtTxk",
+   "title": "GTA 6 - Shining Sea Squalo - Standout Vehicle Location (Patriot 10/12)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=caWAl2xtTxk"
   },
   "v:stallion": {
    "id": "hlhF15A_lVs",
@@ -2493,11 +2595,65 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=45oHwnUhaQU"
   },
+  "v:stanier1955": {
+   "id": "SPnRh7R_Mi8",
+   "title": "How to Find SECRET Vapid '55 Stanier (1955 Ford Fairlane) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=SPnRh7R_Mi8"
+  },
+  "v:stanierg2": {
+   "id": "BsUjpH4nMv0",
+   "title": "How & Where to Find SECRET Vapid Stanier G2 Car Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=BsUjpH4nMv0"
+  },
   "v:streetblazer": {
    "id": "tah_YpIXJp4",
    "title": "How To Get A QUAD BIKE In GTA 6 (Nagasaki Street Blazer)",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=tah_YpIXJp4"
+  },
+  "v:sugoi": {
+   "id": "w-uz_6L5ngc",
+   "title": "How to Find SECRET Dinka Sugoi (Honda Civic Type R) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=w-uz_6L5ngc"
+  },
+  "v:sultan": {
+   "id": "bdnZKG1_-uI",
+   "title": "How To Find RARE Off-Road Emperor Sultan Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=bdnZKG1_-uI"
+  },
+  "v:sungrazer": {
+   "id": "TpAeABI-4wk",
+   "title": "GTA 6 - Holdout Sungrazer - Standout Vehicle Location (Retro 6/20)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=TpAeABI-4wk"
+  },
+  "v:supervolito": {
+   "id": "T2Rz-y6w0SA",
+   "title": "GTA 6 Helicopter Location Early — Steal the SuperVolito Undetected, 2km From Jason's House",
+   "channel": "Postmode",
+   "url": "https://www.youtube.com/watch?v=T2Rz-y6w0SA"
+  },
+  "v:swampblaster": {
+   "id": "Su6666Fn8TU",
+   "title": "GTA 6 – HOW TO GET THE SWAMP BLASTER! (VEHICLE LOCATION GUIDE)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=Su6666Fn8TU"
+  },
+  "v:swift": {
+   "id": "9254DKR5Bvg",
+   "title": "GTA 6 How to Find Buckingham Swift Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=9254DKR5Bvg"
+  },
+  "v:th42telehandler": {
+   "id": "c7XwSmFHb3Q",
+   "title": "GTA 6 How to Find TH42 Telehandler Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=c7XwSmFHb3Q"
   },
   "v:tempesta": {
    "id": "Ip-R_lanfX0",

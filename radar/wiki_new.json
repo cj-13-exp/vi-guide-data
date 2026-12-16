@@ -1,245 +1,29 @@
 {
- "ts": "2026-12-16T01:59:23Z",
- "since": "2026-12-15T00:21:01Z",
+ "ts": "2026-12-16T16:46:01Z",
+ "since": "2026-12-16T01:59:23Z",
  "pages": [
   {
-   "title": "Abismo Key Carcass",
-   "thumb": "https://gta.wiki/images/thumb/AbismoKeyCarcass-GTAVI-WAiNKCuriosity.png/320px-AbismoKeyCarcass-GTAVI-WAiNKCuriosity.png?1bccb",
-   "image": "AbismoKeyCarcass-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-15",
+   "title": "Belville House",
+   "thumb": "https://gta.wiki/images/thumb/BelvilleHouse-GTAVI.png/320px-BelvilleHouse-GTAVI.png?67a10",
+   "image": "BelvilleHouse-GTAVI.png",
+   "created": "2026-12-16",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4472.0,
-    -7432.0
-   ],
-   "in_app": true,
-   "size": 2015,
-   "url": "https://gta.wiki/wiki/Abismo_Key_Carcass"
-  },
-  {
-   "title": "Beach Party Site",
-   "thumb": "https://gta.wiki/images/thumb/BeachPartySite-GTAVI-WAiNKCuriosity.png/320px-BeachPartySite-GTAVI-WAiNKCuriosity.png?8018d",
-   "image": "BeachPartySite-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5916.0,
-    -6166.0
-   ],
-   "in_app": true,
-   "size": 2295,
-   "url": "https://gta.wiki/wiki/Beach_Party_Site"
-  },
-  {
-   "title": "Beaumont Avenue (Watson Bay)",
-   "thumb": "https://gta.wiki/images/thumb/BeaumontAvenue-GTAVI.png/320px-BeaumontAvenue-GTAVI.png?f812b",
-   "image": "BeaumontAvenue-GTAVI.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1250,
-   "url": "https://gta.wiki/wiki/Beaumont_Avenue_%28Watson_Bay%29"
-  },
-  {
-   "title": "Bimyou",
-   "thumb": "https://gta.wiki/images/thumb/Bimyou-GTAVI-Exterior.jpg/320px-Bimyou-GTAVI-Exterior.jpg?bed10",
-   "image": "Bimyou-GTAVI-Exterior.jpg",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 3308,
-   "url": "https://gta.wiki/wiki/Bimyou"
-  },
-  {
-   "title": "Bright Maw Pass",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
+    "Buildings in GTA VI in Leonard County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 922,
-   "url": "https://gta.wiki/wiki/Bright_Maw_Pass"
+   "size": 1960,
+   "url": "https://gta.wiki/wiki/Belville_House"
   },
   {
-   "title": "Buddy?",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3761,
-   "url": "https://gta.wiki/wiki/Buddy%3F"
-  },
-  {
-   "title": "Burrito (police)",
-   "thumb": "https://gta.wiki/images/thumb/PoliceBurrito1998-GTAVI-FrontQuarter-APD.png/320px-PoliceBurrito1998-GTAVI-FrontQuarter-APD.png?ef958",
-   "image": "PoliceBurrito1998-GTAVI-FrontQuarter-APD.png",
-   "created": "2026-12-15",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2735,
-   "url": "https://gta.wiki/wiki/Burrito_%28police%29"
-  },
-  {
-   "title": "Cape Enos",
-   "thumb": "https://gta.wiki/images/thumb/WonderWhale-GTAVI-DirectionSigns.png/320px-WonderWhale-GTAVI-DirectionSigns.png?55cef",
-   "image": "WonderWhale-GTAVI-DirectionSigns.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Leonida"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1620,
-   "url": "https://gta.wiki/wiki/Cape_Enos"
-  },
-  {
-   "title": "Date With A Cop",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1398,
-   "url": "https://gta.wiki/wiki/Date_With_A_Cop"
-  },
-  {
-   "title": "Derelict Spy Vessel",
-   "thumb": "https://gta.wiki/images/thumb/DerelictSpyVessel-GTAVI-WAiNKCuriosity.png/320px-DerelictSpyVessel-GTAVI-WAiNKCuriosity.png?bb104",
-   "image": "DerelictSpyVessel-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-15",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5553.0,
-    -6719.0
-   ],
-   "in_app": true,
-   "size": 2607,
-   "url": "https://gta.wiki/wiki/Derelict_Spy_Vessel"
-  },
-  {
-   "title": "Desert Island Piano",
-   "thumb": "https://gta.wiki/images/thumb/DesertIslandPiano-GTAVI-WAiNKCuriosity.png/320px-DesertIslandPiano-GTAVI-WAiNKCuriosity.png?992a9",
-   "image": "DesertIslandPiano-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3868.0,
-    -5523.0
-   ],
-   "in_app": true,
-   "size": 1971,
-   "url": "https://gta.wiki/wiki/Desert_Island_Piano"
-  },
-  {
-   "title": "Dutch Courage",
-   "thumb": "https://gta.wiki/images/thumb/DutchCourage-GTAVI-Exterior.jpg/320px-DutchCourage-GTAVI-Exterior.jpg?9c167",
-   "image": "DutchCourage-GTAVI-Exterior.jpg",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1311,
-   "url": "https://gta.wiki/wiki/Dutch_Courage"
-  },
-  {
-   "title": "ES18",
-   "thumb": "https://gta.wiki/images/thumb/ES18-GTAVI.png/320px-ES18-GTAVI.png?869cd",
-   "image": "ES18-GTAVI.png",
-   "created": "2026-12-15",
-   "group": "arma",
-   "cats": [
-    "Weapons in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 5531,
-   "url": "https://gta.wiki/wiki/ES18"
-  },
-  {
-   "title": "Fabian Hicks",
-   "thumb": "https://gta.wiki/images/thumb/FabianHicks-GTAVI-Portrait.png/320px-FabianHicks-GTAVI-Portrait.png?b9918",
-   "image": "FabianHicks-GTAVI-Portrait.png",
-   "created": "2026-12-15",
+   "title": "Dodo Jeff",
+   "thumb": "https://gta.wiki/images/thumb/JeffDodo-GTAVI-Portrait.png/320px-JeffDodo-GTAVI-Portrait.png?69cea",
+   "image": "JeffDodo-GTAVI-Portrait.png",
+   "created": "2026-12-16",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -249,71 +33,14 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1026,
-   "url": "https://gta.wiki/wiki/Fabian_Hicks"
+   "size": 2514,
+   "url": "https://gta.wiki/wiki/Dodo_Jeff"
   },
   {
-   "title": "Fingerpost",
-   "thumb": "https://gta.wiki/images/thumb/Fingerpost-GTAVI-WAiNKCuriosity.png/320px-Fingerpost-GTAVI-WAiNKCuriosity.png?36422",
-   "image": "Fingerpost-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5965.0,
-    -6240.0
-   ],
-   "in_app": true,
-   "size": 2008,
-   "url": "https://gta.wiki/wiki/Fingerpost"
-  },
-  {
-   "title": "Gonzales Criminal Ring",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
-   "group": "organizacao",
-   "cats": [
-    "Organizations in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3329,
-   "url": "https://gta.wiki/wiki/Gonzales_Criminal_Ring"
-  },
-  {
-   "title": "Gooseneck Trailer",
-   "thumb": "https://gta.wiki/images/thumb/GooseneckTrailer-GTAVI-FrontQuarter.png/320px-GooseneckTrailer-GTAVI-FrontQuarter.png?d4da6",
-   "image": "GooseneckTrailer-GTAVI-FrontQuarter.png",
-   "created": "2026-12-15",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 2,
-   "xy": [
-    318.0,
-    3330.0
-   ],
-   "in_app": true,
-   "size": 1864,
-   "url": "https://gta.wiki/wiki/Gooseneck_Trailer"
-  },
-  {
-   "title": "James Harrison",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
+   "title": "Dodo Steve",
+   "thumb": "https://gta.wiki/images/thumb/SteveDodo-GTAVI-Portrait.png/320px-SteveDodo-GTAVI-Portrait.png?28c2b",
+   "image": "SteveDodo-GTAVI-Portrait.png",
+   "created": "2026-12-16",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -323,65 +50,83 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1244,
-   "url": "https://gta.wiki/wiki/James_Harrison"
+   "size": 2121,
+   "url": "https://gta.wiki/wiki/Dodo_Steve"
   },
   {
-   "title": "Laguna Lane",
-   "thumb": "https://gta.wiki/images/thumb/LagunaLane-GTAVI.png/320px-LagunaLane-GTAVI.png?db3aa",
-   "image": "LagunaLane-GTAVI.png",
-   "created": "2026-12-15",
+   "title": "Dodo Tyler",
+   "thumb": "https://gta.wiki/images/thumb/TylerDodo-GTAVI-Portrait.png/320px-TylerDodo-GTAVI-Portrait.png?9737b",
+   "image": "TylerDodo-GTAVI-Portrait.png",
+   "created": "2026-12-16",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2532,
+   "url": "https://gta.wiki/wiki/Dodo_Tyler"
+  },
+  {
+   "title": "Harper Crematorium",
+   "thumb": "https://gta.wiki/images/thumb/HarperCrematorium-GTAVI-TVCommercial-Signage.png/320px-HarperCrematorium-GTAVI-TVCommercial-Signage.png?9e5bc",
+   "image": "HarperCrematorium-GTAVI-TVCommercial-Signage.png",
+   "created": "2026-12-16",
    "group": "lugar",
    "cats": [
-    "Structures in GTA VI in the Leonida Keys"
+    "Buildings in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 1016,
-   "url": "https://gta.wiki/wiki/Laguna_Lane"
+   "size": 1899,
+   "url": "https://gta.wiki/wiki/Harper_Crematorium"
   },
   {
-   "title": "Nehrling River",
+   "title": "Moreau Pass State Park",
    "thumb": "",
    "image": "",
-   "created": "2026-12-15",
+   "created": "2026-12-16",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Mariana County"
+    "Locations in GTA VI in Leonida",
+    "Locations in GTA VI in Lummox County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1624,
-   "url": "https://gta.wiki/wiki/Nehrling_River"
+   "size": 3545,
+   "url": "https://gta.wiki/wiki/Moreau_Pass_State_Park"
   },
   {
-   "title": "North Mariana County",
+   "title": "Moreau Point",
    "thumb": "",
    "image": "",
-   "created": "2026-12-15",
+   "created": "2026-12-16",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Mariana County"
+    "Locations in GTA VI in Lummox County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 2349,
-   "url": "https://gta.wiki/wiki/North_Mariana_County"
+   "in_app": false,
+   "size": 3042,
+   "url": "https://gta.wiki/wiki/Moreau_Point"
   },
   {
-   "title": "Paul Fisher",
-   "thumb": "https://gta.wiki/images/PaulFisher-GTAVI-Portrait.png?ec575",
-   "image": "PaulFisher-GTAVI-Portrait.png",
-   "created": "2026-12-15",
+   "title": "Mother Dodo Yvonne",
+   "thumb": "https://gta.wiki/images/thumb/YvonneDodo-GTAVI-Portrait.png/320px-YvonneDodo-GTAVI-Portrait.png?f084c",
+   "image": "YvonneDodo-GTAVI-Portrait.png",
+   "created": "2026-12-16",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
@@ -391,100 +136,29 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1771,
-   "url": "https://gta.wiki/wiki/Paul_Fisher"
+   "size": 2463,
+   "url": "https://gta.wiki/wiki/Mother_Dodo_Yvonne"
   },
   {
-   "title": "Peregrine Pass",
+   "title": "Mount Kalaga Piedmont",
    "thumb": "",
    "image": "",
-   "created": "2026-12-15",
+   "created": "2026-12-16",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Vice-Dale County"
+    "Locations in GTA VI in Leonida",
+    "Locations in GTA VI in Lummox County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 1087,
-   "url": "https://gta.wiki/wiki/Peregrine_Pass"
+   "in_app": false,
+   "size": 2046,
+   "url": "https://gta.wiki/wiki/Mount_Kalaga_Piedmont"
   },
   {
-   "title": "Plunge Masters Deep Sea Chalet",
-   "thumb": "https://gta.wiki/images/thumb/PlungeMastersDeepSeaChalet-GTAVI-Front.png/320px-PlungeMastersDeepSeaChalet-GTAVI-Front.png?ab9f5",
-   "image": "PlungeMastersDeepSeaChalet-GTAVI-Front.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2918.0,
-    -6304.0
-   ],
-   "in_app": true,
-   "size": 2634,
-   "url": "https://gta.wiki/wiki/Plunge_Masters_Deep_Sea_Chalet"
-  },
-  {
-   "title": "Pussycat Mammatus",
-   "thumb": "https://gta.wiki/images/thumb/PussycatMammatus-GTAVI-FrontQuarter.png/320px-PussycatMammatus-GTAVI-FrontQuarter.png?8501e",
-   "image": "PussycatMammatus-GTAVI-FrontQuarter.png",
-   "created": "2026-12-15",
-   "group": "veiculo",
-   "cats": [
-    "Returning content in GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2442,
-   "url": "https://gta.wiki/wiki/Pussycat_Mammatus"
-  },
-  {
-   "title": "Scuttlebutt Drive",
-   "thumb": "https://gta.wiki/images/thumb/ScuttlebuttDrive-GTAVI-Southwest.png/320px-ScuttlebuttDrive-GTAVI-Southwest.png?20f8e",
-   "image": "ScuttlebuttDrive-GTAVI-Southwest.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Structures in GTA VI in the Leonida Keys"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 992,
-   "url": "https://gta.wiki/wiki/Scuttlebutt_Drive"
-  },
-  {
-   "title": "South Vice-Dale County",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice-Dale County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2224,
-   "url": "https://gta.wiki/wiki/South_Vice-Dale_County"
-  },
-  {
-   "title": "Speedboat Sunset",
+   "title": "Party Down",
    "thumb": "",
    "image": "",
    "created": "2026-12-16",
@@ -497,117 +171,25 @@
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 2021,
-   "url": "https://gta.wiki/wiki/Speedboat_Sunset"
+   "size": 1444,
+   "url": "https://gta.wiki/wiki/Party_Down"
   },
   {
-   "title": "Standout Vehicles",
-   "thumb": "https://gta.wiki/images/thumb/UnnamedKellisonJ4CoupeExperimentalCar-GTAVI-WebsiteBackground-UltimateEdition.png/320px-UnnamedKellisonJ4CoupeExperimentalCar-GTAVI-WebsiteBackground-UltimateEdition.png?40dda",
-   "image": "UnnamedKellisonJ4CoupeExperimentalCar-GTAVI-WebsiteBackground-UltimateEdition.png",
+   "title": "The Night's Coming",
+   "thumb": "",
+   "image": "",
    "created": "2026-12-16",
-   "group": "atividade",
+   "group": "midia",
    "cats": [
-    "Gameplay in GTA VI"
+    "Media in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 61623,
-   "url": "https://gta.wiki/wiki/Standout_Vehicles"
-  },
-  {
-   "title": "Three Toe Lake",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice-Dale County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1299,
-   "url": "https://gta.wiki/wiki/Three_Toe_Lake"
-  },
-  {
-   "title": "Twinstripe Vigero",
-   "thumb": "https://gta.wiki/images/thumb/TwinstripeVigero-GTAVI-FrontQuarter.png/320px-TwinstripeVigero-GTAVI-FrontQuarter.png?d751e",
-   "image": "TwinstripeVigero-GTAVI-FrontQuarter.png",
-   "created": "2026-12-15",
-   "group": "veiculo",
-   "cats": [
-    "Returning content in GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2880,
-   "url": "https://gta.wiki/wiki/Twinstripe_Vigero"
-  },
-  {
-   "title": "Vibrant Pond",
-   "thumb": "https://gta.wiki/images/thumb/VibrantPond-GTAVI-Overview.png/320px-VibrantPond-GTAVI-Overview.png?dacfb",
-   "image": "VibrantPond-GTAVI-Overview.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3394.0,
-    -5183.0
-   ],
-   "in_app": true,
-   "size": 2412,
-   "url": "https://gta.wiki/wiki/Vibrant_Pond"
-  },
-  {
-   "title": "West Vice-Dale County",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice-Dale County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2797,
-   "url": "https://gta.wiki/wiki/West_Vice-Dale_County"
-  },
-  {
-   "title": "Wetman Bay Carcass",
-   "thumb": "https://gta.wiki/images/thumb/WetmanBayCarcass-GTAVI-WAiNKCuriosity.png/320px-WetmanBayCarcass-GTAVI-WAiNKCuriosity.png?f67c3",
-   "image": "WetmanBayCarcass-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-15",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4544.0,
-    -4605.0
-   ],
-   "in_app": true,
-   "size": 2051,
-   "url": "https://gta.wiki/wiki/Wetman_Bay_Carcass"
+   "size": 1318,
+   "url": "https://gta.wiki/wiki/The_Night%27s_Coming"
   }
  ]
 }
