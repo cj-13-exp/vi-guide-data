@@ -1,31 +1,31 @@
 {
  "format": 1,
- "generated": "2026-12-16T16:52:29Z",
+ "generated": "2026-12-19T11:37:05Z",
  "files": {
   "data": {
    "globals": [
     "ATLAS_PLACES",
     "OFF_DATA"
    ],
-   "sha256": "865d165a7ff952f6bf3307d91f88d3e1da85db08060a02a668d97b2679ca22a0",
-   "bytes": 417750,
-   "count": 6726
+   "sha256": "725869ff43db201c0b137496bba30ee7390e464ed484382ba8b519ce399afa69",
+   "bytes": 448089,
+   "count": 7011
   },
   "wiki": {
    "globals": [
     "WIKI"
    ],
-   "sha256": "c4525caa86b49bdc6e2a24fd56320677dee1985189ca965108b48d9bfa1847c5",
-   "bytes": 90443,
-   "count": 843
+   "sha256": "ca8dbfaec7d64f638d682a850d1a345278b9bc2745af9a70c6016545dfadc0b4",
+   "bytes": 96022,
+   "count": 898
   },
   "photos": {
    "globals": [
     "PLACE_PHOTOS"
    ],
-   "sha256": "be1e2c0c774c78305b572a5e1594b4acb64c3497cfc4afc19daf4aac1bf66ea2",
-   "bytes": 11365,
-   "count": 1479
+   "sha256": "0cd78754a0c97774a81ce9d60c9d7a4a73ff61b2470b15467ff8f7a4d96cdff9",
+   "bytes": 11885,
+   "count": 1545
   },
   "wiki2": {
    "globals": [
@@ -65,9 +65,9 @@
    "globals": [
     "MISSIONS"
    ],
-   "sha256": "74ccd9eb95487459f6b6c6af85e2bdb0637844a5712fcad5b61abdbd9c9f9f97",
-   "bytes": 34555,
-   "count": 193
+   "sha256": "fcb648a226e0df8d81dfbabecbff2a00b042276b115479ae99321d49beaaeac4",
+   "bytes": 34997,
+   "count": 195
   },
   "wiki3": {
    "globals": [
@@ -98,9 +98,9 @@
    "globals": [
     "IGP"
    ],
-   "sha256": "66cfc3fbfb7717e833a337d7091ea511a2005f3a3bfa0a8186f65a451e238b05",
-   "bytes": 38354,
-   "count": 911
+   "sha256": "d2ddb0e9bf1720fc6d5b3d2e82d81cac531c7bba48b9a09017a04317262e57cf",
+   "bytes": 39073,
+   "count": 929
   },
   "official": {
    "globals": [
@@ -123,9 +123,9 @@
     "HEISTS",
     "LAYERS"
    ],
-   "sha256": "5197b4c6a056eff480281029049987028f48eba39b77ad0aea60a796266cab75",
-   "bytes": 292836,
-   "count": 4236
+   "sha256": "6e7c7fb4f7e6bfe258abe0465518d2199c768230d33b41283f86c0cd8394b4ed",
+   "bytes": 294531,
+   "count": 4254
   },
   "gbinfo": {
    "globals": [

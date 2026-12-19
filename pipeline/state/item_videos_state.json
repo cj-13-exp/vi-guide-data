@@ -723,7 +723,7 @@
 "date": "2026-11-24"
 },
 "m:if-the-clothes-fit": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "m:what-s-in-the-bag": {
 "video": {
@@ -3379,19 +3379,19 @@
 "date": "2026-12-02"
 },
 "a:monkeys": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:mountainlions": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:ninebandedarmadillos": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:ospreys": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:pelicans": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:pigeon": {
 "video": {
@@ -3404,10 +3404,10 @@
 "date": "2026-12-02"
 },
 "a:raccoons": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:ratsanimal": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:redcrownedparrot": {
 "video": {
@@ -3430,16 +3430,16 @@
 "date": "2026-12-02"
 },
 "a:seaturtles": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:seagulls": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:sharksanimal": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:snakes": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:softshellturtle": {
 "video": {
@@ -3452,13 +3452,13 @@
 "date": "2026-12-04"
 },
 "a:spoonbills": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:squirrels": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:stingrays": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:trumpeterswan": {
 "video": {
@@ -3491,7 +3491,7 @@
 "date": "2026-12-02"
 },
 "a:whoopingcranes": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "a:yellowcrestedcockatoo": {
 "video": {
@@ -3504,7 +3504,7 @@
 "date": "2026-12-02"
 },
 "w:38": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:az1200": {
 "video": {
@@ -3517,22 +3517,22 @@
 "date": "2026-12-02"
 },
 "w:assaultrifle": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:assaultsmg": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:baseballbat": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:battlerifle": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:boltactionsniper": {
 "tried": "2026-12-02"
 },
 "w:carbinerifle": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:combatshotgun": {
 "video": {
@@ -3545,22 +3545,22 @@
 "date": "2026-12-02"
 },
 "w:compactrifle": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:compactsubmachinegun": {
 "tried": "2026-12-02"
 },
 "w:crowbar": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:drx": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:dsg": {
-"tried": "2026-12-10"
+"tried": "2026-12-19"
 },
 "w:dw9": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:drifter": {
 "video": {
@@ -3573,13 +3573,13 @@
 "date": "2026-12-03"
 },
 "w:es9": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:firebottle": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:flashbangs": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:flashlight": {
 "video": {
@@ -3592,16 +3592,16 @@
 "date": "2026-12-11"
 },
 "w:golfdriver": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:golfiron": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:golfputter": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:golfwedge": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:gorse425": {
 "video": {
@@ -3614,7 +3614,7 @@
 "date": "2026-12-03"
 },
 "w:grenadelauncher": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:grenades": {
 "video": {
@@ -3773,7 +3773,7 @@
 "tried": "2026-12-11"
 },
 "w:golfballs": {
-"tried": "2026-12-11"
+"tried": "2026-12-19"
 },
 "w:smg": {
 "tried": "2026-12-11"
@@ -5054,7 +5054,14 @@
 "date": "2026-12-09"
 },
 "m:climbing-the-cellerichain": {
-"tried": "2026-12-09"
+"video": {
+"id": "Tt6tgMKF-VM",
+"title": "GTA 6 - Climbing the Cellerichain - Walkthrough Part 60",
+"channel": "Trophygamers",
+"url": "https://www.youtube.com/watch?v=Tt6tgMKF-VM"
+},
+"how": "busca",
+"date": "2026-12-19"
 },
 "m:pay-the-cellerica-fee": {
 "video": {
@@ -6318,5 +6325,38 @@
 },
 "v:tr5000": {
 "tried": "2026-12-16"
+},
+"m:puff-puff-pass": {
+"video": {
+"id": "L-xqhyOgToQ",
+"title": "GTA 6 - Puff Puff Pass (Meet at the Warehouse) - Full Walkthrough",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=L-xqhyOgToQ"
+},
+"how": "canal",
+"date": "2026-12-19"
+},
+"m:read-the-label": {
+"video": {
+"id": "0sZW8MaFsPs",
+"title": "GTA 6 -  Read the Label (Retrieve the Cellerica Van) - Full Walkthrough",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=0sZW8MaFsPs"
+},
+"how": "busca",
+"date": "2026-12-19"
+},
+"w:brassknuckles": {
+"video": {
+"id": "lHCD7W2bE8s",
+"title": "HOW TO UNLOCK BRASS KNUCKLES in GTA 6 (WHY YOU CAN'T BUY THEM)",
+"channel": "SimDEX",
+"url": "https://www.youtube.com/watch?v=lHCD7W2bE8s"
+},
+"how": "busca",
+"date": "2026-12-19"
+},
+"w:fist": {
+"tried": "2026-12-19"
 }
 }

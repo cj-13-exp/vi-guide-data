@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-16",
+ "ts": "2026-12-19",
  "kinds": [
   {
    "kind": "missions",
-   "total": 187,
-   "with_video": 181,
+   "total": 189,
+   "with_video": 184,
    "sample": [
     {
      "item": "Prologue",
@@ -46,7 +46,7 @@
   },
   {
    "kind": "vehicles",
-   "total": 358,
+   "total": 362,
    "with_video": 235,
    "sample": [
     {
@@ -89,8 +89,8 @@
   },
   {
    "kind": "weapons",
-   "total": 76,
-   "with_video": 37,
+   "total": 83,
+   "with_video": 38,
    "sample": [
     {
      "item": "AZ1200",
@@ -103,6 +103,12 @@
      "title": "GTA 6 IAA SMS 01 ADVANCED SNIPER LOCATION FULL GUIDE #gta6 #grandtheftauto6",
      "channel": "Christian Konopatzki",
      "url": "https://www.youtube.com/watch?v=e8XbfitBAUk"
+    },
+    {
+     "item": "Brass Knuckles",
+     "title": "HOW TO UNLOCK BRASS KNUCKLES in GTA 6 (WHY YOU CAN'T BUY THEM)",
+     "channel": "SimDEX",
+     "url": "https://www.youtube.com/watch?v=lHCD7W2bE8s"
     },
     {
      "item": "Bullhead",
@@ -121,12 +127,6 @@
      "title": "GTA 6 INTERNAL AFFAIRS FF SR COMBAT SNIPER RIFLE LOCATION FULL GUIDE #gta6 #grandtheftauto6",
      "channel": "Christian Konopatzki",
      "url": "https://www.youtube.com/watch?v=D_NFWYcqvS4"
-    },
-    {
-     "item": "Compact Grenade Launcher",
-     "title": "GTA 6 Grenade Launcher Location, Where to Buy Compact Grenade Launcher Weapon Ammunation",
-     "channel": "Kibbles Gaming",
-     "url": "https://www.youtube.com/watch?v=u-jkHhU_B_w"
     }
    ]
   },
@@ -705,6 +705,12 @@
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=R-nq2hcylC0"
   },
+  "m:climbing-the-cellerichain": {
+   "id": "Tt6tgMKF-VM",
+   "title": "GTA 6 - Climbing the Cellerichain - Walkthrough Part 60",
+   "channel": "Trophygamers",
+   "url": "https://www.youtube.com/watch?v=Tt6tgMKF-VM"
+  },
   "m:hometown-heroes": {
    "id": "E3zaMhbMTqI",
    "title": "GTA 6 - Hometown Heroes (Join Billy on a Job) - Full Walkthrough",
@@ -1262,6 +1268,18 @@
    "title": "GTA 6 - Nova Auto Junkyard All Key Valuables & Safe Code Locations Guide",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=iBcE0hU5qBQ"
+  },
+  "m:puff-puff-pass": {
+   "id": "L-xqhyOgToQ",
+   "title": "GTA 6 - Puff Puff Pass (Meet at the Warehouse) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=L-xqhyOgToQ"
+  },
+  "m:read-the-label": {
+   "id": "0sZW8MaFsPs",
+   "title": "GTA 6 -  Read the Label (Retrieve the Cellerica Van) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=0sZW8MaFsPs"
   },
   "m:retest-freddie-s-defenses": {
    "id": "djk006cnLY0",
@@ -2744,6 +2762,12 @@
    "title": "GTA 6 IAA SMS 01 ADVANCED SNIPER LOCATION FULL GUIDE #gta6 #grandtheftauto6",
    "channel": "Christian Konopatzki",
    "url": "https://www.youtube.com/watch?v=e8XbfitBAUk"
+  },
+  "w:brassknuckles": {
+   "id": "lHCD7W2bE8s",
+   "title": "HOW TO UNLOCK BRASS KNUCKLES in GTA 6 (WHY YOU CAN'T BUY THEM)",
+   "channel": "SimDEX",
+   "url": "https://www.youtube.com/watch?v=lHCD7W2bE8s"
   },
   "w:bullhead": {
    "id": "RYSJwi54Q7o",
