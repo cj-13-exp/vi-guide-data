@@ -581,8 +581,8 @@
 },
 "illegaloperations": {
 "first": "2026-11-24",
-"last": "2026-12-13",
-"subject": "Illegal Operations"
+"last": "2026-12-18",
+"subject": "illegal operations"
 },
 "finalchapterbikerhideoutrobberykeyvaluable": {
 "first": "2026-11-24",
@@ -1231,7 +1231,7 @@
 },
 "peeweesbillboard": {
 "first": "2026-11-24",
-"last": "2026-12-02",
+"last": "2026-12-15",
 "subject": "Peewees Billboard"
 },
 "1010mural": {
@@ -1356,8 +1356,8 @@
 },
 "fence": {
 "first": "2026-11-24",
-"last": "2026-11-25",
-"subject": "fence"
+"last": "2026-12-19",
+"subject": "Fence"
 },
 "gunnutsms01sniperrifleearly": {
 "first": "2026-11-24",
@@ -2431,7 +2431,7 @@
 },
 "snapmaticanimal": {
 "first": "2026-11-25",
-"last": "2026-12-04",
+"last": "2026-12-19",
 "subject": "Snapmatic Animal"
 },
 "findpeeweesbillboards": {
@@ -4836,7 +4836,7 @@
 },
 "jasonvapidganadoback": {
 "first": "2026-12-02",
-"last": "2026-12-03",
+"last": "2026-12-19",
 "subject": "Jason's Vapid Ganado Back"
 },
 "bravadobansheeordodgeviper": {
@@ -5326,7 +5326,7 @@
 },
 "magazinestyle": {
 "first": "2026-12-02",
-"last": "2026-12-03",
+"last": "2026-12-19",
 "subject": "Magazine Style"
 },
 "tattoomagazine": {
@@ -7221,8 +7221,8 @@
 },
 "jasonoriginalback": {
 "first": "2026-12-10",
-"last": "2026-12-09",
-"subject": "Jason's original car back"
+"last": "2026-12-19",
+"subject": "Jason's Original Car Back"
 },
 "tallalokoknife": {
 "first": "2026-12-10",
@@ -7346,7 +7346,7 @@
 },
 "24libertycityswingerscard": {
 "first": "2026-12-10",
-"last": "2026-12-09",
+"last": "2026-12-19",
 "subject": "24 Liberty City Swingers Card"
 },
 "24vicecityflamingoscard": {
@@ -7696,7 +7696,7 @@
 },
 "patrioticcat": {
 "first": "2026-12-13",
-"last": "2026-12-13",
+"last": "2026-12-17",
 "subject": "Patriotic Cat"
 },
 "freeinchapter4": {
@@ -7986,7 +7986,7 @@
 },
 "uniqueassaultriflevariants": {
 "first": "2026-12-15",
-"last": "2026-12-10",
+"last": "2026-12-20",
 "subject": "Unique Assault Rifle Variants"
 },
 "birdslist": {
@@ -7996,7 +7996,7 @@
 },
 "uniquepistolvariants": {
 "first": "2026-12-15",
-"last": "2026-12-18",
+"last": "2026-12-20",
 "subject": "Unique Pistol Variants"
 },
 "leviathangiantseamonster": {
@@ -8166,7 +8166,7 @@
 },
 "snapmaticblackbear": {
 "first": "2026-12-16",
-"last": "2026-12-15",
+"last": "2026-12-20",
 "subject": "Snapmatic Black Bear"
 },
 "feedjumbogator": {
@@ -8176,7 +8176,7 @@
 },
 "snapmaticbuck": {
 "first": "2026-12-16",
-"last": "2026-12-15",
+"last": "2026-12-20",
 "subject": "Snapmatic Buck"
 },
 "warehousenearjasonhouseandmakeeasymoney": {
@@ -8201,7 +8201,7 @@
 },
 "androbbankvaults": {
 "first": "2026-12-16",
-"last": "2026-12-15",
+"last": "2026-12-16",
 "subject": "and Rob Bank Vaults"
 },
 "marabuntagrandetype9": {
@@ -8211,7 +8211,7 @@
 },
 "uniqueshotgunvariants": {
 "first": "2026-12-16",
-"last": "2026-12-15",
+"last": "2026-12-20",
 "subject": "Unique Shotgun Variants"
 },
 "lossantospaniccollectiblecards": {
@@ -8466,7 +8466,7 @@
 },
 "uniquesniperriflevariants": {
 "first": "2026-12-16",
-"last": "2026-12-16",
+"last": "2026-12-20",
 "subject": "Unique Sniper Rifle Variants"
 },
 "badluckiguesstrophy": {
@@ -8823,5 +8823,115 @@
 "first": "2026-12-19",
 "last": "2026-12-18",
 "subject": "Highest Payout From Yasmani (Bigger Cut)"
+},
+"tommyfromvicecity": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "Tommy From Vice City"
+},
+"1010cheetah": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "1010 Cheetah"
+},
+"chimp": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "Chimp"
+},
+"madmax": {
+"first": "2026-12-20",
+"last": "2026-12-18",
+"subject": "Mad Max Car"
+},
+"presidentialbunkercodes": {
+"first": "2026-12-20",
+"last": "2026-12-18",
+"subject": "Presidential Bunker codes"
+},
+"easternspottedskunkspawnexplained": {
+"first": "2026-12-20",
+"last": "2026-12-18",
+"subject": "Eastern Spotted Skunk (Spawn Locations Explained)"
+},
+"basketballhoops": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"subject": "Basketball Hoops"
+},
+"uniqueprivatejet": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "Unique Private Jet"
+},
+"emancipatorstallionjustwestofambrosia": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "Emancipator Stallion Just West of Ambrosia"
+},
+"goldcamo": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "Gold Camo"
+},
+"itwithoutultimateedition": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"subject": "It Without Ultimate Edition"
+},
+"viralrimlessglassesforlucia": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "viral rimless glasses for Lucia"
+},
+"hisfinalmission": {
+"first": "2026-12-20",
+"last": "2026-12-16",
+"subject": "his final mission"
+},
+"jasonmagazinestyle": {
+"first": "2026-12-20",
+"last": "2026-12-18",
+"subject": "Jason Magazine Style"
+},
+"koltassociatesvatrasmg": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "Kolt & Associates Vatra SMG"
+},
+"20kittylitterlabs": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "20 Kitty Litter Labs"
+},
+"snapmaticcrocodile": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"subject": "Snapmatic Crocodile"
+},
+"snapmaticswampalligator": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"subject": "Snapmatic Swamp Alligator"
+},
+"snapmaticgolfcoursealligator": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"subject": "Snapmatic Golf Course Alligator"
+},
+"snapmaticwildboar": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"subject": "Snapmatic Wild Boar"
+},
+"getbfmuckspreaderbandito": {
+"first": "2026-12-20",
+"last": "2026-12-20",
+"subject": "& Get the BF Muckspreader Bandito"
+},
+"freeweaponsbluegrasswarehouse": {
+"first": "2026-12-20",
+"last": "2026-12-19",
+"subject": "Free Weapons (Secret Bluegrass Warehouse Location)"
 }
 }

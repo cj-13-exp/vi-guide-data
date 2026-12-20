@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-19",
+ "ts": "2026-12-20",
  "kinds": [
   {
    "kind": "missions",
-   "total": 189,
-   "with_video": 184,
+   "total": 190,
+   "with_video": 185,
    "sample": [
     {
      "item": "Prologue",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 362,
-   "with_video": 235,
+   "total": 364,
+   "with_video": 236,
    "sample": [
     {
      "item": "015A",
@@ -90,7 +90,7 @@
   {
    "kind": "weapons",
    "total": 83,
-   "with_video": 38,
+   "with_video": 43,
    "sample": [
     {
      "item": "AZ1200",
@@ -723,6 +723,24 @@
    "channel": "ZaFrostPet",
    "url": "https://www.youtube.com/watch?v=HQ0PA2vEnKc"
   },
+  "m:peach": {
+   "id": "cFERZYM7r8w",
+   "title": "GTA 6 - Peach! (Join the Cellerica Initiation) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=cFERZYM7r8w"
+  },
+  "m:puff-puff-pass": {
+   "id": "L-xqhyOgToQ",
+   "title": "GTA 6 - Puff Puff Pass (Meet at the Warehouse) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=L-xqhyOgToQ"
+  },
+  "m:read-the-label": {
+   "id": "0sZW8MaFsPs",
+   "title": "GTA 6 -  Read the Label (Retrieve the Cellerica Van) - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=0sZW8MaFsPs"
+  },
   "m:the-impaler": {
    "id": "cy4f6_3dFxo",
    "title": "GTA 6 Sidequest - The Impaler (Steal the Impaler) Full Walkthrough",
@@ -1269,18 +1287,6 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=iBcE0hU5qBQ"
   },
-  "m:puff-puff-pass": {
-   "id": "L-xqhyOgToQ",
-   "title": "GTA 6 - Puff Puff Pass (Meet at the Warehouse) - Full Walkthrough",
-   "channel": "Trophy Tom",
-   "url": "https://www.youtube.com/watch?v=L-xqhyOgToQ"
-  },
-  "m:read-the-label": {
-   "id": "0sZW8MaFsPs",
-   "title": "GTA 6 -  Read the Label (Retrieve the Cellerica Van) - Full Walkthrough",
-   "channel": "Trophy Tom",
-   "url": "https://www.youtube.com/watch?v=0sZW8MaFsPs"
-  },
   "m:retest-freddie-s-defenses": {
    "id": "djk006cnLY0",
    "title": "GTA 6 Retest Freddie’s Defenses FULL QUEST WALKTHROUGH",
@@ -1526,6 +1532,12 @@
    "title": "How to Find SECRET Mer-Can Blast (Can-Am Defender) Location in GTA 6! (EASY STEPS)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=dhQrBNX4JFE"
+  },
+  "v:blazingmallard": {
+   "id": "MN-VRU7occA",
+   "title": "GTA 6 - Blazing Mallard - Standout Vehicle Location (Hot Rods 1/10)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=MN-VRU7occA"
   },
   "v:blistacompact": {
    "id": "hKQ-3AVj95Y",
@@ -2853,6 +2865,12 @@
    "channel": "Chappie",
    "url": "https://www.youtube.com/watch?v=aVETJuutgYM"
   },
+  "w:huntingknife": {
+   "id": "vczn8MKnjvM",
+   "title": "GTA 6 How to Find Hunting Knife Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=vczn8MKnjvM"
+  },
   "w:jerrycan": {
    "id": "MM4XKDv7Wgs",
    "title": "Where to Find a Jerry Can in GTA 6 [EXACT LOCATION]",
@@ -2901,12 +2919,6 @@
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=hDJm65_jo1g"
   },
-  "w:microsmg": {
-   "id": "Ign8j14PAXY",
-   "title": "GTA 6 CHROMIUM W-10 Unique Weapon Location (Silenced Micro-SMG)",
-   "channel": "Quick Guides",
-   "url": "https://www.youtube.com/watch?v=Ign8j14PAXY"
-  },
   "w:molotovcocktails": {
    "id": "Uo9sqeGGJ_8",
    "title": "Where To Find Molotov Cocktails In GTA 6 Chapter 2",
@@ -2937,11 +2949,23 @@
    "channel": "Arekkz Gaming",
    "url": "https://www.youtube.com/watch?v=_IdfOC3xsv4"
   },
+  "w:poolcue": {
+   "id": "twiJAwlXLOM",
+   "title": "GTA 6 How to Find Pool Cue - Melee #8 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=twiJAwlXLOM"
+  },
   "w:sm69": {
    "id": "mE5ThIOaf-Y",
    "title": "How To Get The KILLTELLIGENCE SM-69 In GTA 6 (FREE RIFLE)",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=mE5ThIOaf-Y"
+  },
+  "w:shocker": {
+   "id": "jshCTdE_VUo",
+   "title": "GTA 6 Stun Gun Location - How to Get the Taser (Coil Shocker) Fast",
+   "channel": "Taser Guy",
+   "url": "https://www.youtube.com/watch?v=jshCTdE_VUo"
   },
   "w:shortstraw": {
    "id": "VRYm-hyIKkY",
@@ -2949,11 +2973,23 @@
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=VRYm-hyIKkY"
   },
+  "w:stickybombs": {
+   "id": "aBTnUp7z0a0",
+   "title": "How to Get FREE Sticky Bombs & Flash Grenades in GTA 6 (Easy Location Guide)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=aBTnUp7z0a0"
+  },
   "w:super400": {
    "id": "fS5uXERfXnQ",
    "title": "Hostile Super400 Location | GTA 6",
    "channel": "Guslok - Guías 100%",
    "url": "https://www.youtube.com/watch?v=fS5uXERfXnQ"
+  },
+  "w:switchblade": {
+   "id": "8662m4vPzD4",
+   "title": "GTA 6 How to Find Switchblade - Melee #9 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=8662m4vPzD4"
   },
   "w:vfg1": {
    "id": "rs4nIn0MRHg",
@@ -2966,6 +3002,12 @@
    "title": "Unique Weapon Variant Scrapper VF5C SMG Location GTA 6",
    "channel": "ZaFrostPet",
    "url": "https://www.youtube.com/watch?v=fIViIarbBEI"
+  },
+  "w:vatra": {
+   "id": "sYehEwFSKWU",
+   "title": "GTA 6: Where to get Early Unique Uzi/Heavy SMG (Double Cross Vatra) & Easy Cash",
+   "channel": "Its Shatter",
+   "url": "https://www.youtube.com/watch?v=sYehEwFSKWU"
   },
   "w:verro": {
    "id": "yUeT3TCO-hk",

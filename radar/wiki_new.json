@@ -1,963 +1,49 @@
 {
- "ts": "2026-12-19T11:30:38Z",
- "since": "2026-12-16T16:46:01Z",
+ "ts": "2026-12-20T11:40:26Z",
+ "since": "2026-12-19T11:30:38Z",
  "pages": [
   {
-   "title": "A&L Surf Mart",
-   "thumb": "https://gta.wiki/images/thumb/A%26LSurfMart-GTAVI-Exterior.jpg/320px-A%26LSurfMart-GTAVI-Exterior.jpg?effb2",
-   "image": "A&LSurfMart-GTAVI-Exterior.jpg",
-   "created": "2026-12-18",
+   "title": "Bianca Celestino",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-19",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3083,
+   "url": "https://gta.wiki/wiki/Bianca_Celestino"
+  },
+  {
+   "title": "Big Entrance",
+   "thumb": "https://gta.wiki/images/thumb/BigEntrance-GTAVI-WAiNKCuriosity.png/320px-BigEntrance-GTAVI-WAiNKCuriosity.png?33e7d",
+   "image": "BigEntrance-GTAVI-WAiNKCuriosity.png",
+   "created": "2026-12-19",
    "group": "lugar",
    "cats": [
     "Locations in GTA VI in Vice Beach"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1274,
-   "url": "https://gta.wiki/wiki/A%26L_Surf_Mart"
-  },
-  {
-   "title": "Adler Creek",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2230,
-   "url": "https://gta.wiki/wiki/Adler_Creek"
-  },
-  {
-   "title": "Alien Frenchie",
-   "thumb": "https://gta.wiki/images/thumb/AlienFrenchie-GTAVI-Portrait.png/320px-AlienFrenchie-GTAVI-Portrait.png?a2426",
-   "image": "AlienFrenchie-GTAVI-Portrait.png",
-   "created": "2026-12-18",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 982,
-   "url": "https://gta.wiki/wiki/Alien_Frenchie"
-  },
-  {
-   "title": "Aline's Thrift Store",
-   "thumb": "https://gta.wiki/images/thumb/AlinesThriftStore-GTAVI-Exterior.jpg/320px-AlinesThriftStore-GTAVI-Exterior.jpg?faf54",
-   "image": "AlinesThriftStore-GTAVI-Exterior.jpg",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1346,
-   "url": "https://gta.wiki/wiki/Aline%27s_Thrift_Store"
-  },
-  {
-   "title": "Anthony Herndon",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -5104.0,
-    4254.0
-   ],
-   "in_app": true,
-   "size": 2592,
-   "url": "https://gta.wiki/wiki/Anthony_Herndon"
-  },
-  {
-   "title": "Anti Sugar Residence",
-   "thumb": "https://gta.wiki/images/thumb/AntiSugarResidence-GTAVI-WAiNKCuriosity.png/320px-AntiSugarResidence-GTAVI-WAiNKCuriosity.png?80a15",
-   "image": "AntiSugarResidence-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Ambrosia"
-   ],
-   "new_content": true,
-   "returning": false,
    "map_points": 1,
    "xy": [
-    -3192.0,
-    3745.0
+    1866.0,
+    -1345.0
    ],
    "in_app": true,
-   "size": 2425,
-   "url": "https://gta.wiki/wiki/Anti_Sugar_Residence"
+   "size": 2467,
+   "url": "https://gta.wiki/wiki/Big_Entrance"
   },
   {
-   "title": "Aoi Watanabe",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -1318.0,
-    -1610.0
-   ],
-   "in_app": true,
-   "size": 1901,
-   "url": "https://gta.wiki/wiki/Aoi_Watanabe"
-  },
-  {
-   "title": "Battle Axe (film)",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1287,
-   "url": "https://gta.wiki/wiki/Battle_Axe_%28film%29"
-  },
-  {
-   "title": "Beach Please",
-   "thumb": "https://gta.wiki/images/thumb/BeachPlease-GTAVI-Exterior.jpg/320px-BeachPlease-GTAVI-Exterior.jpg?50429",
-   "image": "BeachPlease-GTAVI-Exterior.jpg",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice Beach"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1231,
-   "url": "https://gta.wiki/wiki/Beach_Please"
-  },
-  {
-   "title": "Belville Topiary",
-   "thumb": "https://gta.wiki/images/thumb/BelvilleTopiary-GTAVI-WAiNKCuriosity.png/320px-BelvilleTopiary-GTAVI-WAiNKCuriosity.png?d5063",
-   "image": "BelvilleTopiary-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Leonard County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -1109.0,
-    2635.0
-   ],
-   "in_app": true,
-   "size": 1965,
-   "url": "https://gta.wiki/wiki/Belville_Topiary"
-  },
-  {
-   "title": "Benjamin Quintana",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2765.0,
-    4629.0
-   ],
-   "in_app": true,
-   "size": 1861,
-   "url": "https://gta.wiki/wiki/Benjamin_Quintana"
-  },
-  {
-   "title": "Billie's Gift Shop",
-   "thumb": "https://gta.wiki/images/thumb/BilliesKeyLentoGiftShop-GTAVI-Exterior.jpg/320px-BilliesKeyLentoGiftShop-GTAVI-Exterior.jpg?2607a",
-   "image": "BilliesKeyLentoGiftShop-GTAVI-Exterior.jpg",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in the Leonida Keys"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1561,
-   "url": "https://gta.wiki/wiki/Billie%27s_Gift_Shop"
-  },
-  {
-   "title": "Bingo Johnson",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6772.0,
-    3896.0
-   ],
-   "in_app": true,
-   "size": 1840,
-   "url": "https://gta.wiki/wiki/Bingo_Johnson"
-  },
-  {
-   "title": "Brett Freegan",
-   "thumb": "https://gta.wiki/images/thumb/BrettFreegan-GTAVI-Portrait.png/320px-BrettFreegan-GTAVI-Portrait.png?d9505",
-   "image": "BrettFreegan-GTAVI-Portrait.png",
-   "created": "2026-12-16",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2317,
-   "url": "https://gta.wiki/wiki/Brett_Freegan"
-  },
-  {
-   "title": "Buck Creek",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-16",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2448,
-   "url": "https://gta.wiki/wiki/Buck_Creek"
-  },
-  {
-   "title": "Building A Life",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "outro",
-   "cats": [],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1706,
-   "url": "https://gta.wiki/wiki/Building_A_Life"
-  },
-  {
-   "title": "C0-B8",
-   "thumb": "https://gta.wiki/images/thumb/C0B8Fairing-GTAVI-WAiNKCuriosity.png/320px-C0B8Fairing-GTAVI-WAiNKCuriosity.png?e15f0",
-   "image": "C0B8Fairing-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-17",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 4,
-   "xy": [
-    -5932.0,
-    7654.0
-   ],
-   "in_app": true,
-   "size": 2299,
-   "url": "https://gta.wiki/wiki/C0-B8"
-  },
-  {
-   "title": "C0-B8 Debris",
-   "thumb": "https://gta.wiki/images/thumb/C0B8Debris-GTAVI-WAiNKCuriosity.png/320px-C0B8Debris-GTAVI-WAiNKCuriosity.png?4fbd8",
-   "image": "C0B8Debris-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-16",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5932.0,
-    7654.0
-   ],
-   "in_app": true,
-   "size": 2201,
-   "url": "https://gta.wiki/wiki/C0-B8_Debris"
-  },
-  {
-   "title": "C0-B8 Engine",
-   "thumb": "https://gta.wiki/images/thumb/C0B8Engine-GTAVI-WAiNKCuriosity.png/320px-C0B8Engine-GTAVI-WAiNKCuriosity.png?5b29a",
-   "image": "C0B8Engine-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4215.0,
-    7816.0
-   ],
-   "in_app": true,
-   "size": 2136,
-   "url": "https://gta.wiki/wiki/C0-B8_Engine"
-  },
-  {
-   "title": "C0-B8 Fairing",
-   "thumb": "https://gta.wiki/images/thumb/C0B8Fairing-GTAVI-WAiNKCuriosity.png/320px-C0B8Fairing-GTAVI-WAiNKCuriosity.png?e15f0",
-   "image": "C0B8Fairing-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5421.0,
-    7889.0
-   ],
-   "in_app": true,
-   "size": 2217,
-   "url": "https://gta.wiki/wiki/C0-B8_Fairing"
-  },
-  {
-   "title": "Camp Moonflower",
-   "thumb": "https://gta.wiki/images/thumb/CampMoonflower-GTAVI-WAiNKCuriosity.png/320px-CampMoonflower-GTAVI-WAiNKCuriosity.png?524b6",
-   "image": "CampMoonflower-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4255.0,
-    1940.0
-   ],
-   "in_app": true,
-   "size": 2822,
-   "url": "https://gta.wiki/wiki/Camp_Moonflower"
-  },
-  {
-   "title": "Capri Classic",
-   "thumb": "",
-   "image": "",
+   "title": "Blazing Mallard",
+   "thumb": "https://gta.wiki/images/thumb/BlazingMallard-GTAVI-FrontQuarter.png/320px-BlazingMallard-GTAVI-FrontQuarter.png?dff21",
+   "image": "BlazingMallard-GTAVI-FrontQuarter.png",
    "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3757,
-   "url": "https://gta.wiki/wiki/Capri_Classic"
-  },
-  {
-   "title": "Carl Camp",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2957.0,
-    4369.0
-   ],
-   "in_app": true,
-   "size": 1810,
-   "url": "https://gta.wiki/wiki/Carl_Camp"
-  },
-  {
-   "title": "Carlos Larios",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    1437.0,
-    1007.0
-   ],
-   "in_app": true,
-   "size": 2556,
-   "url": "https://gta.wiki/wiki/Carlos_Larios"
-  },
-  {
-   "title": "Chibuike Bello",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -3102.0,
-    3905.0
-   ],
-   "in_app": true,
-   "size": 2531,
-   "url": "https://gta.wiki/wiki/Chibuike_Bello"
-  },
-  {
-   "title": "Cone Castle",
-   "thumb": "https://gta.wiki/images/thumb/ConeCastle-GTAVI.png/320px-ConeCastle-GTAVI.png?dbd0b",
-   "image": "ConeCastle-GTAVI.png",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 4006,
-   "url": "https://gta.wiki/wiki/Cone_Castle"
-  },
-  {
-   "title": "Crimson Palms Condominiums",
-   "thumb": "https://gta.wiki/images/thumb/CrimsonPalmsCondominiums-GTAVI.png/320px-CrimsonPalmsCondominiums-GTAVI.png?76ae4",
-   "image": "CrimsonPalmsCondominiums-GTAVI.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice Beach"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2276,
-   "url": "https://gta.wiki/wiki/Crimson_Palms_Condominiums"
-  },
-  {
-   "title": "Dad Mom",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1241,
-   "url": "https://gta.wiki/wiki/Dad_Mom"
-  },
-  {
-   "title": "Dalton Island Private Security",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-18",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 2063,
-   "url": "https://gta.wiki/wiki/Dalton_Island_Private_Security"
-  },
-  {
-   "title": "Damarion Carter",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    1322.0,
-    2455.0
-   ],
-   "in_app": true,
-   "size": 2570,
-   "url": "https://gta.wiki/wiki/Damarion_Carter"
-  },
-  {
-   "title": "Dead Sharks",
-   "thumb": "https://gta.wiki/images/thumb/DeadSharks-GTAVI-WAiNKCuriosity.png/320px-DeadSharks-GTAVI-WAiNKCuriosity.png?e48c3",
-   "image": "DeadSharks-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-16",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4123.0,
-    -4854.0
-   ],
-   "in_app": true,
-   "size": 1999,
-   "url": "https://gta.wiki/wiki/Dead_Sharks"
-  },
-  {
-   "title": "Debby",
-   "thumb": "https://gta.wiki/images/thumb/Debby-GTAVI-Portrait.png/320px-Debby-GTAVI-Portrait.png?234b4",
-   "image": "Debby-GTAVI-Portrait.png",
-   "created": "2026-12-16",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1070,
-   "url": "https://gta.wiki/wiki/Debby"
-  },
-  {
-   "title": "Deever Tech",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1333,
-   "url": "https://gta.wiki/wiki/Deever_Tech"
-  },
-  {
-   "title": "Deserted Home",
-   "thumb": "https://gta.wiki/images/thumb/DesertedHome-GTAVI-WAiNKCuriosity.png/320px-DesertedHome-GTAVI-WAiNKCuriosity.png?7883d",
-   "image": "DesertedHome-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4080.0,
-    2035.0
-   ],
-   "in_app": true,
-   "size": 2219,
-   "url": "https://gta.wiki/wiki/Deserted_Home"
-  },
-  {
-   "title": "Dick Tater",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 971,
-   "url": "https://gta.wiki/wiki/Dick_Tater"
-  },
-  {
-   "title": "Dino Golf",
-   "thumb": "https://gta.wiki/images/thumb/DinoGolf-GTAVI-WAiNKCuriosity.png/320px-DinoGolf-GTAVI-WAiNKCuriosity.png?09f1e",
-   "image": "DinoGolf-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4498.0,
-    3835.0
-   ],
-   "in_app": true,
-   "size": 2507,
-   "url": "https://gta.wiki/wiki/Dino_Golf"
-  },
-  {
-   "title": "Dirt Merchants",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 2634,
-   "url": "https://gta.wiki/wiki/Dirt_Merchants"
-  },
-  {
-   "title": "Dock Coal Company",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3457,
-   "url": "https://gta.wiki/wiki/Dock_Coal_Company"
-  },
-  {
-   "title": "Dravy Mease",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    1225.0,
-    2663.0
-   ],
-   "in_app": true,
-   "size": 2569,
-   "url": "https://gta.wiki/wiki/Dravy_Mease"
-  },
-  {
-   "title": "East Lummox County",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2834,
-   "url": "https://gta.wiki/wiki/East_Lummox_County"
-  },
-  {
-   "title": "Eraso",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2002,
-   "url": "https://gta.wiki/wiki/Eraso"
-  },
-  {
-   "title": "Eternity Apartments",
-   "thumb": "https://gta.wiki/images/thumb/EternityApartments-GTAVI-West.png/320px-EternityApartments-GTAVI-West.png?c684e",
-   "image": "EternityApartments-GTAVI-West.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2170,
-   "url": "https://gta.wiki/wiki/Eternity_Apartments"
-  },
-  {
-   "title": "Euroform Automotive Spokesman",
-   "thumb": "https://gta.wiki/images/thumb/EuroformAutomotiveSpokesman-GTAVI-EuroformCommercial.png/320px-EuroformAutomotiveSpokesman-GTAVI-EuroformCommercial.png?5868a",
-   "image": "EuroformAutomotiveSpokesman-GTAVI-EuroformCommercial.png",
-   "created": "2026-12-18",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3745,
-   "url": "https://gta.wiki/wiki/Euroform_Automotive_Spokesman"
-  },
-  {
-   "title": "Fairview Firearms",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1693,
-   "url": "https://gta.wiki/wiki/Fairview_Firearms"
-  },
-  {
-   "title": "Flip Flop House",
-   "thumb": "https://gta.wiki/images/thumb/FlipFlopHouse-GTAVI-Exterior.jpg/320px-FlipFlopHouse-GTAVI-Exterior.jpg?017b3",
-   "image": "FlipFlopHouse-GTAVI-Exterior.jpg",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in the Leonida Keys"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1470,
-   "url": "https://gta.wiki/wiki/Flip_Flop_House"
-  },
-  {
-   "title": "Fossilized Prints",
-   "thumb": "https://gta.wiki/images/thumb/FossilizedPrints-GTAVI-WAiNKCuriosity.png/320px-FossilizedPrints-GTAVI-WAiNKCuriosity.png?bb6f9",
-   "image": "FossilizedPrints-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4390.0,
-    7378.0
-   ],
-   "in_app": true,
-   "size": 2091,
-   "url": "https://gta.wiki/wiki/Fossilized_Prints"
-  },
-  {
-   "title": "Franklin Turner",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -1671.0,
-    2875.0
-   ],
-   "in_app": true,
-   "size": 2538,
-   "url": "https://gta.wiki/wiki/Franklin_Turner"
-  },
-  {
-   "title": "Gaseater",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1001,
-   "url": "https://gta.wiki/wiki/Gaseater"
-  },
-  {
-   "title": "Giles Hunt Creative Arts Center",
-   "thumb": "https://gta.wiki/images/thumb/GilesHuntCreativeArtsCenter-GTAVI.jpg/320px-GilesHuntCreativeArtsCenter-GTAVI.jpg?7f666",
-   "image": "GilesHuntCreativeArtsCenter-GTAVI.jpg",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1555,
-   "url": "https://gta.wiki/wiki/Giles_Hunt_Creative_Arts_Center"
-  },
-  {
-   "title": "Granian Beach",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4967.0,
-    -2902.0
-   ],
-   "in_app": true,
-   "size": 1812,
-   "url": "https://gta.wiki/wiki/Granian_Beach"
-  },
-  {
-   "title": "Halloween House",
-   "thumb": "https://gta.wiki/images/thumb/HalloweenHouse-GTAVI-WAiNKCuriosity.png/320px-HalloweenHouse-GTAVI-WAiNKCuriosity.png?d65a5",
-   "image": "HalloweenHouse-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-16",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Capri"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -6644.0,
-    45.0
-   ],
-   "in_app": true,
-   "size": 2627,
-   "url": "https://gta.wiki/wiki/Halloween_House"
-  },
-  {
-   "title": "Hillinger Armory",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1874,
-   "url": "https://gta.wiki/wiki/Hillinger_Armory"
-  },
-  {
-   "title": "Holdout Sungrazer",
-   "thumb": "https://gta.wiki/images/thumb/HoldoutSungrazer-GTAVI-FrontQuarter.png/320px-HoldoutSungrazer-GTAVI-FrontQuarter.png?601b9",
-   "image": "HoldoutSungrazer-GTAVI-FrontQuarter.png",
-   "created": "2026-12-18",
    "group": "veiculo",
    "cats": [
     "Returning content in GTA VI",
@@ -968,996 +54,48 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2578,
-   "url": "https://gta.wiki/wiki/Holdout_Sungrazer"
+   "size": 2515,
+   "url": "https://gta.wiki/wiki/Blazing_Mallard"
   },
   {
-   "title": "Hovercraft Crash",
-   "thumb": "https://gta.wiki/images/thumb/HovercraftCrash-GTAVI-WAiNKCuriosity.png/320px-HovercraftCrash-GTAVI-WAiNKCuriosity.png?cf28b",
-   "image": "HovercraftCrash-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-16",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -9113.0,
-    1794.0
-   ],
-   "in_app": true,
-   "size": 2221,
-   "url": "https://gta.wiki/wiki/Hovercraft_Crash"
-  },
-  {
-   "title": "Imperial Spanish Ruins",
-   "thumb": "https://gta.wiki/images/thumb/ImperialSpanishRuins-GTAVI-WAiNKCuriosity.png/320px-ImperialSpanishRuins-GTAVI-WAiNKCuriosity.png?cbcfe",
-   "image": "ImperialSpanishRuins-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4638.0,
-    6216.0
-   ],
-   "in_app": true,
-   "size": 2000,
-   "url": "https://gta.wiki/wiki/Imperial_Spanish_Ruins"
-  },
-  {
-   "title": "Intriguing Substance",
-   "thumb": "https://gta.wiki/images/thumb/IntriguingSubstance-GTAVI-WAiNKCuriosity.png/320px-IntriguingSubstance-GTAVI-WAiNKCuriosity.png?4ee29",
-   "image": "IntriguingSubstance-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -1310.0,
-    6921.0
-   ],
-   "in_app": true,
-   "size": 2555,
-   "url": "https://gta.wiki/wiki/Intriguing_Substance"
-  },
-  {
-   "title": "Jackson Belton",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -1101.0,
-    305.0
-   ],
-   "in_app": true,
-   "size": 1823,
-   "url": "https://gta.wiki/wiki/Jackson_Belton"
-  },
-  {
-   "title": "Jakob Markic",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -1424.0,
-    387.0
-   ],
-   "in_app": true,
-   "size": 2545,
-   "url": "https://gta.wiki/wiki/Jakob_Markic"
-  },
-  {
-   "title": "Jesus De Fuente",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2527.0,
-    -3295.0
-   ],
-   "in_app": true,
-   "size": 1895,
-   "url": "https://gta.wiki/wiki/Jesus_De_Fuente"
-  },
-  {
-   "title": "Jonah Clemmons",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -4631.0,
-    -3177.0
-   ],
-   "in_app": true,
-   "size": 2585,
-   "url": "https://gta.wiki/wiki/Jonah_Clemmons"
-  },
-  {
-   "title": "Kitty Claps",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-18",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3433,
-   "url": "https://gta.wiki/wiki/Kitty_Claps"
-  },
-  {
-   "title": "La Rulleta del Millón",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 2396,
-   "url": "https://gta.wiki/wiki/La_Rulleta_del_Mill%C3%B3n"
-  },
-  {
-   "title": "La Vaca Sabrosa",
-   "thumb": "https://gta.wiki/images/thumb/LaVacaSabrosa-GTAVI-Exterior.jpg/320px-LaVacaSabrosa-GTAVI-Exterior.jpg?2cbc6",
-   "image": "LaVacaSabrosa-GTAVI-Exterior.jpg",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice City"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 3193,
-   "url": "https://gta.wiki/wiki/La_Vaca_Sabrosa"
-  },
-  {
-   "title": "Lake Tallaloko",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3014,
-   "url": "https://gta.wiki/wiki/Lake_Tallaloko"
-  },
-  {
-   "title": "Laki Maivia",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -3839.0,
-    -4954.0
-   ],
-   "in_app": true,
-   "size": 2553,
-   "url": "https://gta.wiki/wiki/Laki_Maivia"
-  },
-  {
-   "title": "Ledford Motorcycle Workshop",
-   "thumb": "",
-   "image": "",
+   "title": "Cottonmouth Lake",
+   "thumb": "https://gta.wiki/images/thumb/CottonmouthLake-GTAVI-Overview.png/320px-CottonmouthLake-GTAVI-Overview.png?d6327",
+   "image": "CottonmouthLake-GTAVI-Overview.png",
    "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2152,
-   "url": "https://gta.wiki/wiki/Ledford_Motorcycle_Workshop"
-  },
-  {
-   "title": "Lionel Taber",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -1862.0,
-    -5337.0
-   ],
-   "in_app": true,
-   "size": 1759,
-   "url": "https://gta.wiki/wiki/Lionel_Taber"
-  },
-  {
-   "title": "Little Cuba Souvenir Store",
-   "thumb": "https://gta.wiki/images/thumb/LittleCubaSouvenirShop-GTAVI-Exterior.jpg/320px-LittleCubaSouvenirShop-GTAVI-Exterior.jpg?73e5f",
-   "image": "LittleCubaSouvenirShop-GTAVI-Exterior.jpg",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1491,
-   "url": "https://gta.wiki/wiki/Little_Cuba_Souvenir_Store"
-  },
-  {
-   "title": "Lloyd Robinson",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -534.0,
-    -698.0
-   ],
-   "in_app": true,
-   "size": 1866,
-   "url": "https://gta.wiki/wiki/Lloyd_Robinson"
-  },
-  {
-   "title": "Loose Slots",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1122,
-   "url": "https://gta.wiki/wiki/Loose_Slots"
-  },
-  {
-   "title": "Lovers Lookout",
-   "thumb": "https://gta.wiki/images/thumb/LoversLookout-GTAVI-WAiNKCuriosity.png/320px-LoversLookout-GTAVI-WAiNKCuriosity.png?89db9",
-   "image": "LoversLookout-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4990.0,
-    5962.0
-   ],
-   "in_app": true,
-   "size": 2396,
-   "url": "https://gta.wiki/wiki/Lovers_Lookout"
-  },
-  {
-   "title": "Lowballers Customs",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2536,
-   "url": "https://gta.wiki/wiki/Lowballers_Customs"
-  },
-  {
-   "title": "Marquise Bernard",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2012.0,
-    -5704.0
-   ],
-   "in_app": true,
-   "size": 1858,
-   "url": "https://gta.wiki/wiki/Marquise_Bernard"
-  },
-  {
-   "title": "Mason & Keen",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1670,
-   "url": "https://gta.wiki/wiki/Mason_%26_Keen"
-  },
-  {
-   "title": "Maximus Goldbart",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -6292.0,
-    -6371.0
-   ],
-   "in_app": true,
-   "size": 2576,
-   "url": "https://gta.wiki/wiki/Maximus_Goldbart"
-  },
-  {
-   "title": "Meerwunder",
-   "thumb": "https://gta.wiki/images/thumb/WreckOfTheMeerwunder-GTAVI-WAiNKCuriosity.png/320px-WreckOfTheMeerwunder-GTAVI-WAiNKCuriosity.png?975a4",
-   "image": "WreckOfTheMeerwunder-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-17",
-   "group": "veiculo",
-   "cats": [
-    "Vehicles in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5294.0,
-    8134.0
-   ],
-   "in_app": true,
-   "size": 2196,
-   "url": "https://gta.wiki/wiki/Meerwunder"
-  },
-  {
-   "title": "Miguel Ayala",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2808.0,
-    8017.0
-   ],
-   "in_app": true,
-   "size": 1868,
-   "url": "https://gta.wiki/wiki/Miguel_Ayala"
-  },
-  {
-   "title": "Moreau River",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Leonida",
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2667,
-   "url": "https://gta.wiki/wiki/Moreau_River"
-  },
-  {
-   "title": "Mrs. Duval",
-   "thumb": "https://gta.wiki/images/MrsDuval-GTAVI-Portrait.png?11941",
-   "image": "MrsDuval-GTAVI-Portrait.png",
-   "created": "2026-12-19",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1774,
-   "url": "https://gta.wiki/wiki/Mrs._Duval"
-  },
-  {
-   "title": "Nikkander Orlov",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -3906.0,
-    -3038.0
-   ],
-   "in_app": true,
-   "size": 2550,
-   "url": "https://gta.wiki/wiki/Nikkander_Orlov"
-  },
-  {
-   "title": "NoFlusher Homestead",
-   "thumb": "https://gta.wiki/images/thumb/NoFlusherHomestead-GTAVI-WAiNKCuriosity.png/320px-NoFlusherHomestead-GTAVI-WAiNKCuriosity.png?73b15",
-   "image": "NoFlusherHomestead-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-16",
    "group": "lugar",
    "cats": [
     "Locations in GTA VI in Mariana County"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4812.0,
-    -4241.0
-   ],
-   "in_app": true,
-   "size": 2606,
-   "url": "https://gta.wiki/wiki/NoFlusher_Homestead"
-  },
-  {
-   "title": "No Flusher Tags",
-   "thumb": "https://gta.wiki/images/thumb/NoFlusherTag-GTAVI-04.jpg/320px-NoFlusherTag-GTAVI-04.jpg?488c6",
-   "image": "NoFlusherTag-GTAVI-04.jpg",
-   "created": "2026-12-18",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 30,
-   "xy": [
-    2015.0,
-    1853.0
-   ],
-   "in_app": false,
-   "size": 5243,
-   "url": "https://gta.wiki/wiki/No_Flusher_Tags"
-  },
-  {
-   "title": "North Leonard County",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Leonard County"
-   ],
-   "new_content": true,
-   "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 2328,
-   "url": "https://gta.wiki/wiki/North_Leonard_County"
+   "size": 1415,
+   "url": "https://gta.wiki/wiki/Cottonmouth_Lake"
   },
   {
-   "title": "Peewees Scavenger Hunt",
-   "thumb": "https://gta.wiki/images/thumb/PeeweesBillboard-GTAVI-ViceDale.jpg/320px-PeeweesBillboard-GTAVI-ViceDale.jpg?ac6bb",
-   "image": "PeeweesBillboard-GTAVI-ViceDale.jpg",
-   "created": "2026-12-18",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 10,
-   "xy": [
-    -2807.0,
-    977.0
-   ],
-   "in_app": false,
-   "size": 3315,
-   "url": "https://gta.wiki/wiki/Peewees_Scavenger_Hunt"
-  },
-  {
-   "title": "Pet Cemetery",
-   "thumb": "https://gta.wiki/images/thumb/PetCemetery-GTAVI-WAiNKCuriosity.png/320px-PetCemetery-GTAVI-WAiNKCuriosity.png?be0fb",
-   "image": "PetCemetery-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -5645.0,
-    6595.0
-   ],
-   "in_app": true,
-   "size": 2077,
-   "url": "https://gta.wiki/wiki/Pet_Cemetery"
-  },
-  {
-   "title": "Pike River",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Lummox County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1515,
-   "url": "https://gta.wiki/wiki/Pike_River"
-  },
-  {
-   "title": "Poppers Convenience",
-   "thumb": "https://gta.wiki/images/thumb/PoppersConvenienceStore-GTAVI-Exterior.jpg/320px-PoppersConvenienceStore-GTAVI-Exterior.jpg?a6a2d",
-   "image": "PoppersConvenienceStore-GTAVI-Exterior.jpg",
-   "created": "2026-12-17",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1222,
-   "url": "https://gta.wiki/wiki/Poppers_Convenience"
-  },
-  {
-   "title": "Promotional Sand Vehicles",
-   "thumb": "https://gta.wiki/images/thumb/PromotionalSandVehicles-GTAVI-WAiNKCuriosity.png/320px-PromotionalSandVehicles-GTAVI-WAiNKCuriosity.png?93700",
-   "image": "PromotionalSandVehicles-GTAVI-WAiNKCuriosity.png",
+   "title": "Delgado & Sons",
+   "thumb": "https://gta.wiki/images/thumb/DelgadoandSons-GTAVI-Exterior.jpg/320px-DelgadoandSons-GTAVI-Exterior.jpg?50817",
+   "image": "DelgadoandSons-GTAVI-Exterior.jpg",
    "created": "2026-12-19",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Vice Beach"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    2016.0,
-    316.0
-   ],
-   "in_app": true,
-   "size": 1923,
-   "url": "https://gta.wiki/wiki/Promotional_Sand_Vehicles"
-  },
-  {
-   "title": "Puff Puff Pass",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
+    "Buildings in GTA VI in Vice City"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 4275,
-   "url": "https://gta.wiki/wiki/Puff_Puff_Pass"
+   "size": 1349,
+   "url": "https://gta.wiki/wiki/Delgado_%26_Sons"
   },
   {
-   "title": "Quinton Allen",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -2202.0,
-    7969.0
-   ],
-   "in_app": true,
-   "size": 2529,
-   "url": "https://gta.wiki/wiki/Quinton_Allen"
-  },
-  {
-   "title": "Randolph Topolski",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -2737.0,
-    -2596.0
-   ],
-   "in_app": true,
-   "size": 2601,
-   "url": "https://gta.wiki/wiki/Randolph_Topolski"
-  },
-  {
-   "title": "Raul Bautista's Son",
-   "thumb": "https://gta.wiki/images/thumb/RaulBautistasSon-GTAVI-Photo.png/320px-RaulBautistasSon-GTAVI-Photo.png?47348",
-   "image": "RaulBautistasSon-GTAVI-Photo.png",
+   "title": "Key Lento Candy",
+   "thumb": "https://gta.wiki/images/thumb/KeyLentoCandy-GTAVI-Overview.jpg/320px-KeyLentoCandy-GTAVI-Overview.jpg?a049f",
+   "image": "KeyLentoCandy-GTAVI-Overview.jpg",
    "created": "2026-12-19",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI",
-    "Spoilers pertaining to GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 4448,
-   "url": "https://gta.wiki/wiki/Raul_Bautista%27s_Son"
-  },
-  {
-   "title": "Read the Label",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "atividade",
-   "cats": [
-    "Gameplay in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2502,
-   "url": "https://gta.wiki/wiki/Read_the_Label"
-  },
-  {
-   "title": "Rider Butler",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -2725.0,
-    489.0
-   ],
-   "in_app": true,
-   "size": 2514,
-   "url": "https://gta.wiki/wiki/Rider_Butler"
-  },
-  {
-   "title": "Samuel Buono",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -4005.0,
-    -2416.0
-   ],
-   "in_app": true,
-   "size": 2563,
-   "url": "https://gta.wiki/wiki/Samuel_Buono"
-  },
-  {
-   "title": "Santiago Lopez",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -2391.0,
-    -5579.0
-   ],
-   "in_app": true,
-   "size": 1819,
-   "url": "https://gta.wiki/wiki/Santiago_Lopez"
-  },
-  {
-   "title": "Selkie Hole",
-   "thumb": "https://gta.wiki/images/thumb/SelkieHole-GTAVI-WAiNKCuriosity.png/320px-SelkieHole-GTAVI-WAiNKCuriosity.png?208db",
-   "image": "SelkieHole-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Kelly County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -4529.0,
-    2695.0
-   ],
-   "in_app": true,
-   "size": 2282,
-   "url": "https://gta.wiki/wiki/Selkie_Hole"
-  },
-  {
-   "title": "Si-Woo Choo",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    1701.0,
-    2576.0
-   ],
-   "in_app": true,
-   "size": 1859,
-   "url": "https://gta.wiki/wiki/Si-Woo_Choo"
-  },
-  {
-   "title": "Sione Apa",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -998.0,
-    1076.0
-   ],
-   "in_app": true,
-   "size": 2515,
-   "url": "https://gta.wiki/wiki/Sione_Apa"
-  },
-  {
-   "title": "Sky King",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-16",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1192,
-   "url": "https://gta.wiki/wiki/Sky_King"
-  },
-  {
-   "title": "Spaceship House",
-   "thumb": "https://gta.wiki/images/thumb/SpaceshipHouse-GTAVI-WAiNKCuriosity.png/320px-SpaceshipHouse-GTAVI-WAiNKCuriosity.png?f5435",
-   "image": "SpaceshipHouse-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-18",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Ambrosia"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3200.0,
-    4073.0
-   ],
-   "in_app": true,
-   "size": 2600,
-   "url": "https://gta.wiki/wiki/Spaceship_House"
-  },
-  {
-   "title": "Spirit",
-   "thumb": "https://gta.wiki/images/thumb/Spirit-GTAVI-Portrait.png/320px-Spirit-GTAVI-Portrait.png?ea518",
-   "image": "Spirit-GTAVI-Portrait.png",
-   "created": "2026-12-18",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1904,
-   "url": "https://gta.wiki/wiki/Spirit"
-  },
-  {
-   "title": "Stockyard Speedshop",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2305,
-   "url": "https://gta.wiki/wiki/Stockyard_Speedshop"
-  },
-  {
-   "title": "Terrance Ericks",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -985.0,
-    1345.0
-   ],
-   "in_app": true,
-   "size": 2572,
-   "url": "https://gta.wiki/wiki/Terrance_Ericks"
-  },
-  {
-   "title": "Terrence Jackson",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 3,
-   "xy": [
-    -1186.0,
-    7024.0
-   ],
-   "in_app": true,
-   "size": 2648,
-   "url": "https://gta.wiki/wiki/Terrence_Jackson"
-  },
-  {
-   "title": "The Cheeky Mutineer",
-   "thumb": "https://gta.wiki/images/thumb/TheCheekyMutineer-GTAVI-Overview.jpg/320px-TheCheekyMutineer-GTAVI-Overview.jpg?040c3",
-   "image": "TheCheekyMutineer-GTAVI-Overview.jpg",
-   "created": "2026-12-17",
    "group": "lugar",
    "cats": [
     "Buildings in GTA VI in the Leonida Keys"
@@ -1967,278 +105,216 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 4267,
-   "url": "https://gta.wiki/wiki/The_Cheeky_Mutineer"
+   "size": 3301,
+   "url": "https://gta.wiki/wiki/Key_Lento_Candy"
   },
   {
-   "title": "The Exorcism of Brittney Moore",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1088,
-   "url": "https://gta.wiki/wiki/The_Exorcism_of_Brittney_Moore"
-  },
-  {
-   "title": "The Key Lento",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1368,
-   "url": "https://gta.wiki/wiki/The_Key_Lento"
-  },
-  {
-   "title": "Time Jackers: Rewind",
-   "thumb": "https://gta.wiki/images/thumb/TimeJackersRewind-GTAVI-TitleScreen.png/320px-TimeJackersRewind-GTAVI-TitleScreen.png?72f5a",
-   "image": "TimeJackersRewind-GTAVI-TitleScreen.png",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1647,
-   "url": "https://gta.wiki/wiki/Time_Jackers%3A_Rewind"
-  },
-  {
-   "title": "Tomb of the She Wolf",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "midia",
-   "cats": [
-    "Media in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": false,
-   "size": 1279,
-   "url": "https://gta.wiki/wiki/Tomb_of_the_She_Wolf"
-  },
-  {
-   "title": "Two Wheel Fury Motorsport",
-   "thumb": "",
-   "image": "",
+   "title": "Mermaid Display",
+   "thumb": "https://gta.wiki/images/thumb/MermaidDisplay-GTAVI-WAiNKCuriosity.png/320px-MermaidDisplay-GTAVI-WAiNKCuriosity.png?6430b",
+   "image": "MermaidDisplay-GTAVI-WAiNKCuriosity.png",
    "created": "2026-12-19",
-   "group": "empresa",
-   "cats": [
-    "Businesses in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2433,
-   "url": "https://gta.wiki/wiki/Two_Wheel_Fury_Motorsport"
-  },
-  {
-   "title": "Tyson Brooks",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -983.0,
-    5991.0
-   ],
-   "in_app": true,
-   "size": 1811,
-   "url": "https://gta.wiki/wiki/Tyson_Brooks"
-  },
-  {
-   "title": "Unidentified Animal Pen",
-   "thumb": "https://gta.wiki/images/thumb/UnidentifiedAnimalPen-GTAVI-WAiNKCuriosity.png/320px-UnidentifiedAnimalPen-GTAVI-WAiNKCuriosity.png?68262",
-   "image": "UnidentifiedAnimalPen-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-16",
    "group": "lugar",
    "cats": [
-    "Structures in GTA VI in Mariana County"
+    "Locations in GTA VI in Vice City"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 1,
    "xy": [
-    -4902.0,
-    -2883.0
+    183.0,
+    -1642.0
    ],
    "in_app": true,
-   "size": 2024,
-   "url": "https://gta.wiki/wiki/Unidentified_Animal_Pen"
+   "size": 2131,
+   "url": "https://gta.wiki/wiki/Mermaid_Display"
   },
   {
-   "title": "Vice Auto Customs",
-   "thumb": "",
-   "image": "",
+   "title": "Nifty Threads Island Wear",
+   "thumb": "https://gta.wiki/images/thumb/NiftyThreadsIslandWear-GTAVI-Exterior.jpg/320px-NiftyThreadsIslandWear-GTAVI-Exterior.jpg?4ccd7",
+   "image": "NiftyThreadsIslandWear-GTAVI-Exterior.jpg",
    "created": "2026-12-19",
-   "group": "empresa",
+   "group": "lugar",
    "cats": [
-    "Businesses in GTA VI"
+    "Locations in GTA VI in Mariana County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 5116,
-   "url": "https://gta.wiki/wiki/Vice_Auto_Customs"
+   "size": 1505,
+   "url": "https://gta.wiki/wiki/Nifty_Threads_Island_Wear"
   },
   {
-   "title": "Victor Maravilla",
+   "title": "Peach!",
    "thumb": "",
    "image": "",
-   "created": "2026-12-17",
+   "created": "2026-12-19",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4878,
+   "url": "https://gta.wiki/wiki/Peach%21"
+  },
+  {
+   "title": "Permit Keys",
+   "thumb": "https://gta.wiki/images/thumb/PermitKeys-GTAVI-Overview.png/320px-PermitKeys-GTAVI-Overview.png?9dc59",
+   "image": "PermitKeys-GTAVI-Overview.png",
+   "created": "2026-12-19",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Mariana County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2056,
+   "url": "https://gta.wiki/wiki/Permit_Keys"
+  },
+  {
+   "title": "RX-Men",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-19",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 4389,
+   "url": "https://gta.wiki/wiki/RX-Men"
+  },
+  {
+   "title": "Rolo Cristóbal",
+   "thumb": "https://gta.wiki/images/thumb/RoloCristobal-GTAVI-Portrait.png/320px-RoloCristobal-GTAVI-Portrait.png?c7a27",
+   "image": "RoloCristobal-GTAVI-Portrait.png",
+   "created": "2026-12-19",
    "group": "personagem",
    "cats": [
     "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3361.0,
-    4143.0
-   ],
+   "map_points": 0,
+   "xy": null,
    "in_app": true,
-   "size": 1881,
-   "url": "https://gta.wiki/wiki/Victor_Maravilla"
+   "size": 3484,
+   "url": "https://gta.wiki/wiki/Rolo_Crist%C3%B3bal"
   },
   {
-   "title": "Wasteland Off-Road",
-   "thumb": "",
-   "image": "",
+   "title": "Scarlet Sun",
+   "thumb": "https://gta.wiki/images/thumb/ScarletSun-GTAVI-Portrait.png/320px-ScarletSun-GTAVI-Portrait.png?4b043",
+   "image": "ScarletSun-GTAVI-Portrait.png",
    "created": "2026-12-19",
-   "group": "empresa",
+   "group": "personagem",
    "cats": [
-    "Businesses in GTA VI"
+    "Characters in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 4578,
-   "url": "https://gta.wiki/wiki/Wasteland_Off-Road"
+   "size": 1654,
+   "url": "https://gta.wiki/wiki/Scarlet_Sun"
   },
   {
-   "title": "Wortham",
-   "thumb": "",
-   "image": "",
+   "title": "Shoeless Keys",
+   "thumb": "https://gta.wiki/images/thumb/ShoelessKeys-GTAVI-West.png/320px-ShoelessKeys-GTAVI-West.png?939d9",
+   "image": "ShoelessKeys-GTAVI-West.png",
    "created": "2026-12-19",
-   "group": "empresa",
+   "group": "lugar",
    "cats": [
-    "Businesses in GTA VI"
+    "Locations in GTA VI in Mariana County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1747,
-   "url": "https://gta.wiki/wiki/Wortham"
+   "size": 3032,
+   "url": "https://gta.wiki/wiki/Shoeless_Keys"
   },
   {
-   "title": "South West Lummox County",
+   "title": "Southpoint Airfield",
+   "thumb": "https://gta.wiki/images/thumb/SouthpointAirfield-GTAVI-Overview.png/320px-SouthpointAirfield-GTAVI-Overview.png?79816",
+   "image": "SouthpointAirfield-GTAVI-Overview.png",
+   "created": "2026-12-19",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Mariana County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3453,
+   "url": "https://gta.wiki/wiki/Southpoint_Airfield"
+  },
+  {
+   "title": "Stolen Valor 300-H",
+   "thumb": "https://gta.wiki/images/thumb/StolenValor300H-GTAVI-FrontQuarter.png/320px-StolenValor300H-GTAVI-FrontQuarter.png?72f03",
+   "image": "StolenValor300H-GTAVI-FrontQuarter.png",
+   "created": "2026-12-19",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2494,
+   "url": "https://gta.wiki/wiki/Stolen_Valor_300-H"
+  },
+  {
+   "title": "The Legends of Ratface",
    "thumb": "",
    "image": "",
+   "created": "2026-12-19",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 4766,
+   "url": "https://gta.wiki/wiki/The_Legends_of_Ratface"
+  },
+  {
+   "title": "Lento Causeway",
+   "thumb": "https://gta.wiki/images/thumb/GambitBayBridge-GTAVI-Overview.png/320px-GambitBayBridge-GTAVI-Overview.png?2d1ce",
+   "image": "GambitBayBridge-GTAVI-Overview.png",
    "created": "",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Lummox County"
+    "Structures in GTA VI in the Leonida Keys"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": false,
-   "size": 1756,
-   "url": "https://gta.wiki/wiki/South_West_Lummox_County"
-  },
-  {
-   "title": "Xavier Gomez",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    -3008.0,
-    -3243.0
-   ],
    "in_app": true,
-   "size": 1860,
-   "url": "https://gta.wiki/wiki/Xavier_Gomez"
-  },
-  {
-   "title": "Zander Paton",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    277.0,
-    5112.0
-   ],
-   "in_app": true,
-   "size": 1838,
-   "url": "https://gta.wiki/wiki/Zander_Paton"
-  },
-  {
-   "title": "Zoey",
-   "thumb": "",
-   "image": "",
-   "created": "2026-12-17",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": false,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1411,
-   "url": "https://gta.wiki/wiki/Zoey"
+   "size": 1704,
+   "url": "https://gta.wiki/wiki/Lento_Causeway"
   }
  ]
 }

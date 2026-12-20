@@ -1942,7 +1942,7 @@
 "date": "2026-11-26"
 },
 "m:rafa-s-kidnapping": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "m:fresh-evidence": {
 "video": {
@@ -3627,7 +3627,7 @@
 "date": "2026-12-03"
 },
 "w:hammer": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:heavymachinegun": {
 "tried": "2026-12-03"
@@ -3646,13 +3646,20 @@
 "tried": "2026-12-11"
 },
 "w:hoboweapon": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:huntersniper": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:huntingknife": {
-"tried": "2026-12-11"
+"video": {
+"id": "vczn8MKnjvM",
+"title": "GTA 6 How to Find Hunting Knife Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=vczn8MKnjvM"
+},
+"how": "busca",
+"date": "2026-12-20"
 },
 "w:jerrycan": {
 "video": {
@@ -3665,10 +3672,10 @@
 "date": "2026-12-11"
 },
 "w:k17": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:knife": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:laird350": {
 "video": {
@@ -3721,7 +3728,7 @@
 "date": "2026-12-03"
 },
 "w:microsubmachinegun": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:molotovcocktails": {
 "video": {
@@ -3767,10 +3774,17 @@
 "tried": "2026-12-11"
 },
 "w:poolcue": {
-"tried": "2026-12-11"
+"video": {
+"id": "twiJAwlXLOM",
+"title": "GTA 6 How to Find Pool Cue - Melee #8 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=twiJAwlXLOM"
+},
+"how": "busca",
+"date": "2026-12-20"
 },
 "w:rpg": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:golfballs": {
 "tried": "2026-12-19"
@@ -3789,7 +3803,7 @@
 "date": "2026-12-11"
 },
 "w:smokegrenades": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:sniperrifle": {
 "tried": "2026-12-11"
@@ -3815,10 +3829,17 @@
 "date": "2026-12-03"
 },
 "w:switchblade": {
-"tried": "2026-12-11"
+"video": {
+"id": "8662m4vPzD4",
+"title": "GTA 6 How to Find Switchblade - Melee #9 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=8662m4vPzD4"
+},
+"how": "busca",
+"date": "2026-12-20"
 },
 "w:torchflashlight": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:vfg1": {
 "video": {
@@ -3841,10 +3862,10 @@
 "date": "2026-12-03"
 },
 "w:w10": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:w14": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "w:wcr1": {
 "video": {
@@ -3870,7 +3891,7 @@
 "tried": "2026-12-03"
 },
 "v:5804cp": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "v:700gt": {
 "video": {
@@ -3903,7 +3924,7 @@
 "date": "2026-12-03"
 },
 "v:airboat09police": {
-"tried": "2026-12-11"
+"tried": "2026-12-20"
 },
 "v:airportbus": {
 "video": {
@@ -3946,7 +3967,7 @@
 "date": "2026-12-03"
 },
 "v:allandertaxi": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:ambulance": {
 "video": {
@@ -3959,7 +3980,7 @@
 "date": "2026-12-03"
 },
 "v:ambulancetruck": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:aphid": {
 "video": {
@@ -4032,10 +4053,10 @@
 "date": "2026-12-03"
 },
 "v:bmx": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:bagga": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:benson": {
 "video": {
@@ -4241,16 +4262,16 @@
 "date": "2026-12-04"
 },
 "w:w22": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:500": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:aml205": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:amlc2": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:bison1800": {
 "video": {
@@ -4263,7 +4284,7 @@
 "date": "2026-12-04"
 },
 "v:bison1800police": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:bison3800": {
 "video": {
@@ -4286,10 +4307,10 @@
 "date": "2026-12-04"
 },
 "v:bison900monstertruck": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:bison900police": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:blast": {
 "video": {
@@ -4302,7 +4323,7 @@
 "date": "2026-12-12"
 },
 "v:blastpolice": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:blistacompact": {
 "video": {
@@ -4315,7 +4336,7 @@
 "date": "2026-12-04"
 },
 "v:boattrailer": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:bobcat500": {
 "video": {
@@ -5525,7 +5546,7 @@
 "date": "2026-12-11"
 },
 "v:boattrailer2axle": {
-"tried": "2026-12-12"
+"tried": "2026-12-20"
 },
 "v:emancipatorstallion": {
 "video": {
@@ -6358,5 +6379,70 @@
 },
 "w:fist": {
 "tried": "2026-12-19"
+},
+"m:peach": {
+"video": {
+"id": "cFERZYM7r8w",
+"title": "GTA 6 - Peach! (Join the Cellerica Initiation) - Full Walkthrough",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=cFERZYM7r8w"
+},
+"how": "canal",
+"date": "2026-12-20"
+},
+"w:kvga12": {
+"tried": "2026-12-20"
+},
+"w:miniputter": {
+"tried": "2026-12-20"
+},
+"w:pipewrench": {
+"tried": "2026-12-20"
+},
+"w:pistol50": {
+"tried": "2026-12-20"
+},
+"w:shocker": {
+"video": {
+"id": "jshCTdE_VUo",
+"title": "GTA 6 Stun Gun Location - How to Get the Taser (Coil Shocker) Fast",
+"channel": "Taser Guy",
+"url": "https://www.youtube.com/watch?v=jshCTdE_VUo"
+},
+"how": "busca",
+"date": "2026-12-20"
+},
+"w:stickybombs": {
+"video": {
+"id": "aBTnUp7z0a0",
+"title": "How to Get FREE Sticky Bombs & Flash Grenades in GTA 6 (Easy Location Guide)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=aBTnUp7z0a0"
+},
+"how": "busca",
+"date": "2026-12-20"
+},
+"w:vf5": {
+"tried": "2026-12-20"
+},
+"w:vatra": {
+"video": {
+"id": "sYehEwFSKWU",
+"title": "GTA 6: Where to get Early Unique Uzi/Heavy SMG (Double Cross Vatra) & Easy Cash",
+"channel": "Its Shatter",
+"url": "https://www.youtube.com/watch?v=sYehEwFSKWU"
+},
+"how": "busca",
+"date": "2026-12-20"
+},
+"v:blazingmallard": {
+"video": {
+"id": "MN-VRU7occA",
+"title": "GTA 6 - Blazing Mallard - Standout Vehicle Location (Hot Rods 1/10)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=MN-VRU7occA"
+},
+"how": "busca",
+"date": "2026-12-20"
 }
 }
