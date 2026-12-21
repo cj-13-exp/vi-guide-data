@@ -1,155 +1,49 @@
 {
- "ts": "2026-12-20T11:40:26Z",
- "since": "2026-12-19T11:30:38Z",
+ "ts": "2026-12-21T14:10:05Z",
+ "since": "2026-12-20T11:40:26Z",
  "pages": [
   {
-   "title": "Bianca Celestino",
+   "title": "American Gunner",
    "thumb": "",
    "image": "",
-   "created": "2026-12-19",
-   "group": "personagem",
+   "created": "2026-12-21",
+   "group": "empresa",
    "cats": [
-    "Characters in GTA VI"
+    "Businesses in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
-   "in_app": true,
-   "size": 3083,
-   "url": "https://gta.wiki/wiki/Bianca_Celestino"
+   "in_app": false,
+   "size": 793,
+   "url": "https://gta.wiki/wiki/American_Gunner"
   },
   {
-   "title": "Big Entrance",
-   "thumb": "https://gta.wiki/images/thumb/BigEntrance-GTAVI-WAiNKCuriosity.png/320px-BigEntrance-GTAVI-WAiNKCuriosity.png?33e7d",
-   "image": "BigEntrance-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-19",
+   "title": "Buckskin Swamp Totem",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-BuckskinSwampTotem.jpg/320px-WAiNKScan-GTAVI-BuckskinSwampTotem.jpg?7c222",
+   "image": "WAiNKScan-GTAVI-BuckskinSwampTotem.jpg",
+   "created": "2026-12-21",
    "group": "lugar",
    "cats": [
-    "Locations in GTA VI in Vice Beach"
+    "Structures in GTA VI in Kelly County"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 1,
    "xy": [
-    1866.0,
-    -1345.0
+    -4145.0,
+    1163.0
    ],
    "in_app": true,
-   "size": 2467,
-   "url": "https://gta.wiki/wiki/Big_Entrance"
+   "size": 2520,
+   "url": "https://gta.wiki/wiki/Buckskin_Swamp_Totem"
   },
   {
-   "title": "Blazing Mallard",
-   "thumb": "https://gta.wiki/images/thumb/BlazingMallard-GTAVI-FrontQuarter.png/320px-BlazingMallard-GTAVI-FrontQuarter.png?dff21",
-   "image": "BlazingMallard-GTAVI-FrontQuarter.png",
-   "created": "2026-12-19",
-   "group": "veiculo",
-   "cats": [
-    "Returning content in GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2515,
-   "url": "https://gta.wiki/wiki/Blazing_Mallard"
-  },
-  {
-   "title": "Cottonmouth Lake",
-   "thumb": "https://gta.wiki/images/thumb/CottonmouthLake-GTAVI-Overview.png/320px-CottonmouthLake-GTAVI-Overview.png?d6327",
-   "image": "CottonmouthLake-GTAVI-Overview.png",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1415,
-   "url": "https://gta.wiki/wiki/Cottonmouth_Lake"
-  },
-  {
-   "title": "Delgado & Sons",
-   "thumb": "https://gta.wiki/images/thumb/DelgadoandSons-GTAVI-Exterior.jpg/320px-DelgadoandSons-GTAVI-Exterior.jpg?50817",
-   "image": "DelgadoandSons-GTAVI-Exterior.jpg",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1349,
-   "url": "https://gta.wiki/wiki/Delgado_%26_Sons"
-  },
-  {
-   "title": "Key Lento Candy",
-   "thumb": "https://gta.wiki/images/thumb/KeyLentoCandy-GTAVI-Overview.jpg/320px-KeyLentoCandy-GTAVI-Overview.jpg?a049f",
-   "image": "KeyLentoCandy-GTAVI-Overview.jpg",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Buildings in GTA VI in the Leonida Keys"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3301,
-   "url": "https://gta.wiki/wiki/Key_Lento_Candy"
-  },
-  {
-   "title": "Mermaid Display",
-   "thumb": "https://gta.wiki/images/thumb/MermaidDisplay-GTAVI-WAiNKCuriosity.png/320px-MermaidDisplay-GTAVI-WAiNKCuriosity.png?6430b",
-   "image": "MermaidDisplay-GTAVI-WAiNKCuriosity.png",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Vice City"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 1,
-   "xy": [
-    183.0,
-    -1642.0
-   ],
-   "in_app": true,
-   "size": 2131,
-   "url": "https://gta.wiki/wiki/Mermaid_Display"
-  },
-  {
-   "title": "Nifty Threads Island Wear",
-   "thumb": "https://gta.wiki/images/thumb/NiftyThreadsIslandWear-GTAVI-Exterior.jpg/320px-NiftyThreadsIslandWear-GTAVI-Exterior.jpg?4ccd7",
-   "image": "NiftyThreadsIslandWear-GTAVI-Exterior.jpg",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1505,
-   "url": "https://gta.wiki/wiki/Nifty_Threads_Island_Wear"
-  },
-  {
-   "title": "Peach!",
+   "title": "Bumper to Bumper",
    "thumb": "",
    "image": "",
-   "created": "2026-12-19",
+   "created": "2026-12-20",
    "group": "atividade",
    "cats": [
     "Gameplay in GTA VI"
@@ -159,162 +53,454 @@
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 4878,
-   "url": "https://gta.wiki/wiki/Peach%21"
+   "size": 2658,
+   "url": "https://gta.wiki/wiki/Bumper_to_Bumper"
   },
   {
-   "title": "Permit Keys",
-   "thumb": "https://gta.wiki/images/thumb/PermitKeys-GTAVI-Overview.png/320px-PermitKeys-GTAVI-Overview.png?9dc59",
-   "image": "PermitKeys-GTAVI-Overview.png",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2056,
-   "url": "https://gta.wiki/wiki/Permit_Keys"
-  },
-  {
-   "title": "RX-Men",
+   "title": "COUNT Magazine",
    "thumb": "",
    "image": "",
-   "created": "2026-12-19",
-   "group": "midia",
+   "created": "2026-12-21",
+   "group": "empresa",
    "cats": [
-    "Media in GTA VI"
+    "Businesses in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": false,
-   "size": 4389,
-   "url": "https://gta.wiki/wiki/RX-Men"
+   "size": 788,
+   "url": "https://gta.wiki/wiki/COUNT_Magazine"
   },
   {
-   "title": "Rolo Cristóbal",
-   "thumb": "https://gta.wiki/images/thumb/RoloCristobal-GTAVI-Portrait.png/320px-RoloCristobal-GTAVI-Portrait.png?c7a27",
-   "image": "RoloCristobal-GTAVI-Portrait.png",
-   "created": "2026-12-19",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3484,
-   "url": "https://gta.wiki/wiki/Rolo_Crist%C3%B3bal"
-  },
-  {
-   "title": "Scarlet Sun",
-   "thumb": "https://gta.wiki/images/thumb/ScarletSun-GTAVI-Portrait.png/320px-ScarletSun-GTAVI-Portrait.png?4b043",
-   "image": "ScarletSun-GTAVI-Portrait.png",
-   "created": "2026-12-19",
-   "group": "personagem",
-   "cats": [
-    "Characters in GTA VI"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 1654,
-   "url": "https://gta.wiki/wiki/Scarlet_Sun"
-  },
-  {
-   "title": "Shoeless Keys",
-   "thumb": "https://gta.wiki/images/thumb/ShoelessKeys-GTAVI-West.png/320px-ShoelessKeys-GTAVI-West.png?939d9",
-   "image": "ShoelessKeys-GTAVI-West.png",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3032,
-   "url": "https://gta.wiki/wiki/Shoeless_Keys"
-  },
-  {
-   "title": "Southpoint Airfield",
-   "thumb": "https://gta.wiki/images/thumb/SouthpointAirfield-GTAVI-Overview.png/320px-SouthpointAirfield-GTAVI-Overview.png?79816",
-   "image": "SouthpointAirfield-GTAVI-Overview.png",
-   "created": "2026-12-19",
-   "group": "lugar",
-   "cats": [
-    "Locations in GTA VI in Mariana County"
-   ],
-   "new_content": true,
-   "returning": false,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 3453,
-   "url": "https://gta.wiki/wiki/Southpoint_Airfield"
-  },
-  {
-   "title": "Stolen Valor 300-H",
-   "thumb": "https://gta.wiki/images/thumb/StolenValor300H-GTAVI-FrontQuarter.png/320px-StolenValor300H-GTAVI-FrontQuarter.png?72f03",
-   "image": "StolenValor300H-GTAVI-FrontQuarter.png",
-   "created": "2026-12-19",
-   "group": "veiculo",
-   "cats": [
-    "Returning content in GTA VI",
-    "Vehicles in GTA VI"
-   ],
-   "new_content": false,
-   "returning": true,
-   "map_points": 0,
-   "xy": null,
-   "in_app": true,
-   "size": 2494,
-   "url": "https://gta.wiki/wiki/Stolen_Valor_300-H"
-  },
-  {
-   "title": "The Legends of Ratface",
+   "title": "Carcer City Scrappers",
    "thumb": "",
    "image": "",
-   "created": "2026-12-19",
-   "group": "midia",
+   "created": "2026-12-20",
+   "group": "organizacao",
    "cats": [
-    "Media in GTA VI"
+    "Organizations in GTA VI"
    ],
    "new_content": true,
    "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 4766,
-   "url": "https://gta.wiki/wiki/The_Legends_of_Ratface"
+   "size": 931,
+   "url": "https://gta.wiki/wiki/Carcer_City_Scrappers"
   },
   {
-   "title": "Lento Causeway",
-   "thumb": "https://gta.wiki/images/thumb/GambitBayBridge-GTAVI-Overview.png/320px-GambitBayBridge-GTAVI-Overview.png?2d1ce",
-   "image": "GambitBayBridge-GTAVI-Overview.png",
-   "created": "",
+   "title": "Chariot to Valhalla",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-ChariotToValhalla.jpg/320px-WAiNKScan-GTAVI-ChariotToValhalla.jpg?3d9ea",
+   "image": "WAiNKScan-GTAVI-ChariotToValhalla.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in Kelly County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -4839.0,
+    7055.0
+   ],
+   "in_app": true,
+   "size": 2228,
+   "url": "https://gta.wiki/wiki/Chariot_to_Valhalla"
+  },
+  {
+   "title": "Colossus",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-Colossus.jpg/320px-WAiNKScan-GTAVI-Colossus.jpg?580bd",
+   "image": "WAiNKScan-GTAVI-Colossus.jpg",
+   "created": "2026-12-20",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in Vice City"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1158.0,
+    -1920.0
+   ],
+   "in_app": true,
+   "size": 2184,
+   "url": "https://gta.wiki/wiki/Colossus"
+  },
+  {
+   "title": "Cynic",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-21",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 751,
+   "url": "https://gta.wiki/wiki/Cynic"
+  },
+  {
+   "title": "Grassrivers Visitor Center Statue",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-GrassriversVisitorCenterStatue.jpg/320px-WAiNKScan-GTAVI-GrassriversVisitorCenterStatue.jpg?97727",
+   "image": "WAiNKScan-GTAVI-GrassriversVisitorCenterStatue.jpg",
+   "created": "2026-12-20",
    "group": "lugar",
    "cats": [
     "Structures in GTA VI in the Leonida Keys"
    ],
    "new_content": true,
    "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2701.0,
+    -4723.0
+   ],
+   "in_app": true,
+   "size": 2762,
+   "url": "https://gta.wiki/wiki/Grassrivers_Visitor_Center_Statue"
+  },
+  {
+   "title": "Hamlet Thrift",
+   "thumb": "https://gta.wiki/images/thumb/HamletThrift-GTAVI-Exterior.jpg/320px-HamletThrift-GTAVI-Exterior.jpg?ffff0",
+   "image": "HamletThrift-GTAVI-Exterior.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Hamlet"
+   ],
+   "new_content": true,
+   "returning": false,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 1704,
-   "url": "https://gta.wiki/wiki/Lento_Causeway"
+   "size": 1486,
+   "url": "https://gta.wiki/wiki/Hamlet_Thrift"
+  },
+  {
+   "title": "Join a Street Race",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-20",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2118,
+   "url": "https://gta.wiki/wiki/Join_a_Street_Race"
+  },
+  {
+   "title": "Jordy",
+   "thumb": "https://gta.wiki/images/thumb/Jordy-GTAVI-Portrait.png/320px-Jordy-GTAVI-Portrait.png?f621c",
+   "image": "Jordy-GTAVI-Portrait.png",
+   "created": "2026-12-20",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2561,
+   "url": "https://gta.wiki/wiki/Jordy"
+  },
+  {
+   "title": "Las Venturas Half Dollars",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-20",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1153,
+   "url": "https://gta.wiki/wiki/Las_Venturas_Half_Dollars"
+  },
+  {
+   "title": "Leroy's",
+   "thumb": "https://gta.wiki/images/thumb/Leroys-GTAVI-Overview.jpg/320px-Leroys-GTAVI-Overview.jpg?d08b2",
+   "image": "Leroys-GTAVI-Overview.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Mariana County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1508,
+   "url": "https://gta.wiki/wiki/Leroy%27s"
+  },
+  {
+   "title": "Lost Mines Souvenirs",
+   "thumb": "https://gta.wiki/images/thumb/LostMinesSouvenirs-GTAVI-Exterior.jpg/320px-LostMinesSouvenirs-GTAVI-Exterior.jpg?b27bb",
+   "image": "LostMinesSouvenirs-GTAVI-Exterior.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in the Grassrivers"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1373,
+   "url": "https://gta.wiki/wiki/Lost_Mines_Souvenirs"
+  },
+  {
+   "title": "Monument of Leonida",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-MonumentOfLeonida.jpg/320px-WAiNKScan-GTAVI-MonumentOfLeonida.jpg?4db5b",
+   "image": "WAiNKScan-GTAVI-MonumentOfLeonida.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in Kelly County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -5926.0,
+    3592.0
+   ],
+   "in_app": true,
+   "size": 2732,
+   "url": "https://gta.wiki/wiki/Monument_of_Leonida"
+  },
+  {
+   "title": "Monument of Leonidan Supremacy",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-MonumentOfLeonidanSupremacy.jpg/320px-WAiNKScan-GTAVI-MonumentOfLeonidanSupremacy.jpg?8f976",
+   "image": "WAiNKScan-GTAVI-MonumentOfLeonidanSupremacy.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in Kelly County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -5871.0,
+    5543.0
+   ],
+   "in_app": true,
+   "size": 2929,
+   "url": "https://gta.wiki/wiki/Monument_of_Leonidan_Supremacy"
+  },
+  {
+   "title": "Raph",
+   "thumb": "https://gta.wiki/images/thumb/Raph-GTAVI-Portrait.png/320px-Raph-GTAVI-Portrait.png?ce86b",
+   "image": "Raph-GTAVI-Portrait.png",
+   "created": "2026-12-20",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2481,
+   "url": "https://gta.wiki/wiki/Raph"
+  },
+  {
+   "title": "Shayna",
+   "thumb": "https://gta.wiki/images/thumb/Shayna-GTAVI-Portrait.png/320px-Shayna-GTAVI-Portrait.png?2084b",
+   "image": "Shayna-GTAVI-Portrait.png",
+   "created": "2026-12-20",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2940,
+   "url": "https://gta.wiki/wiki/Shayna"
+  },
+  {
+   "title": "Stanley Kowalski",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-21",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1547,
+   "url": "https://gta.wiki/wiki/Stanley_Kowalski"
+  },
+  {
+   "title": "TMI",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-21",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1189,
+   "url": "https://gta.wiki/wiki/TMI"
+  },
+  {
+   "title": "TV Today",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-21",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 755,
+   "url": "https://gta.wiki/wiki/TV_Today"
+  },
+  {
+   "title": "Telegraphe",
+   "thumb": "https://gta.wiki/images/thumb/Telegraphe-GTAVI-Exterior.jpg/320px-Telegraphe-GTAVI-Exterior.jpg?baf6b",
+   "image": "Telegraphe-GTAVI-Exterior.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Vice City"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1280,
+   "url": "https://gta.wiki/wiki/Telegraphe"
+  },
+  {
+   "title": "The Hedge",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-21",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 772,
+   "url": "https://gta.wiki/wiki/The_Hedge"
+  },
+  {
+   "title": "The Leonida Journal",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-21",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 821,
+   "url": "https://gta.wiki/wiki/The_Leonida_Journal"
+  },
+  {
+   "title": "Thrillbilly Mascot",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-ThrillbillyMascot.jpg/320px-WAiNKScan-GTAVI-ThrillbillyMascot.jpg?4b955",
+   "image": "WAiNKScan-GTAVI-ThrillbillyMascot.jpg",
+   "created": "2026-12-21",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in Kelly County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -4838.0,
+    4356.0
+   ],
+   "in_app": true,
+   "size": 2024,
+   "url": "https://gta.wiki/wiki/Thrillbilly_Mascot"
+  },
+  {
+   "title": "Triangler Sculpture",
+   "thumb": "https://gta.wiki/images/thumb/WAiNKScan-GTAVI-TrianglerSculpture.jpg/320px-WAiNKScan-GTAVI-TrianglerSculpture.jpg?e534e",
+   "image": "WAiNKScan-GTAVI-TrianglerSculpture.jpg",
+   "created": "2026-12-20",
+   "group": "lugar",
+   "cats": [
+    "Structures in GTA VI in the Leonida Keys"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1459.0,
+    -4691.0
+   ],
+   "in_app": true,
+   "size": 2013,
+   "url": "https://gta.wiki/wiki/Triangler_Sculpture"
+  },
+  {
+   "title": "Vice City Horn",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-21",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 874,
+   "url": "https://gta.wiki/wiki/Vice_City_Horn"
   }
  ]
 }

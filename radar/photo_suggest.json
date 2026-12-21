@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20",
+ "ts": "2026-12-21",
  "items": [
   {
    "kind": "weapons",
@@ -9,30 +9,30 @@
    "has": 0,
    "cands": [
     {
-     "file": "FRA-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
-     "url": "https://gta.wiki/images/FRA-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?ec9c4",
-     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png/320px-FRA-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?ec9c4",
+     "file": "FRA-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
+     "url": "https://gta.wiki/images/FRA-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?b78ce",
+     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png/320px-FRA-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?b78ce",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "FRA-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/FRA-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?f6c4d",
-     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Muzzle-AftermathSuppressor-Fitted.png/320px-FRA-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?f6c4d",
+     "file": "FRA-GTAVI-Muzzle-LABCompensator-Fitted.png",
+     "url": "https://gta.wiki/images/FRA-GTAVI-Muzzle-LABCompensator-Fitted.png?f6c4d",
+     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Muzzle-LABCompensator-Fitted.png/320px-FRA-GTAVI-Muzzle-LABCompensator-Fitted.png?f6c4d",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Muzzle-LABCompensator-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "FRA-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png",
-     "url": "https://gta.wiki/images/FRA-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png?f6c4d",
-     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png/320px-FRA-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png?f6c4d",
+     "file": "FRA-GTAVI-Optic-BrighthourHolo-Fitted.png",
+     "url": "https://gta.wiki/images/FRA-GTAVI-Optic-BrighthourHolo-Fitted.png?b78ce",
+     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Optic-BrighthourHolo-Fitted.png/320px-FRA-GTAVI-Optic-BrighthourHolo-Fitted.png?b78ce",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Optic-BrighthourHolo-Fitted.png",
      "score": 96.0
     }
    ],
@@ -46,32 +46,59 @@
    "has": 0,
    "cands": [
     {
-     "file": "PoliceRhode-GTAVI-FrontQuarter-CPD.jpg",
-     "url": "https://gta.wiki/images/PoliceRhode-GTAVI-FrontQuarter-CPD.jpg?c8e8f",
-     "thumb": "https://gta.wiki/images/thumb/PoliceRhode-GTAVI-FrontQuarter-CPD.jpg/320px-PoliceRhode-GTAVI-FrontQuarter-CPD.jpg?c8e8f",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:PoliceRhode-GTAVI-FrontQuarter-CPD.jpg",
-     "score": 142.0
+     "file": "CapriPoliceDepartment-GTAVI-Seal.png",
+     "url": "https://gta.wiki/images/CapriPoliceDepartment-GTAVI-Seal.png?c35c2",
+     "thumb": "https://gta.wiki/images/thumb/CapriPoliceDepartment-GTAVI-Seal.png/320px-CapriPoliceDepartment-GTAVI-Seal.png?c35c2",
+     "w": 1024,
+     "h": 1024,
+     "page": "https://gta.wiki/wiki/File:CapriPoliceDepartment-GTAVI-Seal.png",
+     "score": 51.2
+    },
+    {
+     "file": "CapriPoliceDepartment-GTAVI-BuildingSign.png",
+     "url": "https://gta.wiki/images/CapriPoliceDepartment-GTAVI-BuildingSign.png?74f54",
+     "thumb": "https://gta.wiki/images/thumb/CapriPoliceDepartment-GTAVI-BuildingSign.png/320px-CapriPoliceDepartment-GTAVI-BuildingSign.png?74f54",
+     "w": 800,
+     "h": 800,
+     "page": "https://gta.wiki/wiki/File:CapriPoliceDepartment-GTAVI-BuildingSign.png",
+     "score": 40.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "vehicles",
-   "key": "v:Airtug",
-   "title": "Airtug",
-   "name": "Airtug",
+   "kind": "orgs",
+   "key": "o:Cellerica",
+   "title": "Cellerica",
+   "name": "Cellerica",
    "has": 0,
    "cands": [
     {
-     "file": "Airtug-GTAVI-DollySmall-Towing.png",
-     "url": "https://gta.wiki/images/Airtug-GTAVI-DollySmall-Towing.png?1d139",
-     "thumb": "https://gta.wiki/images/thumb/Airtug-GTAVI-DollySmall-Towing.png/320px-Airtug-GTAVI-DollySmall-Towing.png?1d139",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Airtug-GTAVI-DollySmall-Towing.png",
+     "file": "Cellerica-GTAVI-DoNotBeALostCause.png",
+     "url": "https://gta.wiki/images/Cellerica-GTAVI-DoNotBeALostCause.png?1aef3",
+     "thumb": "https://gta.wiki/images/thumb/Cellerica-GTAVI-DoNotBeALostCause.png/320px-Cellerica-GTAVI-DoNotBeALostCause.png?1aef3",
+     "w": 2048,
+     "h": 1024,
+     "page": "https://gta.wiki/wiki/File:Cellerica-GTAVI-DoNotBeALostCause.png",
      "score": 100.0
+    },
+    {
+     "file": "Cellerica-GTAVI-PillarReblaGTS.png",
+     "url": "https://gta.wiki/images/Cellerica-GTAVI-PillarReblaGTS.png?973e1",
+     "thumb": "https://gta.wiki/images/thumb/Cellerica-GTAVI-PillarReblaGTS.png/320px-Cellerica-GTAVI-PillarReblaGTS.png?973e1",
+     "w": 2048,
+     "h": 1024,
+     "page": "https://gta.wiki/wiki/File:Cellerica-GTAVI-PillarReblaGTS.png",
+     "score": 100.0
+    },
+    {
+     "file": "Cellerica-GTAVI-DreamHouse.png",
+     "url": "https://gta.wiki/images/Cellerica-GTAVI-DreamHouse.png?1aef3",
+     "thumb": "https://gta.wiki/images/thumb/Cellerica-GTAVI-DreamHouse.png/320px-Cellerica-GTAVI-DreamHouse.png?1aef3",
+     "w": 1024,
+     "h": 1024,
+     "page": "https://gta.wiki/wiki/File:Cellerica-GTAVI-DreamHouse.png",
+     "score": 51.2
     }
    ],
    "asked": false
@@ -84,124 +111,31 @@
    "has": 0,
    "cands": [
     {
-     "file": "Hind-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
-     "url": "https://gta.wiki/images/Hind-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?a2e7b",
-     "thumb": "https://gta.wiki/images/thumb/Hind-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png/320px-Hind-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?a2e7b",
+     "file": "Hind-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "url": "https://gta.wiki/images/Hind-GTAVI-Optic-StiffTipMicro-Fitted.png?bd728",
+     "thumb": "https://gta.wiki/images/thumb/Hind-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-Hind-GTAVI-Optic-StiffTipMicro-Fitted.png?bd728",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Hind-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Hind-GTAVI-Optic-StiffTipMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Hind-GTAVI-Optic-FlexorMicro-Fitted.png",
-     "url": "https://gta.wiki/images/Hind-GTAVI-Optic-FlexorMicro-Fitted.png?fc77f",
-     "thumb": "https://gta.wiki/images/thumb/Hind-GTAVI-Optic-FlexorMicro-Fitted.png/320px-Hind-GTAVI-Optic-FlexorMicro-Fitted.png?fc77f",
+     "file": "Hind-GTAVI-Optic-StiffTipRanger-Fitted.png",
+     "url": "https://gta.wiki/images/Hind-GTAVI-Optic-StiffTipRanger-Fitted.png?a2e7b",
+     "thumb": "https://gta.wiki/images/thumb/Hind-GTAVI-Optic-StiffTipRanger-Fitted.png/320px-Hind-GTAVI-Optic-StiffTipRanger-Fitted.png?a2e7b",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Hind-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Hind-GTAVI-Optic-StiffTipRanger-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Hind-GTAVI-Optic-FlexorRedDot-Fitted.png",
-     "url": "https://gta.wiki/images/Hind-GTAVI-Optic-FlexorRedDot-Fitted.png?0ef7f",
-     "thumb": "https://gta.wiki/images/thumb/Hind-GTAVI-Optic-FlexorRedDot-Fitted.png/320px-Hind-GTAVI-Optic-FlexorRedDot-Fitted.png?0ef7f",
+     "file": "Hind-GTAVI-Optic-StiffTipRedDot-Fitted.png",
+     "url": "https://gta.wiki/images/Hind-GTAVI-Optic-StiffTipRedDot-Fitted.png?421a4",
+     "thumb": "https://gta.wiki/images/thumb/Hind-GTAVI-Optic-StiffTipRedDot-Fitted.png/320px-Hind-GTAVI-Optic-StiffTipRedDot-Fitted.png?421a4",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Hind-GTAVI-Optic-FlexorRedDot-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Hind-GTAVI-Optic-StiffTipRedDot-Fitted.png",
      "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "orgs",
-   "key": "o:Fuerzas Armadas Populares",
-   "title": "Fuerzas Armadas Populares",
-   "name": "Fuerzas Armadas Populares",
-   "has": 0,
-   "cands": [
-    {
-     "file": "FuerzasArmadasPopulares-GTAVI-Disguised.png",
-     "url": "https://gta.wiki/images/FuerzasArmadasPopulares-GTAVI-Disguised.png?587fb",
-     "thumb": "https://gta.wiki/images/thumb/FuerzasArmadasPopulares-GTAVI-Disguised.png/320px-FuerzasArmadasPopulares-GTAVI-Disguised.png?587fb",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:FuerzasArmadasPopulares-GTAVI-Disguised.png",
-     "score": 100.0
-    },
-    {
-     "file": "FuerzasArmadasPopulares-GTAVI-LureCorpse.png",
-     "url": "https://gta.wiki/images/FuerzasArmadasPopulares-GTAVI-LureCorpse.png?587fb",
-     "thumb": "https://gta.wiki/images/thumb/FuerzasArmadasPopulares-GTAVI-LureCorpse.png/320px-FuerzasArmadasPopulares-GTAVI-LureCorpse.png?587fb",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:FuerzasArmadasPopulares-GTAVI-LureCorpse.png",
-     "score": 100.0
-    },
-    {
-     "file": "FuerzasArmadasPopulares-GTAVI-LureCorpseExplosion.png",
-     "url": "https://gta.wiki/images/FuerzasArmadasPopulares-GTAVI-LureCorpseExplosion.png?587fb",
-     "thumb": "https://gta.wiki/images/thumb/FuerzasArmadasPopulares-GTAVI-LureCorpseExplosion.png/320px-FuerzasArmadasPopulares-GTAVI-LureCorpseExplosion.png?587fb",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:FuerzasArmadasPopulares-GTAVI-LureCorpseExplosion.png",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "orgs",
-   "key": "o:Kelly County Sheriff's Office",
-   "title": "Kelly County Sheriff's Office",
-   "name": "Kelly County Sheriff's Office",
-   "has": 0,
-   "cands": [
-    {
-     "file": "Garda-GTAVI-FrontQuarter-KCSO.jpg",
-     "url": "https://gta.wiki/images/Garda-GTAVI-FrontQuarter-KCSO.jpg?cf78d",
-     "thumb": "https://gta.wiki/images/thumb/Garda-GTAVI-FrontQuarter-KCSO.jpg/320px-Garda-GTAVI-FrontQuarter-KCSO.jpg?cf78d",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Garda-GTAVI-FrontQuarter-KCSO.jpg",
-     "score": 142.0
-    },
-    {
-     "file": "PoliceMaverick-GTAVI-FrontQuarter-KCSO.jpg",
-     "url": "https://gta.wiki/images/PoliceMaverick-GTAVI-FrontQuarter-KCSO.jpg?2e72f",
-     "thumb": "https://gta.wiki/images/thumb/PoliceMaverick-GTAVI-FrontQuarter-KCSO.jpg/320px-PoliceMaverick-GTAVI-FrontQuarter-KCSO.jpg?2e72f",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:PoliceMaverick-GTAVI-FrontQuarter-KCSO.jpg",
-     "score": 142.0
-    },
-    {
-     "file": "PoliceRhode-GTAVI-FrontQuarter-KCSO.jpg",
-     "url": "https://gta.wiki/images/PoliceRhode-GTAVI-FrontQuarter-KCSO.jpg?e1e7a",
-     "thumb": "https://gta.wiki/images/thumb/PoliceRhode-GTAVI-FrontQuarter-KCSO.jpg/320px-PoliceRhode-GTAVI-FrontQuarter-KCSO.jpg?e1e7a",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:PoliceRhode-GTAVI-FrontQuarter-KCSO.jpg",
-     "score": 142.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "orgs",
-   "key": "o:Leonard County Sheriff's Office",
-   "title": "Leonard County Sheriff's Office",
-   "name": "Leonard County Sheriff's Office",
-   "has": 0,
-   "cands": [
-    {
-     "file": "Garda-GTAVI-FrontQuarter-LCSO.jpg",
-     "url": "https://gta.wiki/images/Garda-GTAVI-FrontQuarter-LCSO.jpg?3d534",
-     "thumb": "https://gta.wiki/images/thumb/Garda-GTAVI-FrontQuarter-LCSO.jpg/320px-Garda-GTAVI-FrontQuarter-LCSO.jpg?3d534",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Garda-GTAVI-FrontQuarter-LCSO.jpg",
-     "score": 142.0
     }
    ],
    "asked": false
@@ -214,59 +148,31 @@
    "has": 0,
    "cands": [
     {
-     "file": "1922-GTAVI-Optic-StiffTipMicro-Fitted.png",
-     "url": "https://gta.wiki/images/1922-GTAVI-Optic-StiffTipMicro-Fitted.png?bcb87",
-     "thumb": "https://gta.wiki/images/thumb/1922-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-1922-GTAVI-Optic-StiffTipMicro-Fitted.png?bcb87",
+     "file": "1922-GTAVI-Slide-Modern.png",
+     "url": "https://gta.wiki/images/1922-GTAVI-Slide-Modern.png?bcb87",
+     "thumb": "https://gta.wiki/images/thumb/1922-GTAVI-Slide-Modern.png/320px-1922-GTAVI-Slide-Modern.png?bcb87",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:1922-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:1922-GTAVI-Slide-Modern.png",
      "score": 96.0
     },
     {
-     "file": "1922-GTAVI-Optic-StiffTipMicro.png",
-     "url": "https://gta.wiki/images/1922-GTAVI-Optic-StiffTipMicro.png?230ff",
-     "thumb": "https://gta.wiki/images/thumb/1922-GTAVI-Optic-StiffTipMicro.png/320px-1922-GTAVI-Optic-StiffTipMicro.png?230ff",
+     "file": "1922-GTAVI-Trigger-Competition-Fitted.png",
+     "url": "https://gta.wiki/images/1922-GTAVI-Trigger-Competition-Fitted.png?bcb87",
+     "thumb": "https://gta.wiki/images/thumb/1922-GTAVI-Trigger-Competition-Fitted.png/320px-1922-GTAVI-Trigger-Competition-Fitted.png?bcb87",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:1922-GTAVI-Optic-StiffTipMicro.png",
+     "page": "https://gta.wiki/wiki/File:1922-GTAVI-Trigger-Competition-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "1922-GTAVI-Slide-Modern-Fitted.png",
-     "url": "https://gta.wiki/images/1922-GTAVI-Slide-Modern-Fitted.png?230ff",
-     "thumb": "https://gta.wiki/images/thumb/1922-GTAVI-Slide-Modern-Fitted.png/320px-1922-GTAVI-Slide-Modern-Fitted.png?230ff",
+     "file": "1922-GTAVI-Trigger-Competition.png",
+     "url": "https://gta.wiki/images/1922-GTAVI-Trigger-Competition.png?230ff",
+     "thumb": "https://gta.wiki/images/thumb/1922-GTAVI-Trigger-Competition.png/320px-1922-GTAVI-Trigger-Competition.png?230ff",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:1922-GTAVI-Slide-Modern-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:1922-GTAVI-Trigger-Competition.png",
      "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "orgs",
-   "key": "o:Lummox County Sheriff's Office",
-   "title": "Lummox County Sheriff's Office",
-   "name": "Lummox County Sheriff's Office",
-   "has": 0,
-   "cands": [
-    {
-     "file": "Garda-GTAVI-FrontQuarter-LSO.jpg",
-     "url": "https://gta.wiki/images/Garda-GTAVI-FrontQuarter-LSO.jpg?cf2e9",
-     "thumb": "https://gta.wiki/images/thumb/Garda-GTAVI-FrontQuarter-LSO.jpg/320px-Garda-GTAVI-FrontQuarter-LSO.jpg?cf2e9",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Garda-GTAVI-FrontQuarter-LSO.jpg",
-     "score": 142.0
-    },
-    {
-     "file": "PoliceMaverick-GTAVI-FrontQuarter-LSO.jpg",
-     "url": "https://gta.wiki/images/PoliceMaverick-GTAVI-FrontQuarter-LSO.jpg?65659",
-     "thumb": "https://gta.wiki/images/thumb/PoliceMaverick-GTAVI-FrontQuarter-LSO.jpg/320px-PoliceMaverick-GTAVI-FrontQuarter-LSO.jpg?65659",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:PoliceMaverick-GTAVI-FrontQuarter-LSO.jpg",
-     "score": 142.0
     }
    ],
    "asked": false
@@ -279,97 +185,69 @@
    "has": 0,
    "cands": [
     {
-     "file": "ArmedPoliceValkyrie-GTAVI-FrontQuarter-NOOSE.jpg",
-     "url": "https://gta.wiki/images/ArmedPoliceValkyrie-GTAVI-FrontQuarter-NOOSE.jpg?fbd87",
-     "thumb": "https://gta.wiki/images/thumb/ArmedPoliceValkyrie-GTAVI-FrontQuarter-NOOSE.jpg/320px-ArmedPoliceValkyrie-GTAVI-FrontQuarter-NOOSE.jpg?fbd87",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:ArmedPoliceValkyrie-GTAVI-FrontQuarter-NOOSE.jpg",
-     "score": 142.0
+     "file": "NOOSE-STF-GTAVI-5-.jpeg",
+     "url": "https://gta.wiki/images/NOOSE-STF-GTAVI-5-.jpeg?6d7cf",
+     "thumb": "https://gta.wiki/images/thumb/NOOSE-STF-GTAVI-5-.jpeg/320px-NOOSE-STF-GTAVI-5-.jpeg?6d7cf",
+     "w": 2048,
+     "h": 1456,
+     "page": "https://gta.wiki/wiki/File:NOOSE-STF-GTAVI-5-.jpeg",
+     "score": 100.0
     },
     {
-     "file": "PoliceComo-GTAVI-FrontQuarter-NOOSE.jpg",
-     "url": "https://gta.wiki/images/PoliceComo-GTAVI-FrontQuarter-NOOSE.jpg?a222c",
-     "thumb": "https://gta.wiki/images/thumb/PoliceComo-GTAVI-FrontQuarter-NOOSE.jpg/320px-PoliceComo-GTAVI-FrontQuarter-NOOSE.jpg?a222c",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:PoliceComo-GTAVI-FrontQuarter-NOOSE.jpg",
-     "score": 142.0
-    },
-    {
-     "file": "NOOSE-STF-GTAVI-4.jpeg",
-     "url": "https://gta.wiki/images/NOOSE-STF-GTAVI-4.jpeg?f4b09",
-     "thumb": "https://gta.wiki/images/thumb/NOOSE-STF-GTAVI-4.jpeg/320px-NOOSE-STF-GTAVI-4.jpeg?f4b09",
+     "file": "NOOSES-STF-GTAVI-VF-G1.jpeg",
+     "url": "https://gta.wiki/images/NOOSES-STF-GTAVI-VF-G1.jpeg?b62be",
+     "thumb": "https://gta.wiki/images/thumb/NOOSES-STF-GTAVI-VF-G1.jpeg/320px-NOOSES-STF-GTAVI-VF-G1.jpeg?b62be",
      "w": 2048,
      "h": 1152,
-     "page": "https://gta.wiki/wiki/File:NOOSE-STF-GTAVI-4.jpeg",
+     "page": "https://gta.wiki/wiki/File:NOOSES-STF-GTAVI-VF-G1.jpeg",
      "score": 100.0
+    },
+    {
+     "file": "NOOSE-STF-GTAVI-VF-5.jpeg",
+     "url": "https://gta.wiki/images/NOOSE-STF-GTAVI-VF-5.jpeg?59e01",
+     "thumb": "https://gta.wiki/images/thumb/NOOSE-STF-GTAVI-VF-5.jpeg/320px-NOOSE-STF-GTAVI-VF-5.jpeg?59e01",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:NOOSE-STF-GTAVI-VF-5.jpeg",
+     "score": 96.0
     }
    ],
    "asked": false
   },
   {
    "kind": "orgs",
-   "key": "o:Watson Bay Police Department",
-   "title": "Watson Bay Police Department",
-   "name": "Watson Bay Police Department",
+   "key": "o:Vice City Flamingos",
+   "title": "Vice City Flamingos",
+   "name": "Vice City Flamingos",
    "has": 0,
    "cands": [
     {
-     "file": "PoliceComo-GTAVI-FrontQuarter-WBPD.jpg",
-     "url": "https://gta.wiki/images/PoliceComo-GTAVI-FrontQuarter-WBPD.jpg?813d1",
-     "thumb": "https://gta.wiki/images/thumb/PoliceComo-GTAVI-FrontQuarter-WBPD.jpg/320px-PoliceComo-GTAVI-FrontQuarter-WBPD.jpg?813d1",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:PoliceComo-GTAVI-FrontQuarter-WBPD.jpg",
-     "score": 142.0
+     "file": "ViceCityFlamingos-GTAVI-Banner.png",
+     "url": "https://gta.wiki/images/ViceCityFlamingos-GTAVI-Banner.png?1befc",
+     "thumb": "https://gta.wiki/images/thumb/ViceCityFlamingos-GTAVI-Banner.png/320px-ViceCityFlamingos-GTAVI-Banner.png?1befc",
+     "w": 1024,
+     "h": 512,
+     "page": "https://gta.wiki/wiki/File:ViceCityFlamingos-GTAVI-Banner.png",
+     "score": 51.2
     }
    ],
    "asked": false
   },
   {
    "kind": "characters",
-   "key": "c:Diego",
-   "title": "Diego",
-   "name": "Diego",
+   "key": "c:Raph",
+   "title": "Raph",
+   "name": "Raph",
    "has": 0,
    "cands": [
     {
-     "file": "CaminosResidence2-GTAVI-Portrait3.png",
-     "url": "https://gta.wiki/images/CaminosResidence2-GTAVI-Portrait3.png?c4e8e",
-     "thumb": "https://gta.wiki/images/thumb/CaminosResidence2-GTAVI-Portrait3.png/320px-CaminosResidence2-GTAVI-Portrait3.png?c4e8e",
-     "w": 775,
-     "h": 508,
-     "page": "https://gta.wiki/wiki/File:CaminosResidence2-GTAVI-Portrait3.png",
-     "score": 68.8
-    },
-    {
-     "file": "CaminosResidence-GTAVI-Portrait2.png",
-     "url": "https://gta.wiki/images/CaminosResidence-GTAVI-Portrait2.png?c4e8e",
-     "thumb": "https://gta.wiki/images/thumb/CaminosResidence-GTAVI-Portrait2.png/320px-CaminosResidence-GTAVI-Portrait2.png?c4e8e",
-     "w": 652,
-     "h": 372,
-     "page": "https://gta.wiki/wiki/File:CaminosResidence-GTAVI-Portrait2.png",
-     "score": 62.6
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "vehicles",
-   "key": "v:Stolen Valor 300-H",
-   "title": "Stolen Valor 300-H",
-   "name": "Stolen Valor 300-H",
-   "has": 0,
-   "cands": [
-    {
-     "file": "StolenValor300H-GTAVI-FrontQuarter.png",
-     "url": "https://gta.wiki/images/StolenValor300H-GTAVI-FrontQuarter.png?72f03",
-     "thumb": "https://gta.wiki/images/thumb/StolenValor300H-GTAVI-FrontQuarter.png/320px-StolenValor300H-GTAVI-FrontQuarter.png?72f03",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:StolenValor300H-GTAVI-FrontQuarter.png",
-     "score": 142.0
+     "file": "Raph-GTAVI-Portrait.png",
+     "url": "https://gta.wiki/images/Raph-GTAVI-Portrait.png?ce86b",
+     "thumb": "https://gta.wiki/images/thumb/Raph-GTAVI-Portrait.png/320px-Raph-GTAVI-Portrait.png?ce86b",
+     "w": 1088,
+     "h": 1075,
+     "page": "https://gta.wiki/wiki/File:Raph-GTAVI-Portrait.png",
+     "score": 84.4
     }
    ],
    "asked": false
@@ -382,30 +260,12 @@
    "has": 1,
    "cands": [
     {
-     "file": "SMS01-GTAVI-Magazine-10RoundExternal.png",
-     "url": "https://gta.wiki/images/SMS01-GTAVI-Magazine-10RoundExternal.png?fc817",
-     "thumb": "https://gta.wiki/images/thumb/SMS01-GTAVI-Magazine-10RoundExternal.png/320px-SMS01-GTAVI-Magazine-10RoundExternal.png?fc817",
+     "file": "SMS01-GTAVI-Optic-Convert412xVariableZoom-Fitted.png",
+     "url": "https://gta.wiki/images/SMS01-GTAVI-Optic-Convert412xVariableZoom-Fitted.png?4699b",
+     "thumb": "https://gta.wiki/images/thumb/SMS01-GTAVI-Optic-Convert412xVariableZoom-Fitted.png/320px-SMS01-GTAVI-Optic-Convert412xVariableZoom-Fitted.png?4699b",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:SMS01-GTAVI-Magazine-10RoundExternal.png",
-     "score": 96.0
-    },
-    {
-     "file": "SMS01-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
-     "url": "https://gta.wiki/images/SMS01-GTAVI-Muzzle-MuzzleBrake-Fitted.png?fc817",
-     "thumb": "https://gta.wiki/images/thumb/SMS01-GTAVI-Muzzle-MuzzleBrake-Fitted.png/320px-SMS01-GTAVI-Muzzle-MuzzleBrake-Fitted.png?fc817",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:SMS01-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "SMS01-GTAVI-Muzzle-Suppressor-Fitted.png",
-     "url": "https://gta.wiki/images/SMS01-GTAVI-Muzzle-Suppressor-Fitted.png?fc817",
-     "thumb": "https://gta.wiki/images/thumb/SMS01-GTAVI-Muzzle-Suppressor-Fitted.png/320px-SMS01-GTAVI-Muzzle-Suppressor-Fitted.png?fc817",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:SMS01-GTAVI-Muzzle-Suppressor-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:SMS01-GTAVI-Optic-Convert412xVariableZoom-Fitted.png",
      "score": 96.0
     }
    ],
@@ -419,30 +279,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "KZ59-GTAVI-Magazine-10RoundMetal-Fitted.png",
-     "url": "https://gta.wiki/images/KZ59-GTAVI-Magazine-10RoundMetal-Fitted.png?c3757",
-     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-Magazine-10RoundMetal-Fitted.png/320px-KZ59-GTAVI-Magazine-10RoundMetal-Fitted.png?c3757",
+     "file": "KZ59-GTAVI-Magazine-40RoundMetal-Fitted.png",
+     "url": "https://gta.wiki/images/KZ59-GTAVI-Magazine-40RoundMetal-Fitted.png?4a664",
+     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-Magazine-40RoundMetal-Fitted.png/320px-KZ59-GTAVI-Magazine-40RoundMetal-Fitted.png?4a664",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-Magazine-10RoundMetal-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-Magazine-40RoundMetal-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "KZ59-GTAVI-Magazine-20RoundMetal-Fitted.png",
-     "url": "https://gta.wiki/images/KZ59-GTAVI-Magazine-20RoundMetal-Fitted.png?4a664",
-     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-Magazine-20RoundMetal-Fitted.png/320px-KZ59-GTAVI-Magazine-20RoundMetal-Fitted.png?4a664",
+     "file": "KZ59-GTAVI-Magazine-40RoundPolymer-Fitted.png",
+     "url": "https://gta.wiki/images/KZ59-GTAVI-Magazine-40RoundPolymer-Fitted.png?f0d5e",
+     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-Magazine-40RoundPolymer-Fitted.png/320px-KZ59-GTAVI-Magazine-40RoundPolymer-Fitted.png?f0d5e",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-Magazine-20RoundMetal-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-Magazine-40RoundPolymer-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "KZ59-GTAVI-Magazine-30RoundPolymer-Fitted.png",
-     "url": "https://gta.wiki/images/KZ59-GTAVI-Magazine-30RoundPolymer-Fitted.png?4a664",
-     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-Magazine-30RoundPolymer-Fitted.png/320px-KZ59-GTAVI-Magazine-30RoundPolymer-Fitted.png?4a664",
+     "file": "KZ59-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
+     "url": "https://gta.wiki/images/KZ59-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?f0d5e",
+     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png/320px-KZ59-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?f0d5e",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-Magazine-30RoundPolymer-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
      "score": 96.0
     }
    ],
@@ -456,30 +316,21 @@
    "has": 1,
    "cands": [
     {
-     "file": "PD90-GTAVI-Optic-FlexorRedDot-Fitted.png",
-     "url": "https://gta.wiki/images/PD90-GTAVI-Optic-FlexorRedDot-Fitted.png?587b0",
-     "thumb": "https://gta.wiki/images/thumb/PD90-GTAVI-Optic-FlexorRedDot-Fitted.png/320px-PD90-GTAVI-Optic-FlexorRedDot-Fitted.png?587b0",
+     "file": "PD90-GTAVI-Trigger-Competition-Fitted.png",
+     "url": "https://gta.wiki/images/PD90-GTAVI-Trigger-Competition-Fitted.png?77d8e",
+     "thumb": "https://gta.wiki/images/thumb/PD90-GTAVI-Trigger-Competition-Fitted.png/320px-PD90-GTAVI-Trigger-Competition-Fitted.png?77d8e",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:PD90-GTAVI-Optic-FlexorRedDot-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:PD90-GTAVI-Trigger-Competition-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "PD90-GTAVI-Optic-StiffTipMicro-Fitted.png",
-     "url": "https://gta.wiki/images/PD90-GTAVI-Optic-StiffTipMicro-Fitted.png?6370e",
-     "thumb": "https://gta.wiki/images/thumb/PD90-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-PD90-GTAVI-Optic-StiffTipMicro-Fitted.png?6370e",
+     "file": "PD90-GTAVI-Trigger-Competition.png",
+     "url": "https://gta.wiki/images/PD90-GTAVI-Trigger-Competition.png?77d8e",
+     "thumb": "https://gta.wiki/images/thumb/PD90-GTAVI-Trigger-Competition.png/320px-PD90-GTAVI-Trigger-Competition.png?77d8e",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:PD90-GTAVI-Optic-StiffTipMicro-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "PD90-GTAVI-Optic-StiffTipRedDot-Fitted.png",
-     "url": "https://gta.wiki/images/PD90-GTAVI-Optic-StiffTipRedDot-Fitted.png?57af6",
-     "thumb": "https://gta.wiki/images/thumb/PD90-GTAVI-Optic-StiffTipRedDot-Fitted.png/320px-PD90-GTAVI-Optic-StiffTipRedDot-Fitted.png?57af6",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:PD90-GTAVI-Optic-StiffTipRedDot-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:PD90-GTAVI-Trigger-Competition.png",
      "score": 96.0
     }
    ],
@@ -493,30 +344,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "556-GTAVI-Handguard-TacticalPistol.png",
-     "url": "https://gta.wiki/images/556-GTAVI-Handguard-TacticalPistol.png?d538a",
-     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-Handguard-TacticalPistol.png/320px-556-GTAVI-Handguard-TacticalPistol.png?d538a",
+     "file": "556-GTAVI-IronSight-Folding-Fitted.png",
+     "url": "https://gta.wiki/images/556-GTAVI-IronSight-Folding-Fitted.png?9a13f",
+     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-IronSight-Folding-Fitted.png/320px-556-GTAVI-IronSight-Folding-Fitted.png?9a13f",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:556-GTAVI-Handguard-TacticalPistol.png",
+     "page": "https://gta.wiki/wiki/File:556-GTAVI-IronSight-Folding-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "556-GTAVI-IronSight-Aftermarket-Fitted.png",
-     "url": "https://gta.wiki/images/556-GTAVI-IronSight-Aftermarket-Fitted.png?9a13f",
-     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-IronSight-Aftermarket-Fitted.png/320px-556-GTAVI-IronSight-Aftermarket-Fitted.png?9a13f",
+     "file": "556-GTAVI-IronSight-Folding.png",
+     "url": "https://gta.wiki/images/556-GTAVI-IronSight-Folding.png?14112",
+     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-IronSight-Folding.png/320px-556-GTAVI-IronSight-Folding.png?14112",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:556-GTAVI-IronSight-Aftermarket-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:556-GTAVI-IronSight-Folding.png",
      "score": 96.0
     },
     {
-     "file": "556-GTAVI-IronSight-Aftermarket.png",
-     "url": "https://gta.wiki/images/556-GTAVI-IronSight-Aftermarket.png?14112",
-     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-IronSight-Aftermarket.png/320px-556-GTAVI-IronSight-Aftermarket.png?14112",
+     "file": "556-GTAVI-Light-AftermathTactical-Fitted.png",
+     "url": "https://gta.wiki/images/556-GTAVI-Light-AftermathTactical-Fitted.png?9a13f",
+     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-Light-AftermathTactical-Fitted.png/320px-556-GTAVI-Light-AftermathTactical-Fitted.png?9a13f",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:556-GTAVI-IronSight-Aftermarket.png",
+     "page": "https://gta.wiki/wiki/File:556-GTAVI-Light-AftermathTactical-Fitted.png",
      "score": 96.0
     }
    ],
@@ -530,49 +381,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "M350-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/M350-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?3e2ee",
-     "thumb": "https://gta.wiki/images/thumb/M350-GTAVI-Muzzle-AftermathSuppressor-Fitted.png/320px-M350-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?3e2ee",
+     "file": "M350-GTAVI-Muzzle-DukeFlashHider-Fitted.png",
+     "url": "https://gta.wiki/images/M350-GTAVI-Muzzle-DukeFlashHider-Fitted.png?5e9f1",
+     "thumb": "https://gta.wiki/images/thumb/M350-GTAVI-Muzzle-DukeFlashHider-Fitted.png/320px-M350-GTAVI-Muzzle-DukeFlashHider-Fitted.png?5e9f1",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M350-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:M350-GTAVI-Muzzle-DukeFlashHider-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "M350-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png",
-     "url": "https://gta.wiki/images/M350-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png?5e9f1",
-     "thumb": "https://gta.wiki/images/thumb/M350-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png/320px-M350-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png?5e9f1",
+     "file": "M350-GTAVI-Muzzle-LABCompensator-Fitted.png",
+     "url": "https://gta.wiki/images/M350-GTAVI-Muzzle-LABCompensator-Fitted.png?4ccf6",
+     "thumb": "https://gta.wiki/images/thumb/M350-GTAVI-Muzzle-LABCompensator-Fitted.png/320px-M350-GTAVI-Muzzle-LABCompensator-Fitted.png?4ccf6",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M350-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:M350-GTAVI-Muzzle-LABCompensator-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "M350-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/M350-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?5e9f1",
-     "thumb": "https://gta.wiki/images/thumb/M350-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png/320px-M350-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?5e9f1",
+     "file": "M350-GTAVI-Optic-BrighthourHolo-Fitted.png",
+     "url": "https://gta.wiki/images/M350-GTAVI-Optic-BrighthourHolo-Fitted.png?5e9f1",
+     "thumb": "https://gta.wiki/images/thumb/M350-GTAVI-Optic-BrighthourHolo-Fitted.png/320px-M350-GTAVI-Optic-BrighthourHolo-Fitted.png?5e9f1",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M350-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
-     "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "weapons",
-   "key": "w:Combat Sniper",
-   "title": "Combat Sniper",
-   "name": "Combat Sniper",
-   "has": 1,
-   "cands": [
-    {
-     "file": "FFSR-GTAVI-Optic-Convert412xVariableZoom-Fitted.png",
-     "url": "https://gta.wiki/images/FFSR-GTAVI-Optic-Convert412xVariableZoom-Fitted.png?b307e",
-     "thumb": "https://gta.wiki/images/thumb/FFSR-GTAVI-Optic-Convert412xVariableZoom-Fitted.png/320px-FFSR-GTAVI-Optic-Convert412xVariableZoom-Fitted.png?b307e",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FFSR-GTAVI-Optic-Convert412xVariableZoom-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:M350-GTAVI-Optic-BrighthourHolo-Fitted.png",
      "score": 96.0
     }
    ],
@@ -586,58 +418,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "DRX-GTAVI-Optic-ConvertMicro-Fitted.png",
-     "url": "https://gta.wiki/images/DRX-GTAVI-Optic-ConvertMicro-Fitted.png?9c9fc",
-     "thumb": "https://gta.wiki/images/thumb/DRX-GTAVI-Optic-ConvertMicro-Fitted.png/320px-DRX-GTAVI-Optic-ConvertMicro-Fitted.png?9c9fc",
+     "file": "DRX-GTAVI-Slide-Vented-Fitted.png",
+     "url": "https://gta.wiki/images/DRX-GTAVI-Slide-Vented-Fitted.png?9c9fc",
+     "thumb": "https://gta.wiki/images/thumb/DRX-GTAVI-Slide-Vented-Fitted.png/320px-DRX-GTAVI-Slide-Vented-Fitted.png?9c9fc",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DRX-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:DRX-GTAVI-Slide-Vented-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "DRX-GTAVI-Optic-FlexorMicro-Fitted.png",
-     "url": "https://gta.wiki/images/DRX-GTAVI-Optic-FlexorMicro-Fitted.png?9ad53",
-     "thumb": "https://gta.wiki/images/thumb/DRX-GTAVI-Optic-FlexorMicro-Fitted.png/320px-DRX-GTAVI-Optic-FlexorMicro-Fitted.png?9ad53",
+     "file": "DRX-GTAVI-Slide-Vented.png",
+     "url": "https://gta.wiki/images/DRX-GTAVI-Slide-Vented.png?97278",
+     "thumb": "https://gta.wiki/images/thumb/DRX-GTAVI-Slide-Vented.png/320px-DRX-GTAVI-Slide-Vented.png?97278",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DRX-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:DRX-GTAVI-Slide-Vented.png",
      "score": 96.0
     },
     {
-     "file": "DRX-GTAVI-Optic-StiffTipMicro-Fitted.png",
-     "url": "https://gta.wiki/images/DRX-GTAVI-Optic-StiffTipMicro-Fitted.png?9c9fc",
-     "thumb": "https://gta.wiki/images/thumb/DRX-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-DRX-GTAVI-Optic-StiffTipMicro-Fitted.png?9c9fc",
+     "file": "DRX-GTAVI-Trigger-Competition-Fitted.png",
+     "url": "https://gta.wiki/images/DRX-GTAVI-Trigger-Competition-Fitted.png?9ad53",
+     "thumb": "https://gta.wiki/images/thumb/DRX-GTAVI-Trigger-Competition-Fitted.png/320px-DRX-GTAVI-Trigger-Competition-Fitted.png?9ad53",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DRX-GTAVI-Optic-StiffTipMicro-Fitted.png",
-     "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "weapons",
-   "key": "w:DSG",
-   "title": "DSG",
-   "name": "DSG",
-   "has": 1,
-   "cands": [
-    {
-     "file": "DSG-GTAVI-Suppressor-Suppressor-Fitted.png",
-     "url": "https://gta.wiki/images/DSG-GTAVI-Suppressor-Suppressor-Fitted.png?87251",
-     "thumb": "https://gta.wiki/images/thumb/DSG-GTAVI-Suppressor-Suppressor-Fitted.png/320px-DSG-GTAVI-Suppressor-Suppressor-Fitted.png?87251",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DSG-GTAVI-Suppressor-Suppressor-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "DSG-GTAVI-Suppressor-Suppressor.png",
-     "url": "https://gta.wiki/images/DSG-GTAVI-Suppressor-Suppressor.png?ed907",
-     "thumb": "https://gta.wiki/images/thumb/DSG-GTAVI-Suppressor-Suppressor.png/320px-DSG-GTAVI-Suppressor-Suppressor.png?ed907",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DSG-GTAVI-Suppressor-Suppressor.png",
+     "page": "https://gta.wiki/wiki/File:DRX-GTAVI-Trigger-Competition-Fitted.png",
      "score": 96.0
     }
    ],
@@ -651,30 +455,21 @@
    "has": 1,
    "cands": [
     {
-     "file": "DW9-GTAVI-Optic-ConvertMicro-Fitted.png",
-     "url": "https://gta.wiki/images/DW9-GTAVI-Optic-ConvertMicro-Fitted.png?27f25",
-     "thumb": "https://gta.wiki/images/thumb/DW9-GTAVI-Optic-ConvertMicro-Fitted.png/320px-DW9-GTAVI-Optic-ConvertMicro-Fitted.png?27f25",
+     "file": "DW9-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "url": "https://gta.wiki/images/DW9-GTAVI-Optic-StiffTipMicro-Fitted.png?27f25",
+     "thumb": "https://gta.wiki/images/thumb/DW9-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-DW9-GTAVI-Optic-StiffTipMicro-Fitted.png?27f25",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DW9-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:DW9-GTAVI-Optic-StiffTipMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "DW9-GTAVI-Optic-FlexorMicro-Fitted.png",
-     "url": "https://gta.wiki/images/DW9-GTAVI-Optic-FlexorMicro-Fitted.png?5d72a",
-     "thumb": "https://gta.wiki/images/thumb/DW9-GTAVI-Optic-FlexorMicro-Fitted.png/320px-DW9-GTAVI-Optic-FlexorMicro-Fitted.png?5d72a",
+     "file": "DW9-GTAVI-Optic-StiffTipRedDot-Fitted.png",
+     "url": "https://gta.wiki/images/DW9-GTAVI-Optic-StiffTipRedDot-Fitted.png?27f25",
+     "thumb": "https://gta.wiki/images/thumb/DW9-GTAVI-Optic-StiffTipRedDot-Fitted.png/320px-DW9-GTAVI-Optic-StiffTipRedDot-Fitted.png?27f25",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DW9-GTAVI-Optic-FlexorMicro-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "DW9-GTAVI-Optic-FlexorRedDot-Fitted.png",
-     "url": "https://gta.wiki/images/DW9-GTAVI-Optic-FlexorRedDot-Fitted.png?9a658",
-     "thumb": "https://gta.wiki/images/thumb/DW9-GTAVI-Optic-FlexorRedDot-Fitted.png/320px-DW9-GTAVI-Optic-FlexorRedDot-Fitted.png?9a658",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:DW9-GTAVI-Optic-FlexorRedDot-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:DW9-GTAVI-Optic-StiffTipRedDot-Fitted.png",
      "score": 96.0
     }
    ],
@@ -688,30 +483,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "ES18-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/ES18-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?d09a1",
-     "thumb": "https://gta.wiki/images/thumb/ES18-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png/320px-ES18-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?d09a1",
+     "file": "ES18-GTAVI-Muzzle-ThreadCap-Fitted.png",
+     "url": "https://gta.wiki/images/ES18-GTAVI-Muzzle-ThreadCap-Fitted.png?d09a1",
+     "thumb": "https://gta.wiki/images/thumb/ES18-GTAVI-Muzzle-ThreadCap-Fitted.png/320px-ES18-GTAVI-Muzzle-ThreadCap-Fitted.png?d09a1",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:ES18-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:ES18-GTAVI-Muzzle-ThreadCap-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "ES18-GTAVI-Muzzle-FugaziCompensator-Fitted.png",
-     "url": "https://gta.wiki/images/ES18-GTAVI-Muzzle-FugaziCompensator-Fitted.png?175cb",
-     "thumb": "https://gta.wiki/images/thumb/ES18-GTAVI-Muzzle-FugaziCompensator-Fitted.png/320px-ES18-GTAVI-Muzzle-FugaziCompensator-Fitted.png?175cb",
+     "file": "ES18-GTAVI-Optic-BrighthourMicro-Fitted.png",
+     "url": "https://gta.wiki/images/ES18-GTAVI-Optic-BrighthourMicro-Fitted.png?d09a1",
+     "thumb": "https://gta.wiki/images/thumb/ES18-GTAVI-Optic-BrighthourMicro-Fitted.png/320px-ES18-GTAVI-Optic-BrighthourMicro-Fitted.png?d09a1",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:ES18-GTAVI-Muzzle-FugaziCompensator-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:ES18-GTAVI-Optic-BrighthourMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "ES18-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
-     "url": "https://gta.wiki/images/ES18-GTAVI-Muzzle-MuzzleBrake-Fitted.png?d09a1",
-     "thumb": "https://gta.wiki/images/thumb/ES18-GTAVI-Muzzle-MuzzleBrake-Fitted.png/320px-ES18-GTAVI-Muzzle-MuzzleBrake-Fitted.png?d09a1",
+     "file": "ES18-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "url": "https://gta.wiki/images/ES18-GTAVI-Optic-ConvertMicro-Fitted.png?d09a1",
+     "thumb": "https://gta.wiki/images/thumb/ES18-GTAVI-Optic-ConvertMicro-Fitted.png/320px-ES18-GTAVI-Optic-ConvertMicro-Fitted.png?d09a1",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:ES18-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:ES18-GTAVI-Optic-ConvertMicro-Fitted.png",
      "score": 96.0
     }
    ],
@@ -725,50 +520,31 @@
    "has": 1,
    "cands": [
     {
-     "file": "ES9-GTAVI-Optic-BrighthourMicro-Fitted.png",
-     "url": "https://gta.wiki/images/ES9-GTAVI-Optic-BrighthourMicro-Fitted.png?b9a5a",
-     "thumb": "https://gta.wiki/images/thumb/ES9-GTAVI-Optic-BrighthourMicro-Fitted.png/320px-ES9-GTAVI-Optic-BrighthourMicro-Fitted.png?b9a5a",
+     "file": "ES9-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "url": "https://gta.wiki/images/ES9-GTAVI-Optic-StiffTipMicro-Fitted.png?b9a5a",
+     "thumb": "https://gta.wiki/images/thumb/ES9-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-ES9-GTAVI-Optic-StiffTipMicro-Fitted.png?b9a5a",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:ES9-GTAVI-Optic-BrighthourMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:ES9-GTAVI-Optic-StiffTipMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "ES9-GTAVI-Optic-ConvertMicro-Fitted.png",
-     "url": "https://gta.wiki/images/ES9-GTAVI-Optic-ConvertMicro-Fitted.png?b9a5a",
-     "thumb": "https://gta.wiki/images/thumb/ES9-GTAVI-Optic-ConvertMicro-Fitted.png/320px-ES9-GTAVI-Optic-ConvertMicro-Fitted.png?b9a5a",
+     "file": "ES9-GTAVI-Slide-Modern-Fitted.png",
+     "url": "https://gta.wiki/images/ES9-GTAVI-Slide-Modern-Fitted.png?8b5d9",
+     "thumb": "https://gta.wiki/images/thumb/ES9-GTAVI-Slide-Modern-Fitted.png/320px-ES9-GTAVI-Slide-Modern-Fitted.png?8b5d9",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:ES9-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:ES9-GTAVI-Slide-Modern-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "ES9-GTAVI-Optic-FlexorMicro-Fitted.png",
-     "url": "https://gta.wiki/images/ES9-GTAVI-Optic-FlexorMicro-Fitted.png?8b5d9",
-     "thumb": "https://gta.wiki/images/thumb/ES9-GTAVI-Optic-FlexorMicro-Fitted.png/320px-ES9-GTAVI-Optic-FlexorMicro-Fitted.png?8b5d9",
+     "file": "ES9-GTAVI-Trigger-Competition-Fitted.png",
+     "url": "https://gta.wiki/images/ES9-GTAVI-Trigger-Competition-Fitted.png?f664d",
+     "thumb": "https://gta.wiki/images/thumb/ES9-GTAVI-Trigger-Competition-Fitted.png/320px-ES9-GTAVI-Trigger-Competition-Fitted.png?f664d",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:ES9-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:ES9-GTAVI-Trigger-Competition-Fitted.png",
      "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "characters",
-   "key": "c:AudaCity Engineer",
-   "title": "AudaCity Engineer",
-   "name": "AudaCity Engineer",
-   "has": 1,
-   "cands": [
-    {
-     "file": "AudaCityEngineer-GTAVI-Portrait.jpg",
-     "url": "https://gta.wiki/images/AudaCityEngineer-GTAVI-Portrait.jpg?c17c2",
-     "thumb": "https://gta.wiki/images/thumb/AudaCityEngineer-GTAVI-Portrait.jpg/320px-AudaCityEngineer-GTAVI-Portrait.jpg?c17c2",
-     "w": 1451,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AudaCityEngineer-GTAVI-Portrait.jpg",
-     "score": 102.5
     }
    ],
    "asked": false
@@ -781,30 +557,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "Gorse425-GTAVI-Optic-BrighthourMicro-Fitted.png",
-     "url": "https://gta.wiki/images/Gorse425-GTAVI-Optic-BrighthourMicro-Fitted.png?246d9",
-     "thumb": "https://gta.wiki/images/thumb/Gorse425-GTAVI-Optic-BrighthourMicro-Fitted.png/320px-Gorse425-GTAVI-Optic-BrighthourMicro-Fitted.png?246d9",
+     "file": "Gorse425-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "url": "https://gta.wiki/images/Gorse425-GTAVI-Optic-FlexorMicro-Fitted.png?92949",
+     "thumb": "https://gta.wiki/images/thumb/Gorse425-GTAVI-Optic-FlexorMicro-Fitted.png/320px-Gorse425-GTAVI-Optic-FlexorMicro-Fitted.png?92949",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Gorse425-GTAVI-Optic-BrighthourMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Gorse425-GTAVI-Optic-FlexorMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Gorse425-GTAVI-Optic-ConvertHolo-Fitted.png",
-     "url": "https://gta.wiki/images/Gorse425-GTAVI-Optic-ConvertHolo-Fitted.png?246d9",
-     "thumb": "https://gta.wiki/images/thumb/Gorse425-GTAVI-Optic-ConvertHolo-Fitted.png/320px-Gorse425-GTAVI-Optic-ConvertHolo-Fitted.png?246d9",
+     "file": "Gorse425-GTAVI-Optic-FlexorRedDot-Fitted.png",
+     "url": "https://gta.wiki/images/Gorse425-GTAVI-Optic-FlexorRedDot-Fitted.png?92949",
+     "thumb": "https://gta.wiki/images/thumb/Gorse425-GTAVI-Optic-FlexorRedDot-Fitted.png/320px-Gorse425-GTAVI-Optic-FlexorRedDot-Fitted.png?92949",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Gorse425-GTAVI-Optic-ConvertHolo-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Gorse425-GTAVI-Optic-FlexorRedDot-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Gorse425-GTAVI-Optic-ConvertMicro-Fitted.png",
-     "url": "https://gta.wiki/images/Gorse425-GTAVI-Optic-ConvertMicro-Fitted.png?92949",
-     "thumb": "https://gta.wiki/images/thumb/Gorse425-GTAVI-Optic-ConvertMicro-Fitted.png/320px-Gorse425-GTAVI-Optic-ConvertMicro-Fitted.png?92949",
+     "file": "Gorse425-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "url": "https://gta.wiki/images/Gorse425-GTAVI-Optic-StiffTipMicro-Fitted.png?92949",
+     "thumb": "https://gta.wiki/images/thumb/Gorse425-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-Gorse425-GTAVI-Optic-StiffTipMicro-Fitted.png?92949",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Gorse425-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Gorse425-GTAVI-Optic-StiffTipMicro-Fitted.png",
      "score": 96.0
     }
    ],
@@ -818,87 +594,31 @@
    "has": 1,
    "cands": [
     {
-     "file": "Heathen-GTAVI-Light-AftermathTactical.png",
-     "url": "https://gta.wiki/images/Heathen-GTAVI-Light-AftermathTactical.png?93ebf",
-     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Light-AftermathTactical.png/320px-Heathen-GTAVI-Light-AftermathTactical.png?93ebf",
+     "file": "Heathen-GTAVI-Magazine-20RoundMetal-Fitted.png",
+     "url": "https://gta.wiki/images/Heathen-GTAVI-Magazine-20RoundMetal-Fitted.png?a2160",
+     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Magazine-20RoundMetal-Fitted.png/320px-Heathen-GTAVI-Magazine-20RoundMetal-Fitted.png?a2160",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Light-AftermathTactical.png",
+     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Magazine-20RoundMetal-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Heathen-GTAVI-Light-BrighthourTactical-Fitted.png",
-     "url": "https://gta.wiki/images/Heathen-GTAVI-Light-BrighthourTactical-Fitted.png?a2160",
-     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Light-BrighthourTactical-Fitted.png/320px-Heathen-GTAVI-Light-BrighthourTactical-Fitted.png?a2160",
+     "file": "Heathen-GTAVI-Magazine-20RoundPolymer-Fitted.png",
+     "url": "https://gta.wiki/images/Heathen-GTAVI-Magazine-20RoundPolymer-Fitted.png?c3d93",
+     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Magazine-20RoundPolymer-Fitted.png/320px-Heathen-GTAVI-Magazine-20RoundPolymer-Fitted.png?c3d93",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Light-BrighthourTactical-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Magazine-20RoundPolymer-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Heathen-GTAVI-Light-BrighthourTactical.png",
-     "url": "https://gta.wiki/images/Heathen-GTAVI-Light-BrighthourTactical.png?a2160",
-     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Light-BrighthourTactical.png/320px-Heathen-GTAVI-Light-BrighthourTactical.png?a2160",
+     "file": "Heathen-GTAVI-Magazine-30RoundMetal-Fitted.png",
+     "url": "https://gta.wiki/images/Heathen-GTAVI-Magazine-30RoundMetal-Fitted.png?a2160",
+     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Magazine-30RoundMetal-Fitted.png/320px-Heathen-GTAVI-Magazine-30RoundMetal-Fitted.png?a2160",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Light-BrighthourTactical.png",
+     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Magazine-30RoundMetal-Fitted.png",
      "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "weapons",
-   "key": "w:Heavy Sniper",
-   "title": "Heavy Sniper",
-   "name": "Heavy Sniper",
-   "has": 1,
-   "cands": [
-    {
-     "file": "FF50-GTAVI-Muzzle-Suppressor-Fitted.png",
-     "url": "https://gta.wiki/images/FF50-GTAVI-Muzzle-Suppressor-Fitted.png?a8593",
-     "thumb": "https://gta.wiki/images/thumb/FF50-GTAVI-Muzzle-Suppressor-Fitted.png/320px-FF50-GTAVI-Muzzle-Suppressor-Fitted.png?a8593",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FF50-GTAVI-Muzzle-Suppressor-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "FF50-GTAVI-Muzzle-Suppressor.png",
-     "url": "https://gta.wiki/images/FF50-GTAVI-Muzzle-Suppressor.png?a8593",
-     "thumb": "https://gta.wiki/images/thumb/FF50-GTAVI-Muzzle-Suppressor.png/320px-FF50-GTAVI-Muzzle-Suppressor.png?a8593",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FF50-GTAVI-Muzzle-Suppressor.png",
-     "score": 96.0
-    },
-    {
-     "file": "FF50-GTAVI-Optic-Aftermath39xVariableZoom-Fitted.png",
-     "url": "https://gta.wiki/images/FF50-GTAVI-Optic-Aftermath39xVariableZoom-Fitted.png?a8593",
-     "thumb": "https://gta.wiki/images/thumb/FF50-GTAVI-Optic-Aftermath39xVariableZoom-Fitted.png/320px-FF50-GTAVI-Optic-Aftermath39xVariableZoom-Fitted.png?a8593",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FF50-GTAVI-Optic-Aftermath39xVariableZoom-Fitted.png",
-     "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "vehicles",
-   "key": "v:Blazing Mallard",
-   "title": "Blazing Mallard",
-   "name": "Blazing Mallard",
-   "has": 1,
-   "cands": [
-    {
-     "file": "BlazingMallard-GTAVI-FrontQuarter.png",
-     "url": "https://gta.wiki/images/BlazingMallard-GTAVI-FrontQuarter.png?dff21",
-     "thumb": "https://gta.wiki/images/thumb/BlazingMallard-GTAVI-FrontQuarter.png/320px-BlazingMallard-GTAVI-FrontQuarter.png?dff21",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:BlazingMallard-GTAVI-FrontQuarter.png",
-     "score": 142.0
     }
    ],
    "asked": false
@@ -911,30 +631,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "K17-GTAVI-Magwell-Flared-Fitted.png",
-     "url": "https://gta.wiki/images/K17-GTAVI-Magwell-Flared-Fitted.png?44150",
-     "thumb": "https://gta.wiki/images/thumb/K17-GTAVI-Magwell-Flared-Fitted.png/320px-K17-GTAVI-Magwell-Flared-Fitted.png?44150",
+     "file": "K17-GTAVI-Muzzle-FugaziCompensator-Fitted.png",
+     "url": "https://gta.wiki/images/K17-GTAVI-Muzzle-FugaziCompensator-Fitted.png?38226",
+     "thumb": "https://gta.wiki/images/thumb/K17-GTAVI-Muzzle-FugaziCompensator-Fitted.png/320px-K17-GTAVI-Muzzle-FugaziCompensator-Fitted.png?38226",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:K17-GTAVI-Magwell-Flared-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:K17-GTAVI-Muzzle-FugaziCompensator-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "K17-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/K17-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?f5f27",
-     "thumb": "https://gta.wiki/images/thumb/K17-GTAVI-Muzzle-AftermathSuppressor-Fitted.png/320px-K17-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?f5f27",
+     "file": "K17-GTAVI-Muzzle-KloseCompensator-Fitted.png",
+     "url": "https://gta.wiki/images/K17-GTAVI-Muzzle-KloseCompensator-Fitted.png?f5f27",
+     "thumb": "https://gta.wiki/images/thumb/K17-GTAVI-Muzzle-KloseCompensator-Fitted.png/320px-K17-GTAVI-Muzzle-KloseCompensator-Fitted.png?f5f27",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:K17-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:K17-GTAVI-Muzzle-KloseCompensator-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "K17-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/K17-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?f5f27",
-     "thumb": "https://gta.wiki/images/thumb/K17-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png/320px-K17-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png?f5f27",
+     "file": "K17-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
+     "url": "https://gta.wiki/images/K17-GTAVI-Muzzle-MuzzleBrake-Fitted.png?f5f27",
+     "thumb": "https://gta.wiki/images/thumb/K17-GTAVI-Muzzle-MuzzleBrake-Fitted.png/320px-K17-GTAVI-Muzzle-MuzzleBrake-Fitted.png?f5f27",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:K17-GTAVI-Muzzle-DeeverTechSuppressor-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:K17-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
      "score": 96.0
     }
    ],
@@ -948,30 +668,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "K17MCD-GTAVI-Muzzle-KloseCompensator-Fitted.png",
-     "url": "https://gta.wiki/images/K17MCD-GTAVI-Muzzle-KloseCompensator-Fitted.png?a5edc",
-     "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI-Muzzle-KloseCompensator-Fitted.png/320px-K17MCD-GTAVI-Muzzle-KloseCompensator-Fitted.png?a5edc",
+     "file": "K17MCD-GTAVI-Optic-BrighthourMicro-Fitted.png",
+     "url": "https://gta.wiki/images/K17MCD-GTAVI-Optic-BrighthourMicro-Fitted.png?e7ea4",
+     "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI-Optic-BrighthourMicro-Fitted.png/320px-K17MCD-GTAVI-Optic-BrighthourMicro-Fitted.png?e7ea4",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:K17MCD-GTAVI-Muzzle-KloseCompensator-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:K17MCD-GTAVI-Optic-BrighthourMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "K17MCD-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
-     "url": "https://gta.wiki/images/K17MCD-GTAVI-Muzzle-MuzzleBrake-Fitted.png?a5edc",
-     "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI-Muzzle-MuzzleBrake-Fitted.png/320px-K17MCD-GTAVI-Muzzle-MuzzleBrake-Fitted.png?a5edc",
+     "file": "K17MCD-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "url": "https://gta.wiki/images/K17MCD-GTAVI-Optic-ConvertMicro-Fitted.png?a5edc",
+     "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI-Optic-ConvertMicro-Fitted.png/320px-K17MCD-GTAVI-Optic-ConvertMicro-Fitted.png?a5edc",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:K17MCD-GTAVI-Muzzle-MuzzleBrake-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:K17MCD-GTAVI-Optic-ConvertMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "K17MCD-GTAVI-Muzzle-ThreadCap-Fitted.png",
-     "url": "https://gta.wiki/images/K17MCD-GTAVI-Muzzle-ThreadCap-Fitted.png?a5edc",
-     "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI-Muzzle-ThreadCap-Fitted.png/320px-K17MCD-GTAVI-Muzzle-ThreadCap-Fitted.png?a5edc",
+     "file": "K17MCD-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "url": "https://gta.wiki/images/K17MCD-GTAVI-Optic-FlexorMicro-Fitted.png?e7ea4",
+     "thumb": "https://gta.wiki/images/thumb/K17MCD-GTAVI-Optic-FlexorMicro-Fitted.png/320px-K17MCD-GTAVI-Optic-FlexorMicro-Fitted.png?e7ea4",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:K17MCD-GTAVI-Muzzle-ThreadCap-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:K17MCD-GTAVI-Optic-FlexorMicro-Fitted.png",
      "score": 96.0
     }
    ],
@@ -985,30 +705,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "KVGA-GTAVI-Optic-BrighthourMicro-Fitted.png",
-     "url": "https://gta.wiki/images/KVGA-GTAVI-Optic-BrighthourMicro-Fitted.png?be38b",
-     "thumb": "https://gta.wiki/images/thumb/KVGA-GTAVI-Optic-BrighthourMicro-Fitted.png/320px-KVGA-GTAVI-Optic-BrighthourMicro-Fitted.png?be38b",
+     "file": "KVGA-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "url": "https://gta.wiki/images/KVGA-GTAVI-Optic-ConvertMicro-Fitted.png?be38b",
+     "thumb": "https://gta.wiki/images/thumb/KVGA-GTAVI-Optic-ConvertMicro-Fitted.png/320px-KVGA-GTAVI-Optic-ConvertMicro-Fitted.png?be38b",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KVGA-GTAVI-Optic-BrighthourMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:KVGA-GTAVI-Optic-ConvertMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "KVGA-GTAVI-Optic-BrighthourMicro.png",
-     "url": "https://gta.wiki/images/KVGA-GTAVI-Optic-BrighthourMicro.png?1845f",
-     "thumb": "https://gta.wiki/images/thumb/KVGA-GTAVI-Optic-BrighthourMicro.png/320px-KVGA-GTAVI-Optic-BrighthourMicro.png?1845f",
+     "file": "KVGA-GTAVI-Optic-ConvertMicro.png",
+     "url": "https://gta.wiki/images/KVGA-GTAVI-Optic-ConvertMicro.png?1845f",
+     "thumb": "https://gta.wiki/images/thumb/KVGA-GTAVI-Optic-ConvertMicro.png/320px-KVGA-GTAVI-Optic-ConvertMicro.png?1845f",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KVGA-GTAVI-Optic-BrighthourMicro.png",
+     "page": "https://gta.wiki/wiki/File:KVGA-GTAVI-Optic-ConvertMicro.png",
      "score": 96.0
     },
     {
-     "file": "KVGA-GTAVI-Optic-ConvertHolo-Fitted.png",
-     "url": "https://gta.wiki/images/KVGA-GTAVI-Optic-ConvertHolo-Fitted.png?3f6f6",
-     "thumb": "https://gta.wiki/images/thumb/KVGA-GTAVI-Optic-ConvertHolo-Fitted.png/320px-KVGA-GTAVI-Optic-ConvertHolo-Fitted.png?3f6f6",
+     "file": "KVGA-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "url": "https://gta.wiki/images/KVGA-GTAVI-Optic-FlexorMicro-Fitted.png?1845f",
+     "thumb": "https://gta.wiki/images/thumb/KVGA-GTAVI-Optic-FlexorMicro-Fitted.png/320px-KVGA-GTAVI-Optic-FlexorMicro-Fitted.png?1845f",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KVGA-GTAVI-Optic-ConvertHolo-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:KVGA-GTAVI-Optic-FlexorMicro-Fitted.png",
      "score": 96.0
     }
    ],
@@ -1022,115 +742,31 @@
    "has": 1,
    "cands": [
     {
-     "file": "LMG6-GTAVI-Foregrip-TreadboundTactical-Fitted.png",
-     "url": "https://gta.wiki/images/LMG6-GTAVI-Foregrip-TreadboundTactical-Fitted.png?9dfdb",
-     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Foregrip-TreadboundTactical-Fitted.png/320px-LMG6-GTAVI-Foregrip-TreadboundTactical-Fitted.png?9dfdb",
+     "file": "LMG6-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
+     "url": "https://gta.wiki/images/LMG6-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?a60cf",
+     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png/320px-LMG6-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?a60cf",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Foregrip-TreadboundTactical-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "LMG6-GTAVI-Light-AftermathTactical-Fitted.png",
-     "url": "https://gta.wiki/images/LMG6-GTAVI-Light-AftermathTactical-Fitted.png?a60cf",
-     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Light-AftermathTactical-Fitted.png/320px-LMG6-GTAVI-Light-AftermathTactical-Fitted.png?a60cf",
+     "file": "LMG6-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
+     "url": "https://gta.wiki/images/LMG6-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?f9c3e",
+     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Muzzle-AftermathSuppressor-Fitted.png/320px-LMG6-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?f9c3e",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Light-AftermathTactical-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "LMG6-GTAVI-Light-BrighthourTactical-Fitted.png",
-     "url": "https://gta.wiki/images/LMG6-GTAVI-Light-BrighthourTactical-Fitted.png?f9c3e",
-     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Light-BrighthourTactical-Fitted.png/320px-LMG6-GTAVI-Light-BrighthourTactical-Fitted.png?f9c3e",
+     "file": "LMG6-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png",
+     "url": "https://gta.wiki/images/LMG6-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png?41e20",
+     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png/320px-LMG6-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png?41e20",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Light-BrighthourTactical-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Muzzle-DeeverTechMuzzleBrake-Fitted.png",
      "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "weapons",
-   "key": "w:Laird 350",
-   "title": "Laird 350",
-   "name": "Laird 350",
-   "has": 1,
-   "cands": [
-    {
-     "file": "Laird350-GTAVI-Receiver-Modern.png",
-     "url": "https://gta.wiki/images/Laird350-GTAVI-Receiver-Modern.png?88a6d",
-     "thumb": "https://gta.wiki/images/thumb/Laird350-GTAVI-Receiver-Modern.png/320px-Laird350-GTAVI-Receiver-Modern.png?88a6d",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Laird350-GTAVI-Receiver-Modern.png",
-     "score": 96.0
-    },
-    {
-     "file": "Laird350-GTAVI-Suppressor-AftermathSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/Laird350-GTAVI-Suppressor-AftermathSuppressor-Fitted.png?88a6d",
-     "thumb": "https://gta.wiki/images/thumb/Laird350-GTAVI-Suppressor-AftermathSuppressor-Fitted.png/320px-Laird350-GTAVI-Suppressor-AftermathSuppressor-Fitted.png?88a6d",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Laird350-GTAVI-Suppressor-AftermathSuppressor-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "Laird350-GTAVI-Suppressor-DeeverTechSuppressor-Fitted.png",
-     "url": "https://gta.wiki/images/Laird350-GTAVI-Suppressor-DeeverTechSuppressor-Fitted.png?88a6d",
-     "thumb": "https://gta.wiki/images/thumb/Laird350-GTAVI-Suppressor-DeeverTechSuppressor-Fitted.png/320px-Laird350-GTAVI-Suppressor-DeeverTechSuppressor-Fitted.png?88a6d",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Laird350-GTAVI-Suppressor-DeeverTechSuppressor-Fitted.png",
-     "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Trumpeter Swan",
-   "title": "Trumpeter Swan",
-   "name": "Trumpeter Swan",
-   "has": 1,
-   "cands": [
-    {
-     "file": "TrumpeterSwan-GTAVI-WildlandZoo2.png",
-     "url": "https://gta.wiki/images/TrumpeterSwan-GTAVI-WildlandZoo2.png?cd3aa",
-     "thumb": "https://gta.wiki/images/thumb/TrumpeterSwan-GTAVI-WildlandZoo2.png/320px-TrumpeterSwan-GTAVI-WildlandZoo2.png?cd3aa",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:TrumpeterSwan-GTAVI-WildlandZoo2.png",
-     "score": 96.0
-    },
-    {
-     "file": "TrumpeterSwan-GTAVI-WildlandZoo1.png",
-     "url": "https://gta.wiki/images/TrumpeterSwan-GTAVI-WildlandZoo1.png?bd477",
-     "thumb": "https://gta.wiki/images/thumb/TrumpeterSwan-GTAVI-WildlandZoo1.png/320px-TrumpeterSwan-GTAVI-WildlandZoo1.png?bd477",
-     "w": 808,
-     "h": 495,
-     "page": "https://gta.wiki/wiki/File:TrumpeterSwan-GTAVI-WildlandZoo1.png",
-     "score": 40.4
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "vehicles",
-   "key": "v:Bobcat 500",
-   "title": "Bobcat 500",
-   "name": "Bobcat 500",
-   "has": 1,
-   "cands": [
-    {
-     "file": "Bobcat500-GTAVI-FrontQuarter.png",
-     "url": "https://gta.wiki/images/Bobcat500-GTAVI-FrontQuarter.png?4adf2",
-     "thumb": "https://gta.wiki/images/thumb/Bobcat500-GTAVI-FrontQuarter.png/320px-Bobcat500-GTAVI-FrontQuarter.png?4adf2",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Bobcat500-GTAVI-FrontQuarter.png",
-     "score": 142.0
     }
    ],
    "asked": false
@@ -1143,96 +779,31 @@
    "has": 1,
    "cands": [
     {
-     "file": "Longshot-GTAVI-Muzzle-Suppressor.png",
-     "url": "https://gta.wiki/images/Longshot-GTAVI-Muzzle-Suppressor.png?600cd",
-     "thumb": "https://gta.wiki/images/thumb/Longshot-GTAVI-Muzzle-Suppressor.png/320px-Longshot-GTAVI-Muzzle-Suppressor.png?600cd",
+     "file": "Longshot-GTAVI-Optic-ConvertHolo-Fitted.png",
+     "url": "https://gta.wiki/images/Longshot-GTAVI-Optic-ConvertHolo-Fitted.png?04dcc",
+     "thumb": "https://gta.wiki/images/thumb/Longshot-GTAVI-Optic-ConvertHolo-Fitted.png/320px-Longshot-GTAVI-Optic-ConvertHolo-Fitted.png?04dcc",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Longshot-GTAVI-Muzzle-Suppressor.png",
+     "page": "https://gta.wiki/wiki/File:Longshot-GTAVI-Optic-ConvertHolo-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Longshot-GTAVI-Optic-BrighthourHolo-Fitted.png",
-     "url": "https://gta.wiki/images/Longshot-GTAVI-Optic-BrighthourHolo-Fitted.png?04dcc",
-     "thumb": "https://gta.wiki/images/thumb/Longshot-GTAVI-Optic-BrighthourHolo-Fitted.png/320px-Longshot-GTAVI-Optic-BrighthourHolo-Fitted.png?04dcc",
+     "file": "Longshot-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "url": "https://gta.wiki/images/Longshot-GTAVI-Optic-ConvertMicro-Fitted.png?04dcc",
+     "thumb": "https://gta.wiki/images/thumb/Longshot-GTAVI-Optic-ConvertMicro-Fitted.png/320px-Longshot-GTAVI-Optic-ConvertMicro-Fitted.png?04dcc",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Longshot-GTAVI-Optic-BrighthourHolo-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Longshot-GTAVI-Optic-ConvertMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Longshot-GTAVI-Optic-BrighthourMicro-Fitted.png",
-     "url": "https://gta.wiki/images/Longshot-GTAVI-Optic-BrighthourMicro-Fitted.png?04dcc",
-     "thumb": "https://gta.wiki/images/thumb/Longshot-GTAVI-Optic-BrighthourMicro-Fitted.png/320px-Longshot-GTAVI-Optic-BrighthourMicro-Fitted.png?04dcc",
+     "file": "Longshot-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "url": "https://gta.wiki/images/Longshot-GTAVI-Optic-FlexorMicro-Fitted.png?04dcc",
+     "thumb": "https://gta.wiki/images/thumb/Longshot-GTAVI-Optic-FlexorMicro-Fitted.png/320px-Longshot-GTAVI-Optic-FlexorMicro-Fitted.png?04dcc",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Longshot-GTAVI-Optic-BrighthourMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Longshot-GTAVI-Optic-FlexorMicro-Fitted.png",
      "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Western Chimpanzee",
-   "title": "Western Chimpanzee",
-   "name": "Western Chimpanzee",
-   "has": 1,
-   "cands": [
-    {
-     "file": "WesternChimpanzee-GTAVI-WildlandZoo2.png",
-     "url": "https://gta.wiki/images/WesternChimpanzee-GTAVI-WildlandZoo2.png?05fbb",
-     "thumb": "https://gta.wiki/images/thumb/WesternChimpanzee-GTAVI-WildlandZoo2.png/320px-WesternChimpanzee-GTAVI-WildlandZoo2.png?05fbb",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:WesternChimpanzee-GTAVI-WildlandZoo2.png",
-     "score": 96.0
-    },
-    {
-     "file": "WesternChimpanzee-GTAVI-WildlandZoo1.png",
-     "url": "https://gta.wiki/images/WesternChimpanzee-GTAVI-WildlandZoo1.png?ec775",
-     "thumb": "https://gta.wiki/images/thumb/WesternChimpanzee-GTAVI-WildlandZoo1.png/320px-WesternChimpanzee-GTAVI-WildlandZoo1.png?ec775",
-     "w": 1091,
-     "h": 731,
-     "page": "https://gta.wiki/wiki/File:WesternChimpanzee-GTAVI-WildlandZoo1.png",
-     "score": 54.5
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "vehicles",
-   "key": "v:Bobcat XL",
-   "title": "Bobcat XL",
-   "name": "Bobcat XL",
-   "has": 1,
-   "cands": [
-    {
-     "file": "BobcatXL1984-GTAVI-FrontQuarter.png",
-     "url": "https://gta.wiki/images/BobcatXL1984-GTAVI-FrontQuarter.png?82ca1",
-     "thumb": "https://gta.wiki/images/thumb/BobcatXL1984-GTAVI-FrontQuarter.png/320px-BobcatXL1984-GTAVI-FrontQuarter.png?82ca1",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:BobcatXL1984-GTAVI-FrontQuarter.png",
-     "score": 138.0
-    },
-    {
-     "file": "BobcatXL-GTAVI-AnExtendedLook.png",
-     "url": "https://gta.wiki/images/BobcatXL-GTAVI-AnExtendedLook.png?2a7a2",
-     "thumb": "https://gta.wiki/images/thumb/BobcatXL-GTAVI-AnExtendedLook.png/320px-BobcatXL-GTAVI-AnExtendedLook.png?2a7a2",
-     "w": 1261,
-     "h": 709,
-     "page": "https://gta.wiki/wiki/File:BobcatXL-GTAVI-AnExtendedLook.png",
-     "score": 71.0
-    },
-    {
-     "file": "BobcatXL-GTAVI-OfficialScreenshot-PortGellhorn05.png",
-     "url": "https://gta.wiki/images/BobcatXL-GTAVI-OfficialScreenshot-PortGellhorn05.png?b0410",
-     "thumb": "https://gta.wiki/images/thumb/BobcatXL-GTAVI-OfficialScreenshot-PortGellhorn05.png/320px-BobcatXL-GTAVI-OfficialScreenshot-PortGellhorn05.png?b0410",
-     "w": 765,
-     "h": 431,
-     "page": "https://gta.wiki/wiki/File:BobcatXL-GTAVI-OfficialScreenshot-PortGellhorn05.png",
-     "score": 48.2
     }
    ],
    "asked": false
@@ -1245,31 +816,451 @@
    "has": 1,
    "cands": [
     {
-     "file": "Attachments-GTAVI-Optic-StiffTipMicro-9.png",
-     "url": "https://gta.wiki/images/Attachments-GTAVI-Optic-StiffTipMicro-9.png?0610b",
-     "thumb": "https://gta.wiki/images/thumb/Attachments-GTAVI-Optic-StiffTipMicro-9.png/320px-Attachments-GTAVI-Optic-StiffTipMicro-9.png?0610b",
+     "file": "M306-GTAVI-Magazine-30Round-Fitted.png",
+     "url": "https://gta.wiki/images/M306-GTAVI-Magazine-30Round-Fitted.png?c7f0e",
+     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Magazine-30Round-Fitted.png/320px-M306-GTAVI-Magazine-30Round-Fitted.png?c7f0e",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Attachments-GTAVI-Optic-StiffTipMicro-9.png",
+     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Magazine-30Round-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "M306-GTAVI-Barrel-18inShort-Fitted.png",
-     "url": "https://gta.wiki/images/M306-GTAVI-Barrel-18inShort-Fitted.png?dd386",
-     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Barrel-18inShort-Fitted.png/320px-M306-GTAVI-Barrel-18inShort-Fitted.png?dd386",
+     "file": "M306-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
+     "url": "https://gta.wiki/images/M306-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?dd386",
+     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png/320px-M306-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?dd386",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Barrel-18inShort-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "M306-GTAVI-Magazine-10Round-Fitted.png",
-     "url": "https://gta.wiki/images/M306-GTAVI-Magazine-10Round-Fitted.png?c7f0e",
-     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Magazine-10Round-Fitted.png/320px-M306-GTAVI-Magazine-10Round-Fitted.png?c7f0e",
+     "file": "M306-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
+     "url": "https://gta.wiki/images/M306-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?521f0",
+     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Muzzle-AftermathSuppressor-Fitted.png/320px-M306-GTAVI-Muzzle-AftermathSuppressor-Fitted.png?521f0",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Magazine-10Round-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Muzzle-AftermathSuppressor-Fitted.png",
      "score": 96.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "animals",
+   "key": "a:White-Headed Capuchin",
+   "title": "White-Headed Capuchin",
+   "name": "White-Headed Capuchin",
+   "has": 1,
+   "cands": [
+    {
+     "file": "WhiteHeadedCapuchin-GTAVI-WildlandZoo1.png",
+     "url": "https://gta.wiki/images/WhiteHeadedCapuchin-GTAVI-WildlandZoo1.png?1ba85",
+     "thumb": "https://gta.wiki/images/thumb/WhiteHeadedCapuchin-GTAVI-WildlandZoo1.png/320px-WhiteHeadedCapuchin-GTAVI-WildlandZoo1.png?1ba85",
+     "w": 1134,
+     "h": 814,
+     "page": "https://gta.wiki/wiki/File:WhiteHeadedCapuchin-GTAVI-WildlandZoo1.png",
+     "score": 56.7
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "vehicles",
+   "key": "v:Bogan",
+   "title": "Bogan",
+   "name": "Bogan",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Bogan-GTAVI-FrontQuarter.png",
+     "url": "https://gta.wiki/images/Bogan-GTAVI-FrontQuarter.png?612f5",
+     "thumb": "https://gta.wiki/images/thumb/Bogan-GTAVI-FrontQuarter.png/320px-Bogan-GTAVI-FrontQuarter.png?612f5",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Bogan-GTAVI-FrontQuarter.png",
+     "score": 142.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "vehicles",
+   "key": "v:Boomazoom",
+   "title": "Boomazoom",
+   "name": "Boomazoom",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Boomazoom-GTAVI-FrontQuarter.png",
+     "url": "https://gta.wiki/images/Boomazoom-GTAVI-FrontQuarter.png?012b5",
+     "thumb": "https://gta.wiki/images/thumb/Boomazoom-GTAVI-FrontQuarter.png/320px-Boomazoom-GTAVI-FrontQuarter.png?012b5",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Boomazoom-GTAVI-FrontQuarter.png",
+     "score": 142.0
+    },
+    {
+     "file": "Boomazoom-GTAVI-AnExtendedLook.png",
+     "url": "https://gta.wiki/images/Boomazoom-GTAVI-AnExtendedLook.png?b1099",
+     "thumb": "https://gta.wiki/images/thumb/Boomazoom-GTAVI-AnExtendedLook.png/320px-Boomazoom-GTAVI-AnExtendedLook.png?b1099",
+     "w": 1700,
+     "h": 956,
+     "page": "https://gta.wiki/wiki/File:Boomazoom-GTAVI-AnExtendedLook.png",
+     "score": 93.0
+    },
+    {
+     "file": "Boomazoom-GTAVI-AnExtendedLook-1.png",
+     "url": "https://gta.wiki/images/Boomazoom-GTAVI-AnExtendedLook-1.png?29fb5",
+     "thumb": "https://gta.wiki/images/thumb/Boomazoom-GTAVI-AnExtendedLook-1.png/320px-Boomazoom-GTAVI-AnExtendedLook-1.png?29fb5",
+     "w": 1397,
+     "h": 786,
+     "page": "https://gta.wiki/wiki/File:Boomazoom-GTAVI-AnExtendedLook-1.png",
+     "score": 77.8
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "characters",
+   "key": "c:Brett Freegan",
+   "title": "Brett Freegan",
+   "name": "Brett Freegan",
+   "has": 1,
+   "cands": [
+    {
+     "file": "BrettFreegan-GTAVI-ConfrontingProducer.png",
+     "url": "https://gta.wiki/images/BrettFreegan-GTAVI-ConfrontingProducer.png?a898e",
+     "thumb": "https://gta.wiki/images/thumb/BrettFreegan-GTAVI-ConfrontingProducer.png/320px-BrettFreegan-GTAVI-ConfrontingProducer.png?a898e",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:BrettFreegan-GTAVI-ConfrontingProducer.png",
+     "score": 108.0
+    },
+    {
+     "file": "BrettFreegan-GTAVI-Downed.png",
+     "url": "https://gta.wiki/images/BrettFreegan-GTAVI-Downed.png?92b85",
+     "thumb": "https://gta.wiki/images/thumb/BrettFreegan-GTAVI-Downed.png/320px-BrettFreegan-GTAVI-Downed.png?92b85",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:BrettFreegan-GTAVI-Downed.png",
+     "score": 96.0
+    },
+    {
+     "file": "BrettFreegan-GTAVI-Interview.png",
+     "url": "https://gta.wiki/images/BrettFreegan-GTAVI-Interview.png?37d23",
+     "thumb": "https://gta.wiki/images/thumb/BrettFreegan-GTAVI-Interview.png/320px-BrettFreegan-GTAVI-Interview.png?37d23",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:BrettFreegan-GTAVI-Interview.png",
+     "score": 96.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "animals",
+   "key": "a:Yellow-Crested Cockatoo",
+   "title": "Yellow-Crested Cockatoo",
+   "name": "Yellow-Crested Cockatoo",
+   "has": 1,
+   "cands": [
+    {
+     "file": "YellowCrestedCockatoo-GTAVI-WildlandZooCage.png",
+     "url": "https://gta.wiki/images/YellowCrestedCockatoo-GTAVI-WildlandZooCage.png?7fe0b",
+     "thumb": "https://gta.wiki/images/thumb/YellowCrestedCockatoo-GTAVI-WildlandZooCage.png/320px-YellowCrestedCockatoo-GTAVI-WildlandZooCage.png?7fe0b",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:YellowCrestedCockatoo-GTAVI-WildlandZooCage.png",
+     "score": 96.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "vehicles",
+   "key": "v:Box Trailer",
+   "title": "Box Trailer",
+   "name": "Box Trailer",
+   "has": 1,
+   "cands": [
+    {
+     "file": "247Trailer-GTAVI-Front.png",
+     "url": "https://gta.wiki/images/247Trailer-GTAVI-Front.png?6b74b",
+     "thumb": "https://gta.wiki/images/thumb/247Trailer-GTAVI-Front.png/320px-247Trailer-GTAVI-Front.png?6b74b",
+     "w": 2968,
+     "h": 1670,
+     "page": "https://gta.wiki/wiki/File:247Trailer-GTAVI-Front.png",
+     "score": 118.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Mediator",
+   "title": "Mediator",
+   "name": "Mediator",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Mediator-GTAVI-Variants-Mossy.png",
+     "url": "https://gta.wiki/images/Mediator-GTAVI-Variants-Mossy.png?75807",
+     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Variants-Mossy.png/320px-Mediator-GTAVI-Variants-Mossy.png?75807",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Variants-Mossy.png",
+     "score": 100.0
+    },
+    {
+     "file": "Mediator-GTAVI.png",
+     "url": "https://gta.wiki/images/Mediator-GTAVI.png?4725d",
+     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI.png/320px-Mediator-GTAVI.png?4725d",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI.png",
+     "score": 100.0
+    },
+    {
+     "file": "Mediator-GTAVI-Barrel-14inCarbine-Fitted.png",
+     "url": "https://gta.wiki/images/Mediator-GTAVI-Barrel-14inCarbine-Fitted.png?7f98d",
+     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Barrel-14inCarbine-Fitted.png/320px-Mediator-GTAVI-Barrel-14inCarbine-Fitted.png?7f98d",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Barrel-14inCarbine-Fitted.png",
+     "score": 96.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "vehicles",
+   "key": "v:Brigade",
+   "title": "Brigade",
+   "name": "Brigade",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Brigade-GTAVI-FrontQuarter.jpg",
+     "url": "https://gta.wiki/images/Brigade-GTAVI-FrontQuarter.jpg?50683",
+     "thumb": "https://gta.wiki/images/thumb/Brigade-GTAVI-FrontQuarter.jpg/320px-Brigade-GTAVI-FrontQuarter.jpg?50683",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Brigade-GTAVI-FrontQuarter.jpg",
+     "score": 142.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Mini Putter",
+   "title": "Mini Putter",
+   "name": "Mini Putter",
+   "has": 1,
+   "cands": [
+    {
+     "file": "UnnamedMiniGolfClub-GTAVI-OfficialScreenshot-CalHampton01.png",
+     "url": "https://gta.wiki/images/UnnamedMiniGolfClub-GTAVI-OfficialScreenshot-CalHampton01.png?928ff",
+     "thumb": "https://gta.wiki/images/thumb/UnnamedMiniGolfClub-GTAVI-OfficialScreenshot-CalHampton01.png/320px-UnnamedMiniGolfClub-GTAVI-OfficialScreenshot-CalHampton01.png?928ff",
+     "w": 1651,
+     "h": 929,
+     "page": "https://gta.wiki/wiki/File:UnnamedMiniGolfClub-GTAVI-OfficialScreenshot-CalHampton01.png",
+     "score": 92.5
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "vehicles",
+   "key": "v:Buccaneer",
+   "title": "Buccaneer",
+   "name": "Buccaneer",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Buccaneer-GTAVI-FrontQuarter.png",
+     "url": "https://gta.wiki/images/Buccaneer-GTAVI-FrontQuarter.png?9f760",
+     "thumb": "https://gta.wiki/images/thumb/Buccaneer-GTAVI-FrontQuarter.png/320px-Buccaneer-GTAVI-FrontQuarter.png?9f760",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:Buccaneer-GTAVI-FrontQuarter.png",
+     "score": 138.0
+    },
+    {
+     "file": "Buccaneer-GTAVI-Marketing-WestCoastCustoms-FrontQuarter.png",
+     "url": "https://gta.wiki/images/Buccaneer-GTAVI-Marketing-WestCoastCustoms-FrontQuarter.png?5014c",
+     "thumb": "https://gta.wiki/images/thumb/Buccaneer-GTAVI-Marketing-WestCoastCustoms-FrontQuarter.png/320px-Buccaneer-GTAVI-Marketing-WestCoastCustoms-FrontQuarter.png?5014c",
+     "w": 1513,
+     "h": 851,
+     "page": "https://gta.wiki/wiki/File:Buccaneer-GTAVI-Marketing-WestCoastCustoms-FrontQuarter.png",
+     "score": 117.7
+    },
+    {
+     "file": "Buccaneer-GTAVI-Trailer1-1.png",
+     "url": "https://gta.wiki/images/Buccaneer-GTAVI-Trailer1-1.png?f5a2e",
+     "thumb": "https://gta.wiki/images/thumb/Buccaneer-GTAVI-Trailer1-1.png/320px-Buccaneer-GTAVI-Trailer1-1.png?f5a2e",
+     "w": 1910,
+     "h": 1074,
+     "page": "https://gta.wiki/wiki/File:Buccaneer-GTAVI-Trailer1-1.png",
+     "score": 101.5
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Molotov Cocktails",
+   "title": "Molotov Cocktails",
+   "name": "Molotov Cocktails",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Molotov-GTAVI-AnExtendedLook.png",
+     "url": "https://gta.wiki/images/Molotov-GTAVI-AnExtendedLook.png?e5c14",
+     "thumb": "https://gta.wiki/images/thumb/Molotov-GTAVI-AnExtendedLook.png/320px-Molotov-GTAVI-AnExtendedLook.png?e5c14",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Molotov-GTAVI-AnExtendedLook.png",
+     "score": 108.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "vehicles",
+   "key": "v:Buffalo",
+   "title": "Buffalo",
+   "name": "Buffalo",
+   "has": 1,
+   "cands": [
+    {
+     "file": "07Buffalo-GTAVI-FrontQuarter.png",
+     "url": "https://gta.wiki/images/07Buffalo-GTAVI-FrontQuarter.png?5b5f5",
+     "thumb": "https://gta.wiki/images/thumb/07Buffalo-GTAVI-FrontQuarter.png/320px-07Buffalo-GTAVI-FrontQuarter.png?5b5f5",
+     "w": 2560,
+     "h": 1440,
+     "page": "https://gta.wiki/wiki/File:07Buffalo-GTAVI-FrontQuarter.png",
+     "score": 142.0
+    },
+    {
+     "file": "Buffalo2007-GTAVI-FrontQuarter-LeonidaAutoWorld.png",
+     "url": "https://gta.wiki/images/Buffalo2007-GTAVI-FrontQuarter-LeonidaAutoWorld.png?64a3c",
+     "thumb": "https://gta.wiki/images/thumb/Buffalo2007-GTAVI-FrontQuarter-LeonidaAutoWorld.png/320px-Buffalo2007-GTAVI-FrontQuarter-LeonidaAutoWorld.png?64a3c",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Buffalo2007-GTAVI-FrontQuarter-LeonidaAutoWorld.png",
+     "score": 142.0
+    },
+    {
+     "file": "Buffalo-GTAVI-AnExtendedLook-2.png",
+     "url": "https://gta.wiki/images/Buffalo-GTAVI-AnExtendedLook-2.png?b6e2d",
+     "thumb": "https://gta.wiki/images/thumb/Buffalo-GTAVI-AnExtendedLook-2.png/320px-Buffalo-GTAVI-AnExtendedLook-2.png?b6e2d",
+     "w": 2208,
+     "h": 1242,
+     "page": "https://gta.wiki/wiki/File:Buffalo-GTAVI-AnExtendedLook-2.png",
+     "score": 108.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Moreland 850",
+   "title": "Moreland 850",
+   "name": "Moreland 850",
+   "has": 1,
+   "cands": [
+    {
+     "file": "850-GTAVI-AnExtendedLook-LuciaOneHandReload.png",
+     "url": "https://gta.wiki/images/850-GTAVI-AnExtendedLook-LuciaOneHandReload.png?9680b",
+     "thumb": "https://gta.wiki/images/thumb/850-GTAVI-AnExtendedLook-LuciaOneHandReload.png/320px-850-GTAVI-AnExtendedLook-LuciaOneHandReload.png?9680b",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:850-GTAVI-AnExtendedLook-LuciaOneHandReload.png",
+     "score": 108.0
+    },
+    {
+     "file": "850-GTAVI-AnExtendedLook-Name.png",
+     "url": "https://gta.wiki/images/850-GTAVI-AnExtendedLook-Name.png?21dfd",
+     "thumb": "https://gta.wiki/images/thumb/850-GTAVI-AnExtendedLook-Name.png/320px-850-GTAVI-AnExtendedLook-Name.png?21dfd",
+     "w": 2306,
+     "h": 1297,
+     "page": "https://gta.wiki/wiki/File:850-GTAVI-AnExtendedLook-Name.png",
+     "score": 108.0
+    },
+    {
+     "file": "850-GTAVI-AnExtendedLook-StoreOwner.png",
+     "url": "https://gta.wiki/images/850-GTAVI-AnExtendedLook-StoreOwner.png?bc2d3",
+     "thumb": "https://gta.wiki/images/thumb/850-GTAVI-AnExtendedLook-StoreOwner.png/320px-850-GTAVI-AnExtendedLook-StoreOwner.png?bc2d3",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:850-GTAVI-AnExtendedLook-StoreOwner.png",
+     "score": 108.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "vehicles",
+   "key": "v:Buffalo STX",
+   "title": "Buffalo STX",
+   "name": "Buffalo STX",
+   "has": 1,
+   "cands": [
+    {
+     "file": "19Buffalo-GTAVI-FrontQuarter.png",
+     "url": "https://gta.wiki/images/19Buffalo-GTAVI-FrontQuarter.png?86c07",
+     "thumb": "https://gta.wiki/images/thumb/19Buffalo-GTAVI-FrontQuarter.png/320px-19Buffalo-GTAVI-FrontQuarter.png?86c07",
+     "w": 2560,
+     "h": 1440,
+     "page": "https://gta.wiki/wiki/File:19Buffalo-GTAVI-FrontQuarter.png",
+     "score": 142.0
+    },
+    {
+     "file": "BuffaloSTX-GTAVI-AnExtendedLook-1.png",
+     "url": "https://gta.wiki/images/BuffaloSTX-GTAVI-AnExtendedLook-1.png?5dbcf",
+     "thumb": "https://gta.wiki/images/thumb/BuffaloSTX-GTAVI-AnExtendedLook-1.png/320px-BuffaloSTX-GTAVI-AnExtendedLook-1.png?5dbcf",
+     "w": 1260,
+     "h": 709,
+     "page": "https://gta.wiki/wiki/File:BuffaloSTX-GTAVI-AnExtendedLook-1.png",
+     "score": 71.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Morgan",
+   "title": "Morgan",
+   "name": "Morgan",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Morgan-GTAVI-Variants-Jason.png",
+     "url": "https://gta.wiki/images/Morgan-GTAVI-Variants-Jason.png?681b0",
+     "thumb": "https://gta.wiki/images/thumb/Morgan-GTAVI-Variants-Jason.png/320px-Morgan-GTAVI-Variants-Jason.png?681b0",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Morgan-GTAVI-Variants-Jason.png",
+     "score": 100.0
+    },
+    {
+     "file": "Morgan-GTAVI-Variants-Lucia.png",
+     "url": "https://gta.wiki/images/Morgan-GTAVI-Variants-Lucia.png?681b0",
+     "thumb": "https://gta.wiki/images/thumb/Morgan-GTAVI-Variants-Lucia.png/320px-Morgan-GTAVI-Variants-Lucia.png?681b0",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Morgan-GTAVI-Variants-Lucia.png",
+     "score": 100.0
+    },
+    {
+     "file": "Morgan-GTAVI.png",
+     "url": "https://gta.wiki/images/Morgan-GTAVI.png?811c9",
+     "thumb": "https://gta.wiki/images/thumb/Morgan-GTAVI.png/320px-Morgan-GTAVI.png?811c9",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Morgan-GTAVI.png",
+     "score": 100.0
     }
    ],
    "asked": false

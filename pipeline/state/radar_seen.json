@@ -71,8 +71,8 @@
 },
 "dexter": {
 "first": "2026-11-24",
-"last": "2026-12-06",
-"subject": "Dexter's Outfit"
+"last": "2026-12-20",
+"subject": "Dexter"
 },
 "paulwalker1995mitsubishieclipse": {
 "first": "2026-11-24",
@@ -291,7 +291,7 @@
 },
 "pegassitoros": {
 "first": "2026-11-24",
-"last": "2026-12-09",
+"last": "2026-12-21",
 "subject": "Pegassi Toros"
 },
 "militaryfighterjet": {
@@ -361,8 +361,8 @@
 },
 "buckinghamwindsordrop": {
 "first": "2026-11-24",
-"last": "2026-12-12",
-"subject": "- Buckingham Windsor Drop"
+"last": "2026-12-21",
+"subject": "Buckingham Windsor Drop"
 },
 "theminleonida": {
 "first": "2026-11-24",
@@ -541,8 +541,8 @@
 },
 "gallivanterballerstd": {
 "first": "2026-11-24",
-"last": "2026-12-11",
-"subject": "- Gallivanter Baller ST-D"
+"last": "2026-12-21",
+"subject": "Gallivanter Baller ST-D"
 },
 "skunkapeeffigytree": {
 "first": "2026-11-24",
@@ -736,7 +736,7 @@
 },
 "them": {
 "first": "2026-11-24",
-"last": "2026-12-19",
+"last": "2026-12-20",
 "subject": "Them)"
 },
 "yourback": {
@@ -1041,8 +1041,8 @@
 },
 "serialkiller": {
 "first": "2026-11-24",
-"last": "2026-12-15",
-"subject": "serial killer"
+"last": "2026-12-20",
+"subject": "Serial Killer"
 },
 "holdofthem": {
 "first": "2026-11-24",
@@ -1301,8 +1301,8 @@
 },
 "nikobellic": {
 "first": "2026-11-24",
-"last": "2026-11-22",
-"subject": "Niko Bellic"
+"last": "2026-12-21",
+"subject": "Niko Bellic's car"
 },
 "lucia": {
 "first": "2026-11-24",
@@ -1606,7 +1606,7 @@
 },
 "keyvaluables": {
 "first": "2026-11-24",
-"last": "2026-11-22",
+"last": "2026-12-21",
 "subject": "Key Valuables"
 },
 "classicparts": {
@@ -1711,8 +1711,8 @@
 },
 "buckinghamjubilee": {
 "first": "2026-11-24",
-"last": "2026-12-10",
-"subject": "BUCKINGHAM JUBILEE"
+"last": "2026-12-21",
+"subject": "Buckingham Jubilee"
 },
 "pfistercomets2": {
 "first": "2026-11-24",
@@ -2526,7 +2526,7 @@
 },
 "jetskidoganddogisland": {
 "first": "2026-11-26",
-"last": "2026-11-19",
+"last": "2026-12-21",
 "subject": "Jet Ski Dog and Dog Island"
 },
 "andescapehydeisland": {
@@ -6636,7 +6636,7 @@
 },
 "brethuntingtargetdeck": {
 "first": "2026-12-07",
-"last": "2026-12-09",
+"last": "2026-12-21",
 "subject": "Bret's Hunting Target Deck"
 },
 "investigatephotos": {
@@ -7411,7 +7411,7 @@
 },
 "freeprivatejet": {
 "first": "2026-12-11",
-"last": "2026-12-11",
+"last": "2026-12-21",
 "subject": "Free Private Jet"
 },
 "andcompleteindustrialweedgrowillegaloperation": {
@@ -7861,7 +7861,7 @@
 },
 "millstationradarbase": {
 "first": "2026-12-15",
-"last": "2026-12-14",
+"last": "2026-12-21",
 "subject": "Mill Station Radar Base"
 },
 "tmnt": {
@@ -8933,5 +8933,80 @@
 "first": "2026-12-20",
 "last": "2026-12-19",
 "subject": "Free Weapons (Secret Bluegrass Warehouse Location)"
+},
+"truffadethraxforrandy": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "Truffade Thrax for Randy -"
+},
+"outofimpound": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "Car Out of Impound -"
+},
+"intovaultsandrobbigbanksstrategiesandguide": {
+"first": "2026-12-21",
+"last": "2026-12-21",
+"subject": "Into Vaults and Rob Big Banks - Strategies and Guide -"
+},
+"yardsale": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "Yard Sale"
+},
+"pttyounginrobbery": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "PTT Youngin$ Robbery"
+},
+"1010cheetahgarage": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "1010 Cheetah Garage"
+},
+"1010snapmaticposttoshowup": {
+"first": "2026-12-21",
+"last": "2026-12-19",
+"subject": "1010 Snapmatic Post to Show Up"
+},
+"guardianes18pistol": {
+"first": "2026-12-21",
+"last": "2026-12-21",
+"subject": "Guardian ES18 Pistol"
+},
+"benefactordubstagarage": {
+"first": "2026-12-21",
+"last": "2026-12-21",
+"subject": "Benefactor Dubsta Garage"
+},
+"freddiegibbsbunker": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "Freddie Gibbs Bunker"
+},
+"4victim": {
+"first": "2026-12-21",
+"last": "2026-12-21",
+"subject": "4 Victim"
+},
+"22plane": {
+"first": "2026-12-21",
+"last": "2026-12-21",
+"subject": "22 PLANE"
+},
+"8militaryvehiclesexact": {
+"first": "2026-12-21",
+"last": "2026-12-21",
+"subject": "8 MILITARY VEHICLES Exact"
+},
+"treasures": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "Treasures +"
+},
+"scariest": {
+"first": "2026-12-21",
+"last": "2026-12-20",
+"subject": "SCARIEST"
 }
 }

@@ -2045,7 +2045,7 @@
 "date": "2026-11-27"
 },
 "m:call-valentina-back": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "m:sunset": {
 "video": {
@@ -2194,49 +2194,49 @@
 "date": "2026-11-27"
 },
 "e:ufo-abduction": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:alien-rescue": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:belville-house": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:movie-car": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:cool-dog": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:dexter-apartment": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:giant-crab": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:leonidan-monument": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:demon-ritual": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:talking-parrots": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:mount-chiliad-nod": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:red-dead-novel": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:liberty-city-memoir": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:arthur-hat": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "e:michael-yacht": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "m:the-last-mile-passing-the-torch": {
 "video": {
@@ -4359,7 +4359,7 @@
 "date": "2026-12-04"
 },
 "v:boxtrailer": {
-"tried": "2026-12-12"
+"tried": "2026-12-21"
 },
 "v:boxville": {
 "video": {
@@ -4385,10 +4385,10 @@
 "tried": "2026-12-04"
 },
 "v:buffalostx": {
-"tried": "2026-12-12"
+"tried": "2026-12-21"
 },
 "v:buffalostxpursuit": {
-"tried": "2026-12-12"
+"tried": "2026-12-21"
 },
 "v:buzzardpolice": {
 "video": {
@@ -4431,7 +4431,7 @@
 "date": "2026-12-04"
 },
 "v:caddyk102": {
-"tried": "2026-12-12"
+"tried": "2026-12-21"
 },
 "v:caracara4x4": {
 "video": {
@@ -4600,7 +4600,7 @@
 "date": "2026-12-05"
 },
 "v:coquetted10pursuit": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "v:crake": {
 "video": {
@@ -4626,7 +4626,7 @@
 "date": "2026-12-05"
 },
 "v:cruiserbike": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "v:d7700": {
 "video": {
@@ -4639,7 +4639,7 @@
 "date": "2026-12-05"
 },
 "v:dh7ironmule": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "v:daltonislandferry": {
 "tried": "2026-12-13"
@@ -4655,7 +4655,7 @@
 "date": "2026-12-05"
 },
 "v:delmar": {
-"tried": "2026-12-13"
+"tried": "2026-12-21"
 },
 "m:bring-out-the-chimp": {
 "video": {
@@ -5115,7 +5115,7 @@
 "date": "2026-12-09"
 },
 "v:grangertaxi": {
-"tried": "2026-12-09"
+"tried": "2026-12-21"
 },
 "v:granger3600lx": {
 "video": {
@@ -5218,13 +5218,13 @@
 "date": "2026-12-09"
 },
 "v:ilayda": {
-"tried": "2026-12-09"
+"tried": "2026-12-21"
 },
 "v:impalerlx": {
-"tried": "2026-12-09"
+"tried": "2026-12-21"
 },
 "v:impalerszcruiser": {
-"tried": "2026-12-09"
+"tried": "2026-12-21"
 },
 "v:infernusclassic": {
 "video": {
@@ -5267,13 +5267,13 @@
 "date": "2026-12-09"
 },
 "v:italigto": {
-"tried": "2026-12-09"
+"tried": "2026-12-21"
 },
 "v:jet": {
-"tried": "2026-12-09"
+"tried": "2026-12-21"
 },
 "v:journeyii": {
-"tried": "2026-12-09"
+"tried": "2026-12-21"
 },
 "v:kamacho": {
 "video": {
@@ -5296,7 +5296,14 @@
 "date": "2026-12-09"
 },
 "v:l20s": {
-"tried": "2026-12-09"
+"video": {
+"id": "sYZqgd9fn8o",
+"title": "GTA 6 - Rainbow Ripple L20S - Standout Vehicle Location (Clout Chaser 8/8)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=sYZqgd9fn8o"
+},
+"how": "busca",
+"date": "2026-12-21"
 },
 "v:l35p": {
 "video": {
@@ -5448,13 +5455,13 @@
 "date": "2026-12-10"
 },
 "v:boattrailer3axle": {
-"tried": "2026-12-10"
+"tried": "2026-12-21"
 },
 "v:cometretrocustom": {
-"tried": "2026-12-10"
+"tried": "2026-12-21"
 },
 "v:freddiedubsta": {
-"tried": "2026-12-10"
+"tried": "2026-12-21"
 },
 "v:ghostsexposedparkland": {
 "video": {
@@ -5720,7 +5727,14 @@
 "date": "2026-12-13"
 },
 "v:gradyslamvan": {
-"tried": "2026-12-13"
+"video": {
+"id": "_uh8M1kgNYY",
+"title": "GTA 6 – Grady’s Slamvan (‘56 Vapid Slamvan) Location 🚗 | Vehicle Location Guide #GTA6",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=_uh8M1kgNYY"
+},
+"how": "busca",
+"date": "2026-12-21"
 },
 "v:policemaverick": {
 "tried": "2026-12-13"
@@ -5855,7 +5869,14 @@
 "date": "2026-12-15"
 },
 "m:randy-s-wish-list": {
-"tried": "2026-12-15"
+"video": {
+"id": "WWHwD3qD6kI",
+"title": "How & Where to Find Buckingham Windsor Drop in GTA 6! (Randy’s Wish List Mission)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=WWHwD3qD6kI"
+},
+"how": "canal",
+"date": "2026-12-21"
 },
 "w:combatmg": {
 "tried": "2026-12-15"
@@ -6444,5 +6465,38 @@
 },
 "how": "busca",
 "date": "2026-12-20"
+},
+"v:c0b8": {
+"video": {
+"id": "r-MbKuOYlP4",
+"title": "Where To Find C0-B8 Fairing In GTA 6 (Location) - Full Guide",
+"channel": "BOZ HUB and 2 more",
+"url": "https://www.youtube.com/watch?v=r-MbKuOYlP4"
+},
+"how": "busca",
+"date": "2026-12-21"
+},
+"v:calypso": {
+"tried": "2026-12-21"
+},
+"v:holdoutsungrazer": {
+"video": {
+"id": "TpAeABI-4wk",
+"title": "GTA 6 - Holdout Sungrazer - Standout Vehicle Location (Retro 6/20)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=TpAeABI-4wk"
+},
+"how": "busca",
+"date": "2026-12-21"
+},
+"v:hovercraftcrash": {
+"video": {
+"id": "ne-eTtJ4wnM",
+"title": "GTA 6 Hovercraft Crash Location — WAiNK Curiosity & Glide or Die Tattoo (Sandbars, Port Gellhorn)",
+"channel": "Postmode",
+"url": "https://www.youtube.com/watch?v=ne-eTtJ4wnM"
+},
+"how": "busca",
+"date": "2026-12-21"
 }
 }

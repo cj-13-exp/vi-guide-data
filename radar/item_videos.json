@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-20",
+ "ts": "2026-12-21",
  "kinds": [
   {
    "kind": "missions",
    "total": 190,
-   "with_video": 185,
+   "with_video": 186,
    "sample": [
     {
      "item": "Prologue",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 364,
-   "with_video": 236,
+   "total": 365,
+   "with_video": 241,
    "sample": [
     {
      "item": "015A",
@@ -1287,6 +1287,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=iBcE0hU5qBQ"
   },
+  "m:randy-s-wish-list": {
+   "id": "WWHwD3qD6kI",
+   "title": "How & Where to Find Buckingham Windsor Drop in GTA 6! (Randy’s Wish List Mission)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=WWHwD3qD6kI"
+  },
   "m:retest-freddie-s-defenses": {
    "id": "djk006cnLY0",
    "title": "GTA 6 Retest Freddie’s Defenses FULL QUEST WALKTHROUGH",
@@ -1610,6 +1616,12 @@
    "title": "Buzzard Attack Chopper Location GTA VI #gtavi #gta6 #gta6tips #gta6vehicles",
    "channel": "LeonidaTouristBoard",
    "url": "https://www.youtube.com/watch?v=psg1A5gLXAE"
+  },
+  "v:c0b8": {
+   "id": "r-MbKuOYlP4",
+   "title": "Where To Find C0-B8 Fairing In GTA 6 (Location) - Full Guide",
+   "channel": "BOZ HUB and 2 more",
+   "url": "https://www.youtube.com/watch?v=r-MbKuOYlP4"
   },
   "v:cb69": {
    "id": "GAogFT2HLDM",
@@ -1965,6 +1977,12 @@
    "channel": "Venturemarionneaux",
    "url": "https://www.youtube.com/watch?v=s4KfDGMR_Hw"
   },
+  "v:gradyslamvan": {
+   "id": "_uh8M1kgNYY",
+   "title": "GTA 6 – Grady’s Slamvan (‘56 Vapid Slamvan) Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=_uh8M1kgNYY"
+  },
   "v:granger": {
    "id": "UJRG94FFDIA",
    "title": "GTA 6 – Declasse Granger Location 🚗 | Vehicle Location Guide #GTA6 ",
@@ -2036,6 +2054,18 @@
    "title": "GTA 6 Albany Hermes Location",
    "channel": "GosuNoob",
    "url": "https://www.youtube.com/watch?v=r6d5M-DWlCY"
+  },
+  "v:holdoutsungrazer": {
+   "id": "TpAeABI-4wk",
+   "title": "GTA 6 - Holdout Sungrazer - Standout Vehicle Location (Retro 6/20)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=TpAeABI-4wk"
+  },
+  "v:hovercraftcrash": {
+   "id": "ne-eTtJ4wnM",
+   "title": "GTA 6 Hovercraft Crash Location — WAiNK Curiosity & Glide or Die Tattoo (Sandbars, Port Gellhorn)",
+   "channel": "Postmode",
+   "url": "https://www.youtube.com/watch?v=ne-eTtJ4wnM"
   },
   "v:hungcarbonrs": {
    "id": "lGPnjad2UdQ",
@@ -2126,6 +2156,12 @@
    "title": "GTA 6 - Find Kit Cars Locations Guide (Find Cars for Wyman)",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=1pBC_jyxWz8"
+  },
+  "v:l20s": {
+   "id": "sYZqgd9fn8o",
+   "title": "GTA 6 - Rainbow Ripple L20S - Standout Vehicle Location (Clout Chaser 8/8)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=sYZqgd9fn8o"
   },
   "v:l35p": {
    "id": "tpqLQlIvP2g",
