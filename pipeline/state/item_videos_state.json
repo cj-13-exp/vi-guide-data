@@ -5316,7 +5316,7 @@
 "date": "2026-12-09"
 },
 "v:lamanodelasuerte": {
-"tried": "2026-12-09"
+"tried": "2026-12-22"
 },
 "v:landstalkerxl": {
 "video": {
@@ -5329,7 +5329,7 @@
 "date": "2026-12-09"
 },
 "v:landstalkerxlpolice": {
-"tried": "2026-12-09"
+"tried": "2026-12-22"
 },
 "v:lectro": {
 "video": {
@@ -5484,7 +5484,7 @@
 "date": "2026-12-10"
 },
 "v:minivan": {
-"tried": "2026-12-10"
+"tried": "2026-12-22"
 },
 "v:monsterfuto": {
 "video": {
@@ -5517,7 +5517,7 @@
 "date": "2026-12-10"
 },
 "v:moonbeam": {
-"tried": "2026-12-10"
+"tried": "2026-12-22"
 },
 "v:mule": {
 "video": {
@@ -5530,7 +5530,7 @@
 "date": "2026-12-10"
 },
 "v:narcosub": {
-"tried": "2026-12-10"
+"tried": "2026-12-22"
 },
 "m:brooks-boatworks": {
 "video": {
@@ -5566,7 +5566,7 @@
 "date": "2026-12-12"
 },
 "v:l20spolice": {
-"tried": "2026-12-12"
+"tried": "2026-12-22"
 },
 "v:lacewingmaverick": {
 "video": {
@@ -5579,7 +5579,7 @@
 "date": "2026-12-12"
 },
 "v:nepa": {
-"tried": "2026-12-12"
+"tried": "2026-12-22"
 },
 "v:nimbe": {
 "video": {
@@ -5632,10 +5632,17 @@
 "date": "2026-12-12"
 },
 "v:packer": {
-"tried": "2026-12-12"
+"video": {
+"id": "x3q6S8GxQuU",
+"title": "GTA 6 How to Find MTL Packer Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=x3q6S8GxQuU"
+},
+"how": "busca",
+"date": "2026-12-22"
 },
 "v:paragonr": {
-"tried": "2026-12-12"
+"tried": "2026-12-22"
 },
 "v:parkland": {
 "video": {
@@ -5678,7 +5685,7 @@
 "date": "2026-12-12"
 },
 "v:policebike": {
-"tried": "2026-12-12"
+"tried": "2026-12-22"
 },
 "v:policelowline": {
 "video": {
@@ -5737,10 +5744,17 @@
 "date": "2026-12-21"
 },
 "v:policemaverick": {
-"tried": "2026-12-13"
+"video": {
+"id": "H1PVxORRJY0",
+"title": "How To Get The Buckingham Police Maverick In GTA 6 (Location) - Full Guide",
+"channel": "BOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=H1PVxORRJY0"
+},
+"how": "busca",
+"date": "2026-12-22"
 },
 "v:policemaverickcivilian": {
-"tried": "2026-12-13"
+"tried": "2026-12-22"
 },
 "v:policemontagne": {
 "video": {
@@ -5833,10 +5847,10 @@
 "date": "2026-12-13"
 },
 "v:reclaimer1970": {
-"tried": "2026-12-13"
+"tried": "2026-12-22"
 },
 "v:reefclipperii": {
-"tried": "2026-12-13"
+"tried": "2026-12-22"
 },
 "m:casa-guardia": {
 "video": {
@@ -6498,5 +6512,195 @@
 },
 "how": "busca",
 "date": "2026-12-21"
+},
+"v:meerwunder": {
+"video": {
+"id": "eoLNqyY84Kc",
+"title": "Secret cargo Shipwreck in GTA 6 (Meerwunder) - exact map location & loot",
+"channel": "Fau",
+"url": "https://www.youtube.com/watch?v=eoLNqyY84Kc"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:midnightsunavarus": {
+"video": {
+"id": "XkxhI-Wy0M4",
+"title": "GTA 6 - Midnight Sun Avarus - Standout Vehicle Location (Chopper 6/7)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=XkxhI-Wy0M4"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:stolenvalor300h": {
+"video": {
+"id": "GFjWuJ2UFyM",
+"title": "GTA 6 - Lapwing Stolen Valor 300-H - Standout Vehicle Location (Retro 18/20)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=GFjWuJ2UFyM"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:tacovan": {
+"video": {
+"id": "9SjnG9Wp-Ok",
+"title": "GTA 6 Brute Taco Van Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=9SjnG9Wp-Ok"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:tailgaters": {
+"video": {
+"id": "yTfwjj3pQn0",
+"title": "How to Find SECRET Obey Tailgater S (Audi RS3) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=yTfwjj3pQn0"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:tanker": {
+"tried": "2026-12-22"
+},
+"v:taoboat": {
+"tried": "2026-12-22"
+},
+"v:terminus": {
+"tried": "2026-12-22"
+},
+"v:thebouncer": {
+"tried": "2026-12-22"
+},
+"v:thiccherbie": {
+"video": {
+"id": "7WQa9d-IpbY",
+"title": "Find THICC HERBIE / WAiNK Location in Gta 6",
+"channel": "Dragonsubmann",
+"url": "https://www.youtube.com/watch?v=7WQa9d-IpbY"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:thirstygrouse": {
+"video": {
+"id": "nKwvvqN4-zk",
+"title": "GTA 6 - Thirsty Grouse - Standout Vehicle Location (Demolition Derby 5/6)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=nKwvvqN4-zk"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:transient": {
+"video": {
+"id": "RcbMvfzd7E4",
+"title": "How & Where to Find Willard Transient Car Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=RcbMvfzd7E4"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:trotter": {
+"video": {
+"id": "fk7LCiBFfzs",
+"title": "GTA 6 How to Find 95 Willard Trotter - Vans #11 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=fk7LCiBFfzs"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:tulip": {
+"video": {
+"id": "2fXnnYNT0No",
+"title": "Where to Find Declasse 72 Tulip in GTA 6 [EXACT LOCATION]",
+"channel": "GTA 6 Tutorials",
+"url": "https://www.youtube.com/watch?v=2fXnnYNT0No"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:tulipm100": {
+"video": {
+"id": "A1UICLOuP7A",
+"title": "How to Find SECRET Declasse '78 Tulip M-100 in GTA 6! (Rare Car Location – Easy Steps)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=A1UICLOuP7A"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:twinstripevigero": {
+"video": {
+"id": "PotMudZ7UjQ",
+"title": "GTA 6 - Twinstripe Vigero - Standout Vehicle Location (Street Racer 13/16)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=PotMudZ7UjQ"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:valianttempesta": {
+"video": {
+"id": "u2JemGJiBs0",
+"title": "GTA 6 - Valiant Tempesta - Standout Vehicle Location (Law & Order 5/5)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=u2JemGJiBs0"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:valkyrie": {
+"video": {
+"id": "tj083EcI3rI",
+"title": "How To Get The VALKYRIE Helicopter In GTA 6",
+"channel": "How to Everything",
+"url": "https://www.youtube.com/watch?v=tj083EcI3rI"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:valkyriepolice": {
+"tried": "2026-12-22"
+},
+"v:vectre": {
+"video": {
+"id": "UftbXDIs_ts",
+"title": "How to Get Emperor Vectre (Lexus RC F) Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=UftbXDIs_ts"
+},
+"how": "busca",
+"date": "2026-12-22"
+},
+"v:verus": {
+"tried": "2026-12-22"
+},
+"v:veruslifeguard": {
+"tried": "2026-12-22"
+},
+"v:vicecityairmuletrain": {
+"tried": "2026-12-22"
+},
+"v:vicecitymetromuletrain": {
+"tried": "2026-12-22"
+},
+"v:vicecitymetrotrain": {
+"tried": "2026-12-22"
+},
+"v:vigerozxconvertible": {
+"video": {
+"id": "Jopz5ziJ4sY",
+"title": "How to Find Declasse Vigero ZX Convertible Car Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=Jopz5ziJ4sY"
+},
+"how": "busca",
+"date": "2026-12-22"
 }
 }

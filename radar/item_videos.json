@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21",
+ "ts": "2026-12-22",
  "kinds": [
   {
    "kind": "missions",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 365,
-   "with_video": 241,
+   "total": 366,
+   "with_video": 259,
    "sample": [
     {
      "item": "015A",
@@ -2259,11 +2259,23 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=5wKITOxp03s"
   },
+  "v:meerwunder": {
+   "id": "eoLNqyY84Kc",
+   "title": "Secret cargo Shipwreck in GTA 6 (Meerwunder) - exact map location & loot",
+   "channel": "Fau",
+   "url": "https://www.youtube.com/watch?v=eoLNqyY84Kc"
+  },
   "v:mesa": {
    "id": "UXeQerwVpO0",
    "title": "GTA 6 – Canis Mesa Location 🚗 | Vehicle Location Guide #GTA6",
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=UXeQerwVpO0"
+  },
+  "v:midnightsunavarus": {
+   "id": "XkxhI-Wy0M4",
+   "title": "GTA 6 - Midnight Sun Avarus - Standout Vehicle Location (Chopper 6/7)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=XkxhI-Wy0M4"
   },
   "v:monsterfuto": {
    "id": "U3yUkTCy32g",
@@ -2343,6 +2355,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=Rb2XuL27uMg"
   },
+  "v:packer": {
+   "id": "x3q6S8GxQuU",
+   "title": "GTA 6 How to Find MTL Packer Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=x3q6S8GxQuU"
+  },
   "v:parkland": {
    "id": "6UaXDqHN8Bc",
    "title": "GTA 6 - Declasse Ghosts Exposed Parkland - Standout Vehicle Location (Leonida Man 16/30)",
@@ -2384,6 +2402,12 @@
    "title": "GTA 6 – Vapid Police Lowline Location 🚓 | Vehicle Location Guide",
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=HlOWHcFmPgo"
+  },
+  "v:policemaverick": {
+   "id": "H1PVxORRJY0",
+   "title": "How To Get The Buckingham Police Maverick In GTA 6 (Location) - Full Guide",
+   "channel": "BOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=H1PVxORRJY0"
   },
   "v:policemontagne": {
    "id": "IrDIjFGwxdY",
@@ -2673,6 +2697,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=BsUjpH4nMv0"
   },
+  "v:stolenvalor300h": {
+   "id": "GFjWuJ2UFyM",
+   "title": "GTA 6 - Lapwing Stolen Valor 300-H - Standout Vehicle Location (Retro 18/20)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=GFjWuJ2UFyM"
+  },
   "v:streetblazer": {
    "id": "tah_YpIXJp4",
    "title": "How To Get A QUAD BIKE In GTA 6 (Nagasaki Street Blazer)",
@@ -2721,11 +2751,35 @@
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=c7XwSmFHb3Q"
   },
+  "v:tacovan": {
+   "id": "9SjnG9Wp-Ok",
+   "title": "GTA 6 Brute Taco Van Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=9SjnG9Wp-Ok"
+  },
+  "v:tailgaters": {
+   "id": "yTfwjj3pQn0",
+   "title": "How to Find SECRET Obey Tailgater S (Audi RS3) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=yTfwjj3pQn0"
+  },
   "v:tempesta": {
    "id": "Ip-R_lanfX0",
    "title": "GTA 6 - Pegassi Tempesta Location Guide (Randy's Wish List)",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=Ip-R_lanfX0"
+  },
+  "v:thiccherbie": {
+   "id": "7WQa9d-IpbY",
+   "title": "Find THICC HERBIE / WAiNK Location in Gta 6",
+   "channel": "Dragonsubmann",
+   "url": "https://www.youtube.com/watch?v=7WQa9d-IpbY"
+  },
+  "v:thirstygrouse": {
+   "id": "nKwvvqN4-zk",
+   "title": "GTA 6 - Thirsty Grouse - Standout Vehicle Location (Demolition Derby 5/6)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=nKwvvqN4-zk"
   },
   "v:thrax": {
    "id": "tjp9WItqejs",
@@ -2751,17 +2805,71 @@
    "channel": "Imack Studios",
    "url": "https://www.youtube.com/watch?v=8KMAB8GXLjE"
   },
+  "v:transient": {
+   "id": "RcbMvfzd7E4",
+   "title": "How & Where to Find Willard Transient Car Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=RcbMvfzd7E4"
+  },
+  "v:trotter": {
+   "id": "fk7LCiBFfzs",
+   "title": "GTA 6 How to Find 95 Willard Trotter - Vans #11 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=fk7LCiBFfzs"
+  },
+  "v:tulip": {
+   "id": "2fXnnYNT0No",
+   "title": "Where to Find Declasse 72 Tulip in GTA 6 [EXACT LOCATION]",
+   "channel": "GTA 6 Tutorials",
+   "url": "https://www.youtube.com/watch?v=2fXnnYNT0No"
+  },
+  "v:tulipm100": {
+   "id": "A1UICLOuP7A",
+   "title": "How to Find SECRET Declasse '78 Tulip M-100 in GTA 6! (Rare Car Location – Easy Steps)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=A1UICLOuP7A"
+  },
+  "v:twinstripevigero": {
+   "id": "PotMudZ7UjQ",
+   "title": "GTA 6 - Twinstripe Vigero - Standout Vehicle Location (Street Racer 13/16)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=PotMudZ7UjQ"
+  },
   "v:vstr": {
    "id": "rtB5xz3Swr8",
    "title": "How to Find SECRET Albany V-STR (Cadillac CTS-V) Race Car Location in GTA 6!",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=rtB5xz3Swr8"
   },
+  "v:valianttempesta": {
+   "id": "u2JemGJiBs0",
+   "title": "GTA 6 - Valiant Tempesta - Standout Vehicle Location (Law & Order 5/5)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=u2JemGJiBs0"
+  },
+  "v:valkyrie": {
+   "id": "tj083EcI3rI",
+   "title": "How To Get The VALKYRIE Helicopter In GTA 6",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=tj083EcI3rI"
+  },
   "v:vamos": {
    "id": "Grwy9htZPC8",
    "title": "GTA 6 - Declasse Vamos Location Guide (Steal Vehicles for Moses)",
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=Grwy9htZPC8"
+  },
+  "v:vectre": {
+   "id": "UftbXDIs_ts",
+   "title": "How to Get Emperor Vectre (Lexus RC F) Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=UftbXDIs_ts"
+  },
+  "v:vigerozxconvertible": {
+   "id": "Jopz5ziJ4sY",
+   "title": "How to Find Declasse Vigero ZX Convertible Car Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=Jopz5ziJ4sY"
   },
   "v:vitello": {
    "id": "E4x8uo2kp4A",

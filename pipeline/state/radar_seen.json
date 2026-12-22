@@ -256,8 +256,8 @@
 },
 "cars": {
 "first": "2026-11-24",
-"last": "2026-12-12",
-"subject": "Cars"
+"last": "2026-12-21",
+"subject": "cars"
 },
 "keycloner": {
 "first": "2026-11-24",
@@ -286,8 +286,8 @@
 },
 "pegassitempesta": {
 "first": "2026-11-24",
-"last": "2026-12-07",
-"subject": "PEGASSI TEMPESTA"
+"last": "2026-12-21",
+"subject": "Pegassi Tempesta"
 },
 "pegassitoros": {
 "first": "2026-11-24",
@@ -331,7 +331,7 @@
 },
 "grottiitalirsx": {
 "first": "2026-11-24",
-"last": "2026-12-04",
+"last": "2026-12-21",
 "subject": "Grotti Itali RSX"
 },
 "luckydog": {
@@ -651,7 +651,7 @@
 },
 "tank": {
 "first": "2026-11-24",
-"last": "2026-12-15",
+"last": "2026-12-21",
 "subject": "tank"
 },
 "kingpinbowlingsafecode": {
@@ -736,7 +736,7 @@
 },
 "them": {
 "first": "2026-11-24",
-"last": "2026-12-20",
+"last": "2026-12-22",
 "subject": "Them)"
 },
 "yourback": {
@@ -3491,7 +3491,7 @@
 },
 "scarface": {
 "first": "2026-11-27",
-"last": "2026-12-01",
+"last": "2026-12-22",
 "subject": "Scarface"
 },
 "tinyarthurmorgan": {
@@ -4286,7 +4286,7 @@
 },
 "magazinetattoos": {
 "first": "2026-11-29",
-"last": "2026-11-30",
+"last": "2026-12-22",
 "subject": "Magazine Tattoos"
 },
 "jasonmagazinestyles": {
@@ -4856,7 +4856,7 @@
 },
 "christmashouse": {
 "first": "2026-12-02",
-"last": "2026-12-01",
+"last": "2026-12-22",
 "subject": "Christmas House"
 },
 "janjakgaragekeyvaluables": {
@@ -7711,8 +7711,8 @@
 },
 "camera": {
 "first": "2026-12-13",
-"last": "2026-12-12",
-"subject": "Camera"
+"last": "2026-12-17",
+"subject": "camera"
 },
 "andcompletelaketallalokohouse": {
 "first": "2026-12-13",
@@ -7956,7 +7956,7 @@
 },
 "uniquemeleeweaponvariants": {
 "first": "2026-12-15",
-"last": "2026-12-08",
+"last": "2026-12-21",
 "subject": "Unique Melee Weapon Variants"
 },
 "luciabunnypjs": {
@@ -7996,7 +7996,7 @@
 },
 "uniquepistolvariants": {
 "first": "2026-12-15",
-"last": "2026-12-20",
+"last": "2026-12-21",
 "subject": "Unique Pistol Variants"
 },
 "leviathangiantseamonster": {
@@ -8676,13 +8676,13 @@
 },
 "19ultraluxestandoutvehicles": {
 "first": "2026-12-19",
-"last": "2026-12-18",
+"last": "2026-12-21",
 "subject": "19 Ultra-Luxe Standout Vehicles"
 },
 "lombankoceanbeachsafecode": {
 "first": "2026-12-19",
-"last": "2026-12-17",
-"subject": "Lombank Ocean Beach Safe Code"
+"last": "2026-12-21",
+"subject": "Lombank Ocean Beach safe code"
 },
 "manurespreader": {
 "first": "2026-12-19",
@@ -9008,5 +9008,110 @@
 "first": "2026-12-21",
 "last": "2026-12-20",
 "subject": "SCARIEST"
+},
+"darksouls2": {
+"first": "2026-12-22",
+"last": "2026-12-21",
+"subject": "Dark Souls 2"
+},
+"thosegraysweatpantsforjason": {
+"first": "2026-12-22",
+"last": "2026-12-21",
+"subject": "Those Gray Sweatpants for Jason"
+},
+"marthavamos": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Martha's Vamos"
+},
+"pegassiinfernusguide": {
+"first": "2026-12-22",
+"last": "2026-12-20",
+"subject": "Pegassi Infernus - Location Guide -"
+},
+"redneckw22smallgamerifle": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Redneck W-22 Small Game Rifle"
+},
+"ejk17pistoldirtbikeandstashbag": {
+"first": "2026-12-22",
+"last": "2026-12-21",
+"subject": "EJ's K17 Pistol, Dirt Bike and Stash Bag"
+},
+"deadringer1922andmoneybag1922": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Deadringer 1922 and Money Bag 1922"
+},
+"andkeepwesternobsidiansovereign": {
+"first": "2026-12-22",
+"last": "2026-12-21",
+"subject": "and Keep the Western Obsidian Sovereign"
+},
+"vanessainlaperle": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Vanessa's car in La Perle"
+},
+"missable": {
+"first": "2026-12-22",
+"last": "2026-12-18",
+"subject": "& Missable"
+},
+"14magazinehairstyles": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "14 Magazine Hairstyles"
+},
+"fastandfuriouscars": {
+"first": "2026-12-22",
+"last": "2026-12-21",
+"subject": "Fast and Furious Cars"
+},
+"senatormask": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Senator mask"
+},
+"clivechimp": {
+"first": "2026-12-22",
+"last": "2026-12-16",
+"subject": "Clive the Chimp"
+},
+"outcomesps54k": {
+"first": "2026-12-22",
+"last": "2026-12-21",
+"subject": "Outcomes) [PS5 4K]"
+},
+"canisgunrunnerkamachorare": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Canis Gunrunner Kamacho Car! (Rare Vehicle Location)"
+},
+"freecrowexoctanemidaswatch": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "FREE Crowex Octane 'Midas' Watch"
+},
+"pttyoungink17pistolrareweapon": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "PTT Youngin$ K17 Pistol! (Rare Weapon Location)"
+},
+"freenovaklaurentargonautwatchwatch": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "FREE Novak Laurent Argonaut Watch! (Secret Watch Location)"
+},
+"freegrx556assaultrifle": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "FREE GRX 556 Assault Rifle"
+},
+"skunkapejumpscare": {
+"first": "2026-12-22",
+"last": "2026-12-21",
+"subject": "Skunkape Jumpscare"
 }
 }
