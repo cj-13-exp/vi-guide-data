@@ -47,7 +47,7 @@
   {
    "kind": "vehicles",
    "total": 366,
-   "with_video": 259,
+   "with_video": 265,
    "sample": [
     {
      "item": "015A",
@@ -2877,6 +2877,18 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=E4x8uo2kp4A"
   },
+  "v:vivanite": {
+   "id": "CMS9BEj26Hk",
+   "title": "GTA 6 – Karin Vivanite Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=CMS9BEj26Hk"
+  },
+  "v:volatus": {
+   "id": "WDk7Ner9ZQY",
+   "title": "GTA 6 BUCKINGHAM HELI VOLATUS LOCATION GUIDE #gta6 #grandtheftauto6",
+   "channel": "Christian Konopatzki",
+   "url": "https://www.youtube.com/watch?v=WDk7Ner9ZQY"
+  },
   "v:wastelander": {
    "id": "lz2Ftuq-6SM",
    "title": "How To Find SECRET HVY Wastelander Truck Location in GTA 6! (Rare Off-Road Vehicle)",
@@ -2894,6 +2906,30 @@
    "title": "How to Get the Schyster '85 Woodland in GTA 6! (Car Location & Easy Steps)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=0v-k3wGZ12w"
+  },
+  "v:yakuruna": {
+   "id": "pU06vdnTmQQ",
+   "title": "GTA 6 How to Find Calder Yakuruna Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=pU06vdnTmQQ"
+  },
+  "v:yankee": {
+   "id": "nrQ5Ufk-IFo",
+   "title": "How to Find the SECRET Interstate '80 Yankee Tow Truck Location in GTA 6! (Easy Steps)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=nrQ5Ufk-IFo"
+  },
+  "v:yosemite": {
+   "id": "mcC92ouSnKE",
+   "title": "GTA 6 - Mountain Yosemite - Standout Vehicle Location (All-Terrain 10/17)",
+   "channel": "Trophy Tom",
+   "url": "https://www.youtube.com/watch?v=mcC92ouSnKE"
+  },
+  "v:yosemite1500": {
+   "id": "DYZGduL0298",
+   "title": "How to Find Declasse Yosemite 1500 Truck Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=DYZGduL0298"
   },
   "v:zombiebobber": {
    "id": "qUuU3peibfU",

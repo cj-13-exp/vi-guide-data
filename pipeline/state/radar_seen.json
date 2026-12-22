@@ -8631,7 +8631,7 @@
 },
 "unlockablehairstylemagazine": {
 "first": "2026-12-19",
-"last": "2026-12-18",
+"last": "2026-12-21",
 "subject": "unlockable hairstyle magazine"
 },
 "demolitionderbystandoutvehicles": {
@@ -9113,5 +9113,15 @@
 "first": "2026-12-22",
 "last": "2026-12-21",
 "subject": "Skunkape Jumpscare"
+},
+"cheatcodes": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Cheat Codes"
+},
+"five1010mural": {
+"first": "2026-12-22",
+"last": "2026-12-22",
+"subject": "Five 1010 Mural"
 }
 }

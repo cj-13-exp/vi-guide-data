@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-22T11:52:51Z",
- "n": 215,
- "n_new": 166,
+ "ts": "2026-12-22T13:33:01Z",
+ "n": 204,
+ "n_new": 157,
  "leads": [
   {
    "id": "ac703f4de2",
@@ -159,6 +159,31 @@
    ]
   },
   {
+   "id": "5204ac61d3",
+   "key": "dslrcamerapermanentitem",
+   "subject": "'GTA 6' DSLR Camera, A Permanent Item",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-15",
+   "n_sources": 2,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Yahoo Tech",
+     "title": "Where To Find The Secret ‘GTA 6’ DSLR Camera, A Permanent Item",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1B2dzJDSVF5dGNBRC0tUENBR3ljbEdvTmhJaVE2cFpfMHFpazJUcUNveGdvTldTUEEtei1ZRXZuNWRwalBFOTZkS09vaEp3cW5WNngxamtsMFJqelFwTkxJTTBRc2Jvd3pDa3VxUDlHSDY1Z1NPWml5T0NENnFsdVYtbw?oc=5",
+     "date": "2026-12-15"
+    },
+    {
+     "site": "Forbes",
+     "title": "Where To Find The Secret ‘GTA 6’ DSLR Camera, A Permanent Item",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWVTTkdaTlVZdGEzeEktZ1EzNVVobTBMSUlMMTV1YWN2UHl4NXU2UzFNdFpNbW9KSU93Y21FRFNBbTJiZ2piWVZ3VVNNdGZBTEdOYVZDYTdqel9KZzFIZ19uX1RMbl9oUWlCakFhckNob0VSajNOTjVhWU13THJ3UURSRzloUUM1bkxBZlFwRTdCXzFpYTBVU3drSDVzZmJRRmZfQU5sdlpiVUFlODRj?oc=5",
+     "date": "2026-12-15"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "943bbfa3a9",
    "key": "lombankoceanbeachsafecode",
    "subject": "Lombank Ocean Beach safe code",
@@ -179,6 +204,31 @@
      "title": "GTA 6: How to Get Lombank Ocean Beach Safe Code",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52TlAxeEVVb1JyZ3IwQUN2T3J6WDZ6dkJBcm1fN3RBWXo1X0NTQ0Y4N29uLTk4SjRBSmNRaWZxdUZZY3dmUHdNWUx2M1JhbmRSeXVqclNrREhja3FjRVlvTDljNEFxcVlXc29wdEFGRWhHZkQ2QVV3empB?oc=5",
      "date": "2026-12-17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "630d3e1292",
+   "key": "unlockablehairstylemagazine",
+   "subject": "unlockable hairstyle magazine",
+   "topic": "colecionavel",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
+   "n_sources": 2,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IMDb",
+     "title": "All unlockable hairstyle magazine locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qZGtVRThIY2x4S1JqZFdPbEUycUJJMXpiSUlYMi1WdGhjVVB0TWp3NkdMbjVUQmZPQVZacGNLMzhyYVAtZmZXQTV3QnNJdkJFdEI1cEtlWmdnWk1aVjJXVkFlS0h6Zk0?oc=5",
+     "date": "2026-12-21"
+    },
+    {
+     "site": "Polygon.com",
+     "title": "All unlockable hairstyle magazine locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzhIanlxclFfUnk2TDlFSlltNnJ6MmNnWmxCUTBkeDlFQkJiV0UtXzBtc0h3NnhwclVSb3cxYmhVRzU0UkFGS3EwSklyVlZrTUZUWGRfSG1pSDgtRkdoV2h2LWVCajlQLXdELUFlRUI2Smlsd1B6Ni1SUms2NEVrUHh1MFhyUVFfdzlCRlN6SQ?oc=5",
+     "date": "2026-12-18"
     }
    ],
    "videos": []
@@ -230,54 +280,6 @@
      "title": "GTA 6 - Grotti Itali RSX Location Guide (Randy's Wish List)",
      "channel": "HarryNinetyFour",
      "url": "https://www.youtube.com/watch?v=_b3WpGFYh-o",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "2374ca6b73",
-   "key": "fastest",
-   "subject": "Fastest Car",
-   "topic": "veiculo",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-15",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "Fathom FR36 GTA 6 Location – How to Get the Fastest Car",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMXptc1FQX3RhR1V5c0l0UHo5eXRDVnRHaktMTWZLVVh4TWIzUEU1TWIwU19vVUx6ZDBaeFZWdWJobGRhOVFRTDgwUlRnOFJVX2tQS0xnVkdKRzJDRVpnWkRZWXNOV0ViVWJLUFFYdGJtamN3RlVpX1E3UQ?oc=5",
-     "date": "2026-12-15"
-    }
-   ],
-   "videos": [
-    {
-     "title": "The Fastest Way to Go From PSYCHO to Professional in GTA 6...",
-     "channel": "Vexies",
-     "url": "https://www.youtube.com/watch?v=hy9qrXxPwP0",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 – FASTEST Way to Make MILLIONS! How to Make $2,000,000 (Easy Money Guide)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=Ab3VCl1Z-HU",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - How To Get The Fastest Car (9.9 MAX SPEED STAT) - Fathom FR36",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=cglKEu8EgkI",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - How To Get The Fastest Motorcycle (4 Best Bikes & Spawn Locations)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=58bKLLrwoIg",
      "official": false,
      "loc": true
     }
@@ -374,40 +376,6 @@
      "title": "GTA 6 - Casa Guardia All Key Valuables & Safe Code Locations Guide",
      "channel": "HarryNinetyFour",
      "url": "https://www.youtube.com/watch?v=gP3btRn1rNU",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "9dcd3ab90d",
-   "key": "peeweesbillboard",
-   "subject": "Peewees Billboard",
-   "topic": "lugar",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-15",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Eurogamer.net",
-     "title": "All Peewees Billboard locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hcXl5V2hJVl9XN3daRS1mNmUxVjMwWFRtdUEteHprOU1ha25SaEYyby04QnJVWnh2WGxnQ2xrMUdULUp2cHVxb3lHTURWQnRjNERkOFFoSUFzYzdQcC1FQkFQZll6N00tWjh1dVV2cVZJVUVJ?oc=5",
-     "date": "2026-12-15"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - Find Peewees Billboards All Locations Guide (Mr Enigma Billboard Challenge)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=A9Pi-eb53OE",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - All Peewees Billboards Locations (Waink Scans)",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=InRbr6N0W3k",
      "official": false,
      "loc": true
     }
@@ -1244,25 +1212,6 @@
    "videos": []
   },
   {
-   "id": "5204ac61d3",
-   "key": "dslrcamerapermanentitem",
-   "subject": "'GTA 6' DSLR Camera, A Permanent Item",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-15",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Forbes",
-     "title": "Where To Find The Secret ‘GTA 6’ DSLR Camera, A Permanent Item",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWVTTkdaTlVZdGEzeEktZ1EzNVVobTBMSUlMMTV1YWN2UHl4NXU2UzFNdFpNbW9KSU93Y21FRFNBbTJiZ2piWVZ3VVNNdGZBTEdOYVZDYTdqel9KZzFIZ19uX1RMbl9oUWlCakFhckNob0VSajNOTjVhWU13THJ3UURSRzloUUM1bkxBZlFwRTdCXzFpYTBVU3drSDVzZmJRRmZfQU5sdlpiVUFlODRj?oc=5",
-     "date": "2026-12-15"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "0efae455fe",
    "key": "bothnoflushersquests",
    "subject": "Both No Flushers Quests",
@@ -1404,25 +1353,6 @@
    "videos": []
   },
   {
-   "id": "f8ffae0f4c",
-   "key": "7chopperstandoutvehicles",
-   "subject": "7 Chopper Standout Vehicles",
-   "topic": "outro",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-15",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "GTA 6: How to get all 7 Chopper Standout Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pX1JBcXdYOGdJU1FWcElYdl9BT2FXRVBZRTJmcUhWdHhBNmtQN1ZEZGFxNEZjX3ZZRTFNcXZ0RzV3bzFoc2laM3pVbkxIYW50VU5YOWxxYlNEY1BOY18zNFdyUzc1SDZSNE1GdG1OZFhsQQ?oc=5",
-     "date": "2026-12-15"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "d1bed42813",
    "key": "finalchapterrobbery",
    "subject": "Final Chapter Robbery",
@@ -1535,52 +1465,6 @@
     }
    ],
    "videos": []
-  },
-  {
-   "id": "c3de361c74",
-   "key": "juttingcliffmeditationspot",
-   "subject": "Jutting Cliff meditation spot",
-   "topic": "outro",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-15",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "Where to find Jutting Cliff meditation spot in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkJwcGdXNVl6di03dWd3bVp4Y001RUF5LUhKekY0Z2VUaTdlOWpScS1QUE4yQTNGTGRrTkd6RnNSNHl2ellDWEVIMzgwM3FSc3dpY3R1b3hsSnBIekxuMkJFV09NRFJtTWlEdDRnVFlMZDhuSnktWlVRTDlOeGgwZ1FGalY?oc=5",
-     "date": "2026-12-15"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "9ea51ac7da",
-   "key": "badluckiguesstrophy",
-   "subject": "Bad Luck, I Guess trophy",
-   "topic": "outro",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-15",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "How to get the Bad Luck, I Guess trophy in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiVHI3dmllNzZRSTg5R01vVnhsajZpMEE5U2RpRk9KS3c1T3FxTVF3TkZIUDRUOEN2YWY0ZmpFWEJDMHVTSW50UFNtc0VTRGVOMnJqUFI0c2FwdmxzUF9zdTVkakx3SlBWRTVTcnpOdHp5WTFLd2JZTw?oc=5",
-     "date": "2026-12-15"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 (Grand Theft Auto VI) - Bad Luck, I Guess Trophy Guide / Achievement Guide",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=N5chdGZVzGQ",
-     "official": false,
-     "loc": true
-    }
-   ]
   },
   {
    "id": "35cbefcc41",
@@ -2181,6 +2065,25 @@
    "videos": []
   },
   {
+   "id": "9a3c366944",
+   "key": "10hotrodstandoutvehicles",
+   "subject": "10 Hot Rod Standout Vehicles",
+   "topic": "outro",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-17",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Rock Paper Shotgun",
+     "title": "How to get all 10 Hot Rod Standout Vehicles in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YzdVMF96dFBIUlRqU1YzNmZ3T2hPeXFNbWRkazVEZHlnYk45ajYwY05fekx2RE9PazFsVno1Q3NGeTh1bnNWZ0FLa09ESzlNOU9DQnpTajN3ZlU4MDlYd1R1cjZkMTA2ckZrWW5qUXJjZw?oc=5",
+     "date": "2026-12-17"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "f4735ced44",
    "key": "dantemansiongarageandfindhisvitello",
    "subject": "Dante's Mansion Garage and Find His Vitello",
@@ -2213,44 +2116,6 @@
      "site": "Sortir à Paris",
      "title": "Alien in GTA 6: Where to find the secret base and how to free the alien?",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWhlZE9JNXhkMXhkODRiT3BXcmJhU0VEaFJzcm9DelY1Zl9DYVJhUjVNdGZMZGliYXRBSTJuOXA2Q21PRjIzVDZEeVJoVnlkcWp5TXpFaHlwT0k2d1pVeFVCdVZTODI0QXhuUEtKQnl2VlQwcFMwbDNfdGFxLVVjd2t2M0EyQ0hGMVJCeXBKZHJqSTBfa2xpczZIZ0otal9tRmp6eGxUTkFoZ01jWjVaaEowalY2aGxpY0xINXBzczQ5Q19TcDVBQ3YyZUlBeF9jZkVKNG1jSUhJdw?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "9a3c366944",
-   "key": "10hotrodstandoutvehicles",
-   "subject": "10 Hot Rod Standout Vehicles",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "How to get all 10 Hot Rod Standout Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YzdVMF96dFBIUlRqU1YzNmZ3T2hPeXFNbWRkazVEZHlnYk45ajYwY05fekx2RE9PazFsVno1Q3NGeTh1bnNWZ0FLa09ESzlNOU9DQnpTajN3ZlU4MDlYd1R1cjZkMTA2ckZrWW5qUXJjZw?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "630d3e1292",
-   "key": "unlockablehairstylemagazine",
-   "subject": "unlockable hairstyle magazine",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-18",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Polygon.com",
-     "title": "All unlockable hairstyle magazine locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzhIanlxclFfUnk2TDlFSlltNnJ6MmNnWmxCUTBkeDlFQkJiV0UtXzBtc0h3NnhwclVSb3cxYmhVRzU0UkFGS3EwSklyVlZrTUZUWGRfSG1pSDgtRkdoV2h2LWVCajlQLXdELUFlRUI2Smlsd1B6Ni1SUms2NEVrUHh1MFhyUVFfdzlCRlN6SQ?oc=5",
      "date": "2026-12-18"
     }
    ],
@@ -2545,54 +2410,6 @@
     }
    ],
    "videos": []
-  },
-  {
-   "id": "1464690010",
-   "key": "privatejet",
-   "subject": "Private Jet",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-18",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "destroy all fanboys!",
-     "title": "How to Unlock the Private Jet in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ2lBeHA3ZDJQWVJGc0dGUjFEa0w5TXZLd0pMZElhZzItNTI4NGphSUJCVkRPY2xucVVSZXNlaWJBOU1QSEJVclBFX00tRmoyRF9zVkVFRXloUThkd0F0aE1wb2RJb3J3TUpXeVJvTWRtYnp1UllBNjA2bnpOSjFWcmlDTW03WV83MXNScmJ3?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": [
-    {
-     "title": "How To Unlock Your Own PRIVATE JET For FREE PERMANENTLY in GTA 6! 😮✈️",
-     "channel": "MrDalekJD",
-     "url": "https://www.youtube.com/watch?v=wM4t0Jn1Qp0",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "How to unlock your own PRIVATE JET in GTA 6 ✈️",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=jpCinif25Aw",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6: How To Unlock Your Own PRIVATE JET For FREE PERMANENTLY!",
-     "channel": "MrDalekJD",
-     "url": "https://www.youtube.com/watch?v=_xdet198xgg",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - How to Get Your Own Private Jet (Cellerica Shamal)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=cIaqMw5X6to",
-     "official": false,
-     "loc": true
-    }
-   ]
   },
   {
    "id": "9cf289f5f0",
@@ -2939,25 +2756,6 @@
    "videos": []
   },
   {
-   "id": "df57158a18",
-   "key": "uniqueprivatejet",
-   "subject": "Unique Private Jet",
-   "topic": "lugar",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-19",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Yahoo Tech",
-     "title": "All Unique Private Jet Locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONUJmVGN6QW91WnlyMTk1NWtWWmZYS21xdkRMOFRoT19OWlpBY3doOFZ4UXpBd0JGM2V6eFpoXzMyZmtpcW1veHZ5TlR6Zzl6RHVkNlNQa05GMTVveTRRUG1jR3FfZm83MHl3b08tNm4yM0VQdmotRzNrcU1qb0E0RUVDZmtleEtRdmE4YWlWMA?oc=5",
-     "date": "2026-12-19"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "606fce846d",
    "key": "emancipatorstallionjustwestofambrosia",
    "subject": "Emancipator Stallion Just West of Ambrosia",
@@ -3051,44 +2849,6 @@
      "title": "GTA 6 Mamba GT: How to Get It Without Ultimate Edition",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMTNJYXFqd1FhTkc3NWQ4ejR5Sl9GbFF2NGV6VVd2akY4NmRMZU5yQ0MyWFRjMUhyVXI0ak9lS2toUGtpRW50V1NkMHgtWnZBM0JoSzZBTnJodHJuaW1VZV9mUFhXUEM2NEJaM2sxMXN5RHpudGRUWlJjNS1RbktpVmtmaDNFLWhyR3h2eldwYw?oc=5",
      "date": "2026-12-20"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "34bf60089e",
-   "key": "viralrimlessglassesforlucia",
-   "subject": "viral rimless glasses for Lucia",
-   "topic": "outro",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-19",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "How to get viral rimless glasses for Lucia in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93SEdXN181MlVYeUlkUGItQV8zVndpeTQtdDh2enB5MjNFXzJ1cnU1TzNaVWNvbE1SN2hESTlxdFdYcF95NGJYS1BwZ1E3RktZZVB4MURHZVBBU19pNEp3R1VjV1gtcm15MDFPelVfbWNsbW9IeURVRE5FOUxKQQ?oc=5",
-     "date": "2026-12-19"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "d345f2a1cb",
-   "key": "hisfinalmission",
-   "subject": "his final mission",
-   "topic": "missao",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-16",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "All Kenton Dive Sites in GTA 6 and how to unlock his final mission",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3RfVHBManJuRUwxb2pXNTJXNklCLVRXalZUV0dTU1loc0hFLXB0bFU5SFRLdHdqcW9YQnpsRVRCc3c0cWNvUUJvV1JaNi1fNFlIZTdrZDh3S1BMRmxndThDZXdQNGxHMDVndTgzTlBDQlVPRzV2bFNqTUdYTlBNZDJFZG1nZUE?oc=5",
-     "date": "2026-12-16"
     }
    ],
    "videos": []
@@ -3759,6 +3519,25 @@
    "videos": []
   },
   {
+   "id": "706e13fea4",
+   "key": "cheatcodes",
+   "subject": "Cheat Codes",
+   "topic": "outro",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Rock Paper Shotgun",
+     "title": "How to unlock all Cheat Codes in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFeWJsNDdxRTFVaXhYUVNzOEhPTTJFakxMVlIxTk5qN2I0ODZIOGl5bXptcDcwMXJkLTc4SkYyTWtxZEdjSGxudWN1NDc1UEZmNWdCNkowLVRSUXZqVlg4?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "76b77d03b5",
    "key": "fastandfuriouscars",
    "subject": "Fast and Furious Cars",
@@ -3800,39 +3579,20 @@
    ]
   },
   {
-   "id": "973ba19adb",
-   "key": "senatormask",
-   "subject": "Senator mask",
-   "topic": "outro",
+   "id": "944e1c7145",
+   "key": "five1010mural",
+   "subject": "Five 1010 Mural",
+   "topic": "colecionavel",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "Sportskeeda",
-     "title": "How to get Senator mask in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvUEd1SUpzTUFSMmpjZHVQd2ZpbFNneW1oTXVCaE5zTkVRT3paczliVmdjb1ViRWRJWHpyZE9FT3M1bVprU1dOeHUtZmszMThueExKdHNUUHQxamlncE9OcThWSVJ3TFVJWVE?oc=5",
+     "site": "IGN",
+     "title": "All Five 1010 Mural Locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11YkpUSVEweUo3Nkp0Tlk5Y1c2QWhreGFvalZpYVlvcWl2c21tX0E1ZmFjVG5YN0l6X3A2bFViaDlMU2h2dUxDX3BwMUdkWHk2SFMzbEh3?oc=5",
      "date": "2026-12-22"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "7d1e1474a4",
-   "key": "clivechimp",
-   "subject": "Clive the Chimp",
-   "topic": "missao",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-16",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "How to find Clive the Chimp in GTA 6 and sign language explained (Bring Out the Chimp mission)",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVG5ualdFR1VrOWtnRE9LOFNIN3V2RGhrM091Tm1YU05QazM3azkwbGY0c2R5SFJNOEx3VTd6aGdCd1duMzVZWHMtSTI0VGVwUFRycWl5MkVlV0tOa1ZWeUpKU2lvcEJ6dWc2YXF6WWZkbTQtdGZ2WUFOQVhmSmpwN042bHMtVDhJTjRCWk82ODNnTnl5V1JCUVNyd0VFZWNXcEJVdGc3VmlGZw?oc=5",
-     "date": "2026-12-16"
     }
    ],
    "videos": []
@@ -4190,31 +3950,6 @@
    ]
   },
   {
-   "id": "693adfb1b1",
-   "key": "christmashouse",
-   "subject": "Christmas House",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22",
-   "n_sources": 2,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "KeenGamer",
-     "title": "GTA 6: How to Find the Christmas House Easter Egg",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd2M3YS1fdDRxdG1vaUNFUFFfVkUtZmYzR3g1akN3VXFPX3lZR3FGTEhQSkphdkJ0ZEVNb2dvYlBVNHVkUmhOTUpWT1RZVXlWM0tMSzg0OGFKcWhzWk9jaThzcXlJS2U5YnluTHNpRy1jVk5XMGlETHFrOXBVQ0hoQkVOTVp4QlZWMjQwM0s5c3VKa2RtbGc?oc=5",
-     "date": "2026-12-22"
-    },
-    {
-     "site": "Sportskeeda",
-     "title": "Where to find the Christmas House in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QSmh5QW1lOVg0bmhPTF9sal9XWkJ1anFBRHJyYmZ3bklDR1JBdVpxQmdvQW5TV2hBTWY4UHJId3Bzbk1UMmxlOVFadlZBN3dXV2FhbXdKVTF4VDZrUkN1UVpvMFN3OFloQTFrOVk0aU91QQ?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "c84c50d5a7",
    "key": "fun",
    "subject": "Fun",
@@ -4567,47 +4302,6 @@
    "videos": []
   },
   {
-   "id": "f387164a8d",
-   "key": "nikobellic",
-   "subject": "Niko Bellic's car",
-   "topic": "veiculo",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "How to get Niko Bellic’s car in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zWk9mMkl3V25LQ25IVkNwSUd6bF9pa1Y2OS1fZUx4Q3FIeEZFTjJyZG1GRVhEeVZkZ3kxWUdkS1VsMmlyNFdONFJocUJmQVJzdmZ6LXM4bDhSdHQ1X2loWUhBeGdaaVo2enZBN2ljbm0?oc=5",
-     "date": "2026-12-21"
-    }
-   ],
-   "videos": [
-    {
-     "title": "What Niko Bellic Did Between GTA 4 & GTA 6 (2012 Timeline & Canon Ending Explained)",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=8WQrTZ0c2rE",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "NIKO BELLIC Returns in GTA 6 & Collects the Heist Money! (GTA 4 Character Return Scene)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=lur4Ksp76mY",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "This GTA 6 Update Is INSANE - Story Mode DLC, Liberty City Expansions, Niko Bellic Returns & MORE!",
-     "channel": "MrBossFTW",
-     "url": "https://www.youtube.com/watch?v=GE6rHQfoVPU",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
    "id": "320248f7df",
    "key": "randywishlist",
    "subject": "Randy's Vehicle Wish List",
@@ -4681,6 +4375,13 @@
      "loc": true
     },
     {
+     "title": "GTA 6 Most Popular Items Used for Lucia in GTA6",
+     "channel": "EPICTREASURE",
+     "url": "https://www.youtube.com/watch?v=nLCBWsi9r7c",
+     "official": false,
+     "loc": true
+    },
+    {
      "title": "GTA 6 THE BEST HAT IN THE GAME FOR LUCIA \"Captains Uniform Hat\" RARE and HOW TO GET IT",
      "channel": "EPICTREASURE",
      "url": "https://www.youtube.com/watch?v=zU9fKcz2jAs",
@@ -4691,13 +4392,6 @@
      "title": "Jason & Lucia DESTROY Giorgio's Penthouse With a Helicopter in GTA 6!",
      "channel": "KingAlexHD",
      "url": "https://www.youtube.com/watch?v=u_cYaWx7qHo",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "Mendez Death Scene in GTA 6! Jason & Lucia Finally Take Down Mendez",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=3gIk1jLO_48",
      "official": false,
      "loc": true
     }
@@ -4852,6 +4546,25 @@
      "loc": true
     }
    ]
+  },
+  {
+   "id": "693adfb1b1",
+   "key": "christmashouse",
+   "subject": "Christmas House",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "KeenGamer",
+     "title": "GTA 6: How to Find the Christmas House Easter Egg",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd2M3YS1fdDRxdG1vaUNFUFFfVkUtZmYzR3g1akN3VXFPX3lZR3FGTEhQSkphdkJ0ZEVNb2dvYlBVNHVkUmhOTUpWT1RZVXlWM0tMSzg0OGFKcWhzWk9jaThzcXlJS2U5YnluTHNpRy1jVk5XMGlETHFrOXBVQ0hoQkVOTVp4QlZWMjQwM0s5c3VKa2RtbGc?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": []
   },
   {
    "id": "525c4be841",
@@ -5228,25 +4941,6 @@
      "loc": true
     }
    ]
-  },
-  {
-   "id": "5badff19ae",
-   "key": "tieuplooseends",
-   "subject": "Tie Up Loose Ends",
-   "topic": "outro",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-15",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Sportskeeda",
-     "title": "How to complete Tie Up Loose Ends in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40X3NpNjVWbEQwNTFBdnJEUmhkX0ZmbkhhaFpMQkhyMFJ6ajQzb1JmaXdjZzduZUk5QWpQeVo2dVNrcFdXVXloMjBMc1NBU3V5dHVJVkFlb0FTNGtrZFl1S1FBQWxlSmVLTERVTEVRSUdNQzBxZVhR?oc=5",
-     "date": "2026-12-15"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "ee7d870d2b",
@@ -5745,6 +5439,17 @@
    "channel": "MrDalekJD",
    "official": false,
    "url": "https://www.youtube.com/watch?v=ef2348BOXtQ",
+   "published": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "loc": true
+  },
+  {
+   "id": "nLCBWsi9r7c",
+   "title": "GTA 6 Most Popular Items Used for Lucia in GTA6",
+   "channel": "EPICTREASURE",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=nLCBWsi9r7c",
    "published": "2026-12-22",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",

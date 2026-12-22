@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-22T11:50:18Z",
+ "ts": "2026-12-22T13:30:19Z",
  "source": "gta.wiki {{LeonidaDayMap}}",
- "n_pages": 360,
+ "n_pages": 361,
  "groups": [
   {
    "group": "places",
-   "n": 4681,
-   "n_new_today": 114,
-   "n_on_map": 374,
+   "n": 4721,
+   "n_new_today": 154,
+   "n_on_map": 381,
    "pages": [
     "1010 Murals",
     "3D Universe Portal",
@@ -118,6 +118,7 @@
     "Kelly County Fire Rescue Station No. 65",
     "Kensinger Tower",
     "Key Lento Fire Station",
+    "Knife Flights in GTA VI",
     "Kyle Lewicki",
     "Laki Maivia",
     "Lalo Velasco",
@@ -1892,7 +1893,7 @@
    "on_map": false,
    "near": [],
    "first_seen": "2026-11-26",
-   "page_rev": "2026-12-21",
+   "page_rev": "2026-12-22",
    "url": "https://gta.wiki/wiki/Key_Lento"
   },
   {
@@ -4950,7 +4951,7 @@
    "fact": "Beside a magazine on the top floor of an abandoned observatory by a dirt road in North Kelly County.",
    "on_map": false,
    "near": [
-    "Hoffman Observatory (abandoned)"
+    "Hoffman Observatory"
    ],
    "first_seen": "2026-12-08",
    "page_rev": "2026-12-16",
@@ -11483,7 +11484,7 @@
    "fact": "In a bookcase by the kitchenette opposite the fitness room of the Grand Majestic Aparthotel in Tequesta.",
    "on_map": false,
    "near": [
-    "Grand Majestic Aparthotel"
+    "Grand Majestic Gym"
    ],
    "first_seen": "2026-12-08",
    "page_rev": "2026-12-16",
@@ -11584,9 +11585,7 @@
    "y": -1267.0,
    "fact": "Under a chair at the top of a spiral staircase on the roof of the Penny Haus building.",
    "on_map": false,
-   "near": [
-    "Penny Haus"
-   ],
+   "near": [],
    "first_seen": "2026-12-08",
    "page_rev": "2026-12-16",
    "url": "https://gta.wiki/wiki/Collectible_Card_Sets/locations"
@@ -15581,7 +15580,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -15746,6 +15745,23 @@
    "first_seen": "2026-11-30",
    "page_rev": "2026-12-19",
    "url": "https://gta.wiki/wiki/Gyms_in_GTA_VI"
+  },
+  {
+   "id": "b0c162af1422",
+   "group": "places",
+   "label": "Aida Towers",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -443.0,
+   "y": 893.0,
+   "fact": "",
+   "on_map": true,
+   "near": [
+    "Aida Towers"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "a586db4ae51b",
@@ -17073,6 +17089,23 @@
    "url": "https://gta.wiki/wiki/Secrets_and_Easter_Eggs_in_GTA_VI"
   },
   {
+   "id": "da895047e672",
+   "group": "places",
+   "label": "Arcadia Towers Apartments",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -591.0,
+   "y": 99.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "b8c3c2743065",
    "group": "places",
    "label": "Arcadia Towers East",
@@ -17105,6 +17138,23 @@
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Base_Jumps_in_GTA_VI"
+  },
+  {
+   "id": "b318162819e2",
+   "group": "places",
+   "label": "Archipelago Apartments",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -461.0,
+   "y": 1130.0,
+   "fact": "",
+   "on_map": true,
+   "near": [
+    "Archipelago Apartments (N)"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "39cec7f7eb72",
@@ -17527,6 +17577,23 @@
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
   },
   {
+   "id": "5a068a357578",
+   "group": "places",
+   "label": "Aurum Condominiums",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -651.0,
+   "y": -801.0,
+   "fact": "Through the tall opening in the middle of the building, under the section of roof that joins its two halves.",
+   "on_map": true,
+   "near": [
+    "Aurum Condominiums"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "b5ad4b857946",
    "group": "places",
    "label": "Avian Plate",
@@ -17781,6 +17848,21 @@
    "first_seen": "2026-12-12",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/WAiNK_Scans"
+  },
+  {
+   "id": "8b44ee7f9823",
+   "group": "places",
+   "label": "Bam1 Condominiums",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -624.0,
+   "y": -578.0,
+   "fact": "Between the building and the Rico Huxley Hotels tower across the street.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "411613bf5392",
@@ -18044,7 +18126,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -19156,7 +19238,9 @@
    "y": 5610.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    "Avery Allen & Co. Aviation Services"
+   ],
    "first_seen": "2026-12-16",
    "page_rev": "2026-12-22",
    "url": "https://gta.wiki/wiki/Standout_Vehicles"
@@ -19177,6 +19261,23 @@
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/SCOOP_Containers"
+  },
+  {
+   "id": "4982c2e4935d",
+   "group": "places",
+   "label": "Brandy Carmine",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1535.0,
+   "y": 2564.0,
+   "fact": "",
+   "on_map": true,
+   "near": [
+    "Brandy Carmine"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "16f685381693",
@@ -22759,7 +22860,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -22810,7 +22911,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-19",
@@ -23705,6 +23806,21 @@
    "url": "https://gta.wiki/wiki/WAiNK_Scans"
   },
   {
+   "id": "06ca41068a42",
+   "group": "places",
+   "label": "Derwent Towers",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -498.0,
+   "y": 514.0,
+   "fact": "Between the building and the Flora Hotel, across from the Sahara Arena.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "89165edeeb22",
    "group": "places",
    "label": "Desert Island Piano",
@@ -23995,6 +24111,23 @@
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Safes_in_GTA_VI"
+  },
+  {
+   "id": "f62c8d6a197f",
+   "group": "places",
+   "label": "Dock of the Bay Condominiums",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -646.0,
+   "y": -1326.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "49e5f6189beb",
@@ -24840,7 +24973,7 @@
    "fact": "Leonida",
    "on_map": false,
    "near": [
-    "Hoffman Observatory (abandoned)"
+    "Hoffman Observatory"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -26179,6 +26312,23 @@
    "url": "https://gta.wiki/wiki/Secrets_and_Easter_Eggs_in_GTA_VI"
   },
   {
+   "id": "fc651db1c7e2",
+   "group": "places",
+   "label": "Flora Hotel",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -482.0,
+   "y": 544.0,
+   "fact": "Through the rectangular hole in the side of the hotel, above its logo.",
+   "on_map": true,
+   "near": [
+    "Flora Hotel"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "163e9387e89d",
    "group": "places",
    "label": "Football and Mini Football",
@@ -26219,7 +26369,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -26900,7 +27050,7 @@
    "fact": "The Ferris wheel in the abandoned fairground in southern Port Gellhorn.",
    "on_map": true,
    "near": [
-    "Gellhorn Fun Fair (abandoned)"
+    "Gellhorn Fun Fair"
    ],
    "first_seen": "2026-12-20",
    "page_rev": "2026-12-21",
@@ -26917,7 +27067,7 @@
    "fact": "",
    "on_map": true,
    "near": [
-    "Gellhorn Fun Fair (abandoned)"
+    "Gellhorn Fun Fair"
    ],
    "first_seen": "2026-12-13",
    "page_rev": "2026-12-12",
@@ -27344,7 +27494,7 @@
    "fact": "Leonida",
    "on_map": false,
    "near": [
-    "Grayson Assembly (abandoned)"
+    "Grayson Assembly"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -29493,6 +29643,21 @@
    "url": "https://gta.wiki/wiki/Gouwan_Marcus"
   },
   {
+   "id": "904fa3a06222",
+   "group": "places",
+   "label": "Grand Majestic Aparthotel",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -1033.0,
+   "y": -1343.0,
+   "fact": "Between the hotel and the International Online Unlimited building.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "25dad70a022e",
    "group": "places",
    "label": "Grand Majestic Aparthotel Gym",
@@ -29622,7 +29787,7 @@
    "fact": "The front entrance of the Grayson Assembly building in downtown Grayson.",
    "on_map": true,
    "near": [
-    "Grayson Assembly (abandoned)"
+    "Grayson Assembly"
    ],
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-21",
@@ -29639,7 +29804,7 @@
    "fact": "",
    "on_map": true,
    "near": [
-    "Grayson Assembly (abandoned)"
+    "Grayson Assembly"
    ],
    "first_seen": "2026-12-13",
    "page_rev": "2026-12-13",
@@ -30280,7 +30445,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -30432,6 +30597,23 @@
    "first_seen": "2026-12-12",
    "page_rev": "2026-12-11",
    "url": "https://gta.wiki/wiki/Harold_Toye"
+  },
+  {
+   "id": "24fd1f98c883",
+   "group": "places",
+   "label": "Harrison Harbor",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1329.0,
+   "y": 289.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "0e36cc8ae7ab",
@@ -30896,7 +31078,7 @@
    "fact": "An abandoned observatory on a dirt road in western North Kelly County.",
    "on_map": true,
    "near": [
-    "Hoffman Observatory (abandoned)"
+    "Hoffman Observatory"
    ],
    "first_seen": "2026-12-13",
    "page_rev": "2026-12-21",
@@ -32391,7 +32573,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -32462,6 +32644,23 @@
    "first_seen": "2026-12-19",
    "page_rev": "2026-12-17",
    "url": "https://gta.wiki/wiki/Jesus_De_Fuente"
+  },
+  {
+   "id": "17e7323a2b40",
+   "group": "places",
+   "label": "Jia Luxury Condos",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1787.0,
+   "y": 2147.0,
+   "fact": "Between the building and the nearest tower of The Zaffre, above the road.",
+   "on_map": true,
+   "near": [
+    "Jiā"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "fba73ee56afc",
@@ -33147,7 +33346,7 @@
    "fact": "Port Gellhorn",
    "on_map": true,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-17",
@@ -33519,7 +33718,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -33852,6 +34051,23 @@
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Standard_Issue_Weapons"
+  },
+  {
+   "id": "ae318810cf9d",
+   "group": "places",
+   "label": "LNB HQ",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -503.0,
+   "y": -294.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    "Leonida National Bank"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "677f110529ee",
@@ -34316,6 +34532,21 @@
    "url": "https://gta.wiki/wiki/Lamont_Berry"
   },
   {
+   "id": "2fae60baf7fe",
+   "group": "places",
+   "label": "Lampedusa",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1927.0,
+   "y": 1949.0,
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "8f5ca9b25246",
    "group": "places",
    "label": "Lapwing Black Dragon Mallard",
@@ -34661,6 +34892,23 @@
    "first_seen": "2026-12-03",
    "page_rev": "2026-12-10",
    "url": "https://gta.wiki/wiki/Stick_Ups"
+  },
+  {
+   "id": "97c766f75774",
+   "group": "places",
+   "label": "Leonida Point Apartments",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -472.0,
+   "y": -191.0,
+   "fact": "Between the building and the BuckMe tower, above East Royale Street.",
+   "on_map": false,
+   "near": [
+    "New Quay Plaza"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "cb42448f69b4",
@@ -36824,6 +37072,21 @@
    "url": "https://gta.wiki/wiki/Yellow_Loot_Boxes"
   },
   {
+   "id": "ee9624516ec0",
+   "group": "places",
+   "label": "Maison Estaque",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1653.0,
+   "y": 2471.0,
+   "fact": "Between the building and Crimson Palms Condominiums, next to the beach.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "1e327b74fc8a",
    "group": "places",
    "label": "Makeshift Rooftop Mini Golf",
@@ -37439,7 +37702,7 @@
    "fact": "Ocean Beach",
    "on_map": false,
    "near": [
-    "Cirque de Cuisine"
+    "Gevina's Restaurant and Bar"
    ],
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-20",
@@ -42719,7 +42982,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -43041,6 +43304,21 @@
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/WAiNK_Scans"
+  },
+  {
+   "id": "2dff4dbd2dbd",
+   "group": "places",
+   "label": "Moon",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -813.0,
+   "y": -483.0,
+   "fact": "Between the building and the Heath Bank tower, above Southwest 2nd Street.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "ac82fcae5477",
@@ -43534,6 +43812,21 @@
    "url": "https://gta.wiki/wiki/Secrets_and_Easter_Eggs_in_GTA_VI"
   },
   {
+   "id": "8d0c848701d7",
+   "group": "places",
+   "label": "Nauticus Condominiums",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -496.0,
+   "y": 454.0,
+   "fact": "Between the building and Derwent Towers, above Northeast 6th Street.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "e66d6099d612",
    "group": "places",
    "label": "Naval Hourglass",
@@ -43577,6 +43870,23 @@
    "first_seen": "2026-12-19",
    "page_rev": "2026-12-19",
    "url": "https://gta.wiki/wiki/Stunt_Jumps_in_GTA_VI"
+  },
+  {
+   "id": "d16f4585d626",
+   "group": "places",
+   "label": "Neo Paloma Apartments",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -919.0,
+   "y": -789.0,
+   "fact": "Between the building and the tower next to it, beside the raised rail tracks.",
+   "on_map": false,
+   "near": [
+    "Neo Paloma Rooftop Bar"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "a1b243ac7261",
@@ -44664,6 +44974,21 @@
    "url": "https://gta.wiki/wiki/Stick_Ups"
   },
   {
+   "id": "71dd7cef77ca",
+   "group": "places",
+   "label": "One Stracathro Tower",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -795.0,
+   "y": -1268.0,
+   "fact": "Between the tower and the Penny Haus building, above Yucatan Court.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "16142042cf9e",
    "group": "places",
    "label": "Onyx Salon",
@@ -44922,6 +45247,23 @@
    "first_seen": "2026-11-24",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/3D_Universe_Portal"
+  },
+  {
+   "id": "29ed9ece8eec",
+   "group": "places",
+   "label": "PJ Butlin Baron",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -641.0,
+   "y": -454.0,
+   "fact": "Between the two glass towers that stand over the PJ Butlin Baron building.",
+   "on_map": false,
+   "near": [
+    "PJ Putlin Baron"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "79e6424cdd53",
@@ -45284,6 +45626,51 @@
    "first_seen": "2026-11-26",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+  },
+  {
+   "id": "cc54a8980c30",
+   "group": "places",
+   "label": "Peacock Bay Luxury Condominiums East",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -1145.0,
+   "y": -2018.0,
+   "fact": "Between the two twisted towers on the eastern side of the complex.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
+   "id": "9d32659d2355",
+   "group": "places",
+   "label": "Peacock Bay Luxury Condominiums North",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -1350.0,
+   "y": -2056.0,
+   "fact": "Between the two rounded towers on the northern side of the complex.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
+   "id": "31b85b24071b",
+   "group": "places",
+   "label": "Peacock Bay Luxury Condominiums South",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -1343.0,
+   "y": -2128.0,
+   "fact": "Between the two rounded towers on the southern side of the complex.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "5a44e8456279",
@@ -45984,7 +46371,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    ""
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -46233,7 +46620,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -46387,6 +46774,21 @@
    "first_seen": "2026-12-19",
    "page_rev": "2026-12-19",
    "url": "https://gta.wiki/wiki/Stunt_Jumps_in_GTA_VI"
+  },
+  {
+   "id": "798f59b839de",
+   "group": "places",
+   "label": "Positano Towers",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1785.0,
+   "y": -231.0,
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "b9879edac522",
@@ -47541,6 +47943,21 @@
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Base_Jumps_in_GTA_VI"
+  },
+  {
+   "id": "87ff3f288742",
+   "group": "places",
+   "label": "Rico Huxley Hotels",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -520.0,
+   "y": -522.0,
+   "fact": "Between the hotel and the Piker Financial Center, above Southeast 2nd Avenue.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "f22fc25fae09",
@@ -48867,9 +49284,7 @@
    "y": -1015.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [
-    ""
-   ],
+   "near": [],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/SCOOP_Containers"
@@ -48901,9 +49316,7 @@
    "y": -1150.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [
-    ""
-   ],
+   "near": [],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/SCOOP_Containers"
@@ -50971,9 +51384,7 @@
    "y": -925.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [
-    ""
-   ],
+   "near": [],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/SCOOP_Containers"
@@ -53620,9 +54031,7 @@
    "y": -1100.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [
-    ""
-   ],
+   "near": [],
    "first_seen": "2026-12-16",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/SCOOP_Containers"
@@ -59974,7 +60383,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -61091,6 +61500,21 @@
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-20",
    "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+  },
+  {
+   "id": "930784b0f34a",
+   "group": "places",
+   "label": "ShoreFront HQ",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -450.0,
+   "y": -488.0,
+   "fact": "Between the ShoreFront building and the Piker Financial Center.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "666ad3167b39",
@@ -62370,7 +62794,7 @@
    "fact": "Port Gellhorn",
    "on_map": false,
    "near": [
-    "Kingpin Bowling (abandoned)"
+    "Kingpin Bowling"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
@@ -63688,7 +64112,7 @@
    "fact": "Leonida",
    "on_map": false,
    "near": [
-    "Hoffman Observatory (abandoned)"
+    "Hoffman Observatory"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-18",
@@ -63859,6 +64283,21 @@
    "url": "https://gta.wiki/wiki/Base_Jumps_in_GTA_VI"
   },
   {
+   "id": "3f00bce2a612",
+   "group": "places",
+   "label": "Tequesta Tides Hotel & Spa North",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -485.0,
+   "y": -791.0,
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "2c233a11f046",
    "group": "places",
    "label": "Tequesta Tides Hotel & Spa South",
@@ -63876,6 +64315,23 @@
    "url": "https://gta.wiki/wiki/Base_Jumps_in_GTA_VI"
   },
   {
+   "id": "441ae026359b",
+   "group": "places",
+   "label": "Tequesta Tides Hotel & Spa South",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -497.0,
+   "y": -825.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    "Tides Bar"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "efc1808e98fb",
    "group": "places",
    "label": "Tequesta Tides Hotel & Spa West",
@@ -63891,6 +64347,23 @@
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Base_Jumps_in_GTA_VI"
+  },
+  {
+   "id": "fe8fe2dcf680",
+   "group": "places",
+   "label": "Tequesta on the Water Apartments",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -703.0,
+   "y": -784.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    "Café Figaroa"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "c1186478cf23",
@@ -64008,6 +64481,23 @@
    "url": "https://gta.wiki/wiki/Secrets_and_Easter_Eggs_in_GTA_VI"
   },
   {
+   "id": "4519f8d7d976",
+   "group": "places",
+   "label": "The Amalfi",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 2017.0,
+   "y": 1018.0,
+   "fact": "Between the tower and the building next to it, above a narrow alley.",
+   "on_map": true,
+   "near": [
+    "The Amalfi"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "330495f06b10",
    "group": "places",
    "label": "The Borough Condominiums",
@@ -64023,6 +64513,55 @@
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Base_Jumps_in_GTA_VI"
+  },
+  {
+   "id": "8246ae40695f",
+   "group": "places",
+   "label": "The Clarissa Hotel East",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -386.0,
+   "y": -561.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
+   "id": "78ae6c87b86b",
+   "group": "places",
+   "label": "The Clarissa Hotel North",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -255.0,
+   "y": -520.0,
+   "fact": "Between the northeastern and southeastern towers of the hotel.",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
+   "id": "43e471bc6e97",
+   "group": "places",
+   "label": "The Clarissa Hotel South",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -317.0,
+   "y": -576.0,
+   "fact": "Between the southeastern and southwestern towers of the hotel.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "a09c77e10b57",
@@ -64055,6 +64594,51 @@
    "first_seen": "2026-12-22",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Secrets_and_Easter_Eggs_in_GTA_VI"
+  },
+  {
+   "id": "c94598d7ab12",
+   "group": "places",
+   "label": "The Fitz-Gerald",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -1252.0,
+   "y": -2019.0,
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
+   "id": "4c9fb09a00e3",
+   "group": "places",
+   "label": "The Fitz-Gerald North",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -1200.0,
+   "y": -1973.0,
+   "fact": "Between the building and the nearest twisted tower of the Peacock Bay Luxury Condominiums, above South Vice Avenue.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
+   "id": "460f7bb757f4",
+   "group": "places",
+   "label": "The Fitz-Gerald South",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -1299.0,
+   "y": -2074.0,
+   "fact": "Between the southern tower of the building and the nearest rounded tower of the Peacock Bay Luxury Condominiums.",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "7d24dee2a139",
@@ -64292,7 +64876,7 @@
     "The Steel Drop"
    ],
    "first_seen": "2026-12-09",
-   "page_rev": "2026-12-18",
+   "page_rev": "2026-12-22",
    "url": "https://gta.wiki/wiki/The_Steel_Drop"
   },
   {
@@ -64328,6 +64912,21 @@
    "url": "https://gta.wiki/wiki/Secrets_and_Easter_Eggs_in_GTA_VI"
   },
   {
+   "id": "91fba2ec452f",
+   "group": "places",
+   "label": "The Wash Haus",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1683.0,
+   "y": 2335.0,
+   "fact": "",
+   "on_map": false,
+   "near": [],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
+  },
+  {
    "id": "8162b6df4479",
    "group": "places",
    "label": "The Wonder Whale",
@@ -64343,6 +64942,23 @@
    "first_seen": "2026-12-21",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/WAiNK_Scans"
+  },
+  {
+   "id": "a76b864db3f2",
+   "group": "places",
+   "label": "The Zaffre",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": 1825.0,
+   "y": 2088.0,
+   "fact": "",
+   "on_map": false,
+   "near": [
+    "Zaffre Poolside Bar"
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "510adac5d098",
@@ -64727,6 +65343,23 @@
    "first_seen": "2026-12-19",
    "page_rev": "2026-12-19",
    "url": "https://gta.wiki/wiki/Stunt_Jumps_in_GTA_VI"
+  },
+  {
+   "id": "47ca870a750a",
+   "group": "places",
+   "label": "Tidemark",
+   "page": "Knife Flights in GTA VI",
+   "section": "Locations",
+   "x": -368.0,
+   "y": 1402.0,
+   "fact": "Between the building and the apartments next to it, above an alley.",
+   "on_map": false,
+   "near": [
+    ""
+   ],
+   "first_seen": "2026-12-22",
+   "page_rev": "2026-12-22",
+   "url": "https://gta.wiki/wiki/Knife_Flights_in_GTA_VI"
   },
   {
    "id": "8c2961875a50",
@@ -65446,7 +66079,7 @@
    "fact": "Vice Beach",
    "on_map": false,
    "near": [
-    "Ocean Bay Apartments"
+    "Cherenkov Blue - Vodka Bar"
    ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-10",
@@ -67244,7 +67877,7 @@
    "fact": "In a bookcase by the kitchenette opposite the fitness room of the Grand Majestic Aparthotel in Tequesta.",
    "on_map": false,
    "near": [
-    "Grand Majestic Aparthotel"
+    "Grand Majestic Gym"
    ],
    "first_seen": "2026-12-12",
    "page_rev": "2026-12-11",
@@ -67456,9 +68089,7 @@
    "y": -1267.0,
    "fact": "Under a chair at the top of a spiral staircase on the roof of the Penny Haus building.",
    "on_map": false,
-   "near": [
-    "Penny Haus"
-   ],
+   "near": [],
    "first_seen": "2026-12-12",
    "page_rev": "2026-12-11",
    "url": "https://gta.wiki/wiki/Ulysses_Whitlock"
@@ -74251,9 +74882,7 @@
    "y": -1145.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [
-    ""
-   ],
+   "near": [],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Yellow_Loot_Boxes"
@@ -75803,7 +76432,7 @@
    "fact": "Vice City",
    "on_map": false,
    "near": [
-    "Grand Majestic Aparthotel"
+    "Grand Majestic Gym"
    ],
    "first_seen": "2026-12-16",
    "page_rev": "2026-12-21",
@@ -82228,7 +82857,9 @@
    "y": -1226.0,
    "fact": "Leonida",
    "on_map": false,
-   "near": [],
+   "near": [
+    ""
+   ],
    "first_seen": "2026-12-10",
    "page_rev": "2026-12-21",
    "url": "https://gta.wiki/wiki/Yellow_Loot_Boxes"
