@@ -1,31 +1,31 @@
 {
  "format": 1,
- "generated": "2026-12-22T13:35:20Z",
+ "generated": "2026-12-23T11:54:26Z",
  "files": {
   "data": {
    "globals": [
     "ATLAS_PLACES",
     "OFF_DATA"
    ],
-   "sha256": "bca7df14bc349b8b47ef6c89ef1a1952af4bcb0b311d0bfa5917c907d1f96910",
-   "bytes": 483264,
-   "count": 7382
+   "sha256": "4a1f7a86158ee5b64e128e2d1f0e6c71b531ccca0daddead966fb5592d32eb10",
+   "bytes": 484183,
+   "count": 7386
   },
   "wiki": {
    "globals": [
     "WIKI"
    ],
-   "sha256": "5392a5b5ab20398c0ce702755c2f32390a870f2a986d089c1541f468b08a4005",
-   "bytes": 97314,
-   "count": 914
+   "sha256": "3d01dbb94fbf8a6badaf591ba1e083179fedf39bc22ff92bff84b5a667adfd7d",
+   "bytes": 98919,
+   "count": 933
   },
   "photos": {
    "globals": [
     "PLACE_PHOTOS"
    ],
-   "sha256": "43e214fcc38014392a5051176f023b54385a8f801ad9122524cca878c5d2f719",
-   "bytes": 13016,
-   "count": 1691
+   "sha256": "3ea360acc105153f96faef76c6e94f6749af35986758f54bd299bb9433179bf4",
+   "bytes": 13038,
+   "count": 1694
   },
   "wiki2": {
    "globals": [
@@ -65,8 +65,8 @@
    "globals": [
     "MISSIONS"
    ],
-   "sha256": "1706216f57c2068f8ec038afcc6b54fa137af9636093726217dcc378a68981f6",
-   "bytes": 35649,
+   "sha256": "fc28d897076556fea5aabb85dd01e7d03d9109e527013543cc64a05eae8da70f",
+   "bytes": 35670,
    "count": 196
   },
   "wiki3": {
@@ -74,9 +74,9 @@
     "GVD",
     "WIKI3"
    ],
-   "sha256": "08a56ca170ac8eb09fbcd307b8bf697cf09bec8f2d4aa388e8f8aa74f3a6626d",
-   "bytes": 34211,
-   "count": 207
+   "sha256": "0ed44796e1ff394e0f8b17bd0dd625fc0b8e1b4f0a430bb6822f8462a55096e5",
+   "bytes": 34296,
+   "count": 208
   },
   "ref": {
    "globals": [
@@ -98,9 +98,9 @@
    "globals": [
     "IGP"
    ],
-   "sha256": "0771bad0a49121293e42ebc7fc0b66e0a6deb69bac8eeda826b1f428a228f807",
-   "bytes": 39588,
-   "count": 941
+   "sha256": "adc65ec35c9b1ada9ca5e3efedc995d0241ae5e51b58904933db405a2420643a",
+   "bytes": 40064,
+   "count": 951
   },
   "official": {
    "globals": [
@@ -123,9 +123,9 @@
     "HEISTS",
     "LAYERS"
    ],
-   "sha256": "a8bf49905d372db4374657b8b401f0cbe8370dead77d04b42253bf38791f7cbe",
-   "bytes": 306968,
-   "count": 4410
+   "sha256": "68378f27028ed5e51b141dbd0b6a7eeaaeacf433b856f8dfe1af36e753f08aba",
+   "bytes": 311806,
+   "count": 4482
   },
   "gbinfo": {
    "globals": [

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22",
+ "ts": "2026-12-23",
  "kinds": [
   {
    "kind": "missions",
@@ -46,8 +46,8 @@
   },
   {
    "kind": "vehicles",
-   "total": 366,
-   "with_video": 265,
+   "total": 368,
+   "with_video": 268,
    "sample": [
     {
      "item": "015A",
@@ -89,8 +89,8 @@
   },
   {
    "kind": "weapons",
-   "total": 83,
-   "with_video": 43,
+   "total": 84,
+   "with_video": 44,
    "sample": [
     {
      "item": "AZ1200",
@@ -195,7 +195,7 @@
   {
    "kind": "heists",
    "total": 78,
-   "with_video": 75,
+   "with_video": 76,
    "sample": [
     {
      "item": "The Siren's Chest",
@@ -1419,6 +1419,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=MmXiCGxj0Oc"
   },
+  "v:andrewnodethrax": {
+   "id": "V4xfEpu8TMU",
+   "title": "How to Get Andrew Node’s Thrax in GTA 6 NEW Working Glitch After Update",
+   "channel": "The Master Miner",
+   "url": "https://www.youtube.com/watch?v=V4xfEpu8TMU"
+  },
   "v:animus": {
    "id": "65P-h_3S6oE",
    "title": "How to Find Bae-Luxe's SECRET Obey Animus (Audi RS7) Location in GTA 6!",
@@ -1611,12 +1617,6 @@
    "channel": "Beelzebub",
    "url": "https://www.youtube.com/watch?v=ypSHq5GPDZE"
   },
-  "v:buzzardattackchopper": {
-   "id": "psg1A5gLXAE",
-   "title": "Buzzard Attack Chopper Location GTA VI #gtavi #gta6 #gta6tips #gta6vehicles",
-   "channel": "LeonidaTouristBoard",
-   "url": "https://www.youtube.com/watch?v=psg1A5gLXAE"
-  },
   "v:c0b8": {
    "id": "r-MbKuOYlP4",
    "title": "Where To Find C0-B8 Fairing In GTA 6 (Location) - Full Guide",
@@ -1808,6 +1808,12 @@
    "title": "How To Get The '67 DOMINATOR BUGGY In GTA 6 (Ultimate Edition)",
    "channel": "How to Everything",
    "url": "https://www.youtube.com/watch?v=5xbbgnKdh_U"
+  },
+  "v:dominatorgt": {
+   "id": "uwlqqwY-npI",
+   "title": "GTA 6 Vapid Dominator GT Location - Gator Plaza Parking Jump GTA 6",
+   "channel": "Skull Busters",
+   "url": "https://www.youtube.com/watch?v=uwlqqwY-npI"
   },
   "v:dorado": {
    "id": "Rn2_5PcLzjo",
@@ -2210,6 +2216,12 @@
    "title": "GTA 6 – Jobuilt MB2-10 Location 🚗 | Vehicle Location Guide #GTA6 ",
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=CBASk5vqLLk"
+  },
+  "v:malibuzombiebobber": {
+   "id": "qUuU3peibfU",
+   "title": "How to Get the Original Vice City Motorcycle in GTA 6! (Malibu Zombie Bobber Location)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=qUuU3peibfU"
   },
   "v:mallard": {
    "id": "teSOw2n3Xu0",
@@ -2769,6 +2781,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=Ip-R_lanfX0"
   },
+  "v:theratster": {
+   "id": "UCYyvhAN39Q",
+   "title": "Grand Theft Auto 6 - The Ratster (Maroon) | The Legends of Ratface #20/36 Card Location | GTA 6",
+   "channel": "SevenGames",
+   "url": "https://www.youtube.com/watch?v=UCYyvhAN39Q"
+  },
   "v:thiccherbie": {
    "id": "7WQa9d-IpbY",
    "title": "Find THICC HERBIE / WAiNK Location in Gta 6",
@@ -3087,6 +3105,12 @@
    "channel": "GCROCK XTRA",
    "url": "https://www.youtube.com/watch?v=k3CAdDuNnUU"
   },
+  "w:m306tmr": {
+   "id": "kdO2oCr8Z9A",
+   "title": "How to Get the LEGENDARY M306 TMR in GTA 6 (Black Eagle Import)",
+   "channel": "SubscribeForTacos",
+   "url": "https://www.youtube.com/watch?v=kdO2oCr8Z9A"
+  },
   "w:machinepistol": {
    "id": "utZ4PRjaU74",
    "title": "GTA 6 INSANE Gruesome SECRET BUNKER with Conspiracy Machine Pistol & RPG  LOCATION Walkthrough",
@@ -3392,6 +3416,12 @@
    "title": "HOW TO ROB PLUSH JEWELRY (NO POLICE, NO ALARM) in GTA 6",
    "channel": "SimDEX",
    "url": "https://www.youtube.com/watch?v=hVXTeBOLdwQ"
+  },
+  "h:pawncity": {
+   "id": "ENjevCpXt4I",
+   "title": "GTA 6: Rob PAWN CITY Store in 100% Stealth (No Alarms, No Cops, No Kills)",
+   "channel": "GPSOLVED",
+   "url": "https://www.youtube.com/watch?v=ENjevCpXt4I"
   },
   "h:icegemdiamondswatches": {
    "id": "cT8X6dSfn2A",

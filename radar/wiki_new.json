@@ -1,26 +1,27 @@
 {
- "ts": "2026-12-22T13:29:42Z",
- "since": "2026-12-22T11:49:36Z",
+ "ts": "2026-12-23T11:47:47Z",
+ "since": "2026-12-22T13:29:42Z",
  "pages": [
   {
-   "title": "Skeeter's",
-   "thumb": "https://gta.wiki/images/thumb/Skeeters-GTAVI-Overview.jpg/320px-Skeeters-GTAVI-Overview.jpg?a4627",
-   "image": "Skeeters-GTAVI-Overview.jpg",
+   "title": "Andrew Node's Thrax",
+   "thumb": "https://gta.wiki/images/thumb/AndrewNode%27sThrax-GTAVI-FrontQuarter.png/320px-AndrewNode%27sThrax-GTAVI-FrontQuarter.png?3f1c7",
+   "image": "AndrewNode'sThrax-GTAVI-FrontQuarter.png",
    "created": "2026-12-22",
-   "group": "lugar",
+   "group": "veiculo",
    "cats": [
-    "Buildings in GTA VI in Hamlet"
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
    ],
-   "new_content": true,
-   "returning": false,
+   "new_content": false,
+   "returning": true,
    "map_points": 0,
    "xy": null,
    "in_app": true,
-   "size": 4629,
-   "url": "https://gta.wiki/wiki/Skeeter%27s"
+   "size": 2523,
+   "url": "https://gta.wiki/wiki/Andrew_Node%27s_Thrax"
   },
   {
-   "title": "Steve (satanist)",
+   "title": "Beelzebub",
    "thumb": "",
    "image": "",
    "created": "2026-12-22",
@@ -32,9 +33,553 @@
    "returning": false,
    "map_points": 0,
    "xy": null,
+   "in_app": true,
+   "size": 2065,
+   "url": "https://gta.wiki/wiki/Beelzebub"
+  },
+  {
+   "title": "Binja",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-23",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
    "in_app": false,
-   "size": 1723,
-   "url": "https://gta.wiki/wiki/Steve_%28satanist%29"
+   "size": 2563,
+   "url": "https://gta.wiki/wiki/Binja"
+  },
+  {
+   "title": "Brian Dykstra",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-22",
+   "group": "outro",
+   "cats": [
+    "Real-world people credited on GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 988,
+   "url": "https://gta.wiki/wiki/Brian_Dykstra"
+  },
+  {
+   "title": "CantCloneThis89",
+   "thumb": "https://gta.wiki/images/thumb/CantCloneThis89-GTAVI-Portrait.png/320px-CantCloneThis89-GTAVI-Portrait.png?af5ef",
+   "image": "CantCloneThis89-GTAVI-Portrait.png",
+   "created": "2026-12-22",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2182,
+   "url": "https://gta.wiki/wiki/CantCloneThis89"
+  },
+  {
+   "title": "Captain Kreuks",
+   "thumb": "https://gta.wiki/images/thumb/CaptainKreuks-GTAVI-Portrait.png/320px-CaptainKreuks-GTAVI-Portrait.png?57fb9",
+   "image": "CaptainKreuks-GTAVI-Portrait.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1179.0,
+    1369.0
+   ],
+   "in_app": true,
+   "size": 2889,
+   "url": "https://gta.wiki/wiki/Captain_Kreuks"
+  },
+  {
+   "title": "Clive the Chimp",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2705,
+   "url": "https://gta.wiki/wiki/Clive_the_Chimp"
+  },
+  {
+   "title": "Contabrand Images",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-22",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1473,
+   "url": "https://gta.wiki/wiki/Contabrand_Images"
+  },
+  {
+   "title": "Dave (satanist)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-22",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1953,
+   "url": "https://gta.wiki/wiki/Dave_%28satanist%29"
+  },
+  {
+   "title": "Frank Pudney",
+   "thumb": "https://gta.wiki/images/thumb/Frank_Pudney-GTAVI-Photo.png/320px-Frank_Pudney-GTAVI-Photo.png?32678",
+   "image": "Frank_Pudney-GTAVI-Photo.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2064,
+   "url": "https://gta.wiki/wiki/Frank_Pudney"
+  },
+  {
+   "title": "Godfrey Asher",
+   "thumb": "https://gta.wiki/images/thumb/GodfreyAsher-GTAVI-Photo.png/320px-GodfreyAsher-GTAVI-Photo.png?b37e5",
+   "image": "GodfreyAsher-GTAVI-Photo.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2018,
+   "url": "https://gta.wiki/wiki/Godfrey_Asher"
+  },
+  {
+   "title": "Heder Residence",
+   "thumb": "https://gta.wiki/images/thumb/HederResidence-GTAVI-Overview.png/320px-HederResidence-GTAVI-Overview.png?1eaf2",
+   "image": "HederResidence-GTAVI-Overview.png",
+   "created": "2026-12-22",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in the Leonida Keys"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1916.0,
+    -5365.0
+   ],
+   "in_app": true,
+   "size": 2390,
+   "url": "https://gta.wiki/wiki/Heder_Residence"
+  },
+  {
+   "title": "IFred",
+   "thumb": "https://gta.wiki/images/IFred-GTAVI-Portrait.png?8f374",
+   "image": "IFred-GTAVI-Portrait.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -2652.0,
+    643.0
+   ],
+   "in_app": true,
+   "size": 2825,
+   "url": "https://gta.wiki/wiki/IFred"
+  },
+  {
+   "title": "Illuminaughty",
+   "thumb": "https://gta.wiki/images/Illuminaughty-GTAVI-Portrait.png?212f6",
+   "image": "Illuminaughty-GTAVI-Portrait.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1498.0,
+    2986.0
+   ],
+   "in_app": true,
+   "size": 2721,
+   "url": "https://gta.wiki/wiki/Illuminaughty"
+  },
+  {
+   "title": "Leonida State Capital",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-22",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Leonida",
+    "Returning content in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1511,
+   "url": "https://gta.wiki/wiki/Leonida_State_Capital"
+  },
+  {
+   "title": "Liberty Federal Reserve",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-23",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3566,
+   "url": "https://gta.wiki/wiki/Liberty_Federal_Reserve"
+  },
+  {
+   "title": "M306 TMR",
+   "thumb": "https://gta.wiki/images/thumb/M306TMR-GTAVI.png/320px-M306TMR-GTAVI.png?57daf",
+   "image": "M306TMR-GTAVI.png",
+   "created": "2026-12-23",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 8398,
+   "url": "https://gta.wiki/wiki/M306_TMR"
+  },
+  {
+   "title": "Malibu Zombie Bobber",
+   "thumb": "https://gta.wiki/images/thumb/MalibuZombieBobber-GTAVI-FrontQuarter.png/320px-MalibuZombieBobber-GTAVI-FrontQuarter.png?5fb1f",
+   "image": "MalibuZombieBobber-GTAVI-FrontQuarter.png",
+   "created": "2026-12-22",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3069,
+   "url": "https://gta.wiki/wiki/Malibu_Zombie_Bobber"
+  },
+  {
+   "title": "Merlin's Palace Casino",
+   "thumb": "https://gta.wiki/images/thumb/Merlin%27sPalaceCasino-GTAVI-Exterior.png/320px-Merlin%27sPalaceCasino-GTAVI-Exterior.png?5e76c",
+   "image": "Merlin'sPalaceCasino-GTAVI-Exterior.png",
+   "created": "2026-12-23",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Vice City"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1675,
+   "url": "https://gta.wiki/wiki/Merlin%27s_Palace_Casino"
+  },
+  {
+   "title": "Mrs B's",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-23",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1757,
+   "url": "https://gta.wiki/wiki/Mrs_B%27s"
+  },
+  {
+   "title": "NoFlusher Headquarters",
+   "thumb": "https://gta.wiki/images/thumb/NoFlushersHQ-GTAVI-Exterior.png/320px-NoFlushersHQ-GTAVI-Exterior.png?32245",
+   "image": "NoFlushersHQ-GTAVI-Exterior.png",
+   "created": "2026-12-22",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Vice Beach"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    1349.53,
+    506.0
+   ],
+   "in_app": false,
+   "size": 2056,
+   "url": "https://gta.wiki/wiki/NoFlusher_Headquarters"
+  },
+  {
+   "title": "NoFlushers",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-22",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 12580,
+   "url": "https://gta.wiki/wiki/NoFlushers"
+  },
+  {
+   "title": "Ratface (character)",
+   "thumb": "https://gta.wiki/images/thumb/Ratface-GTAVI-Portrait.png/320px-Ratface-GTAVI-Portrait.png?8f374",
+   "image": "Ratface-GTAVI-Portrait.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 18,
+   "xy": [
+    -1164.0,
+    1221.0
+   ],
+   "in_app": true,
+   "size": 10073,
+   "url": "https://gta.wiki/wiki/Ratface_%28character%29"
+  },
+  {
+   "title": "Swallow (character)",
+   "thumb": "https://gta.wiki/images/Swallow-GTAVI-Portrait.png?14c19",
+   "image": "Swallow-GTAVI-Portrait.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 12,
+   "xy": [
+    -6761.0,
+    3800.0
+   ],
+   "in_app": true,
+   "size": 6830,
+   "url": "https://gta.wiki/wiki/Swallow_%28character%29"
+  },
+  {
+   "title": "Switchback Point",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-23",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI in Leonida",
+    "Locations in GTA VI in Lummox County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3458,
+   "url": "https://gta.wiki/wiki/Switchback_Point"
+  },
+  {
+   "title": "The Capital, U.S.",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-22",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI",
+    "Returning content in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2379,
+   "url": "https://gta.wiki/wiki/The_Capital%2C_U.S."
+  },
+  {
+   "title": "The Diddler",
+   "thumb": "https://gta.wiki/images/thumb/TheDiddler-GTAVI-Portrait.png/320px-TheDiddler-GTAVI-Portrait.png?c7e03",
+   "image": "TheDiddler-GTAVI-Portrait.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 6,
+   "xy": [
+    -679.0,
+    853.0
+   ],
+   "in_app": true,
+   "size": 4070,
+   "url": "https://gta.wiki/wiki/The_Diddler"
+  },
+  {
+   "title": "The Pretender",
+   "thumb": "https://gta.wiki/images/thumb/ThePretender-GTAVI-Portrait.png/320px-ThePretender-GTAVI-Portrait.png?08d9e",
+   "image": "ThePretender-GTAVI-Portrait.png",
+   "created": "2026-12-22",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2930,
+   "url": "https://gta.wiki/wiki/The_Pretender"
+  },
+  {
+   "title": "The Ratster",
+   "thumb": "https://gta.wiki/images/thumb/TheRatster-GTAVI-Closeup.png/320px-TheRatster-GTAVI-Closeup.png?298d5",
+   "image": "TheRatster-GTAVI-Closeup.png",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Vehicles in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -3838.0,
+    1640.0
+   ],
+   "in_app": true,
+   "size": 3340,
+   "url": "https://gta.wiki/wiki/The_Ratster"
+  },
+  {
+   "title": "White House",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-22",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1522,
+   "url": "https://gta.wiki/wiki/White_House"
+  },
+  {
+   "title": "Wokester",
+   "thumb": "https://gta.wiki/images/thumb/Wokester-GTAVI-Portrait.png/320px-Wokester-GTAVI-Portrait.png?a44ff",
+   "image": "Wokester-GTAVI-Portrait.png",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -833.0,
+    1714.0
+   ],
+   "in_app": true,
+   "size": 2947,
+   "url": "https://gta.wiki/wiki/Wokester"
+  },
+  {
+   "title": "Zoom Burger",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-23",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1373,
+   "url": "https://gta.wiki/wiki/Zoom_Burger"
   }
  ]
 }

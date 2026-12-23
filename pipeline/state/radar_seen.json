@@ -181,7 +181,7 @@
 },
 "bigfoot": {
 "first": "2026-11-24",
-"last": "2026-12-18",
+"last": "2026-12-22",
 "subject": "Bigfoot -"
 },
 "slimjimstealcarsmoreeasily": {
@@ -276,7 +276,7 @@
 },
 "bravadobanshee": {
 "first": "2026-11-24",
-"last": "2026-12-16",
+"last": "2026-12-22",
 "subject": "Bravado Banshee"
 },
 "pinkporsche": {
@@ -571,7 +571,7 @@
 },
 "fastest": {
 "first": "2026-11-24",
-"last": "2026-12-15",
+"last": "2026-12-23",
 "subject": "Fastest Car"
 },
 "vapid55stainer": {
@@ -652,7 +652,7 @@
 "tank": {
 "first": "2026-11-24",
 "last": "2026-12-21",
-"subject": "tank"
+"subject": "Tank"
 },
 "kingpinbowlingsafecode": {
 "first": "2026-11-24",
@@ -1236,8 +1236,8 @@
 },
 "1010mural": {
 "first": "2026-11-24",
-"last": "2026-12-18",
-"subject": "1010 Mural"
+"last": "2026-12-22",
+"subject": "1010 mural"
 },
 "ultimateeditionrewards": {
 "first": "2026-11-24",
@@ -1326,7 +1326,7 @@
 },
 "missingpersons": {
 "first": "2026-11-24",
-"last": "2026-12-18",
+"last": "2026-12-23",
 "subject": "Missing Persons"
 },
 "biggestseries": {
@@ -1401,7 +1401,7 @@
 },
 "peeweesbillboards": {
 "first": "2026-11-24",
-"last": "2026-12-04",
+"last": "2026-12-22",
 "subject": "Peewees Billboards"
 },
 "1010murals": {
@@ -1831,8 +1831,8 @@
 },
 "satanbossfight": {
 "first": "2026-11-24",
-"last": "2026-11-23",
-"subject": "SATAN BOSS FIGHT"
+"last": "2026-12-22",
+"subject": "Satan Boss Fight"
 },
 "blackops": {
 "first": "2026-11-24",
@@ -1981,7 +1981,7 @@
 },
 "eachone": {
 "first": "2026-11-25",
-"last": "2026-12-11",
+"last": "2026-12-22",
 "subject": "each one"
 },
 "paulwalkerfastfurious": {
@@ -2041,7 +2041,7 @@
 },
 "ocelotjugular": {
 "first": "2026-11-25",
-"last": "2026-12-16",
+"last": "2026-12-22",
 "subject": "Ocelot Jugular"
 },
 "freeporscheandgarage": {
@@ -2551,7 +2551,7 @@
 },
 "silenthill": {
 "first": "2026-11-26",
-"last": "2026-12-02",
+"last": "2026-12-22",
 "subject": "Silent Hill"
 },
 "timeportal": {
@@ -3001,7 +3001,7 @@
 },
 "51010mural": {
 "first": "2026-11-26",
-"last": "2026-11-25",
+"last": "2026-12-22",
 "subject": "5 1010 Mural"
 },
 "kingfishersrobbery": {
@@ -4856,7 +4856,7 @@
 },
 "christmashouse": {
 "first": "2026-12-02",
-"last": "2026-12-22",
+"last": "2026-12-23",
 "subject": "Christmas House"
 },
 "janjakgaragekeyvaluables": {
@@ -5656,7 +5656,7 @@
 },
 "themforps5andxbox": {
 "first": "2026-12-03",
-"last": "2026-11-27",
+"last": "2026-12-22",
 "subject": "them for PS5 and Xbox"
 },
 "dwnplyandpistolaftermission": {
@@ -5991,7 +5991,7 @@
 },
 "race": {
 "first": "2026-12-04",
-"last": "2026-12-08",
+"last": "2026-12-22",
 "subject": "Race"
 },
 "backyardwrestlingcards": {
@@ -7341,7 +7341,7 @@
 },
 "24libertycitypenetratorscard": {
 "first": "2026-12-10",
-"last": "2026-12-09",
+"last": "2026-12-23",
 "subject": "24 Liberty City Penetrators Card"
 },
 "24libertycityswingerscard": {
@@ -7736,8 +7736,8 @@
 },
 "candyfish": {
 "first": "2026-12-13",
-"last": "2026-12-12",
-"subject": "Candy Fish"
+"last": "2026-12-23",
+"subject": "CANDY FISH"
 },
 "backyardwrestlingringinhamlet": {
 "first": "2026-12-13",
@@ -7956,7 +7956,7 @@
 },
 "uniquemeleeweaponvariants": {
 "first": "2026-12-15",
-"last": "2026-12-21",
+"last": "2026-12-22",
 "subject": "Unique Melee Weapon Variants"
 },
 "luciabunnypjs": {
@@ -8681,7 +8681,7 @@
 },
 "lombankoceanbeachsafecode": {
 "first": "2026-12-19",
-"last": "2026-12-21",
+"last": "2026-12-22",
 "subject": "Lombank Ocean Beach safe code"
 },
 "manurespreader": {
@@ -9123,5 +9123,140 @@
 "first": "2026-12-22",
 "last": "2026-12-22",
 "subject": "Five 1010 Mural"
+},
+"creepiestnpc": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Creepiest NPC"
+},
+"ghostcatsandpetcemetery": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "ghost cats and pet cemetery"
+},
+"uncoverthistwistedpetcemetery": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Uncover This Twisted Pet Cemetery"
+},
+"secrets": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Easter Eggs, Secrets,"
+},
+"lickablefrog": {
+"first": "2026-12-23",
+"last": "2026-12-17",
+"subject": "Lickable Frog"
+},
+"addssilenthill": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Adds Silent Hill"
+},
+"hellbossfight": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Hell Boss Fight"
+},
+"22randywishlist": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "22 Randy's Wishlist car"
+},
+"satanencounter": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Satan encounter"
+},
+"ultimateeditionbenefitsandtheir": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Ultimate Edition benefits and their"
+},
+"santafestivepoodleandrudolphspeedboat": {
+"first": "2026-12-23",
+"last": "2026-12-21",
+"subject": "Santa, a festive poodle and Rudolph's speedboat"
+},
+"ritualcabinandgettallalokoknife": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "Ritual Cabin and Get the Tallaloko Knife"
+},
+"raresurgicalmask": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "RARE Surgical Mask"
+},
+"garbageisland": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "Garbage Island"
+},
+"batmansuit": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "Batman suit"
+},
+"perfectrunin": {
+"first": "2026-12-23",
+"last": "2026-12-21",
+"subject": "perfect run in the"
+},
+"targetdeck3": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "Target Deck 3"
+},
+"30vicecityclubdeftbolcard": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "30 Vice City Club De Fútbol Card"
+},
+"fathomfr36": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "FATHOM FR36"
+},
+"cherrybombchino": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "CHERRY BOMB CHINO"
+},
+"rarehatsglassesfromnpcs": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "RARE HATS & GLASSES From NPCs"
+},
+"butterflyladytattoofreeshirt": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "BUTTERFLY LADY Tattoo & Free Shirt"
+},
+"freegunsday": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "FREE GUNS Every Day"
+},
+"explorerknife": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "EXPLORER'S KNIFE"
+},
+"guardianes18": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "GUARDIAN ES18"
+},
+"twinlaird350sniper": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "TWIN'S LAIRD 350 Sniper"
+},
+"howtoassassinatepresidentrussocutscene": {
+"first": "2026-12-23",
+"last": "2026-12-22",
+"subject": "How To Assassinate President Russo Secret Cutscene"
 }
 }

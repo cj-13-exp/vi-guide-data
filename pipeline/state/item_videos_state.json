@@ -2359,61 +2359,61 @@
 "date": "2026-11-28"
 },
 "e:starlet-love-fist": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:hyde-island-hunt": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:port-gellhorn-killer": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:sos-island": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:crashed-glider": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:kalaga-shed": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:rocket-bunker": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:president-bunkers": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:basketball-hoop": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:north-fort-law": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:stock-305-poster": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:big-smoke-cigar": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:area-69-stickers": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:macca-gator": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:phil-ammunation": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:grotti-hare": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:piggsy-tattoo": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:camhedz": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "e:uncle-jacks-liquor": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "h:thesirenchest": {
 "video": {
@@ -2496,7 +2496,14 @@
 "date": "2026-12-06"
 },
 "h:pawncity": {
-"tried": "2026-12-15"
+"video": {
+"id": "ENjevCpXt4I",
+"title": "GTA 6: Rob PAWN CITY Store in 100% Stealth (No Alarms, No Cops, No Kills)",
+"channel": "GPSOLVED",
+"url": "https://www.youtube.com/watch?v=ENjevCpXt4I"
+},
+"how": "busca",
+"date": "2026-12-23"
 },
 "h:icegemdiamondswatches": {
 "video": {
@@ -2732,7 +2739,7 @@
 "date": "2026-12-08"
 },
 "h:akoyajewelers": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "h:marshal": {
 "video": {
@@ -2875,7 +2882,7 @@
 "date": "2026-11-29"
 },
 "h:m7compound": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "h:weedgrow": {
 "video": {
@@ -4708,10 +4715,10 @@
 "date": "2026-12-06"
 },
 "v:dinghy": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:docktrailer": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:dodo": {
 "video": {
@@ -4724,7 +4731,7 @@
 "date": "2026-12-06"
 },
 "v:dominator1965": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:dominatorbuggy": {
 "video": {
@@ -4737,7 +4744,14 @@
 "date": "2026-12-06"
 },
 "v:dominatorgt": {
-"tried": "2026-12-15"
+"video": {
+"id": "uwlqqwY-npI",
+"title": "GTA 6 Vapid Dominator GT Location - Gator Plaza Parking Jump GTA 6",
+"channel": "Skull Busters",
+"url": "https://www.youtube.com/watch?v=uwlqqwY-npI"
+},
+"how": "busca",
+"date": "2026-12-23"
 },
 "m:the-final-flush": {
 "video": {
@@ -4790,7 +4804,7 @@
 "date": "2026-12-07"
 },
 "w:machete": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:cutterpredator": {
 "video": {
@@ -4823,10 +4837,10 @@
 "date": "2026-12-07"
 },
 "v:dozer": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:dump": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:duster": {
 "video": {
@@ -4839,10 +4853,10 @@
 "date": "2026-12-07"
 },
 "v:duster300h": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:elegyretrocustom": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:emperor": {
 "video": {
@@ -4855,7 +4869,7 @@
 "date": "2026-12-07"
 },
 "v:endurexracebike": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:enduro": {
 "video": {
@@ -4888,7 +4902,7 @@
 "date": "2026-12-07"
 },
 "v:faction": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:fane": {
 "video": {
@@ -4911,7 +4925,7 @@
 "date": "2026-12-07"
 },
 "v:flatbedtrailer": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:flatdeck": {
 "video": {
@@ -4934,10 +4948,10 @@
 "date": "2026-12-07"
 },
 "v:fortuneboat": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:freighttrailer": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:freighttrain": {
 "video": {
@@ -5893,7 +5907,7 @@
 "date": "2026-12-21"
 },
 "w:combatmg": {
-"tried": "2026-12-15"
+"tried": "2026-12-23"
 },
 "v:pussycatmammatus": {
 "video": {
@@ -6789,5 +6803,45 @@
 },
 "v:zioncabrio": {
 "tried": "2026-12-22"
+},
+"v:malibuzombiebobber": {
+"video": {
+"id": "qUuU3peibfU",
+"title": "How to Get the Original Vice City Motorcycle in GTA 6! (Malibu Zombie Bobber Location)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=qUuU3peibfU"
+},
+"how": "canal",
+"date": "2026-12-23"
+},
+"w:m306tmr": {
+"video": {
+"id": "kdO2oCr8Z9A",
+"title": "How to Get the LEGENDARY M306 TMR in GTA 6 (Black Eagle Import)",
+"channel": "SubscribeForTacos",
+"url": "https://www.youtube.com/watch?v=kdO2oCr8Z9A"
+},
+"how": "busca",
+"date": "2026-12-23"
+},
+"v:andrewnodethrax": {
+"video": {
+"id": "V4xfEpu8TMU",
+"title": "How to Get Andrew Node’s Thrax in GTA 6 NEW Working Glitch After Update",
+"channel": "The Master Miner",
+"url": "https://www.youtube.com/watch?v=V4xfEpu8TMU"
+},
+"how": "busca",
+"date": "2026-12-23"
+},
+"v:theratster": {
+"video": {
+"id": "UCYyvhAN39Q",
+"title": "Grand Theft Auto 6 - The Ratster (Maroon) | The Legends of Ratface #20/36 Card Location | GTA 6",
+"channel": "SevenGames",
+"url": "https://www.youtube.com/watch?v=UCYyvhAN39Q"
+},
+"how": "busca",
+"date": "2026-12-23"
 }
 }
