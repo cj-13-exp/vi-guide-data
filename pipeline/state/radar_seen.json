@@ -2791,8 +2791,8 @@
 },
 "goodending": {
 "first": "2026-11-26",
-"last": "2026-12-06",
-"subject": "Good Ending"
+"last": "2026-12-23",
+"subject": "good ending"
 },
 "couchpotatomustang357revolver": {
 "first": "2026-11-26",
@@ -9258,5 +9258,15 @@
 "first": "2026-12-23",
 "last": "2026-12-22",
 "subject": "How To Assassinate President Russo Secret Cutscene"
+},
+"itandsongsitplays": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "it and all songs it plays"
+},
+"dragongatefuria": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"subject": "Dragon Gate Furia"
 }
 }

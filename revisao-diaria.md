@@ -1,13 +1,10 @@
 # Revisão diária das seções (2026-12-23)
 
-**Alertas: 6.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
+**Alertas: 3.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
 
 - SEÇÃO NOVA na gta.wiki: categoria "GTA VI Title Updates" (2 páginas). Decidir: virar seção, dado guardado ou ignorar, e registrar em tools/sections_registry.json.
 - SEÇÃO NOVA na gta.wiki: categoria "Safehouses in GTA VI" (6 páginas). Decidir: virar seção, dado guardado ou ignorar, e registrar em tools/sections_registry.json.
 - LACUNA em "Characters in GTA VI": a wiki tem e o app não: Dr. Nita, Kitty Claps
-- PÁGINAS NOVAS em "Media in GTA VI": Ratface, The Barfs
-- PÁGINAS NOVAS em "Organizations in GTA VI": NoFlushers
-- PÁGINA MUDOU: "Secrets and Easter Eggs in GTA VI" (revisão 2026-12-23). Rodar o gerador correspondente e conferir.
 
 ## Seções da gta.wiki sobre GTA VI (79 categorias)
 
@@ -92,14 +89,6 @@
 | Upcoming content in GTA VI | 0 | ignored |
 | Vehicles in GTA VI | 375 | covered |
 | Weapons in GTA VI | 84 | covered |
-
-## Mudou de tamanho desde o último dia
-- Businesses in GTA VI: 673 → 679
-- Characters in GTA VI: 469 → 485
-- Media in GTA VI: 130 → 131
-- Organizations in GTA VI: 102 → 103
-- Vehicles in GTA VI: 373 → 375
-- Weapons in GTA VI: 83 → 84
 
 ## Páginas vigiadas
 - Activities in GTA VI: ainda não existe
