@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T12:24:11Z",
+ "ts": "2026-12-24T13:17:16Z",
  "n": 220,
  "n_new": 171,
  "leads": [
@@ -1700,25 +1700,6 @@
    "videos": []
   },
   {
-   "id": "4368fc7781",
-   "key": "cornfieldghostgirl",
-   "subject": "Cornfield Ghost Girl",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Yahoo Tech",
-     "title": "GTA 6 Cornfield Ghost Girl Easter Egg Guide",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYmh0bWtMSmtyaDFxN193OExyektvSzN0eHdfWUhpcERYRGc2SWNubHdDZFA2eTBCMV8yLXNqQVFGMVFLZGhFRk1tQWM4QzJaak85NWtJc2Zid0tDM01SeTk0a2Y0YmlTbnRyU2ZSeXdFQUY0YUlIVkRWbEZSZVJpc1hhY0R5SFU?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "29d7f4093a",
    "key": "darksouls2andlastofus",
    "subject": "Dark Souls 2 and The Last of Us",
@@ -1852,25 +1833,6 @@
    "videos": []
   },
   {
-   "id": "9a3c366944",
-   "key": "10hotrodstandoutvehicles",
-   "subject": "10 Hot Rod Standout Vehicles",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "How to get all 10 Hot Rod Standout Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YzdVMF96dFBIUlRqU1YzNmZ3T2hPeXFNbWRkazVEZHlnYk45ajYwY05fekx2RE9PazFsVno1Q3NGeTh1bnNWZ0FLa09ESzlNOU9DQnpTajN3ZlU4MDlYd1R1cjZkMTA2ckZrWW5qUXJjZw?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "a807e35347",
    "key": "uniquebenefactorredqueendubsta",
    "subject": "Unique Benefactor Red Queen Dubsta",
@@ -1885,6 +1847,25 @@
      "title": "Where to Find the Unique Benefactor Red Queen Dubsta in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IX3pVN25aMEN4WGlXVXhmVWJqTHRyS1h5SjB5WktxMWplaGRLQUUtaW9TTXNDektWaFlMUGxfemRnVVluZTVvTjF5OVVXbU13Mms4MGRuTllHZDZ6aTNIOExIQ01rbEJxZktVMTBwNHNGT2FiZFVoRktObw?oc=5",
      "date": "2026-12-19"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "9a3c366944",
+   "key": "10hotrodstandoutvehicles",
+   "subject": "10 Hot Rod Standout Vehicles",
+   "topic": "outro",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-17",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Rock Paper Shotgun",
+     "title": "How to get all 10 Hot Rod Standout Vehicles in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YzdVMF96dFBIUlRqU1YzNmZ3T2hPeXFNbWRkazVEZHlnYk45ajYwY05fekx2RE9PazFsVno1Q3NGeTh1bnNWZ0FLa09ESzlNOU9DQnpTajN3ZlU4MDlYd1R1cjZkMTA2ckZrWW5qUXJjZw?oc=5",
+     "date": "2026-12-17"
     }
    ],
    "videos": []
@@ -2821,6 +2802,25 @@
    "videos": []
   },
   {
+   "id": "12a58c6a92",
+   "key": "freddiegibbsbunker",
+   "subject": "Freddie Gibbs Bunker",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-20",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Mobalytics",
+     "title": "GTA 6 Freddie Gibbs Bunker Easter Egg Guide (Map Location)",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYXdIY05YU1pLelZQWTNndWJNQ0szWF8xcXQxZWVOcVU5WEdkdzVOeWdmeXdGLTlENzdaZ0pNeThDWjVJc2NUNHFXdHBkWm1kMk5sQXRoTEVHWFhwNS1MNkdaZXBkSlFaWUJZaUMxZnI0RVNabk9jVXNnelZWdXhUTE1BbXlSZlFJRTMtdEdNWFBGUQ?oc=5",
+     "date": "2026-12-20"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "16615e18b6",
    "key": "4victim",
    "subject": "4 Victim",
@@ -2940,6 +2940,25 @@
    "videos": []
   },
   {
+   "id": "791a609ee9",
+   "key": "vanessainlaperle",
+   "subject": "Vanessa's car in La Perle",
+   "topic": "veiculo",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Radio Times",
+     "title": "GTA 6 Auntie's Place location: Where to find Vanessa's car in La Perle",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWMzNkgzMGYzV3puVkJGTm1MU3J3VjhaLWNnUGZhSEUycmp5YXZ6VERkSkhwNEdKT1ZQUDNOOVhkTlFuSTVEejU4V1BENjlsMlpwaVZILV9qVm90SVNuT1hDLTJleFA4R05ROG5Zd0U0eUs2STdFc29iMkRSU01RMURpN2lXVW5NY29N?oc=5",
+     "date": "2026-12-21"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "490e16529d",
    "key": "redneckw22smallgamerifle",
    "subject": "Redneck W-22 Small Game Rifle",
@@ -3048,25 +3067,6 @@
      "site": "GTA BOOM",
      "title": "How to Find and Keep the Western Obsidian Sovereign in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsc19KdHVZRVY5TE9GcFp3UGN4UXg4VW1QN3pvOFlVX2tlekFGYUtJUTBSU2FBRXpfQU9SOXYwemFYbmdtM1ptcm5HSjEzeFlfZkZsb1dnMjYxUUJjY1pJY2ViYXdPV2ZGekJsU0JKZG45Qm0tR3kxRG5R?oc=5",
-     "date": "2026-12-21"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "791a609ee9",
-   "key": "vanessainlaperle",
-   "subject": "Vanessa's car in La Perle",
-   "topic": "veiculo",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Radio Times",
-     "title": "GTA 6 Auntie's Place location: Where to find Vanessa's car in La Perle",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWMzNkgzMGYzV3puVkJGTm1MU3J3VjhaLWNnUGZhSEUycmp5YXZ6VERkSkhwNEdKT1ZQUDNOOVhkTlFuSTVEejU4V1BENjlsMlpwaVZILV9qVm90SVNuT1hDLTJleFA4R05ROG5Zd0U0eUs2STdFc29iMkRSU01RMURpN2lXVW5NY29N?oc=5",
      "date": "2026-12-21"
     }
    ],
@@ -4837,6 +4837,54 @@
    ]
   },
   {
+   "id": "7d0bc72d6e",
+   "key": "skunkape",
+   "subject": "Skunk Ape",
+   "topic": "easter_egg",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "Rock Paper Shotgun",
+     "title": "How to find Skunk Ape in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oUHpjLXBjOFpoZGNJTjk4T2ZFblpTS1ZRMG5LWmZDTTVZa3UwVkwxNmRGM1RRU0tJUXlPYmRUX3NDaTFNVHAwaDNMMzJxYTQ2eHhHMklFSlNzcndf?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - Skunk Ape Mission Guide (Bigfoot Location, Endings & Rewards)",
+     "channel": "LunarGaming",
+     "url": "https://www.youtube.com/watch?v=ooJbf-7MfLI",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 Skunkape Jumpscare Easter Egg (Bigfoot) #GTA6 #Grandtheftauto6",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=ZteJIUrh48A",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 Secret Skunk Ape Quest Guide: All 6 Endings $20,000 Hunt & FREE Sniper Rifle (Bigfoot)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=4hHMiTE7fxc",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 - Search for the Skunk Ape (Skunk Apeology 101) - Full Walkthrough",
+     "channel": "Trophy Tom",
+     "url": "https://www.youtube.com/watch?v=oroc8RnCrfY",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
    "id": "b63ae12fe3",
    "key": "tank",
    "subject": "Tank",
@@ -5230,25 +5278,6 @@
      "loc": false
     }
    ]
-  },
-  {
-   "id": "4ebd63bc98",
-   "key": "oneeyedwillie",
-   "subject": "One-Eyed Willie's",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "Where to find One-Eyed Willie's in GTA 6 for unique mystery paint jobs",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLSW9McjBibWphbV90Zk1JTlR6M01GMFl3LXpELWFCeGxmYkFORjZPdEtmMTVKcU02WUdJejlYY2ppeVI0OHotUGl1VVlhTXE4NFphMmY1bmZHa3lDZ2dIY09JVTQ0ZjlmeENEb0o3NHR3X2dYTHFzS2FTcGIwUQ?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "e642745749",

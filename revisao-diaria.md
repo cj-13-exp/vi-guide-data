@@ -1,15 +1,10 @@
 # Revisão diária das seções (2026-12-24)
 
-**Alertas: 8.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
+**Alertas: 3.** Ver abaixo; cada item precisa de uma decisão ou de uma correção.
 
 - SEÇÃO NOVA na gta.wiki: categoria "GTA VI Title Updates" (2 páginas). Decidir: virar seção, dado guardado ou ignorar, e registrar em tools/sections_registry.json.
 - SEÇÃO NOVA na gta.wiki: categoria "Safehouses in GTA VI" (6 páginas). Decidir: virar seção, dado guardado ou ignorar, e registrar em tools/sections_registry.json.
 - LACUNA em "Characters in GTA VI": a wiki tem e o app não: Dr. Nita, Kitty Claps
-- PÁGINAS NOVAS em "Gameplay in GTA VI": Messages in Bottles
-- PÁGINAS NOVAS em "Media in GTA VI": Burn This Shit Down, Circles of Hell, Vava Voom
-- PÁGINAS NOVAS em "Organizations in GTA VI": Ambrosia Copperheads, Sorry Commode
-- PÁGINAS NOVAS em "Animals in GTA VI": Alpine Goat, American Anhinga, American Barn Owl, American Bullfrog, American Goldfinch, American Robin, American White Ibis, Atlantic Bluefin Tuna, Atlantic Goliath Grouper, Atlantic Sailfish, Atlantic Spadefish, Atlantic Spanish Mackerel, Atlantic Tarpon, Atlantic Thread Herring, Bald Eagle
-- PÁGINA MUDOU: "Secrets and Easter Eggs in GTA VI" (revisão 2026-12-24). Rodar o gerador correspondente e conferir.
 
 ## Seções da gta.wiki sobre GTA VI (79 categorias)
 
@@ -94,14 +89,6 @@
 | Upcoming content in GTA VI | 0 | ignored |
 | Vehicles in GTA VI | 384 | covered |
 | Weapons in GTA VI | 88 | covered |
-
-## Mudou de tamanho desde o último dia
-- Animals in GTA VI: 54 → 157
-- Characters in GTA VI: 485 → 500
-- Media in GTA VI: 131 → 134
-- Organizations in GTA VI: 103 → 105
-- Vehicles in GTA VI: 375 → 384
-- Weapons in GTA VI: 84 → 88
 
 ## Páginas vigiadas
 - Activities in GTA VI: ainda não existe

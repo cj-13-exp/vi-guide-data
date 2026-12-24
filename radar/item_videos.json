@@ -133,7 +133,7 @@
   {
    "kind": "animals",
    "total": 157,
-   "with_video": 58,
+   "with_video": 83,
    "sample": [
     {
      "item": "Alpine Goat",
@@ -3459,17 +3459,59 @@
    "channel": "Jeff Favignano",
    "url": "https://www.youtube.com/watch?v=I7UXUMzMYxk"
   },
+  "a:easterngreathornedowl": {
+   "id": "QYp4QUvWHJE",
+   "title": "Eastern Great Horned Owl Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=QYp4QUvWHJE"
+  },
+  "a:easternspottedskunk": {
+   "id": "ZWPNxXU0bXM",
+   "title": "How To Easily Find Eastern Spotted Skunk Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=ZWPNxXU0bXM"
+  },
   "a:flamingos": {
    "id": "hY74NaNEGo0",
    "title": "All 24 Vice City Flamingos Locations in GTA 6",
    "channel": "JFL VIDEOS",
    "url": "https://www.youtube.com/watch?v=hY74NaNEGo0"
   },
+  "a:giantoceanicmantaray": {
+   "id": "JCrzAX3nz7c",
+   "title": "GTA 6 How to Find Giant Oceanic Manta Ray - Aquatic #8 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=JCrzAX3nz7c"
+  },
+  "a:glorianaopossum": {
+   "id": "djqM1WqyzQA",
+   "title": "How & Where to Find Gloriana Opossum Location in GTA 6! (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=djqM1WqyzQA"
+  },
+  "a:glossyibis": {
+   "id": "sAZHQZZIL_g",
+   "title": "GTA 6 How to Find Glossy Ibis - Birds #22 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=sAZHQZZIL_g"
+  },
+  "a:goldeneagle": {
+   "id": "3Hlh4pSGSbM",
+   "title": "Golden Eagle Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=3Hlh4pSGSbM"
+  },
   "a:gophertortoise": {
    "id": "i-ldfW9XZTM",
    "title": "GTA 6 – Tortoise Location (How to Find a Gopher Tortoise)",
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=i-ldfW9XZTM"
+  },
+  "a:greatbarracuda": {
+   "id": "tc7ZSgwdmFU",
+   "title": "GTA 6 How to Find Great Barracuda - Fishing #14 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=tc7ZSgwdmFU"
   },
   "a:greatblueheron": {
    "id": "ENOo2sbvQjc",
@@ -3483,6 +3525,54 @@
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=SuYBSnDxLUs"
   },
+  "a:greateramberjack": {
+   "id": "QSPBX85azKE",
+   "title": "GTA 6 How to Find Greater Amberjack - Fishing #15 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=QSPBX85azKE"
+  },
+  "a:greentreefrog": {
+   "id": "GY30uhhut4w",
+   "title": "Where To Find Green Tree Frog In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=GY30uhhut4w"
+  },
+  "a:gulfcoastsheep": {
+   "id": "uWx5INXVIQM",
+   "title": "GTA 6 How to Find Gulf Coast Sheep - Mammals #8 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=uWx5INXVIQM"
+  },
+  "a:hogfish": {
+   "id": "LPkHZr30iUQ",
+   "title": "GTA 6 – HOGFISH Fishing Location (Where to Catch Hogfish)",
+   "channel": "Dragonsubmann",
+   "url": "https://www.youtube.com/watch?v=LPkHZr30iUQ"
+  },
+  "a:horses": {
+   "id": "JqrDMbtsKRo",
+   "title": "HORSE LOCATION (HOW TO FIND HORSES & HORSE RIDING EXPLAINED) in GTA 6",
+   "channel": "SimDEX",
+   "url": "https://www.youtube.com/watch?v=JqrDMbtsKRo"
+  },
+  "a:housefinch": {
+   "id": "9G7TTE2qKtY",
+   "title": "GTA 6 – House Finch Location (How to Find a House Finch)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=9G7TTE2qKtY"
+  },
+  "a:housemouse": {
+   "id": "aAlYAUzKu_U",
+   "title": "House Mouse Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=aAlYAUzKu_U"
+  },
+  "a:housesparrow": {
+   "id": "SCfq4mtORoA",
+   "title": "House Sparrow Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=SCfq4mtORoA"
+  },
   "a:indianpeacock": {
    "id": "0U5JFa5fEvg",
    "title": "GTA 6 – Indian Peacock Location 🦅 | Animal Location Guide #GTA6 ",
@@ -3495,17 +3585,77 @@
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=GoK-jgCVLbM"
   },
+  "a:killdeer": {
+   "id": "nERj9IV7gA4",
+   "title": "GTA 6 How to Find Killdeer - Birds #30 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=nERj9IV7gA4"
+  },
+  "a:lakechubsucker": {
+   "id": "nINQuY0uxxs",
+   "title": "GTA 6 – Lake Chubsucker Location Guide",
+   "channel": "MetaGuide",
+   "url": "https://www.youtube.com/watch?v=nINQuY0uxxs"
+  },
+  "a:largemouthbass": {
+   "id": "GEUYkEMWykU",
+   "title": "GTA 6 - Largemouth Bass Location: Animal Hunting Guide",
+   "channel": "Mature Minded Gamers",
+   "url": "https://www.youtube.com/watch?v=GEUYkEMWykU"
+  },
+  "a:leonidagar": {
+   "id": "HWN5ob0dQzA",
+   "title": "GTA 6 How to Find Leonida Gar - Fishing #20 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=HWN5ob0dQzA"
+  },
+  "a:leonidastonecrab": {
+   "id": "y-CWN9sv37Y",
+   "title": "GTA VI / Leonida Stone Crab / All Aquatic Locations",
+   "channel": "TrophyLink",
+   "url": "https://www.youtube.com/watch?v=y-CWN9sv37Y"
+  },
+  "a:leonidawildturkey": {
+   "id": "OmDSPiWdgZE",
+   "title": "Where To Find Leonida Wild Turkey In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=OmDSPiWdgZE"
+  },
   "a:lionfish": {
    "id": "Cvd08jq5vWw",
    "title": "GTA 6 – Red Lionfish Location 🐠 | Animal Location Guide #GTA6",
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=Cvd08jq5vWw"
   },
+  "a:littleheadporgy": {
+   "id": "ii_xX3EPafc",
+   "title": "Where To Find Littlehead Porgy In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=ii_xX3EPafc"
+  },
+  "a:magnificentfrigatebird": {
+   "id": "gQ3AYe0EnnY",
+   "title": "GTA 6 – Frigatebird Location (How to Find a Magnificent Frigatebird)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=gQ3AYe0EnnY"
+  },
+  "a:mahimahi": {
+   "id": "QJaIRdFuBlw",
+   "title": "GTA 6 – Mahi-Mahi Location 🐟 | Animal Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=QJaIRdFuBlw"
+  },
   "a:monkparakeet": {
    "id": "tMhNsUDGXAE",
    "title": "GTA 6 – Monk Parakeet Location 🐓 | Animal Location Guide #GTA6",
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=tMhNsUDGXAE"
+  },
+  "a:newworldoriole": {
+   "id": "8A1rG-BkZqU",
+   "title": "New World Oriole Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=8A1rG-BkZqU"
   },
   "a:nutria": {
    "id": "_8FVxl4zxNE",

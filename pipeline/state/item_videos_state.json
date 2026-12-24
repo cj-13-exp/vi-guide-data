@@ -3243,22 +3243,22 @@
 "tried": "2026-12-24"
 },
 "a:dolphins": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:doublecrestedcormorants": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:ducks": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:eels": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:fish": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:foxes": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:gophertortoise": {
 "video": {
@@ -3291,10 +3291,10 @@
 "date": "2026-11-30"
 },
 "a:hammerheadsharks": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:iguanas": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:indianpeacock": {
 "video": {
@@ -3317,7 +3317,7 @@
 "date": "2026-11-30"
 },
 "a:killerwhales": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:lionfish": {
 "video": {
@@ -3330,10 +3330,10 @@
 "date": "2026-11-30"
 },
 "a:manateesanimal": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:monitorlizards": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:monkparakeet": {
 "video": {
@@ -7209,5 +7209,267 @@
 },
 "a:crows": {
 "tried": "2026-12-24"
+},
+"a:easterngreathornedowl": {
+"video": {
+"id": "QYp4QUvWHJE",
+"title": "Eastern Great Horned Owl Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=QYp4QUvWHJE"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:easternspottedskunk": {
+"video": {
+"id": "ZWPNxXU0bXM",
+"title": "How To Easily Find Eastern Spotted Skunk Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=ZWPNxXU0bXM"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:giantoceanicmantaray": {
+"video": {
+"id": "JCrzAX3nz7c",
+"title": "GTA 6 How to Find Giant Oceanic Manta Ray - Aquatic #8 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=JCrzAX3nz7c"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:glorianaopossum": {
+"video": {
+"id": "djqM1WqyzQA",
+"title": "How & Where to Find Gloriana Opossum Location in GTA 6! (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=djqM1WqyzQA"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:glossyibis": {
+"video": {
+"id": "sAZHQZZIL_g",
+"title": "GTA 6 How to Find Glossy Ibis - Birds #22 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=sAZHQZZIL_g"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:goldeneagle": {
+"video": {
+"id": "3Hlh4pSGSbM",
+"title": "Golden Eagle Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=3Hlh4pSGSbM"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:greatbarracuda": {
+"video": {
+"id": "tc7ZSgwdmFU",
+"title": "GTA 6 How to Find Great Barracuda - Fishing #14 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=tc7ZSgwdmFU"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:greateramberjack": {
+"video": {
+"id": "QSPBX85azKE",
+"title": "GTA 6 How to Find Greater Amberjack - Fishing #15 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=QSPBX85azKE"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:greentreefrog": {
+"video": {
+"id": "GY30uhhut4w",
+"title": "Where To Find Green Tree Frog In GTA 6 (Location) - Full Guide",
+"channel": "JustBOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=GY30uhhut4w"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:gulfcoastsheep": {
+"video": {
+"id": "uWx5INXVIQM",
+"title": "GTA 6 How to Find Gulf Coast Sheep - Mammals #8 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=uWx5INXVIQM"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:hawks": {
+"tried": "2026-12-24"
+},
+"a:hens": {
+"tried": "2026-12-24"
+},
+"a:hogfish": {
+"video": {
+"id": "LPkHZr30iUQ",
+"title": "GTA 6 – HOGFISH Fishing Location (Where to Catch Hogfish)",
+"channel": "Dragonsubmann",
+"url": "https://www.youtube.com/watch?v=LPkHZr30iUQ"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:horses": {
+"video": {
+"id": "JqrDMbtsKRo",
+"title": "HORSE LOCATION (HOW TO FIND HORSES & HORSE RIDING EXPLAINED) in GTA 6",
+"channel": "SimDEX",
+"url": "https://www.youtube.com/watch?v=JqrDMbtsKRo"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:housefinch": {
+"video": {
+"id": "9G7TTE2qKtY",
+"title": "GTA 6 – House Finch Location (How to Find a House Finch)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=9G7TTE2qKtY"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:housemouse": {
+"video": {
+"id": "aAlYAUzKu_U",
+"title": "House Mouse Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=aAlYAUzKu_U"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:housesparrow": {
+"video": {
+"id": "SCfq4mtORoA",
+"title": "House Sparrow Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=SCfq4mtORoA"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:humpbackwhales": {
+"tried": "2026-12-24"
+},
+"a:killdeer": {
+"video": {
+"id": "nERj9IV7gA4",
+"title": "GTA 6 How to Find Killdeer - Birds #30 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=nERj9IV7gA4"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:koi": {
+"tried": "2026-12-24"
+},
+"a:lakechubsucker": {
+"video": {
+"id": "nINQuY0uxxs",
+"title": "GTA 6 – Lake Chubsucker Location Guide",
+"channel": "MetaGuide",
+"url": "https://www.youtube.com/watch?v=nINQuY0uxxs"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:largemouthbass": {
+"video": {
+"id": "GEUYkEMWykU",
+"title": "GTA 6 - Largemouth Bass Location: Animal Hunting Guide",
+"channel": "Mature Minded Gamers",
+"url": "https://www.youtube.com/watch?v=GEUYkEMWykU"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:leonidagar": {
+"video": {
+"id": "HWN5ob0dQzA",
+"title": "GTA 6 How to Find Leonida Gar - Fishing #20 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=HWN5ob0dQzA"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:leonidastonecrab": {
+"video": {
+"id": "y-CWN9sv37Y",
+"title": "GTA VI / Leonida Stone Crab / All Aquatic Locations",
+"channel": "TrophyLink",
+"url": "https://www.youtube.com/watch?v=y-CWN9sv37Y"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:leonidawildturkey": {
+"video": {
+"id": "OmDSPiWdgZE",
+"title": "Where To Find Leonida Wild Turkey In GTA 6 (Location) - Full Guide",
+"channel": "JustBOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=OmDSPiWdgZE"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:littleheadporgy": {
+"video": {
+"id": "ii_xX3EPafc",
+"title": "Where To Find Littlehead Porgy In GTA 6 (Location) - Full Guide",
+"channel": "JustBOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=ii_xX3EPafc"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:magnificentfrigatebird": {
+"video": {
+"id": "gQ3AYe0EnnY",
+"title": "GTA 6 – Frigatebird Location (How to Find a Magnificent Frigatebird)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=gQ3AYe0EnnY"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:mahimahi": {
+"video": {
+"id": "QJaIRdFuBlw",
+"title": "GTA 6 – Mahi-Mahi Location 🐟 | Animal Location Guide #GTA6",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=QJaIRdFuBlw"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:newworldoriole": {
+"video": {
+"id": "8A1rG-BkZqU",
+"title": "New World Oriole Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=8A1rG-BkZqU"
+},
+"how": "busca",
+"date": "2026-12-24"
 }
 }
