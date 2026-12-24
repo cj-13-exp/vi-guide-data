@@ -1,5 +1,2338 @@
 {
- "ts": "2026-12-23T13:09:33Z",
- "since": "2026-12-23T11:47:47Z",
- "pages": []
+ "ts": "2026-12-24T12:20:39Z",
+ "since": "2026-12-23T13:09:33Z",
+ "pages": [
+  {
+   "title": "Alpine Goat",
+   "thumb": "https://gta.wiki/images/thumb/AlpineGoat-GTAVI.jpg/320px-AlpineGoat-GTAVI.jpg?1d9b6",
+   "image": "AlpineGoat-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 421,
+   "url": "https://gta.wiki/wiki/Alpine_Goat"
+  },
+  {
+   "title": "Ambrosia Copperheads",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1267,
+   "url": "https://gta.wiki/wiki/Ambrosia_Copperheads"
+  },
+  {
+   "title": "American Anhinga",
+   "thumb": "https://gta.wiki/images/thumb/AmericanAnhinga-GTAVI.jpg/320px-AmericanAnhinga-GTAVI.jpg?15ed9",
+   "image": "AmericanAnhinga-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 429,
+   "url": "https://gta.wiki/wiki/American_Anhinga"
+  },
+  {
+   "title": "American Barn Owl",
+   "thumb": "https://gta.wiki/images/thumb/AmericanBarnOwl-GTAVI.jpg/320px-AmericanBarnOwl-GTAVI.jpg?6efdc",
+   "image": "AmericanBarnOwl-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 431,
+   "url": "https://gta.wiki/wiki/American_Barn_Owl"
+  },
+  {
+   "title": "American Bullfrog",
+   "thumb": "https://gta.wiki/images/thumb/AmericanBullfrog-GTAVI.jpg/320px-AmericanBullfrog-GTAVI.jpg?db8b8",
+   "image": "AmericanBullfrog-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 439,
+   "url": "https://gta.wiki/wiki/American_Bullfrog"
+  },
+  {
+   "title": "American Goldfinch",
+   "thumb": "https://gta.wiki/images/thumb/AmericanGoldfinch-GTAVI.jpg/320px-AmericanGoldfinch-GTAVI.jpg?5234a",
+   "image": "AmericanGoldfinch-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 435,
+   "url": "https://gta.wiki/wiki/American_Goldfinch"
+  },
+  {
+   "title": "American Robin",
+   "thumb": "https://gta.wiki/images/thumb/AmericanRobin-GTAVI.jpg/320px-AmericanRobin-GTAVI.jpg?1039f",
+   "image": "AmericanRobin-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 423,
+   "url": "https://gta.wiki/wiki/American_Robin"
+  },
+  {
+   "title": "American White Ibis",
+   "thumb": "https://gta.wiki/images/thumb/AmericanWhiteIbis-GTAVI.jpg/320px-AmericanWhiteIbis-GTAVI.jpg?a6258",
+   "image": "AmericanWhiteIbis-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 437,
+   "url": "https://gta.wiki/wiki/American_White_Ibis"
+  },
+  {
+   "title": "Atlantic Bluefin Tuna",
+   "thumb": "https://gta.wiki/images/thumb/AtlanticBluefinTuna-GTAVI.jpg/320px-AtlanticBluefinTuna-GTAVI.jpg?902f1",
+   "image": "AtlanticBluefinTuna-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 452,
+   "url": "https://gta.wiki/wiki/Atlantic_Bluefin_Tuna"
+  },
+  {
+   "title": "Atlantic Goliath Grouper",
+   "thumb": "https://gta.wiki/images/thumb/AtlanticGoliathGrouper-GTAVI.jpg/320px-AtlanticGoliathGrouper-GTAVI.jpg?b5ec6",
+   "image": "AtlanticGoliathGrouper-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 461,
+   "url": "https://gta.wiki/wiki/Atlantic_Goliath_Grouper"
+  },
+  {
+   "title": "Atlantic Sailfish",
+   "thumb": "https://gta.wiki/images/thumb/AtlanticSailfish-GTAVI.jpg/320px-AtlanticSailfish-GTAVI.jpg?3fad4",
+   "image": "AtlanticSailfish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 441,
+   "url": "https://gta.wiki/wiki/Atlantic_Sailfish"
+  },
+  {
+   "title": "Atlantic Spadefish",
+   "thumb": "https://gta.wiki/images/thumb/AtlanticSpadefish-GTAVI.jpg/320px-AtlanticSpadefish-GTAVI.jpg?206d1",
+   "image": "AtlanticSpadefish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 444,
+   "url": "https://gta.wiki/wiki/Atlantic_Spadefish"
+  },
+  {
+   "title": "Atlantic Spanish Mackerel",
+   "thumb": "https://gta.wiki/images/thumb/AtlanticSpanishMackerel-GTAVI.jpg/320px-AtlanticSpanishMackerel-GTAVI.jpg?f32d4",
+   "image": "AtlanticSpanishMackerel-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 464,
+   "url": "https://gta.wiki/wiki/Atlantic_Spanish_Mackerel"
+  },
+  {
+   "title": "Atlantic Tarpon",
+   "thumb": "https://gta.wiki/images/thumb/AtlanticTarpon-GTAVI.jpg/320px-AtlanticTarpon-GTAVI.jpg?9f921",
+   "image": "AtlanticTarpon-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 435,
+   "url": "https://gta.wiki/wiki/Atlantic_Tarpon"
+  },
+  {
+   "title": "Atlantic Thread Herring",
+   "thumb": "https://gta.wiki/images/thumb/AtlanticThreadHerring-GTAVI.jpg/320px-AtlanticThreadHerring-GTAVI.jpg?08d0e",
+   "image": "AtlanticThreadHerring-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 458,
+   "url": "https://gta.wiki/wiki/Atlantic_Thread_Herring"
+  },
+  {
+   "title": "Axanthic Transgressor",
+   "thumb": "https://gta.wiki/images/thumb/Transgressor-GTAVI-FrontQuarter.jpg/320px-Transgressor-GTAVI-FrontQuarter.jpg?09143",
+   "image": "Transgressor-GTAVI-FrontQuarter.jpg",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2495,
+   "url": "https://gta.wiki/wiki/Axanthic_Transgressor"
+  },
+  {
+   "title": "Bald Eagle",
+   "thumb": "https://gta.wiki/images/thumb/BaldEagle-GTAVI.jpg/320px-BaldEagle-GTAVI.jpg?9e4ca",
+   "image": "BaldEagle-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 410,
+   "url": "https://gta.wiki/wiki/Bald_Eagle"
+  },
+  {
+   "title": "Big Brown Bat",
+   "thumb": "https://gta.wiki/images/thumb/BigBrownBat-GTAVI.jpg/320px-BigBrownBat-GTAVI.jpg?d0940",
+   "image": "BigBrownBat-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 425,
+   "url": "https://gta.wiki/wiki/Big_Brown_Bat"
+  },
+  {
+   "title": "Black Drum",
+   "thumb": "https://gta.wiki/images/thumb/BlackDrum-GTAVI.jpg/320px-BlackDrum-GTAVI.jpg?3379c",
+   "image": "BlackDrum-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 419,
+   "url": "https://gta.wiki/wiki/Black_Drum"
+  },
+  {
+   "title": "Black Grouper",
+   "thumb": "https://gta.wiki/images/thumb/BlackGrouper-GTAVI.jpg/320px-BlackGrouper-GTAVI.jpg?28a30",
+   "image": "BlackGrouper-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 428,
+   "url": "https://gta.wiki/wiki/Black_Grouper"
+  },
+  {
+   "title": "Black-Capped Chickadee",
+   "thumb": "https://gta.wiki/images/thumb/BlackCappedChickadee-GTAVI.jpg/320px-BlackCappedChickadee-GTAVI.jpg?31169",
+   "image": "BlackCappedChickadee-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 445,
+   "url": "https://gta.wiki/wiki/Black-Capped_Chickadee"
+  },
+  {
+   "title": "Black Vulture",
+   "thumb": "https://gta.wiki/images/thumb/BlackVulture-GTAVI.jpg/320px-BlackVulture-GTAVI.jpg?c7dff",
+   "image": "BlackVulture-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 419,
+   "url": "https://gta.wiki/wiki/Black_Vulture"
+  },
+  {
+   "title": "Blazin' Phoenix",
+   "thumb": "https://gta.wiki/images/thumb/BlazinPhoenix-GTAVI-FrontQuarter.png/320px-BlazinPhoenix-GTAVI-FrontQuarter.png?8601d",
+   "image": "BlazinPhoenix-GTAVI-FrontQuarter.png",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2477,
+   "url": "https://gta.wiki/wiki/Blazin%27_Phoenix"
+  },
+  {
+   "title": "Blue Jay",
+   "thumb": "https://gta.wiki/images/thumb/BlueJay-GTAVI.jpg/320px-BlueJay-GTAVI.jpg?b02e3",
+   "image": "BlueJay-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 404,
+   "url": "https://gta.wiki/wiki/Blue_Jay"
+  },
+  {
+   "title": "Blue Land Crab",
+   "thumb": "https://gta.wiki/images/thumb/BlueLandCrab-GTAVI.jpg/320px-BlueLandCrab-GTAVI.jpg?f0138",
+   "image": "BlueLandCrab-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 430,
+   "url": "https://gta.wiki/wiki/Blue_Land_Crab"
+  },
+  {
+   "title": "Bluegill",
+   "thumb": "https://gta.wiki/images/thumb/Bluegill-GTAVI.jpg/320px-Bluegill-GTAVI.jpg?dd708",
+   "image": "Bluegill-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 414,
+   "url": "https://gta.wiki/wiki/Bluegill"
+  },
+  {
+   "title": "Bluestriped Grunt",
+   "thumb": "https://gta.wiki/images/thumb/BluestripedGrunt-GTAVI.jpg/320px-BluestripedGrunt-GTAVI.jpg?17d70",
+   "image": "BluestripedGrunt-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 440,
+   "url": "https://gta.wiki/wiki/Bluestriped_Grunt"
+  },
+  {
+   "title": "Born Free Deviant",
+   "thumb": "https://gta.wiki/images/thumb/Deviant-GTAVI-FrontQuarter.png/320px-Deviant-GTAVI-FrontQuarter.png?7d5c8",
+   "image": "Deviant-GTAVI-FrontQuarter.png",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2428,
+   "url": "https://gta.wiki/wiki/Born_Free_Deviant"
+  },
+  {
+   "title": "Box Turtle",
+   "thumb": "https://gta.wiki/images/thumb/BoxTurtle-GTAVI.jpg/320px-BoxTurtle-GTAVI.jpg?5cd3a",
+   "image": "BoxTurtle-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 417,
+   "url": "https://gta.wiki/wiki/Box_Turtle"
+  },
+  {
+   "title": "Burn This Shit Down",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1835,
+   "url": "https://gta.wiki/wiki/Burn_This_Shit_Down"
+  },
+  {
+   "title": "Bushcraft Knife",
+   "thumb": "https://gta.wiki/images/thumb/BushcraftKnife-GTAVI.png/320px-BushcraftKnife-GTAVI.png?38942",
+   "image": "BushcraftKnife-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2415,
+   "url": "https://gta.wiki/wiki/Bushcraft_Knife"
+  },
+  {
+   "title": "Canada Goose",
+   "thumb": "https://gta.wiki/images/thumb/CanadaGoose-GTAVI.jpg/320px-CanadaGoose-GTAVI.jpg?2b358",
+   "image": "CanadaGoose-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 416,
+   "url": "https://gta.wiki/wiki/Canada_Goose"
+  },
+  {
+   "title": "Capsule",
+   "thumb": "https://gta.wiki/images/Capsule-GTAVI-Portrait.png?a421d",
+   "image": "Capsule-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1116.0,
+    -995.0
+   ],
+   "in_app": true,
+   "size": 2741,
+   "url": "https://gta.wiki/wiki/Capsule"
+  },
+  {
+   "title": "Caspian Tern",
+   "thumb": "https://gta.wiki/images/thumb/CaspianTern-GTAVI.jpg/320px-CaspianTern-GTAVI.jpg?8c760",
+   "image": "CaspianTern-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 416,
+   "url": "https://gta.wiki/wiki/Caspian_Tern"
+  },
+  {
+   "title": "Channel Catfish",
+   "thumb": "https://gta.wiki/images/thumb/ChannelCatfish-GTAVI.jpg/320px-ChannelCatfish-GTAVI.jpg?3fd1c",
+   "image": "ChannelCatfish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 434,
+   "url": "https://gta.wiki/wiki/Channel_Catfish"
+  },
+  {
+   "title": "Circles of Hell",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2499,
+   "url": "https://gta.wiki/wiki/Circles_of_Hell"
+  },
+  {
+   "title": "Circles of Hell House",
+   "thumb": "https://gta.wiki/images/thumb/CirclesOfHellHouse-GTAVI-Overview.png/320px-CirclesOfHellHouse-GTAVI-Overview.png?fdf35",
+   "image": "CirclesOfHellHouse-GTAVI-Overview.png",
+   "created": "2026-12-23",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -6338.0,
+    4373.0
+   ],
+   "in_app": true,
+   "size": 2940,
+   "url": "https://gta.wiki/wiki/Circles_of_Hell_House"
+  },
+  {
+   "title": "Circles of Hell Youga",
+   "thumb": "https://gta.wiki/images/thumb/CirclesOfHellYouga-GTAVI-FrontQuarter.png/320px-CirclesOfHellYouga-GTAVI-FrontQuarter.png?d61bb",
+   "image": "CirclesOfHellYouga-GTAVI-FrontQuarter.png",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2418,
+   "url": "https://gta.wiki/wiki/Circles_of_Hell_Youga"
+  },
+  {
+   "title": "Club Hammer",
+   "thumb": "https://gta.wiki/images/thumb/ClubHammer-GTAVI.png/320px-ClubHammer-GTAVI.png?d1e79",
+   "image": "ClubHammer-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1235,
+   "url": "https://gta.wiki/wiki/Club_Hammer"
+  },
+  {
+   "title": "Cobia",
+   "thumb": "https://gta.wiki/images/thumb/Cobia-GTAVI.jpg/320px-Cobia-GTAVI.jpg?11809",
+   "image": "Cobia-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 405,
+   "url": "https://gta.wiki/wiki/Cobia"
+  },
+  {
+   "title": "Combat Knife",
+   "thumb": "https://gta.wiki/images/thumb/CombatKnife-GTAVI.png/320px-CombatKnife-GTAVI.png?38942",
+   "image": "CombatKnife-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1511,
+   "url": "https://gta.wiki/wiki/Combat_Knife"
+  },
+  {
+   "title": "Common Loon",
+   "thumb": "https://gta.wiki/images/thumb/CommonLoon-GTAVI.jpg/320px-CommonLoon-GTAVI.jpg?0752d",
+   "image": "CommonLoon-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 413,
+   "url": "https://gta.wiki/wiki/Common_Loon"
+  },
+  {
+   "title": "Crab",
+   "thumb": "https://gta.wiki/images/thumb/Crab-GTAVI.jpg/320px-Crab-GTAVI.jpg?35c3e",
+   "image": "Crab-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 402,
+   "url": "https://gta.wiki/wiki/Crab"
+  },
+  {
+   "title": "Crested Caracara",
+   "thumb": "https://gta.wiki/images/thumb/CrestedCaracara-GTAVI.jpg/320px-CrestedCaracara-GTAVI.jpg?6181a",
+   "image": "CrestedCaracara-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 428,
+   "url": "https://gta.wiki/wiki/Crested_Caracara"
+  },
+  {
+   "title": "Crystal Breath",
+   "thumb": "https://gta.wiki/images/CrystalBreath-GTAVI-Label.png?14539",
+   "image": "CrystalBreath-GTAVI-Label.png",
+   "created": "2026-12-24",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 768,
+   "url": "https://gta.wiki/wiki/Crystal_Breath"
+  },
+  {
+   "title": "Diagnosis",
+   "thumb": "https://gta.wiki/images/Diagnosis-GTAVI-Portrait.png?a421d",
+   "image": "Diagnosis-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -636.0,
+    1576.0
+   ],
+   "in_app": true,
+   "size": 2763,
+   "url": "https://gta.wiki/wiki/Diagnosis"
+  },
+  {
+   "title": "Diving Knife",
+   "thumb": "https://gta.wiki/images/thumb/DivingKnife-GTAVI.png/320px-DivingKnife-GTAVI.png?38942",
+   "image": "DivingKnife-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1888,
+   "url": "https://gta.wiki/wiki/Diving_Knife"
+  },
+  {
+   "title": "Dr. Placebo",
+   "thumb": "https://gta.wiki/images/thumb/DrPlacebo-GTAVI-Portrait.png/320px-DrPlacebo-GTAVI-Portrait.png?c4514",
+   "image": "DrPlacebo-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1181.0,
+    1191.0
+   ],
+   "in_app": true,
+   "size": 2800,
+   "url": "https://gta.wiki/wiki/Dr._Placebo"
+  },
+  {
+   "title": "EDC Knife",
+   "thumb": "https://gta.wiki/images/thumb/EDCKnife-GTAVI.png/320px-EDCKnife-GTAVI.png?61087",
+   "image": "EDCKnife-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1042,
+   "url": "https://gta.wiki/wiki/EDC_Knife"
+  },
+  {
+   "title": "Eastern Great Horned Owl",
+   "thumb": "https://gta.wiki/images/thumb/EasternGreatHornedOwl-GTAVI.jpg/320px-EasternGreatHornedOwl-GTAVI.jpg?fa47c",
+   "image": "EasternGreatHornedOwl-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 451,
+   "url": "https://gta.wiki/wiki/Eastern_Great_Horned_Owl"
+  },
+  {
+   "title": "Eastern Spotted Skunk",
+   "thumb": "https://gta.wiki/images/thumb/EasternSpottedSkunk-GTAVI.jpg/320px-EasternSpottedSkunk-GTAVI.jpg?27ddc",
+   "image": "EasternSpottedSkunk-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 450,
+   "url": "https://gta.wiki/wiki/Eastern_Spotted_Skunk"
+  },
+  {
+   "title": "Endurance Mamba GT",
+   "thumb": "https://gta.wiki/images/thumb/MambaGT-GTAVI-FrontQuarter.jpg/320px-MambaGT-GTAVI-FrontQuarter.jpg?cd60e",
+   "image": "MambaGT-GTAVI-FrontQuarter.jpg",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2435,
+   "url": "https://gta.wiki/wiki/Endurance_Mamba_GT"
+  },
+  {
+   "title": "Frank's & Hank's",
+   "thumb": "https://gta.wiki/images/FranksandHanks-GTAVI-RestoredImage.png?45f32",
+   "image": "FranksandHanks-GTAVI-RestoredImage.png",
+   "created": "2026-12-23",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Port Gellhorn"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3270,
+   "url": "https://gta.wiki/wiki/Frank%27s_%26_Hank%27s"
+  },
+  {
+   "title": "Frank Metzger",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-23",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1527,
+   "url": "https://gta.wiki/wiki/Frank_Metzger"
+  },
+  {
+   "title": "General Surgeon",
+   "thumb": "https://gta.wiki/images/GeneralSurgeon-GTAVI-Portrait.png?c4514",
+   "image": "GeneralSurgeon-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -4495.0,
+    222.0
+   ],
+   "in_app": true,
+   "size": 2859,
+   "url": "https://gta.wiki/wiki/General_Surgeon"
+  },
+  {
+   "title": "Giant Oceanic Manta Ray",
+   "thumb": "https://gta.wiki/images/thumb/GiantOceanicMantaRay-GTAVI.jpg/320px-GiantOceanicMantaRay-GTAVI.jpg?ed71e",
+   "image": "GiantOceanicMantaRay-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 456,
+   "url": "https://gta.wiki/wiki/Giant_Oceanic_Manta_Ray"
+  },
+  {
+   "title": "Gloriana Opossum",
+   "thumb": "https://gta.wiki/images/thumb/GlorianaOpossum-GTAVI.jpg/320px-GlorianaOpossum-GTAVI.jpg?f11d0",
+   "image": "GlorianaOpossum-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 435,
+   "url": "https://gta.wiki/wiki/Gloriana_Opossum"
+  },
+  {
+   "title": "Glossy Ibis",
+   "thumb": "https://gta.wiki/images/thumb/GlossyIbis-GTAVI.jpg/320px-GlossyIbis-GTAVI.jpg?955e6",
+   "image": "GlossyIbis-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 413,
+   "url": "https://gta.wiki/wiki/Glossy_Ibis"
+  },
+  {
+   "title": "Golden Eagle",
+   "thumb": "https://gta.wiki/images/thumb/GoldenEagle-GTAVI.jpg/320px-GoldenEagle-GTAVI.jpg?4661d",
+   "image": "GoldenEagle-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 416,
+   "url": "https://gta.wiki/wiki/Golden_Eagle"
+  },
+  {
+   "title": "Great Barracuda",
+   "thumb": "https://gta.wiki/images/thumb/GreatBarracuda-GTAVI.jpg/320px-GreatBarracuda-GTAVI.jpg?21c6a",
+   "image": "GreatBarracuda-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 434,
+   "url": "https://gta.wiki/wiki/Great_Barracuda"
+  },
+  {
+   "title": "Great Uncle Sam",
+   "thumb": "https://gta.wiki/images/thumb/GreatUncleSam-GTAVI-Portrait.png/320px-GreatUncleSam-GTAVI-Portrait.png?d533d",
+   "image": "GreatUncleSam-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 6,
+   "xy": [
+    1654.0,
+    1737.0
+   ],
+   "in_app": true,
+   "size": 4342,
+   "url": "https://gta.wiki/wiki/Great_Uncle_Sam"
+  },
+  {
+   "title": "Greater Amberjack",
+   "thumb": "https://gta.wiki/images/thumb/GreaterAmberjack-GTAVI.jpg/320px-GreaterAmberjack-GTAVI.jpg?d9918",
+   "image": "GreaterAmberjack-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 440,
+   "url": "https://gta.wiki/wiki/Greater_Amberjack"
+  },
+  {
+   "title": "Green Tree Frog",
+   "thumb": "https://gta.wiki/images/thumb/GreenTreeFrog-GTAVI.jpg/320px-GreenTreeFrog-GTAVI.jpg?dd05d",
+   "image": "GreenTreeFrog-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 431,
+   "url": "https://gta.wiki/wiki/Green_Tree_Frog"
+  },
+  {
+   "title": "Gulf Coast Sheep",
+   "thumb": "https://gta.wiki/images/thumb/GulfCoastSheep-GTAVI.jpg/320px-GulfCoastSheep-GTAVI.jpg?00b9f",
+   "image": "GulfCoastSheep-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 434,
+   "url": "https://gta.wiki/wiki/Gulf_Coast_Sheep"
+  },
+  {
+   "title": "Hell",
+   "thumb": "https://gta.wiki/images/thumb/Hell-GTAVI-IntroArea.png/320px-Hell-GTAVI-IntroArea.png?0ca25",
+   "image": "Hell-GTAVI-IntroArea.png",
+   "created": "2026-12-23",
+   "group": "lugar",
+   "cats": [
+    "Locations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3418,
+   "url": "https://gta.wiki/wiki/Hell"
+  },
+  {
+   "title": "Hogfish",
+   "thumb": "https://gta.wiki/images/thumb/Hogfish-GTAVI.jpg/320px-Hogfish-GTAVI.jpg?bd436",
+   "image": "Hogfish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 411,
+   "url": "https://gta.wiki/wiki/Hogfish"
+  },
+  {
+   "title": "House Finch",
+   "thumb": "https://gta.wiki/images/thumb/HouseFinch-GTAVI.jpg/320px-HouseFinch-GTAVI.jpg?21ebb",
+   "image": "HouseFinch-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 413,
+   "url": "https://gta.wiki/wiki/House_Finch"
+  },
+  {
+   "title": "House Mouse",
+   "thumb": "https://gta.wiki/images/thumb/HouseMouse-GTAVI.jpg/320px-HouseMouse-GTAVI.jpg?18df2",
+   "image": "HouseMouse-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 420,
+   "url": "https://gta.wiki/wiki/House_Mouse"
+  },
+  {
+   "title": "House Sparrow",
+   "thumb": "https://gta.wiki/images/thumb/HouseSparrow-GTAVI.jpg/320px-HouseSparrow-GTAVI.jpg?008d6",
+   "image": "HouseSparrow-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 419,
+   "url": "https://gta.wiki/wiki/House_Sparrow"
+  },
+  {
+   "title": "Immigrantasma",
+   "thumb": "https://gta.wiki/images/thumb/Immigrantasma-GTAVI-Portrait.png/320px-Immigrantasma-GTAVI-Portrait.png?d533d",
+   "image": "Immigrantasma-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -5246.0,
+    -7309.0
+   ],
+   "in_app": true,
+   "size": 2966,
+   "url": "https://gta.wiki/wiki/Immigrantasma"
+  },
+  {
+   "title": "Killdeer",
+   "thumb": "https://gta.wiki/images/thumb/Killdeer-GTAVI.jpg/320px-Killdeer-GTAVI.jpg?7e9c1",
+   "image": "Killdeer-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 405,
+   "url": "https://gta.wiki/wiki/Killdeer"
+  },
+  {
+   "title": "Koi",
+   "thumb": "https://gta.wiki/images/thumb/Koi-GTAVI.jpg/320px-Koi-GTAVI.jpg?b57a1",
+   "image": "Koi-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 399,
+   "url": "https://gta.wiki/wiki/Koi"
+  },
+  {
+   "title": "Lake Chubsucker",
+   "thumb": "https://gta.wiki/images/thumb/LakeChubsucker-GTAVI.jpg/320px-LakeChubsucker-GTAVI.jpg?47243",
+   "image": "LakeChubsucker-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 434,
+   "url": "https://gta.wiki/wiki/Lake_Chubsucker"
+  },
+  {
+   "title": "Largemouth Bass",
+   "thumb": "https://gta.wiki/images/thumb/LargemouthBass-GTAVI.jpg/320px-LargemouthBass-GTAVI.jpg?2cc91",
+   "image": "LargemouthBass-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 434,
+   "url": "https://gta.wiki/wiki/Largemouth_Bass"
+  },
+  {
+   "title": "Left Wing",
+   "thumb": "https://gta.wiki/images/thumb/LeftWing-GTAVI-Portrait.png/320px-LeftWing-GTAVI-Portrait.png?d533d",
+   "image": "LeftWing-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6553.0,
+    3225.0
+   ],
+   "in_app": true,
+   "size": 3241,
+   "url": "https://gta.wiki/wiki/Left_Wing"
+  },
+  {
+   "title": "Leonida Gar",
+   "thumb": "https://gta.wiki/images/thumb/LeonidaGar-GTAVI.jpg/320px-LeonidaGar-GTAVI.jpg?89d55",
+   "image": "LeonidaGar-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 422,
+   "url": "https://gta.wiki/wiki/Leonida_Gar"
+  },
+  {
+   "title": "Leonida Stone Crab",
+   "thumb": "https://gta.wiki/images/thumb/LeonidaStoneCrab-GTAVI.jpg/320px-LeonidaStoneCrab-GTAVI.jpg?b5a3a",
+   "image": "LeonidaStoneCrab-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 442,
+   "url": "https://gta.wiki/wiki/Leonida_Stone_Crab"
+  },
+  {
+   "title": "Leonida Wild Turkey",
+   "thumb": "https://gta.wiki/images/thumb/LeonidaWildTurkey-GTAVI.jpg/320px-LeonidaWildTurkey-GTAVI.jpg?f21cb",
+   "image": "LeonidaWildTurkey-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 535,
+   "url": "https://gta.wiki/wiki/Leonida_Wild_Turkey"
+  },
+  {
+   "title": "Littlehead Porgy",
+   "thumb": "https://gta.wiki/images/thumb/LittleheadPorgy-GTAVI.jpg/320px-LittleheadPorgy-GTAVI.jpg?78233",
+   "image": "LittleheadPorgy-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 437,
+   "url": "https://gta.wiki/wiki/Littlehead_Porgy"
+  },
+  {
+   "title": "MR.I",
+   "thumb": "https://gta.wiki/images/MRI-GTAVI-Portrait.png?c4514",
+   "image": "MRI-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -4064.0,
+    1028.0
+   ],
+   "in_app": false,
+   "size": 2586,
+   "url": "https://gta.wiki/wiki/MR.I"
+  },
+  {
+   "title": "Magnificent Frigatebird",
+   "thumb": "https://gta.wiki/images/thumb/MagnificentFrigatebird-GTAVI.jpg/320px-MagnificentFrigatebird-GTAVI.jpg?ff174",
+   "image": "MagnificentFrigatebird-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 449,
+   "url": "https://gta.wiki/wiki/Magnificent_Frigatebird"
+  },
+  {
+   "title": "Mahi-Mahi",
+   "thumb": "https://gta.wiki/images/thumb/MahiMahi-GTAVI.jpg/320px-MahiMahi-GTAVI.jpg?26e6c",
+   "image": "MahiMahi-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 416,
+   "url": "https://gta.wiki/wiki/Mahi-Mahi"
+  },
+  {
+   "title": "Mallet",
+   "thumb": "https://gta.wiki/images/thumb/Mallet-GTAVI.png/320px-Mallet-GTAVI.png?c8056",
+   "image": "Mallet-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1014,
+   "url": "https://gta.wiki/wiki/Mallet"
+  },
+  {
+   "title": "Narcos Cavalcade",
+   "thumb": "https://gta.wiki/images/thumb/NarcosCavalcade-GTAVI-FrontQuarter.png/320px-NarcosCavalcade-GTAVI-FrontQuarter.png?b1eae",
+   "image": "NarcosCavalcade-GTAVI-FrontQuarter.png",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2300,
+   "url": "https://gta.wiki/wiki/Narcos_Cavalcade"
+  },
+  {
+   "title": "New World Oriole",
+   "thumb": "https://gta.wiki/images/thumb/NewWorldOriole-GTAVI.jpg/320px-NewWorldOriole-GTAVI.jpg?9975e",
+   "image": "NewWorldOriole-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 427,
+   "url": "https://gta.wiki/wiki/New_World_Oriole"
+  },
+  {
+   "title": "North American River Otter",
+   "thumb": "https://gta.wiki/images/thumb/NorthAmericanRiverOtter-GTAVI.jpg/320px-NorthAmericanRiverOtter-GTAVI.jpg?4db8a",
+   "image": "NorthAmericanRiverOtter-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 463,
+   "url": "https://gta.wiki/wiki/North_American_River_Otter"
+  },
+  {
+   "title": "North Atlantic Swordfish",
+   "thumb": "https://gta.wiki/images/thumb/NorthAtlanticSwordfish-GTAVI.jpg/320px-NorthAtlanticSwordfish-GTAVI.jpg?9f9ab",
+   "image": "NorthAtlanticSwordfish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 460,
+   "url": "https://gta.wiki/wiki/North_Atlantic_Swordfish"
+  },
+  {
+   "title": "Northern Cardinal",
+   "thumb": "https://gta.wiki/images/thumb/NorthernCardinal-GTAVI.jpg/320px-NorthernCardinal-GTAVI.jpg?e4413",
+   "image": "NorthernCardinal-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 431,
+   "url": "https://gta.wiki/wiki/Northern_Cardinal"
+  },
+  {
+   "title": "Northern Gannet",
+   "thumb": "https://gta.wiki/images/thumb/NorthernGannet-GTAVI.jpg/320px-NorthernGannet-GTAVI.jpg?bfdc3",
+   "image": "NorthernGannet-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 425,
+   "url": "https://gta.wiki/wiki/Northern_Gannet"
+  },
+  {
+   "title": "Northern Mockingbird",
+   "thumb": "https://gta.wiki/images/thumb/NorthernMockingbird-GTAVI.jpg/320px-NorthernMockingbird-GTAVI.jpg?ed788",
+   "image": "NorthernMockingbird-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 440,
+   "url": "https://gta.wiki/wiki/Northern_Mockingbird"
+  },
+  {
+   "title": "Northern Red Snapper",
+   "thumb": "https://gta.wiki/images/thumb/NorthernRedSnapper-GTAVI.jpg/320px-NorthernRedSnapper-GTAVI.jpg?af340",
+   "image": "NorthernRedSnapper-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 448,
+   "url": "https://gta.wiki/wiki/Northern_Red_Snapper"
+  },
+  {
+   "title": "Nutria",
+   "thumb": "https://gta.wiki/images/thumb/Nutria-GTAVI.jpg/320px-Nutria-GTAVI.jpg?934e7",
+   "image": "Nutria-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 406,
+   "url": "https://gta.wiki/wiki/Nutria"
+  },
+  {
+   "title": "Orchard Oriole",
+   "thumb": "https://gta.wiki/images/thumb/OrchardOriole-GTAVI.jpg/320px-OrchardOriole-GTAVI.jpg?05c7d",
+   "image": "OrchardOriole-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 423,
+   "url": "https://gta.wiki/wiki/Orchard_Oriole"
+  },
+  {
+   "title": "Peregrine Falcon",
+   "thumb": "https://gta.wiki/images/thumb/PeregrineFalcon-GTAVI.jpg/320px-PeregrineFalcon-GTAVI.jpg?69884",
+   "image": "PeregrineFalcon-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 428,
+   "url": "https://gta.wiki/wiki/Peregrine_Falcon"
+  },
+  {
+   "title": "Permit",
+   "thumb": "https://gta.wiki/images/thumb/Permit-GTAVI.jpg/320px-Permit-GTAVI.jpg?668ee",
+   "image": "Permit-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 408,
+   "url": "https://gta.wiki/wiki/Permit"
+  },
+  {
+   "title": "Portuguese Man O' War",
+   "thumb": "https://gta.wiki/images/thumb/PortugueseManOWar-GTAVI.jpg/320px-PortugueseManOWar-GTAVI.jpg?4e65e",
+   "image": "PortugueseManOWar-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 449,
+   "url": "https://gta.wiki/wiki/Portuguese_Man_O%27_War"
+  },
+  {
+   "title": "President Blunt",
+   "thumb": "https://gta.wiki/images/thumb/PresidentBlunt-GTAVI-Portrait.png/320px-PresidentBlunt-GTAVI-Portrait.png?d533d",
+   "image": "PresidentBlunt-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 6,
+   "xy": [
+    -6233.0,
+    3329.0
+   ],
+   "in_app": true,
+   "size": 5123,
+   "url": "https://gta.wiki/wiki/President_Blunt"
+  },
+  {
+   "title": "President Quinn",
+   "thumb": "https://gta.wiki/images/thumb/PresidentQuinn-GTAVI-Portrait.png/320px-PresidentQuinn-GTAVI-Portrait.png?a38cb",
+   "image": "PresidentQuinn-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 6,
+   "xy": [
+    -2948.0,
+    -3148.0
+   ],
+   "in_app": true,
+   "size": 4099,
+   "url": "https://gta.wiki/wiki/President_Quinn"
+  },
+  {
+   "title": "Purple Gallinule",
+   "thumb": "https://gta.wiki/images/thumb/PurpleGallinule-GTAVI.jpg/320px-PurpleGallinule-GTAVI.jpg?cc425",
+   "image": "PurpleGallinule-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 428,
+   "url": "https://gta.wiki/wiki/Purple_Gallinule"
+  },
+  {
+   "title": "Red-Bellied Woodpecker",
+   "thumb": "https://gta.wiki/images/thumb/RedBelliedWoodpecker-GTAVI.jpg/320px-RedBelliedWoodpecker-GTAVI.jpg?ee6ac",
+   "image": "RedBelliedWoodpecker-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 445,
+   "url": "https://gta.wiki/wiki/Red-Bellied_Woodpecker"
+  },
+  {
+   "title": "Red-Cockaded Woodpecker",
+   "thumb": "https://gta.wiki/images/thumb/RedCockadedWoodpecker-GTAVI.jpg/320px-RedCockadedWoodpecker-GTAVI.jpg?0538f",
+   "image": "RedCockadedWoodpecker-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 448,
+   "url": "https://gta.wiki/wiki/Red-Cockaded_Woodpecker"
+  },
+  {
+   "title": "Redbreast Sunfish",
+   "thumb": "https://gta.wiki/images/thumb/RedbreastSunfish-GTAVI.jpg/320px-RedbreastSunfish-GTAVI.jpg?0c489",
+   "image": "RedbreastSunfish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 440,
+   "url": "https://gta.wiki/wiki/Redbreast_Sunfish"
+  },
+  {
+   "title": "Redfin Pickerel",
+   "thumb": "https://gta.wiki/images/thumb/RedfinPickerel-GTAVI.jpg/320px-RedfinPickerel-GTAVI.jpg?debb5",
+   "image": "RedfinPickerel-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 434,
+   "url": "https://gta.wiki/wiki/Redfin_Pickerel"
+  },
+  {
+   "title": "Revival Kit Car",
+   "thumb": "https://gta.wiki/images/thumb/KitCar-GTAVI-FrontQuarter.png/320px-KitCar-GTAVI-FrontQuarter.png?d44d6",
+   "image": "KitCar-GTAVI-FrontQuarter.png",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2328,
+   "url": "https://gta.wiki/wiki/Revival_Kit_Car"
+  },
+  {
+   "title": "Right Wing (character)",
+   "thumb": "https://gta.wiki/images/thumb/RightWing-GTAVI-Portrait.png/320px-RightWing-GTAVI-Portrait.png?d533d",
+   "image": "RightWing-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 11,
+   "xy": [
+    -2017.0,
+    -5350.0
+   ],
+   "in_app": true,
+   "size": 7211,
+   "url": "https://gta.wiki/wiki/Right_Wing_%28character%29"
+  },
+  {
+   "title": "Rock Sea Bass",
+   "thumb": "https://gta.wiki/images/thumb/RockSeaBass-GTAVI.jpg/320px-RockSeaBass-GTAVI.jpg?9da62",
+   "image": "RockSeaBass-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 427,
+   "url": "https://gta.wiki/wiki/Rock_Sea_Bass"
+  },
+  {
+   "title": "Round-Tailed Muskrat",
+   "thumb": "https://gta.wiki/images/thumb/RoundTailedMuskrat-GTAVI.jpg/320px-RoundTailedMuskrat-GTAVI.jpg?18a12",
+   "image": "RoundTailedMuskrat-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 446,
+   "url": "https://gta.wiki/wiki/Round-Tailed_Muskrat"
+  },
+  {
+   "title": "Sanderling",
+   "thumb": "https://gta.wiki/images/thumb/Sanderling-GTAVI.jpg/320px-Sanderling-GTAVI.jpg?4e8e6",
+   "image": "Sanderling-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 411,
+   "url": "https://gta.wiki/wiki/Sanderling"
+  },
+  {
+   "title": "Scrub Jay",
+   "thumb": "https://gta.wiki/images/thumb/ScrubJay-GTAVI.jpg/320px-ScrubJay-GTAVI.jpg?b1005",
+   "image": "ScrubJay-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 407,
+   "url": "https://gta.wiki/wiki/Scrub_Jay"
+  },
+  {
+   "title": "Silver Bullet Mallard",
+   "thumb": "https://gta.wiki/images/thumb/SilverBulletMallard-GTAVI-FrontQuarter.png/320px-SilverBulletMallard-GTAVI-FrontQuarter.png?c9055",
+   "image": "SilverBulletMallard-GTAVI-FrontQuarter.png",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2274,
+   "url": "https://gta.wiki/wiki/Silver_Bullet_Mallard"
+  },
+  {
+   "title": "Sledgehammer",
+   "thumb": "https://gta.wiki/images/thumb/Sledgehammer-GTAVI.png/320px-Sledgehammer-GTAVI.png?c8056",
+   "image": "Sledgehammer-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1174,
+   "url": "https://gta.wiki/wiki/Sledgehammer"
+  },
+  {
+   "title": "Snapping Turtle",
+   "thumb": "https://gta.wiki/images/thumb/SnappingTurtle-GTAVI.jpg/320px-SnappingTurtle-GTAVI.jpg?87d73",
+   "image": "SnappingTurtle-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 460,
+   "url": "https://gta.wiki/wiki/Snapping_Turtle"
+  },
+  {
+   "title": "Southern Leopard Frog",
+   "thumb": "https://gta.wiki/images/thumb/SouthernLeopardFrog-GTAVI.jpg/320px-SouthernLeopardFrog-GTAVI.jpg?272c0",
+   "image": "SouthernLeopardFrog-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 449,
+   "url": "https://gta.wiki/wiki/Southern_Leopard_Frog"
+  },
+  {
+   "title": "Southern Toad",
+   "thumb": "https://gta.wiki/images/thumb/SouthernToad-GTAVI.jpg/320px-SouthernToad-GTAVI.jpg?d2129",
+   "image": "SouthernToad-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 426,
+   "url": "https://gta.wiki/wiki/Southern_Toad"
+  },
+  {
+   "title": "Spectacled Caiman",
+   "thumb": "https://gta.wiki/images/thumb/SpectacledCaiman-GTAVI.jpg/320px-SpectacledCaiman-GTAVI.jpg?5e064",
+   "image": "SpectacledCaiman-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 467,
+   "url": "https://gta.wiki/wiki/Spectacled_Caiman"
+  },
+  {
+   "title": "Sperm Whale",
+   "thumb": "https://gta.wiki/images/thumb/SpermWhale-GTAVI.jpg/320px-SpermWhale-GTAVI.jpg?578f4",
+   "image": "SpermWhale-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 422,
+   "url": "https://gta.wiki/wiki/Sperm_Whale"
+  },
+  {
+   "title": "Spot-Breasted Oriole",
+   "thumb": "https://gta.wiki/images/thumb/SpotBreastedOriole-GTAVI.jpg/320px-SpotBreastedOriole-GTAVI.jpg?641e3",
+   "image": "SpotBreastedOriole-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 439,
+   "url": "https://gta.wiki/wiki/Spot-Breasted_Oriole"
+  },
+  {
+   "title": "Spotted Eagle Ray",
+   "thumb": "https://gta.wiki/images/thumb/SpottedEagleRay-GTAVI.jpg/320px-SpottedEagleRay-GTAVI.jpg?0f66b",
+   "image": "SpottedEagleRay-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 439,
+   "url": "https://gta.wiki/wiki/Spotted_Eagle_Ray"
+  },
+  {
+   "title": "Spotted Sandpiper",
+   "thumb": "https://gta.wiki/images/thumb/SpottedSandpiper-GTAVI.jpg/320px-SpottedSandpiper-GTAVI.jpg?2c069",
+   "image": "SpottedSandpiper-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 431,
+   "url": "https://gta.wiki/wiki/Spotted_Sandpiper"
+  },
+  {
+   "title": "Stoplight Parrotfish",
+   "thumb": "https://gta.wiki/images/thumb/StoplightParrotfish-GTAVI.jpg/320px-StoplightParrotfish-GTAVI.jpg?5832e",
+   "image": "StoplightParrotfish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 449,
+   "url": "https://gta.wiki/wiki/Stoplight_Parrotfish"
+  },
+  {
+   "title": "Striped Bass",
+   "thumb": "https://gta.wiki/images/thumb/StripedBass-GTAVI.jpg/320px-StripedBass-GTAVI.jpg?412f6",
+   "image": "StripedBass-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 425,
+   "url": "https://gta.wiki/wiki/Striped_Bass"
+  },
+  {
+   "title": "Survival Knife",
+   "thumb": "https://gta.wiki/images/thumb/SurvivalKnife-GTAVI.png/320px-SurvivalKnife-GTAVI.png?f6fa0",
+   "image": "SurvivalKnife-GTAVI.png",
+   "created": "2026-12-24",
+   "group": "arma",
+   "cats": [
+    "Weapons in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1058,
+   "url": "https://gta.wiki/wiki/Survival_Knife"
+  },
+  {
+   "title": "Survivor Riata",
+   "thumb": "https://gta.wiki/images/thumb/RiataClassic-GTAVI-FrontQuarter.jpg/320px-RiataClassic-GTAVI-FrontQuarter.jpg?f1ca8",
+   "image": "RiataClassic-GTAVI-FrontQuarter.jpg",
+   "created": "2026-12-23",
+   "group": "veiculo",
+   "cats": [
+    "Returning content in GTA VI",
+    "Vehicles in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2490,
+   "url": "https://gta.wiki/wiki/Survivor_Riata"
+  },
+  {
+   "title": "The Educated Woman",
+   "thumb": "https://gta.wiki/images/thumb/TheEducatedWoman-GTAVI-Portrait.png/320px-TheEducatedWoman-GTAVI-Portrait.png?d533d",
+   "image": "TheEducatedWoman-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -256.0,
+    1774.0
+   ],
+   "in_app": true,
+   "size": 3193,
+   "url": "https://gta.wiki/wiki/The_Educated_Woman"
+  },
+  {
+   "title": "The Flamer",
+   "thumb": "https://gta.wiki/images/thumb/TheFlamer-GTAVI-Portrait.png/320px-TheFlamer-GTAVI-Portrait.png?d533d",
+   "image": "TheFlamer-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 6,
+   "xy": [
+    -5602.0,
+    6852.0
+   ],
+   "in_app": true,
+   "size": 4066,
+   "url": "https://gta.wiki/wiki/The_Flamer"
+  },
+  {
+   "title": "Tiger Grouper",
+   "thumb": "https://gta.wiki/images/thumb/TigerGrouper-GTAVI.jpg/320px-TigerGrouper-GTAVI.jpg?f0ee9",
+   "image": "TigerGrouper-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 428,
+   "url": "https://gta.wiki/wiki/Tiger_Grouper"
+  },
+  {
+   "title": "Tricolored Heron",
+   "thumb": "https://gta.wiki/images/thumb/TricoloredHeron-GTAVI.jpg/320px-TricoloredHeron-GTAVI.jpg?ff81b",
+   "image": "TricoloredHeron-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 428,
+   "url": "https://gta.wiki/wiki/Tricolored_Heron"
+  },
+  {
+   "title": "Turkey Vulture",
+   "thumb": "https://gta.wiki/images/thumb/TurkeyVulture-GTAVI.jpg/320px-TurkeyVulture-GTAVI.jpg?3a027",
+   "image": "TurkeyVulture-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 422,
+   "url": "https://gta.wiki/wiki/Turkey_Vulture"
+  },
+  {
+   "title": "Vaccerine",
+   "thumb": "https://gta.wiki/images/Vaccerine-GTAVI-Portrait.png?c4514",
+   "image": "Vaccerine-GTAVI-Portrait.png",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -2405.0,
+    -3395.0
+   ],
+   "in_app": true,
+   "size": 3060,
+   "url": "https://gta.wiki/wiki/Vaccerine"
+  },
+  {
+   "title": "Vava Voom",
+   "thumb": "https://gta.wiki/images/thumb/VavaVoom-GTAVI-JacketDecal.png/320px-VavaVoom-GTAVI-JacketDecal.png?d1990",
+   "image": "VavaVoom-GTAVI-JacketDecal.png",
+   "created": "2026-12-24",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 3509,
+   "url": "https://gta.wiki/wiki/Vava_Voom"
+  },
+  {
+   "title": "Wood Stork",
+   "thumb": "https://gta.wiki/images/thumb/WoodStork-GTAVI.jpg/320px-WoodStork-GTAVI.jpg?4dca1",
+   "image": "WoodStork-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 410,
+   "url": "https://gta.wiki/wiki/Wood_Stork"
+  },
+  {
+   "title": "Yellowfin Tuna",
+   "thumb": "https://gta.wiki/images/thumb/YellowfinTuna-GTAVI.jpg/320px-YellowfinTuna-GTAVI.jpg?7da35",
+   "image": "YellowfinTuna-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 431,
+   "url": "https://gta.wiki/wiki/Yellowfin_Tuna"
+  },
+  {
+   "title": "Yellowtail Damselfish",
+   "thumb": "https://gta.wiki/images/thumb/YellowtailDamselfish-GTAVI.jpg/320px-YellowtailDamselfish-GTAVI.jpg?018ac",
+   "image": "YellowtailDamselfish-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 452,
+   "url": "https://gta.wiki/wiki/Yellowtail_Damselfish"
+  },
+  {
+   "title": "Yellowtail Snapper",
+   "thumb": "https://gta.wiki/images/thumb/YellowtailSnapper-GTAVI.jpg/320px-YellowtailSnapper-GTAVI.jpg?939e6",
+   "image": "YellowtailSnapper-GTAVI.jpg",
+   "created": "2026-12-23",
+   "group": "animal",
+   "cats": [
+    "Animals in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 443,
+   "url": "https://gta.wiki/wiki/Yellowtail_Snapper"
+  }
+ ]
 }

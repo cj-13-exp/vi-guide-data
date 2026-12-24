@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23",
+ "ts": "2026-12-24",
  "kinds": [
   {
    "kind": "missions",
@@ -46,7 +46,7 @@
   },
   {
    "kind": "vehicles",
-   "total": 368,
+   "total": 377,
    "with_video": 268,
    "sample": [
     {
@@ -89,7 +89,7 @@
   },
   {
    "kind": "weapons",
-   "total": 84,
+   "total": 88,
    "with_video": 44,
    "sample": [
     {
@@ -132,9 +132,15 @@
   },
   {
    "kind": "animals",
-   "total": 54,
-   "with_video": 22,
+   "total": 157,
+   "with_video": 58,
    "sample": [
+    {
+     "item": "Alpine Goat",
+     "title": "Alpine Goat Location - GTA 6",
+     "channel": "Abseedy",
+     "url": "https://www.youtube.com/watch?v=HuchrkteMro"
+    },
     {
      "item": "American Alligator",
      "title": "GTA 6 - How to Hunt Albino American Alligator (Location) | KELLY RIVER TARGET DECK",
@@ -142,34 +148,28 @@
      "url": "https://www.youtube.com/watch?v=wmmEniU369U"
     },
     {
+     "item": "American Anhinga",
+     "title": "Where To Find American Anhinga In GTA 6 Location - Full Guide",
+     "channel": "BOZ and 2 more",
+     "url": "https://www.youtube.com/watch?v=dLSE21Hg2Ns"
+    },
+    {
+     "item": "American Barn Owl",
+     "title": "American Barn Owl Location - GTA 6",
+     "channel": "Abseedy",
+     "url": "https://www.youtube.com/watch?v=anh3CptuOqs"
+    },
+    {
+     "item": "American Bullfrog",
+     "title": "American Bullfrog Location - GTA 6",
+     "channel": "Abseedy",
+     "url": "https://www.youtube.com/watch?v=s_KWNUX4Fr8"
+    },
+    {
      "item": "American Crocodile",
      "title": "How to Find American Crocodile, Cottonmouth Snake & Marsh Rabbit Location in GTA 6",
      "channel": "MonkeyKingHero",
      "url": "https://www.youtube.com/watch?v=BY2TonTo2z8"
-    },
-    {
-     "item": "Bengal Tiger",
-     "title": "GTA 6 BENGAL TIGER LOCATION GUIDE #gta6 #grandtheftauto6",
-     "channel": "Christian Konopatzki",
-     "url": "https://www.youtube.com/watch?v=Ikm8TitRRi4"
-    },
-    {
-     "item": "Blue-and-Yellow Macaw",
-     "title": "GTA VI / Blue-And-Yellow Macaw / All Bird Locations",
-     "channel": "TrophyLink",
-     "url": "https://www.youtube.com/watch?v=WxtPJ3haITg"
-    },
-    {
-     "item": "Common Snook",
-     "title": "GTA 6 – Snook Location (How to Find a Common Snook)",
-     "channel": "How To Gaming",
-     "url": "https://www.youtube.com/watch?v=3pdJZ5CtZfk"
-    },
-    {
-     "item": "Deer",
-     "title": "Hunting White-tailed Deer in GTA 6",
-     "channel": "Jeff Favignano",
-     "url": "https://www.youtube.com/watch?v=I7UXUMzMYxk"
     }
    ]
   },
@@ -3225,11 +3225,35 @@
    "channel": "Horizon Gaming",
    "url": "https://www.youtube.com/watch?v=xgcZxlhBQZg"
   },
+  "a:alpinegoat": {
+   "id": "HuchrkteMro",
+   "title": "Alpine Goat Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=HuchrkteMro"
+  },
   "a:americanalligator": {
    "id": "wmmEniU369U",
    "title": "GTA 6 - How to Hunt Albino American Alligator (Location) | KELLY RIVER TARGET DECK",
    "channel": "GuidingLight",
    "url": "https://www.youtube.com/watch?v=wmmEniU369U"
+  },
+  "a:americananhinga": {
+   "id": "dLSE21Hg2Ns",
+   "title": "Where To Find American Anhinga In GTA 6 Location - Full Guide",
+   "channel": "BOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=dLSE21Hg2Ns"
+  },
+  "a:americanbarnowl": {
+   "id": "anh3CptuOqs",
+   "title": "American Barn Owl Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=anh3CptuOqs"
+  },
+  "a:americanbullfrog": {
+   "id": "s_KWNUX4Fr8",
+   "title": "American Bullfrog Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=s_KWNUX4Fr8"
   },
   "a:americancrocodile": {
    "id": "BY2TonTo2z8",
@@ -3237,11 +3261,119 @@
    "channel": "MonkeyKingHero",
    "url": "https://www.youtube.com/watch?v=BY2TonTo2z8"
   },
+  "a:americangoldfinch": {
+   "id": "BpjqvSsl2Vw",
+   "title": "American Goldfinch Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=BpjqvSsl2Vw"
+  },
+  "a:americanrobin": {
+   "id": "9s3J46XCiS0",
+   "title": "American Robin Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=9s3J46XCiS0"
+  },
+  "a:americanwhiteibis": {
+   "id": "OOizNpe9njg",
+   "title": "American White Ibis Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=OOizNpe9njg"
+  },
+  "a:atlanticbluefintuna": {
+   "id": "r8LMl0N8tJc",
+   "title": "GTA VI / Atlantic Bluefin Tuna / All Aquatic Locations",
+   "channel": "TrophyLink",
+   "url": "https://www.youtube.com/watch?v=r8LMl0N8tJc"
+  },
+  "a:atlanticgoliathgrouper": {
+   "id": "hfclJJaLOz4",
+   "title": "Where To Find Atlantic Goliath Grouper In GTA 6 Location - Full Guide",
+   "channel": "BOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=hfclJJaLOz4"
+  },
+  "a:atlanticsailfish": {
+   "id": "8vaLnV_MgEU",
+   "title": "GTA 6 How to Find Atlantic Sailfish - Aquatic #3 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=8vaLnV_MgEU"
+  },
+  "a:atlanticspadefish": {
+   "id": "bMMp01G4Wy8",
+   "title": "How to Catch Atlantic Spadefish Over 6 LBS in GTA 6! (Catch a Bigger Fish Location) Cal Mission",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=bMMp01G4Wy8"
+  },
+  "a:atlanticspanishmackerel": {
+   "id": "U2QR8ln2900",
+   "title": "GTA 6 – Mackerel Location (How to Find an Atlantic Spanish Mackerel)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=U2QR8ln2900"
+  },
+  "a:atlantictarpon": {
+   "id": "k5NHrtTTwiU",
+   "title": "Where To Find Atlantic Tarpon In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=k5NHrtTTwiU"
+  },
+  "a:atlanticthreadherring": {
+   "id": "J1eCvcHC1oM",
+   "title": "GTA VI / Atlantic Thread Herring / All Fishing Locations",
+   "channel": "TrophyLink",
+   "url": "https://www.youtube.com/watch?v=J1eCvcHC1oM"
+  },
+  "a:baldeagle": {
+   "id": "LCphLa86oOI",
+   "title": "GTA 6 – Bald Eagle Location (How to Find & Study It)",
+   "channel": "Playlon",
+   "url": "https://www.youtube.com/watch?v=LCphLa86oOI"
+  },
   "a:bengaltiger": {
    "id": "Ikm8TitRRi4",
    "title": "GTA 6 BENGAL TIGER LOCATION GUIDE #gta6 #grandtheftauto6",
    "channel": "Christian Konopatzki",
    "url": "https://www.youtube.com/watch?v=Ikm8TitRRi4"
+  },
+  "a:bigbrownbat": {
+   "id": "kmMQ-VFv4U8",
+   "title": "GTA 6 – Big Brown Bat Location (How to Find a Big Brown Bat)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=kmMQ-VFv4U8"
+  },
+  "a:blackdrum": {
+   "id": "AKnaW-zV5ms",
+   "title": "GTA VI / Black Drum / All Fishing Locations",
+   "channel": "TrophyLink",
+   "url": "https://www.youtube.com/watch?v=AKnaW-zV5ms"
+  },
+  "a:blackgrouper": {
+   "id": "PstylwostD0",
+   "title": "Where To Find Black Grouper In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=PstylwostD0"
+  },
+  "a:blackvulture": {
+   "id": "I3YLPJkOAH0",
+   "title": "Black Vulture Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=I3YLPJkOAH0"
+  },
+  "a:blackcappedchickadee": {
+   "id": "a1124ibA_yM",
+   "title": "GTA 6 How to Find Black-Capped Chickadee - Birds #11 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=a1124ibA_yM"
+  },
+  "a:bluejay": {
+   "id": "mePJMOO2wZA",
+   "title": "Blue Jay Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=mePJMOO2wZA"
+  },
+  "a:bluelandcrab": {
+   "id": "nXh40v-zqbI",
+   "title": "GTA 6 How to Find Blue Land Crab - Aquatic #6 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=nXh40v-zqbI"
   },
   "a:blueandyellowmacaw": {
    "id": "WxtPJ3haITg",
@@ -3249,11 +3381,77 @@
    "channel": "TrophyLink",
    "url": "https://www.youtube.com/watch?v=WxtPJ3haITg"
   },
+  "a:bluegill": {
+   "id": "Roeem940rgg",
+   "title": "GTA 6 How to Find Bluegill - Fishing #8 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=Roeem940rgg"
+  },
+  "a:bluestripedgrunt": {
+   "id": "0HPMUkQbJGo",
+   "title": "Where To Find Bluestriped Grunt In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=0HPMUkQbJGo"
+  },
+  "a:boxturtle": {
+   "id": "fVqT3VLK1Ok",
+   "title": "How & Where to Find Gulf Coast Box Turtle Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=fVqT3VLK1Ok"
+  },
+  "a:canadagoose": {
+   "id": "CPgML7m9Lt4",
+   "title": "How to Find Canada Goose Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=CPgML7m9Lt4"
+  },
+  "a:caspiantern": {
+   "id": "pwSMc4iHM9g",
+   "title": "GTA 6 – Caspian Tern Location (How to Find a Caspian Tern)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=pwSMc4iHM9g"
+  },
+  "a:channelcatfish": {
+   "id": "hOifyKzpfvw",
+   "title": "How To CATCH CHANNEL CATFISH In GTA 6! (Catch A Bigger Fish Location)",
+   "channel": "NoobBlox",
+   "url": "https://www.youtube.com/watch?v=hOifyKzpfvw"
+  },
+  "a:cobia": {
+   "id": "LWI5u3vmoaY",
+   "title": "GTA 6 – How to Catch a Bigger Fish (Cobia Location & Cal's Fishing Challenge)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=LWI5u3vmoaY"
+  },
+  "a:commonloon": {
+   "id": "EvxRqSjQPNg",
+   "title": "Common Loon Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=EvxRqSjQPNg"
+  },
   "a:commonsnook": {
    "id": "3pdJZ5CtZfk",
    "title": "GTA 6 – Snook Location (How to Find a Common Snook)",
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=3pdJZ5CtZfk"
+  },
+  "a:coyotes": {
+   "id": "KVMmPZTq4fI",
+   "title": "Coyotes Lead Jason To A Creepy Hidden Location In GTA 6!",
+   "channel": "JasonTheWeen News",
+   "url": "https://www.youtube.com/watch?v=KVMmPZTq4fI"
+  },
+  "a:crab": {
+   "id": "JfUmJb0d1bA",
+   "title": "How To Find The GIANT CRAB In GTA 6 (SECRET ENCOUNTER)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=JfUmJb0d1bA"
+  },
+  "a:crestedcaracara": {
+   "id": "9tBBVHH2-9A",
+   "title": "GTA 6 – Crested Caracara Location (How to Find a Crested Caracara)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=9tBBVHH2-9A"
   },
   "a:deer": {
    "id": "I7UXUMzMYxk",
@@ -3309,6 +3507,18 @@
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=tMhNsUDGXAE"
   },
+  "a:nutria": {
+   "id": "_8FVxl4zxNE",
+   "title": "How to Find Cane Toad, Nutria & Nile Monitor Locations in GTA 6! (ALL 3 Animals)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=_8FVxl4zxNE"
+  },
+  "a:permit": {
+   "id": "ebV63u0uQx0",
+   "title": "How to Catch a BIGGER Permit Fish in GTA 6! (Cal's Fishing Challenge Location)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=ebV63u0uQx0"
+  },
   "a:pigeon": {
    "id": "ooJ6rPQXirY",
    "title": "GTA 6 – Rock Pigeon Location 🦅 | Animal Location Guide #GTA6 ",
@@ -3332,6 +3542,12 @@
    "title": "GTA 6 ALL 3 Animal Locations: Super Red Iguana, Softshell Turtle & Piebald Whitetail Buck",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=GyX5WzzRyW4"
+  },
+  "a:spectacledcaiman": {
+   "id": "YN27XrIXKZA",
+   "title": "How to Find Albino Spectacled Caiman Location in GTA 6 (EASY STEPS)",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=YN27XrIXKZA"
   },
   "a:trumpeterswan": {
    "id": "4DLALoebwCk",

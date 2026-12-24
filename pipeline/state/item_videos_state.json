@@ -3205,16 +3205,16 @@
 "date": "2026-11-30"
 },
 "a:boars": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:bobcats": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:canetoads": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:cats": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:commonsnook": {
 "video": {
@@ -3227,7 +3227,7 @@
 "date": "2026-11-30"
 },
 "a:cows": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:deer": {
 "video": {
@@ -3240,7 +3240,7 @@
 "date": "2026-11-30"
 },
 "a:dogs": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "a:dolphins": {
 "tried": "2026-12-16"
@@ -4977,7 +4977,7 @@
 "date": "2026-12-08"
 },
 "m:wyman-s-cars": {
-"tried": "2026-12-16"
+"tried": "2026-12-24"
 },
 "w:k17mcd": {
 "video": {
@@ -6843,5 +6843,371 @@
 },
 "how": "busca",
 "date": "2026-12-23"
+},
+"a:boxturtle": {
+"video": {
+"id": "fVqT3VLK1Ok",
+"title": "How & Where to Find Gulf Coast Box Turtle Location in GTA 6 (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=fVqT3VLK1Ok"
+},
+"how": "canal",
+"date": "2026-12-24"
+},
+"a:canadagoose": {
+"video": {
+"id": "CPgML7m9Lt4",
+"title": "How to Find Canada Goose Location in GTA 6 (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=CPgML7m9Lt4"
+},
+"how": "canal",
+"date": "2026-12-24"
+},
+"a:nutria": {
+"video": {
+"id": "_8FVxl4zxNE",
+"title": "How to Find Cane Toad, Nutria & Nile Monitor Locations in GTA 6! (ALL 3 Animals)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=_8FVxl4zxNE"
+},
+"how": "canal",
+"date": "2026-12-24"
+},
+"a:permit": {
+"video": {
+"id": "ebV63u0uQx0",
+"title": "How to Catch a BIGGER Permit Fish in GTA 6! (Cal's Fishing Challenge Location)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=ebV63u0uQx0"
+},
+"how": "canal",
+"date": "2026-12-24"
+},
+"a:spectacledcaiman": {
+"video": {
+"id": "YN27XrIXKZA",
+"title": "How to Find Albino Spectacled Caiman Location in GTA 6 (EASY STEPS)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=YN27XrIXKZA"
+},
+"how": "canal",
+"date": "2026-12-24"
+},
+"a:alpinegoat": {
+"video": {
+"id": "HuchrkteMro",
+"title": "Alpine Goat Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=HuchrkteMro"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:americananhinga": {
+"video": {
+"id": "dLSE21Hg2Ns",
+"title": "Where To Find American Anhinga In GTA 6 Location - Full Guide",
+"channel": "BOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=dLSE21Hg2Ns"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:americanbarnowl": {
+"video": {
+"id": "anh3CptuOqs",
+"title": "American Barn Owl Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=anh3CptuOqs"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:americanbullfrog": {
+"video": {
+"id": "s_KWNUX4Fr8",
+"title": "American Bullfrog Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=s_KWNUX4Fr8"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:americangoldfinch": {
+"video": {
+"id": "BpjqvSsl2Vw",
+"title": "American Goldfinch Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=BpjqvSsl2Vw"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:americanrobin": {
+"video": {
+"id": "9s3J46XCiS0",
+"title": "American Robin Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=9s3J46XCiS0"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:americanwhiteibis": {
+"video": {
+"id": "OOizNpe9njg",
+"title": "American White Ibis Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=OOizNpe9njg"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:atlanticbluefintuna": {
+"video": {
+"id": "r8LMl0N8tJc",
+"title": "GTA VI / Atlantic Bluefin Tuna / All Aquatic Locations",
+"channel": "TrophyLink",
+"url": "https://www.youtube.com/watch?v=r8LMl0N8tJc"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:atlanticgoliathgrouper": {
+"video": {
+"id": "hfclJJaLOz4",
+"title": "Where To Find Atlantic Goliath Grouper In GTA 6 Location - Full Guide",
+"channel": "BOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=hfclJJaLOz4"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:atlanticsailfish": {
+"video": {
+"id": "8vaLnV_MgEU",
+"title": "GTA 6 How to Find Atlantic Sailfish - Aquatic #3 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=8vaLnV_MgEU"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:atlanticspadefish": {
+"video": {
+"id": "bMMp01G4Wy8",
+"title": "How to Catch Atlantic Spadefish Over 6 LBS in GTA 6! (Catch a Bigger Fish Location) Cal Mission",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=bMMp01G4Wy8"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:atlanticspanishmackerel": {
+"video": {
+"id": "U2QR8ln2900",
+"title": "GTA 6 – Mackerel Location (How to Find an Atlantic Spanish Mackerel)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=U2QR8ln2900"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:atlantictarpon": {
+"video": {
+"id": "k5NHrtTTwiU",
+"title": "Where To Find Atlantic Tarpon In GTA 6 (Location) - Full Guide",
+"channel": "JustBOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=k5NHrtTTwiU"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:atlanticthreadherring": {
+"video": {
+"id": "J1eCvcHC1oM",
+"title": "GTA VI / Atlantic Thread Herring / All Fishing Locations",
+"channel": "TrophyLink",
+"url": "https://www.youtube.com/watch?v=J1eCvcHC1oM"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:baldeagle": {
+"video": {
+"id": "LCphLa86oOI",
+"title": "GTA 6 – Bald Eagle Location (How to Find & Study It)",
+"channel": "Playlon",
+"url": "https://www.youtube.com/watch?v=LCphLa86oOI"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:bears": {
+"tried": "2026-12-24"
+},
+"a:bigbrownbat": {
+"video": {
+"id": "kmMQ-VFv4U8",
+"title": "GTA 6 – Big Brown Bat Location (How to Find a Big Brown Bat)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=kmMQ-VFv4U8"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:blackdrum": {
+"video": {
+"id": "AKnaW-zV5ms",
+"title": "GTA VI / Black Drum / All Fishing Locations",
+"channel": "TrophyLink",
+"url": "https://www.youtube.com/watch?v=AKnaW-zV5ms"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:blackgrouper": {
+"video": {
+"id": "PstylwostD0",
+"title": "Where To Find Black Grouper In GTA 6 (Location) - Full Guide",
+"channel": "JustBOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=PstylwostD0"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:blackvulture": {
+"video": {
+"id": "I3YLPJkOAH0",
+"title": "Black Vulture Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=I3YLPJkOAH0"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:blackcappedchickadee": {
+"video": {
+"id": "a1124ibA_yM",
+"title": "GTA 6 How to Find Black-Capped Chickadee - Birds #11 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=a1124ibA_yM"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:bluejay": {
+"video": {
+"id": "mePJMOO2wZA",
+"title": "Blue Jay Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=mePJMOO2wZA"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:bluelandcrab": {
+"video": {
+"id": "nXh40v-zqbI",
+"title": "GTA 6 How to Find Blue Land Crab - Aquatic #6 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=nXh40v-zqbI"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:bluegill": {
+"video": {
+"id": "Roeem940rgg",
+"title": "GTA 6 How to Find Bluegill - Fishing #8 Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=Roeem940rgg"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:bluestripedgrunt": {
+"video": {
+"id": "0HPMUkQbJGo",
+"title": "Where To Find Bluestriped Grunt In GTA 6 (Location) - Full Guide",
+"channel": "JustBOZ and 2 more",
+"url": "https://www.youtube.com/watch?v=0HPMUkQbJGo"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:caspiantern": {
+"video": {
+"id": "pwSMc4iHM9g",
+"title": "GTA 6 – Caspian Tern Location (How to Find a Caspian Tern)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=pwSMc4iHM9g"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:channelcatfish": {
+"video": {
+"id": "hOifyKzpfvw",
+"title": "How To CATCH CHANNEL CATFISH In GTA 6! (Catch A Bigger Fish Location)",
+"channel": "NoobBlox",
+"url": "https://www.youtube.com/watch?v=hOifyKzpfvw"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:cobia": {
+"video": {
+"id": "LWI5u3vmoaY",
+"title": "GTA 6 – How to Catch a Bigger Fish (Cobia Location & Cal's Fishing Challenge)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=LWI5u3vmoaY"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:commonloon": {
+"video": {
+"id": "EvxRqSjQPNg",
+"title": "Common Loon Location - GTA 6",
+"channel": "Abseedy",
+"url": "https://www.youtube.com/watch?v=EvxRqSjQPNg"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:coyotes": {
+"video": {
+"id": "KVMmPZTq4fI",
+"title": "Coyotes Lead Jason To A Creepy Hidden Location In GTA 6!",
+"channel": "JasonTheWeen News",
+"url": "https://www.youtube.com/watch?v=KVMmPZTq4fI"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:crab": {
+"video": {
+"id": "JfUmJb0d1bA",
+"title": "How To Find The GIANT CRAB In GTA 6 (SECRET ENCOUNTER)",
+"channel": "How to Everything",
+"url": "https://www.youtube.com/watch?v=JfUmJb0d1bA"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:crestedcaracara": {
+"video": {
+"id": "9tBBVHH2-9A",
+"title": "GTA 6 – Crested Caracara Location (How to Find a Crested Caracara)",
+"channel": "How To Gaming",
+"url": "https://www.youtube.com/watch?v=9tBBVHH2-9A"
+},
+"how": "busca",
+"date": "2026-12-24"
+},
+"a:crows": {
+"tried": "2026-12-24"
 }
 }
