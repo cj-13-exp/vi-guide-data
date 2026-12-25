@@ -1,49 +1,24 @@
 {
- "ts": "2026-12-24T13:17:16Z",
- "n": 220,
- "n_new": 171,
+ "ts": "2026-12-25T13:15:38Z",
+ "n": 222,
+ "n_new": 181,
  "leads": [
-  {
-   "id": "943bbfa3a9",
-   "key": "lombankoceanbeachsafecode",
-   "subject": "Lombank Ocean Beach safe code",
-   "topic": "lugar",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
-   "n_sources": 3,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IMDb",
-     "title": "GTA 6: How to Get Lombank Ocean Beach Safe Code",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HYVVVOURWZHdHNDhmT0hvdi1TUkRqT09KdG5UVmJFYjFGUDg2M3lJUkUxX0J5RkFDR1h6RmowdVh3RFBFby1hNzVBQmNVUnJlbTBuTWxmZnFlWUFGeEJySWNuRVFZdGs?oc=5",
-     "date": "2026-12-22"
-    },
-    {
-     "site": "Polygon.com",
-     "title": "All Lombank Ocean Beach safe code locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYmt1M0ZHVTBjMmtRQXlNbUVTc0RNUkRPQkRBS21mOFNDQUxnX2gwbWtCdi1mVGxPX3V1UWVwb0FOMWFaZ245SGVoc1JyM3FkV3VSRzJHZlBpQXRFQUlCTFVaYmJSU3d1TW5uOTRLOV8tOGhRdTZlSE9wcEYxQQ?oc=5",
-     "date": "2026-12-21"
-    },
-    {
-     "site": "FandomWire",
-     "title": "GTA 6: How to Get Lombank Ocean Beach Safe Code",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52TlAxeEVVb1JyZ3IwQUN2T3J6WDZ6dkJBcm1fN3RBWXo1X0NTQ0Y4N29uLTk4SjRBSmNRaWZxdUZZY3dmUHdNWUx2M1JhbmRSeXVqclNrREhja3FjRVlvTDljNEFxcVlXc29wdEFGRWhHZkQ2QVV3empB?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
   {
    "id": "ac703f4de2",
    "key": "buckinghamjubilee",
    "subject": "Buckingham Jubilee",
    "topic": "veiculo",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
-   "n_sources": 2,
+   "last_seen": "2026-12-25",
+   "n_sources": 3,
    "in_app": false,
    "sources": [
+    {
+     "site": "Sportskeeda",
+     "title": "How to get Buckingham Jubilee in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uMDBGZGl4LTNvbjBzVENEWnFNdUlKWGlkU2wxUnAwYmhLSXNabzFKbUNBbFVfZnZoRGpUTTlleEN3RV8zUnpYM0tnVlhDSjZLczBrN3B0RFZpWF9IUjJTS3hBQ0tlWnpDR2hZTmNiZjRaZw?oc=5",
+     "date": "2026-12-25"
+    },
     {
      "site": "Radio Times",
      "title": "Where to find Buckingham Jubilee in GTA 6 explained",
@@ -89,37 +64,85 @@
    ]
   },
   {
-   "id": "9cf289f5f0",
-   "key": "dslrcamera",
-   "subject": "DSLR Camera",
+   "id": "9bbdda249b",
+   "key": "ghostcatsandpetcemetery",
+   "subject": "ghost cats and pet cemetery",
    "topic": "easter_egg",
-   "first_seen": "2026-12-19",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "n_sources": 3,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "destroy all fanboys!",
+     "title": "GTA 6 ghost cats and pet cemetery Easter egg guide",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZT2JQOHVGVkZKUFVkNFUzREtyQzVzakRRam01STNSUzVEMVNuMmw2VDB4NVBjejBtUTZEbjE5ZnQyQW1yUXZmYW1nOE9RcHRGQ0JPdXY2Y1NHVlZCQlloUnM3R21Hd0ZBS3U1YTBYVElsd3g1VFZ2UUNEM3ZHQQ?oc=5",
+     "date": "2026-12-23"
+    },
+    {
+     "site": "Polygon.com",
+     "title": "Where to find the ghost cats and the pet cemetery Easter egg in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjSWlCMURuZkpESnpQd2Q1ZG1yV0VmY0xfeElEQ2ZvUHFjak9MbE5YV3RWWFBfbVlmR2ZBZHZlYXlGMWRRWWkyZkVzUG15VHR0UWxTU0NkempGVHQ5a1FVenpTUlNuVDlyVFFYdUVsZDRZRFlMU3A1enhWNXFOUQ?oc=5",
+     "date": "2026-12-22"
+    },
+    {
+     "site": "se7en.ws",
+     "title": "Where to find the ghost cats and the pet cemetery Easter egg in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY0dSWHI2UkcycExseWZJNUVtV1paZ2g5SXF3dl9MRmQ5ajNtSkNoQnYtcU5rRU5tRm5pWWZHQmNmdFQtbDU3Y2hmTTlTSDVpUmk4clBMVWwwLUp6ZnF0RDh1QXF0YlljVlMxSU92ekNkdWc3eHFOYlRIaktIOHlXNlBrWE5yaDlqUGgydlNuZF9oWjZlTHJhV1VXYw?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "82114e8ea8",
+   "key": "permanentstatboostsforhealthfocusstamina",
+   "subject": "Permanent Stat Boosts For Health, Focus & Stamina — Every",
+   "topic": "lugar",
+   "first_seen": "2026-12-05",
    "last_seen": "2026-12-24",
    "n_sources": 2,
    "in_app": false,
    "sources": [
     {
-     "site": "YouTube · How to Everything",
-     "title": "How To Get The DSLR CAMERA In GTA 6 (HIDDEN ITEM)",
-     "url": "https://www.youtube.com/watch?v=MVMGsm-OT48",
+     "site": "Insider Gaming",
+     "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16b3h5Ym1RZE5aZzg1VDYwaE9oUnJlMUt0S1gwdnNNZEs4V2ZEVHZ5dmRZVEFfb2Z0M2d0R0VzNGdlSVVjQUxhaDRpUkxKeS00d3Juc0FHTS1jNUFQMmRadE93dWs?oc=5",
      "date": "2026-12-24"
     },
     {
-     "site": "GameSpot",
-     "title": "How To Unlock The DSLR Camera In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJc2JLelRYaW9lVzNOMk5ab1lPRnc4V0QxNkx0TmRFWVgyTlI1dmsyNXQ1R3FEN1BqYzB4c243WlJRaUtUVUZCLWU4eExqa05rcmFOTEhpUkZrQXVJcFQ0dzY2VWhQTzVkRlpUVHZxMzA5Rk01Sk1CdTdfZFBwUQ?oc=5",
-     "date": "2026-12-17"
+     "site": "insider-gaming.com",
+     "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
+     "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
+     "date": "2026-12-24"
     }
    ],
-   "videos": [
+   "videos": []
+  },
+  {
+   "id": "943bbfa3a9",
+   "key": "lombankoceanbeachsafecode",
+   "subject": "Lombank Ocean Beach safe code",
+   "topic": "lugar",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
+   "n_sources": 2,
+   "in_app": false,
+   "sources": [
     {
-     "title": "How To Get The DSLR CAMERA In GTA 6 (HIDDEN ITEM)",
-     "channel": "How to Everything",
-     "url": "https://www.youtube.com/watch?v=MVMGsm-OT48",
-     "official": false,
-     "loc": true
+     "site": "IMDb",
+     "title": "GTA 6: How to Get Lombank Ocean Beach Safe Code",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HYVVVOURWZHdHNDhmT0hvdi1TUkRqT09KdG5UVmJFYjFGUDg2M3lJUkUxX0J5RkFDR1h6RmowdVh3RFBFby1hNzVBQmNVUnJlbTBuTWxmZnFlWUFGeEJySWNuRVFZdGs?oc=5",
+     "date": "2026-12-22"
+    },
+    {
+     "site": "Polygon.com",
+     "title": "All Lombank Ocean Beach safe code locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYmt1M0ZHVTBjMmtRQXlNbUVTc0RNUkRPQkRBS21mOFNDQUxnX2gwbWtCdi1mVGxPX3V1UWVwb0FOMWFaZ245SGVoc1JyM3FkV3VSRzJHZlBpQXRFQUlCTFVaYmJSU3d1TW5uOTRLOV8tOGhRdTZlSE9wcEYxQQ?oc=5",
+     "date": "2026-12-21"
     }
-   ]
+   ],
+   "videos": []
   },
   {
    "id": "31e62863c4",
@@ -142,31 +165,6 @@
      "title": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcE51VlZHVTBlTGc3TExUSENFa1U0c1RwM2dsZVAtOGVRbUR6bUx0c0dKR002WHllTkozQVRpODZqNHJ0cWduZHI5TEZCMzNWYUd3Y3B2Si1GYWhNM1laeTFqcDBnU0MyZURUcEVXSXlHY3lJUnJISmMtckpkS1lCQzAzajhRVjZMakRCbFg0WXV5clU5VTlSbHBuX3BOdGQxLW1Z?oc=5",
      "date": "2026-12-21"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "9bbdda249b",
-   "key": "ghostcatsandpetcemetery",
-   "subject": "ghost cats and pet cemetery",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "n_sources": 2,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "destroy all fanboys!",
-     "title": "GTA 6 ghost cats and pet cemetery Easter egg guide",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZT2JQOHVGVkZKUFVkNFUzREtyQzVzakRRam01STNSUzVEMVNuMmw2VDB4NVBjejBtUTZEbjE5ZnQyQW1yUXZmYW1nOE9RcHRGQ0JPdXY2Y1NHVlZCQlloUnM3R21Hd0ZBS3U1YTBYVElsd3g1VFZ2UUNEM3ZHQQ?oc=5",
-     "date": "2026-12-23"
-    },
-    {
-     "site": "Polygon.com",
-     "title": "Where to find the ghost cats and the pet cemetery Easter egg in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjSWlCMURuZkpESnpQd2Q1ZG1yV0VmY0xfeElEQ2ZvUHFjak9MbE5YV3RWWFBfbVlmR2ZBZHZlYXlGMWRRWWkyZkVzUG15VHR0UWxTU0NkempGVHQ5a1FVenpTUlNuVDlyVFFYdUVsZDRZRFlMU3A1enhWNXFOUQ?oc=5",
-     "date": "2026-12-22"
     }
    ],
    "videos": []
@@ -197,6 +195,31 @@
    "videos": []
   },
   {
+   "id": "e778f20994",
+   "key": "cursedknifefromghostship",
+   "subject": "cursed knife from the ghost ship",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 2,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Polygon.com",
+     "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PMnJJdlloSjh6eXowWXVSNXRSVWMtc3JJd2tXN1JqQmVkR1R0VnBZd0tkdHA5WWtuWVBEaDJ6UmY1aWxvMndYemxPLWtwRzk2NzdZeEFlelRTUDBYRExOSFIwVW1DcVlGUENkNjdNMWprOXBfdFlubFNmcGJEWUU?oc=5",
+     "date": "2026-12-24"
+    },
+    {
+     "site": "se7en.ws",
+     "title": "How to Get the Cursed Knife from the Ghost Ship Easter Egg in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEl3RDVDai1vYXRQb2pTeGQ5bW4wYjBsbU5Gb0xVNDRnZzFUX1FNVVk1NXlSNkhtLThJSmIwNkFvZ2tqTHpBYWVZSkZNNk1VNXlUTFR6cUNLUmhEdHhfa0pYbGRnLW9HX21YNGcxLV9tMGg3bm9ORVlBYm9PczhsZzNpSjdNSXBpWlMzT3RwbEhtYjZyOVRmZw?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "763ff2f30e",
    "key": "grottiitalirsx",
    "subject": "Grotti Itali RSX",
@@ -218,6 +241,40 @@
      "title": "GTA 6 - Grotti Itali RSX Location Guide (Randy's Wish List)",
      "channel": "HarryNinetyFour",
      "url": "https://www.youtube.com/watch?v=_b3WpGFYh-o",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "d2c0bef880",
+   "key": "1010murals",
+   "subject": "1010 Murals",
+   "topic": "veiculo",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GamesRadar+",
+     "title": "Where to find the 1010 Murals in GTA 6 to get a unique Grotti Cheetah and free garage",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acFBPYWVFc0lBQ2s3TWY1RjFCT04yaGVWVlc2QzBpRnVUNDV5VnBrOF9wLWxocFJfZUR3VVBRbno2VHd4N0lUVTZiOGYtOGJaS0pkeUdYZXhwdFNkUFgwNXNabU1hZ1hTTFptRU5PV3NTdUhiR0gw?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - All 1010 Murals Locations Guide (Find 1010's Murals Quest)",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=QoHOUilMbfU",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 - All 1010 Murals Locations",
+     "channel": "PowerPyx",
+     "url": "https://www.youtube.com/watch?v=mu_VCQKeXvM",
      "official": false,
      "loc": true
     }
@@ -354,81 +411,6 @@
    ]
   },
   {
-   "id": "01c824db9f",
-   "key": "illegaloperations",
-   "subject": "illegal operations",
-   "topic": "lugar",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-18",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "All GTA 6 illegal operations locations and rewards",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFhvTFIyUWh6MVFvQ3hYY24wNVlJZmpQRUdOTHpzUGtQcTZjMnZzaUZETTFmZFNVUFExQWlVUUc1eDcxQ21yNE1RdWxRai1HZGIybk1za1ZYUnA1MmNoemR5d04wOWttcmxGS2VFSGoxeVJMY2FsVUhMTnpBNVp1Zg?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All Illegal Operations Locations (Gang Operations)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=ppljgPpOubE",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - All Safe Codes In Illegal Operations Guide (Key Valuables)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=XIo5Rm7xq38",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 – All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=_bM4rxLlmp8",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6: What Are Illegal Operations?",
-     "channel": "IGN Guides",
-     "url": "https://www.youtube.com/watch?v=v-Dj82G0Nd8",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "da8c922205",
-   "key": "uniqueweapons",
-   "subject": "unique weapons",
-   "topic": "arma",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Eurogamer.net",
-     "title": "All GTA 6 unique weapons locations and stats list",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFc0NXRRUmRFLWoyeDBEbHMzY1Y0aUJGTUhaZURsd3FhcDJpbE1VNUdhX2FwRVhvb1pIOUV0MUY3Z0FWRzRzXzhveXAyTzREOEFsUHdYM3JOdzVlRlFkeUlZQ3VQNm1jcjI5dmxXeGdmQ0xsQ1RIMEFfSk9SMkRaSA?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - 25 RAREST & UNIQUE Weapons",
-     "channel": "T5G",
-     "url": "https://www.youtube.com/watch?v=9xMbR50qO4Q",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "7512d858a5",
    "key": "keycloner",
    "subject": "Key Cloner",
@@ -505,40 +487,6 @@
      "title": "GTA 6 - How To Get The Fastest Motorcycle (4 Best Bikes & Spawn Locations)",
      "channel": "LunarGaming",
      "url": "https://www.youtube.com/watch?v=58bKLLrwoIg",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "d2c0bef880",
-   "key": "1010murals",
-   "subject": "1010 Murals",
-   "topic": "colecionavel",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · HarryNinetyFour",
-     "title": "GTA 6 - All 1010 Murals Locations Guide (Find 1010's Murals Quest)",
-     "url": "https://www.youtube.com/watch?v=QoHOUilMbfU",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All 1010 Murals Locations Guide (Find 1010's Murals Quest)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=QoHOUilMbfU",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - All 1010 Murals Locations",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=mu_VCQKeXvM",
      "official": false,
      "loc": true
     }
@@ -743,54 +691,6 @@
    ]
   },
   {
-   "id": "89d0237379",
-   "key": "20kittylitterlab",
-   "subject": "20 Kitty Litter Lab",
-   "topic": "lugar",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · LunarGaming",
-     "title": "GTA 6 - All 20 Kitty Litter Lab Locations & How To Destroy Them",
-     "url": "https://www.youtube.com/watch?v=-UStJWXXCLE",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA6 All 20 Kitty Litter Labs Locations INCLUDING EXACT locations Reference Guide",
-     "channel": "EPICTREASURE",
-     "url": "https://www.youtube.com/watch?v=YAVq7LsJ2zM",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - All 20 Kitty Litter Lab Locations & How To Destroy Them",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=-UStJWXXCLE",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6: FREE The Little Friend W-10 SMG All 20 Kitty Litter Lab Locations for Tyrone (Unlock Guide)",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=1IpIlQbgHLc",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6: All 20 Kitty Litter Lab Locations for Tyrone (Secret The Little Friend W-10 SMG Unlock Guide)",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=vP50KIWczbc",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "931056c032",
    "key": "goldenak47",
    "subject": "GOLDEN AK-47",
@@ -852,25 +752,6 @@
    ]
   },
   {
-   "id": "6e6698b929",
-   "key": "51010mural",
-   "subject": "5 1010 Mural",
-   "topic": "colecionavel",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "All 5 1010 Mural Locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11YkpUSVEweUo3Nkp0Tlk5Y1c2QWhreGFvalZpYVlvcWl2c21tX0E1ZmFjVG5YN0l6X3A2bFViaDlMU2h2dUxDX3BwMUdkWHk2SFMzbEh3?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "a13397084a",
    "key": "jetskidoganddogisland",
    "subject": "Jet Ski Dog and Dog Island",
@@ -885,6 +766,25 @@
      "title": "GTA 6: How to Find the Jet Ski Dog and Dog Island",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZTlFMVYzckhBTXYzajFvMzdmeC1DWWJOeXMxREt1dHNhVjlWTWRzOFlYYzFHWENYbUdvMjJCckZjQ1ZFTFFOX2Y5TzRQaFlFUWxGR3RTVk81eHZuOWlRNVQ3cjBUOXFGYkZJQk1QcXl6bjhydkg2eklqNkxYaFJ5ZHU3Y2ZBUmJhX3dBa0YwZkxrbkhndUE?oc=5",
      "date": "2026-12-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "6e6698b929",
+   "key": "51010mural",
+   "subject": "5 1010 Mural",
+   "topic": "colecionavel",
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "All 5 1010 Mural Locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11YkpUSVEweUo3Nkp0Tlk5Y1c2QWhreGFvalZpYVlvcWl2c21tX0E1ZmFjVG5YN0l6X3A2bFViaDlMU2h2dUxDX3BwMUdkWHk2SFMzbEh3?oc=5",
+     "date": "2026-12-22"
     }
    ],
    "videos": []
@@ -949,52 +849,6 @@
      "loc": true
     }
    ]
-  },
-  {
-   "id": "7544fe53c4",
-   "key": "bravadogauntlethellfire",
-   "subject": "Bravado Gauntlet Hellfire",
-   "topic": "veiculo",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube",
-     "title": "Where to Find Bravado Gauntlet Hellfire in GTA 6 | Randy's Wish List",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45VF8yd3ZCYTltTEtkYWxYeGJSbFliOUg0dzJfWVpWZVdGbkJwcWtONFJqWkgtb1dsakZaVS1ycDI4aTg5NXlWcF93a0k2a2l0MjRsU0xMN3N0VjVX?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - Bravado Gauntlet Hellfire - Randy's Wish List",
-     "channel": "Trophy Tom",
-     "url": "https://www.youtube.com/watch?v=iIE8eHX1qqk",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "b8b1ce1e0c",
-   "key": "pegassicharredtoros",
-   "subject": "Pegassi Charred Toros",
-   "topic": "veiculo",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-18",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Radio Times",
-     "title": "How to get Pegassi Charred Toros in GTA 6 explained",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGhPVzllQUhSUndRVjNtLXNxQ0VxTTA2cUJneTVUelZSVk93ZTlUOTRfV3hPSzhjUG9BTTJjc09reW53U0hQOGlWUWtxUGFyQXNORHBtM3JlYmpTMm1SVW51X2lEcEVXMUNoUHNrd1BIQ0pfbEFBdHpGY3FwYm9xYzMtdGR6TXhtV0lSSUdHZ2libURRX2libUZB?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "8129077ab1",
@@ -1083,54 +937,6 @@
    "videos": []
   },
   {
-   "id": "57ccc789b9",
-   "key": "fastestcars",
-   "subject": "fastest cars",
-   "topic": "veiculo",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "How to get the fastest cars in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KVDJ5OUdYNXRVVFpfRlBJVmVnbGdkcUctQ2ZVcnppZnItVGR3cWRENTA1ei00a3MtYldhb1ByblV4UnNLdHdRWVFrTXpsZ1YxbFRPQjFmX0NFQVhGbUR1aXd3Z2lLbmZjd1BELUJlVWdyZlV6ajh2TA?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": [
-    {
-     "title": "The Fastest Way to Go From PSYCHO to Professional in GTA 6...",
-     "channel": "Vexies",
-     "url": "https://www.youtube.com/watch?v=hy9qrXxPwP0",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 – FASTEST Way to Make MILLIONS! How to Make $2,000,000 (Easy Money Guide)",
-     "channel": "KingAlexHD",
-     "url": "https://www.youtube.com/watch?v=Ab3VCl1Z-HU",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - How To Get The Fastest Car (9.9 MAX SPEED STAT) - Fathom FR36",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=cglKEu8EgkI",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - How To Get The Fastest Motorcycle (4 Best Bikes & Spawn Locations)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=58bKLLrwoIg",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "c575ecc012",
    "key": "bulletproofcars",
    "subject": "bulletproof cars",
@@ -1179,40 +985,6 @@
    ]
   },
   {
-   "id": "1b196b81de",
-   "key": "12backyardwrestlingcard",
-   "subject": "12 Backyard Wrestling Card",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "YouTube · GTA Series Videos",
-     "title": "GTA 6 - All 12 Backyard Wrestling Card Locations (Collectibles Guide)",
-     "url": "https://www.youtube.com/watch?v=x_4L9Fp7TWE",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All 12 Backyard Wrestling Card Locations (Collectibles Guide)",
-     "channel": "GTA Series Videos",
-     "url": "https://www.youtube.com/watch?v=x_4L9Fp7TWE",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "All 12 Backyard Wrestling Card Locations in GTA 6 🃏",
-     "channel": "Misleading",
-     "url": "https://www.youtube.com/watch?v=WD6nH4JSLiA",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "ab3efee391",
    "key": "offroadvehiclesand4x4s",
    "subject": "off-road vehicles and 4x4s",
@@ -1226,7 +998,7 @@
      "site": "Radio Times",
      "title": "GTA 6 best trucks: Where to find the best off-road vehicles and 4x4s",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Pb0dBdGc4c1BpYWVOa0QtVnRZdVBzQWZCVkU1cU5qLUFmUXdfTzJDU0JVTjhWMmkxZzRKY29DYnlnVUZ4d01RSkZGS1NDdlJkQXJESnA5RmxwZlZFdkkxSF9sY1NzU2tnUHVlbE5RVXE?oc=5",
-     "date": "2026-12-24"
+     "date": "2026-12-23"
     }
    ],
    "videos": []
@@ -1387,6 +1159,40 @@
    ]
   },
   {
+   "id": "77b1fdee03",
+   "key": "24vicecityflamingoscard",
+   "subject": "24 Vice City Flamingos Card",
+   "topic": "colecionavel",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · GTA Series Videos",
+     "title": "GTA 6 - All 24 Vice City Flamingos Card Locations (Collectibles Guide)",
+     "url": "https://www.youtube.com/watch?v=8RzT1n9wcQ4",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - All 24 Vice City Flamingos Card Locations (Collectibles Guide)",
+     "channel": "GTA Series Videos",
+     "url": "https://www.youtube.com/watch?v=8RzT1n9wcQ4",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "All 24 Vice City Flamingos Card Locations in GTA 6 🃏",
+     "channel": "Misleading",
+     "url": "https://www.youtube.com/watch?v=OAt8wYq0FI4",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
    "id": "d53c3bc130",
    "key": "ascotparagonforrandy",
    "subject": "Ascot Paragon for Randy",
@@ -1484,6 +1290,25 @@
      "loc": false
     }
    ]
+  },
+  {
+   "id": "55814e0dfd",
+   "key": "picciafuriaforrandy",
+   "subject": "Piccia Furia for Randy",
+   "topic": "veiculo",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-23",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GamesRadar+",
+     "title": "Where to find a GTA 6 Piccia Furia for Randy",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtSzdKUmU2WUxPTlA5cnAzak1rd1UzLTlmaUtFU2xvbEJPQU4wUFJYeWxxREMybDQtbTFHTHRsZjJXbWVEcWhLX3dJZ2w4c1JzQmNKbHhnNFBONmljS0ZJU3FlTUNRbXB2VDZlSUdqNENtQXRaZElLcA?oc=5",
+     "date": "2026-12-23"
+    }
+   ],
+   "videos": []
   },
   {
    "id": "de2fa39310",
@@ -1681,25 +1506,6 @@
    ]
   },
   {
-   "id": "0925f94775",
-   "key": "blackcat",
-   "subject": "Black Cat",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "Pet Cemetery GTA 6 Location – How to Start the Secret Black Cat Easter Egg",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTBZeU5idVdFY2xPN19KSnE0eGtaV29FSkJnYTZ3YUdFRU1jVGFaY1R5R0lJcmxlSkdJNXlEZXdoLU50b05NUGRpLVNXSHhhZE9QamtxMGhKemlhd1gyS00zWlFlSUZXSHZCWkNCMC10VVRsbkcyWUo3dlROdnp2bFFUcHBrTDdrV3VpbExMWlN6LUxUZGFrV0hpeTBVOEdFV1RqZGVZY2Q?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "29d7f4093a",
    "key": "darksouls2andlastofus",
    "subject": "Dark Souls 2 and The Last of Us",
@@ -1714,25 +1520,6 @@
      "title": "Where to Find Dark Souls 2 and The Last of Us Easter Eggs in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV20yLW5ObEJCUWFobVlGd0FTOWRmdWVyY0NralZPUG41bzRmWm80WmxoQ210RkZoTlQ3eGZQVUlCaVRKWlp1VUlPdGN0ajE2VzN4ZDFDMC10VFNBdjJGOUpBU1llN2R0X3pWWnUzcG9uRjZxX2F4Y1BjUmFKV2l0Qk1QWWlsWE81cng0Ug?oc=5",
      "date": "2026-12-18"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "0f6a0721dd",
-   "key": "pegassitempestaforrandy",
-   "subject": "Pegassi Tempesta for Randy",
-   "topic": "veiculo",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "Where to find a GTA 6 Pegassi Tempesta for Randy",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FTFJUaVJZWkNKMWhnMW9nQVBiNW5BeUQtZXlKVmxXRDNLRmp3bGtlWWlPRFRMVUFraHBOa091QzY2dElhRm5STHp1T0RKbVVfRm1jRmV5Z2dxbDI2OGdjNDF2dW1qSk50Qmt6T0NsNFlvc2F0di1uRl84dlhVQQ?oc=5",
-     "date": "2026-12-17"
     }
    ],
    "videos": []
@@ -1776,25 +1563,6 @@
    "videos": []
   },
   {
-   "id": "9236b7ed44",
-   "key": "uniquealbanycottoncandydevanity",
-   "subject": "Unique Albany Cotton Candy Devanity",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GTA BOOM",
-     "title": "Where to Find the Unique Albany Cotton Candy Devanity in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85b0hvdjNPaUJxS19CeS1EaTJ4UEdwbTJ4R1E1YWFxVWpOdHh0OTV4NUp4T2dpMl9HWGxhRzQzQUZrcmdsNThwa2lCODY4NGNpb25GWTVrZC11azFETEkyeUVDUnlCT3NMbWVYNW5oYUFWd0RkTmIxWEJla2E?oc=5",
-     "date": "2026-12-19"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "947afb14d5",
    "key": "andunhookgrottistatusrsxatgellhornraceway",
    "subject": "and Unhook the Grotti Status RSX at Gellhorn Raceway",
@@ -1814,20 +1582,20 @@
    "videos": []
   },
   {
-   "id": "dee07da572",
-   "key": "5donkstandoutvehicles",
-   "subject": "5 Donk Standout Vehicles",
+   "id": "9236b7ed44",
+   "key": "uniquealbanycottoncandydevanity",
+   "subject": "Unique Albany Cotton Candy Devanity",
    "topic": "outro",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "Rock Paper Shotgun",
-     "title": "How to get all 5 Donk Standout Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yWV9LaU5Ra0k3STNfRzFmajhNVHl1X3J4a2t2MWZLTDh6YXZiZFFzcEpUeC1wMXR1TUZsbnItanBHUV80VzkxQS0wLVUyUEVHelo3VnBsbENoTm43RlRubzZla1ladHFYRUZCRGVn?oc=5",
-     "date": "2026-12-17"
+     "site": "GTA BOOM",
+     "title": "Where to Find the Unique Albany Cotton Candy Devanity in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85b0hvdjNPaUJxS19CeS1EaTJ4UEdwbTJ4R1E1YWFxVWpOdHh0OTV4NUp4T2dpMl9HWGxhRzQzQUZrcmdsNThwa2lCODY4NGNpb25GWTVrZC11azFETEkyeUVDUnlCT3NMbWVYNW5oYUFWd0RkTmIxWEJla2E?oc=5",
+     "date": "2026-12-19"
     }
    ],
    "videos": []
@@ -1852,20 +1620,20 @@
    "videos": []
   },
   {
-   "id": "9a3c366944",
-   "key": "10hotrodstandoutvehicles",
-   "subject": "10 Hot Rod Standout Vehicles",
-   "topic": "outro",
+   "id": "630d3e1292",
+   "key": "unlockablehairstylemagazine",
+   "subject": "unlockable hairstyle magazine",
+   "topic": "colecionavel",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "Rock Paper Shotgun",
-     "title": "How to get all 10 Hot Rod Standout Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YzdVMF96dFBIUlRqU1YzNmZ3T2hPeXFNbWRkazVEZHlnYk45ajYwY05fekx2RE9PazFsVno1Q3NGeTh1bnNWZ0FLa09ESzlNOU9DQnpTajN3ZlU4MDlYd1R1cjZkMTA2ckZrWW5qUXJjZw?oc=5",
-     "date": "2026-12-17"
+     "site": "Polygon.com",
+     "title": "All unlockable hairstyle magazine locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzhIanlxclFfUnk2TDlFSlltNnJ6MmNnWmxCUTBkeDlFQkJiV0UtXzBtc0h3NnhwclVSb3cxYmhVRzU0UkFGS3EwSklyVlZrTUZUWGRfSG1pSDgtRkdoV2h2LWVCajlQLXdELUFlRUI2Smlsd1B6Ni1SUms2NEVrUHh1MFhyUVFfdzlCRlN6SQ?oc=5",
+     "date": "2026-12-18"
     }
    ],
    "videos": []
@@ -1884,25 +1652,6 @@
      "site": "Sortir à Paris",
      "title": "Alien in GTA 6: Where to find the secret base and how to free the alien?",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWhlZE9JNXhkMXhkODRiT3BXcmJhU0VEaFJzcm9DelY1Zl9DYVJhUjVNdGZMZGliYXRBSTJuOXA2Q21PRjIzVDZEeVJoVnlkcWp5TXpFaHlwT0k2d1pVeFVCdVZTODI0QXhuUEtKQnl2VlQwcFMwbDNfdGFxLVVjd2t2M0EyQ0hGMVJCeXBKZHJqSTBfa2xpczZIZ0otal9tRmp6eGxUTkFoZ01jWjVaaEowalY2aGxpY0xINXBzczQ5Q19TcDVBQ3YyZUlBeF9jZkVKNG1jSUhJdw?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "630d3e1292",
-   "key": "unlockablehairstylemagazine",
-   "subject": "unlockable hairstyle magazine",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Polygon.com",
-     "title": "All unlockable hairstyle magazine locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzhIanlxclFfUnk2TDlFSlltNnJ6MmNnWmxCUTBkeDlFQkJiV0UtXzBtc0h3NnhwclVSb3cxYmhVRzU0UkFGS3EwSklyVlZrTUZUWGRfSG1pSDgtRkdoV2h2LWVCajlQLXdELUFlRUI2Smlsd1B6Ni1SUms2NEVrUHh1MFhyUVFfdzlCRlN6SQ?oc=5",
      "date": "2026-12-18"
     }
    ],
@@ -1928,25 +1677,6 @@
    "videos": []
   },
   {
-   "id": "c56f2dbacd",
-   "key": "5laworderstandoutvehicles",
-   "subject": "5 Law & Order Standout Vehicles",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "GTA 6: How to get all 5 Law & Order Standout Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OZkdSQmtyTEFZc0RyOFhXTmhYX0NZUGJvVDFiYmpEbzJoZm9MV3pkS3hNUldGcmpmd3NfdlRmb05iTjVYaG5BRnVLeTg2cTl3MmFRTEpMcGpuNnZ1VTZtWlVTZW5OcUY3RkE4X1hpY1Bjdkc2LWFveHlR?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "e9d76ac150",
    "key": "19ultraluxestandoutvehicles",
    "subject": "19 Ultra-Luxe Standout Vehicles",
@@ -1961,25 +1691,6 @@
      "title": "GTA 6: How to get all 19 Ultra-Luxe Standout Vehicles",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuOWFfaTBKUGxMMDRGX3J3TDFGaDBnemF3VjZaM1BlV0M0MW5jOUthcDA5UU9aR2pndDduUnJPc1g1a09WZk5UdUZNZ2FUaFpGMlBwQkkwS2Y4S29BcmN2elFCanRERzF4MFNHMExGTEd5NUphR1E?oc=5",
      "date": "2026-12-21"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "63938e96c9",
-   "key": "demolitionderbystandoutvehicles",
-   "subject": "6 Demolition Derby Standout Vehicles",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "GTA 6: How to get all 6 Demolition Derby Standout Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLamRWd2VFWklFVmVmVTJGUEpGNU1Cck5GWHRZbDFxWWZIcTBrZl9BZklwWlNOc1lrTTY3bTA1eGFuWFN5TXFiSFZmQXFOYjMySHRPN1M3RUlNOFpidWQ0cDFFbm1VbF9aX2V0OHV6UWtnSzFqQU9MMm83SU1QZw?oc=5",
-     "date": "2026-12-17"
     }
    ],
    "videos": []
@@ -2023,25 +1734,6 @@
    "videos": []
   },
   {
-   "id": "9d09b918ee",
-   "key": "grandtheftauto95cheetah",
-   "subject": "Grand Theft Auto 6 —  95' Cheetah Vehicle",
-   "topic": "veiculo",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "TheGamer",
-     "title": "Grand Theft Auto 6: 95' Cheetah Vehicle Location Guide",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUk9Wc2J4TnRvZHhQQ052bmdyZHJuSnNIb1NJQkRueUIxZEFuVHkzQldjb253eUI3UkdQVmhvUFpYZ1prZkptUmFENG1DdWdJTmVOQ0lMbHY4SGtuV1k4VmUyRDRqOWJzSmM5LV9tZEc5M1FPVHhXeWUwVWo0ZHF1Mjg0MWs?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "ba75245b06",
    "key": "vapidtruthandjusticecaracara",
    "subject": "Vapid Truth and Justice Caracara",
@@ -2059,33 +1751,6 @@
     }
    ],
    "videos": []
-  },
-  {
-   "id": "d2bb30df46",
-   "key": "luciabunnypajamas",
-   "subject": "Lucia's Bunny Pajamas",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GameSpot",
-     "title": "How To Get Lucia’s Bunny Pajamas In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmEwQ3pkNzl4NEJleTYwRGF0c1dJLXhJYkNlOUlINEVXN3lIQWdDb3lmMHVFNjFwSkFKaWM1UEVhM1NuOXIzb090UlN1c3FYYU10bmZVTUJpeHRxWHp5aktfUjM5cUlOMF9PQ3RNbnlBUHhhTjl0c3Y5cThUNkQtMkMzRWxfU3ZV?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - How To Get Lucia's Bunny Pajamas & Unlock Hurricanes",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=CTPHg-W02Cc",
-     "official": false,
-     "loc": true
-    }
-   ]
   },
   {
    "id": "4ee136cb7c",
@@ -2126,25 +1791,6 @@
    "videos": []
   },
   {
-   "id": "84a9645e8f",
-   "key": "luciamagazinehairstylesandmakeup",
-   "subject": "Lucia Magazine Hairstyles and Makeup",
-   "topic": "colecionavel",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Eurogamer.net",
-     "title": "All Lucia Magazine Hairstyles and Makeup locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1BaT0ZXOVRkWmozS1dWLUpDamlsNVYtR25jU3BMUHRwQk9TeEJZUU95Q3dqRThtZ3ZkNVg5anZsVWxxQ3loRFAwQjdNSWdTbFM0SW1IdElQazhGVlZMbmtvOXB4aVpjZVdWeFBpNzdqR0wwNWkzSUZZeTVtaUF6X2ZiU0M?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "da52b91211",
    "key": "kingfisherakunarevolver",
    "subject": "Kingfisher's Akuna Revolver",
@@ -2158,44 +1804,6 @@
      "site": "TheGamer",
      "title": "How To Get Kingfisher's Akuna Revolver in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVm9wMFhCa280dG5MZXlVdWJBNVZ5NXIxMV9ONzd2MWlndHZOZkNlclpwUjUwRHpWMHZ5UnY5c1Q5YTlNb05hdG15UU5BaTRmNEZYd1BHTmhQQzhSekVOeTJuOWFDYUJfNTRFdmJsNzZQVXc4VEZXdUFjZ1hORnVNcGR3?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "d8a349174e",
-   "key": "5lowriderstandoutvehicles",
-   "subject": "5 Lowrider Standout Vehicles",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Rock Paper Shotgun",
-     "title": "How to get all 5 Lowrider Standout Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xY3VzX3F0MEZTQzBBRl9RV1JOalZPN0s2TDlYYVVXa1J1QzVXZW1FUEFpbGZNNE1veTF1Rm45cHE3bFc5QWdTczBrSVZ0Y3dfMXpGbUxkUUh1QjlCRUNpMnVUZGp5YTl0QUgyenY4RFZZUnM?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "8599addd89",
-   "key": "unodeloscochesmsicnicosde",
-   "subject": "uno de los coches más icónicos de",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-18",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "Hobbyconsolas",
-     "title": "Dónde encontrar uno de los coches más icónicos de GTA Vice City en GTA 6, el Cuban Hermes",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWMtd2lsN2RuRFYtd1dRVzAxelNOVjVyVC1DYk9yZ0QtREtZOXRBNm1lMUF6LU9FalFYbEtvM0NrTnhOMDY5RU5XWmd1a2xUWTUwVEpldlcwZWxHbjdCUndZQkppanFqeVRtc0kxU2NTOWdSNnNlRlI1NUdycXRPWDBQQlA0SXlGeVh4TXpGandPeVh0RWlXaVV1S3BtYVpocUk2bFIwZWtXd1djN0dVa0hRUjBLRjN0clBTSDdHZFFscjM0SVkyNTRSQ1BRdw?oc=5",
      "date": "2026-12-18"
     }
    ],
@@ -2310,6 +1918,33 @@
    ]
   },
   {
+   "id": "9cf289f5f0",
+   "key": "dslrcamera",
+   "subject": "DSLR CAMERA",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "How To Get The DSLR CAMERA In GTA 6 (HIDDEN ITEM)",
+     "url": "https://www.youtube.com/watch?v=MVMGsm-OT48",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Get The DSLR CAMERA In GTA 6 (HIDDEN ITEM)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=MVMGsm-OT48",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
    "id": "b0579a098c",
    "key": "1010cheetah",
    "subject": "1010 Cheetah",
@@ -2323,25 +1958,6 @@
      "site": "VICE",
      "title": "How to Get 1010 Cheetah in GTA 6 Without Snapmatic Murals",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU05iem5zLV9kMFlBTTYtZk9YNHhSR2FwTXhLQTVGcEZNVE1kbXNvazIxTkRKZzJKUnc1eXZFS2lMR2NJTEQ2bnpXb1o4MEZMSzFiT09uNzhaSDFfRENIQ0JzQWh1MFBtZHE0cmlRS1V1Qm5qYXZYZ3djcHd2TVlKMFBB?oc=5",
-     "date": "2026-12-19"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "fb651a5482",
-   "key": "koltassociatesvatrasmg",
-   "subject": "Kolt & Associates Vatra SMG",
-   "topic": "outro",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-19",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "TheGamer",
-     "title": "How To Get Kolt & Associates Vatra SMG In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTktHeUVJdEszMDNYb0dXaWNLb1JaV2l0dlhLOGthX3ZpaEQwdFBVTE1aVG01amxRVEh5QTR0bndJMVhrYkVmM2VKRGNraHNMRmhwUDliUjEzWWhPWFdoYWhwQU9ZTUJIa3pYRlc3MGRyU2x3dnlkcHNDQzJsQjUwUTZuSUl0dw?oc=5",
      "date": "2026-12-19"
     }
    ],
@@ -2377,9 +1993,9 @@
    "in_app": false,
    "sources": [
     {
-     "site": "NewsBreak: Local News & Alerts",
+     "site": "The Big Lead",
      "title": "GTA 6: All Presidential Bunker codes and locations",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1pZUlh1WDVwUFNfQWpramJNUHhDRzdaNzdaV2JFeEJBbzZQenZLWElCam5YWXYzNkNmT2hWNjdmengtQWtXVXNsb2dGMGF0NWUwWkF0ZWRqUE05ZGZtS2IxbWQ4dFNOSWp3NDBJV09LUFlxczN1ZGxXdUpFVmtiMXNPYUhPeXlNRk5RRXU0RjZHNTJXdURRRDJOR3FCZG1HS3JEM0Z0VW1VVkhpbkVaMVBB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yd285SHd1VHZwN2pjZFRUNktKNG52aE5SeU9JWk9zZ01sanRzalM3X05sTDRQdzd5SjNkMlhRNWxRM000azR0dUtGMTJTX3ZpeFN5QjdSQzBjeUFTTlpjR3dMWWM0ZVRhd0FXYUhWUDRNSFdreWJRaA?oc=5",
      "date": "2026-12-18"
     }
    ],
@@ -2425,6 +2041,25 @@
      "loc": true
     }
    ]
+  },
+  {
+   "id": "fb651a5482",
+   "key": "koltassociatesvatrasmg",
+   "subject": "Kolt & Associates Vatra SMG",
+   "topic": "outro",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-19",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "TheGamer",
+     "title": "How To Get Kolt & Associates Vatra SMG In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTktHeUVJdEszMDNYb0dXaWNLb1JaV2l0dlhLOGthX3ZpaEQwdFBVTE1aVG01amxRVEh5QTR0bndJMVhrYkVmM2VKRGNraHNMRmhwUDliUjEzWWhPWFdoYWhwQU9ZTUJIa3pYRlc3MGRyU2x3dnlkcHNDQzJsQjUwUTZuSUl0dw?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "videos": []
   },
   {
    "id": "ca6f2281a5",
@@ -2764,6 +2399,25 @@
    "videos": []
   },
   {
+   "id": "9e917a44ab",
+   "key": "1010snapmaticposttoshowup",
+   "subject": "1010 Snapmatic Post to Show Up",
+   "topic": "outro",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-19",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GameRant",
+     "title": "How to Get 1010 Snapmatic Post to Show Up in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJZDJ0NzQxdl94UkFjcDZiQVhUSm9Ya29HRE5IWjl1TEFOdjhzNExqaURvbklCSi1rTlVzV1ItRXpfdU5iY1VfMmg5VlZnSDYtNHl2ZjRjS0RXWkR4d3dCUEhYZnBLMnpwNGtDamNjQkQ?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "videos": []
+  },
+  {
    "id": "951c669945",
    "key": "guardianes18pistol",
    "subject": "Guardian ES18 Pistol",
@@ -2816,25 +2470,6 @@
      "title": "GTA 6 Freddie Gibbs Bunker Easter Egg Guide (Map Location)",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYXdIY05YU1pLelZQWTNndWJNQ0szWF8xcXQxZWVOcVU5WEdkdzVOeWdmeXdGLTlENzdaZ0pNeThDWjVJc2NUNHFXdHBkWm1kMk5sQXRoTEVHWFhwNS1MNkdaZXBkSlFaWUJZaUMxZnI0RVNabk9jVXNnelZWdXhUTE1BbXlSZlFJRTMtdEdNWFBGUQ?oc=5",
      "date": "2026-12-20"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "16615e18b6",
-   "key": "4victim",
-   "subject": "4 Victim",
-   "topic": "missao",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "KeenGamer",
-     "title": "GTA 6: Killer Karen Mission Walkthrough – All 4 Victim Locations",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmZpckhVYkZKNEVVWEM4WnRoa3RQYUdLSHF5djNZa3A5c1R0TUJ0YmNOTktDREJHZU1xVExWTzVudWpib2NrVGhMSzg2eVhNb0ZGemt4eFhkQmtGd2lFYlRSaTkzeTQ1enpsRGhlNWpCbTNPYkd1RXNfQVpzaEY4R3l5SDlBNzIxWVJXQUN3TFI3N0VybzVfVXJiVVh0VWVMNXdIdXR6NA?oc=5",
-     "date": "2026-12-21"
     }
    ],
    "videos": []
@@ -2959,25 +2594,6 @@
    "videos": []
   },
   {
-   "id": "490e16529d",
-   "key": "redneckw22smallgamerifle",
-   "subject": "Redneck W-22 Small Game Rifle",
-   "topic": "arma",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GTA BOOM",
-     "title": "Where to Find the Redneck W-22 Small Game Rifle in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UWJWeFhSeFJseDlVVEpMVjhhQnZxZnI1SHAta0RpS2FPTk9rdHhCZVRaVXdaaGtyRFNJVWNISjcxZDJTeDM3aWFITXVHVGNiTUk3RzNodVN4aklRc2ZLUXVmZmJyWTVySENCQm9Dci1kSy1SMUZSbjc0OXNPdw?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "87ae18703f",
    "key": "ejk17pistoldirtbikeandstashbag",
    "subject": "EJ's K17 Pistol, Dirt Bike and Stash Bag",
@@ -2997,20 +2613,20 @@
    "videos": []
   },
   {
-   "id": "fa1cde8946",
-   "key": "pegassiinfernusguide",
-   "subject": "Pegassi Infernus - Location Guide -",
-   "topic": "veiculo",
+   "id": "490e16529d",
+   "key": "redneckw22smallgamerifle",
+   "subject": "Redneck W-22 Small Game Rifle",
+   "topic": "arma",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "n_sources": 1,
    "in_app": false,
    "sources": [
     {
-     "site": "IGN",
-     "title": "How to Get the Pegassi Infernus - Location Guide - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MNDNjWjk1emY2Y19Za2o1eGptMlR5NFJkei0xakZBQ1BKZ0RMSWY4WVNTXzVnUjNWMXpnbnc5TlZPWU8wUHBZZVF2bldUaTZfOUE?oc=5",
-     "date": "2026-12-20"
+     "site": "GTA BOOM",
+     "title": "Where to Find the Redneck W-22 Small Game Rifle in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UWJWeFhSeFJseDlVVEpMVjhhQnZxZnI1SHAta0RpS2FPTk9rdHhCZVRaVXdaaGtyRFNJVWNISjcxZDJTeDM3aWFITXVHVGNiTUk3RzNodVN4aklRc2ZLUXVmZmJyWTVySENCQm9Dci1kSy1SMUZSbjc0OXNPdw?oc=5",
+     "date": "2026-12-22"
     }
    ],
    "videos": []
@@ -3030,6 +2646,25 @@
      "title": "Where to Find the Deadringer 1922 and Money Bag 1922 in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEtzQWc3NEJZUFFYSEZHTFNZSERuX1ZVOTFOQWNiMEs1bzBvaTJSX1RvcVhHbVlseEgweU1PMkpLNmdBT0NielpWWnhZc0lDMzRNSGlXOGZscGhYT2lJeDI0dlBRbjBkNXViUXNJVTZvTkJnVlRKOTlRRWRjX1FoWkU5Wmdvc1daLV9pYUVYQQ?oc=5",
      "date": "2026-12-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "fa1cde8946",
+   "key": "pegassiinfernusguide",
+   "subject": "Pegassi Infernus - Location Guide -",
+   "topic": "veiculo",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-20",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "How to Get the Pegassi Infernus - Location Guide - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MNDNjWjk1emY2Y19Za2o1eGptMlR5NFJkei0xakZBQ1BKZ0RMSWY4WVNTXzVnUjNWMXpnbnc5TlZPWU8wUHBZZVF2bldUaTZfOUE?oc=5",
+     "date": "2026-12-20"
     }
    ],
    "videos": []
@@ -3068,6 +2703,25 @@
      "title": "How to Find and Keep the Western Obsidian Sovereign in GTA 6",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsc19KdHVZRVY5TE9GcFp3UGN4UXg4VW1QN3pvOFlVX2tlekFGYUtJUTBSU2FBRXpfQU9SOXYwemFYbmdtM1ptcm5HSjEzeFlfZkZsb1dnMjYxUUJjY1pJY2ViYXdPV2ZGekJsU0JKZG45Qm0tR3kxRG5R?oc=5",
      "date": "2026-12-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "df4f66da27",
+   "key": "14magazinehairstyles",
+   "subject": "14 Magazine Hairstyles",
+   "topic": "colecionavel",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "VICE",
+     "title": "How to Unlock All 14 Magazine Hairstyles in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbXItQjRjRW5BbDFvSElrZ0NQazRERWVjUDhLVXdUeXladnU3X21pd1M0SmwtVFhRX3BjXzB3ZzAzeFJKM2NxZ3l2NFhIbjlVT3ltUkNONWlDRVVWR2l3VFZndERwMzYxdXd5VzYtcHVkampnOU1yVktOTTJ2enh5eWVxamUtamlNOEE?oc=5",
+     "date": "2026-12-22"
     }
    ],
    "videos": []
@@ -3394,25 +3048,6 @@
    "videos": []
   },
   {
-   "id": "483da0991e",
-   "key": "ultimateeditionbenefitsandtheir",
-   "subject": "Ultimate Edition benefits and their",
-   "topic": "lugar",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "All GTA 6 Ultimate Edition benefits and their locations in-game",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT19ySnpxTmIyWXlsc3BWNWNqbVVEOXZpOGRjc201NFBwN3lnSTFDTTFraElfT044Ml9SejBJYzI4Mlpwb3BhN29BcVJvaWFuX0dSR0I2NW5hWk1Ka1g1YnFWWk5GWjZiWUswT2tXLU1IbUtEM25UNUdldVF3OVpPbmRMeVUxQ1h6VWZLcnpFcmZZZEphWWc?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "f1d6898d33",
    "key": "satanencounter",
    "subject": "Satan encounter",
@@ -3426,6 +3061,25 @@
      "site": "GamesRadar+",
      "title": "How to find the GTA 6 Satan encounter",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOEV1Q2VFcUtJcmNIYWQzaVM4Q0Y0V1R6Vm9BV21sejVYSmRPbnZkOHh6NkMxWmRSZmc4TVh2UUxINmZZRTFOYnpyeUlIbVRKZnRQZlM1YnhJdnktdUhER0w4QkMtVkNiaHEwRXdGZzU0MGNWN25oelBvemR5Z0xNd0Q1UV92WEduYU9Z?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "483da0991e",
+   "key": "ultimateeditionbenefitsandtheir",
+   "subject": "Ultimate Edition benefits and their",
+   "topic": "lugar",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GamesRadar+",
+     "title": "All GTA 6 Ultimate Edition benefits and their locations in-game",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT19ySnpxTmIyWXlsc3BWNWNqbVVEOXZpOGRjc201NFBwN3lnSTFDTTFraElfT044Ml9SejBJYzI4Mlpwb3BhN29BcVJvaWFuX0dSR0I2NW5hWk1Ka1g1YnFWWk5GWjZiWUswT2tXLU1IbUtEM25UNUdldVF3OVpPbmRMeVUxQ1h6VWZLcnpFcmZZZEphWWc?oc=5",
      "date": "2026-12-22"
     }
    ],
@@ -3752,7 +3406,7 @@
    "in_app": false,
    "sources": [
     {
-     "site": "powerupgaming.co.uk",
+     "site": "Power Up Gaming",
      "title": "GTA 6: How to Find the Ghost Ship and Get the Cursed Knife",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEJQd0RfMVBCa0VRODBLLXpjX1B2OHJkOGgzdmN1Q29fOUVpN2FlQXlGYjNZTVZ6SF9GbzRYSmxlUTFMaE8zM3g2cmNueHZ4QmZrM2hNY0lkMXVxMkR4aVpXdkhpdDlCcXFncDFuWVotQk5lVWttU0VQeDFyYzh6ZU1nYlQ?oc=5",
      "date": "2026-12-24"
@@ -3821,25 +3475,6 @@
      "title": "GTA 6: Where to Find All Tactical and Military Outfits (Map & Store Locations)",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0VYVTktWXp2LW1zcFREVDFrazVsRmdxSW1hZk1ic1d0enRpUWc0M2tVWF9WOEsyQVJDamxpMnpKM2RFMTdBTWlaUDkyWG9TbnYzMjBsUXdxQ3lEZGwwb182LWpGQUlLN0NnOU9ubVVqMm15UkRIVkVyTUstdk9IRW0tNG1manJmbGZfbjBVelVXQ2ZSVUcwTW5QZkxTbERfU0E?oc=5",
      "date": "2026-12-23"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "f1502cc9fa",
-   "key": "donnieknifeandcapafterswamped",
-   "subject": "Donnie's Knife and Cap After Swamped",
-   "topic": "arma",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-19",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GTA BOOM",
-     "title": "Where to Find Donnie’s Knife and Cap After Swamped in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRU5wa3A0MFg3WUFvaWR0OXlMSUNLd2VYSXpFbDlvRVk4SXJSbC1FNXQxeTFjdHNDSS1FZ09aVEppNmJmRGd4d213UjNLTDkxUnptNHVQQVVKUDFKRDNCMmlFUGEtSGthVm5mTV8tMmZFbGc?oc=5",
-     "date": "2026-12-19"
     }
    ],
    "videos": []
@@ -3929,44 +3564,6 @@
      "loc": true
     }
    ]
-  },
-  {
-   "id": "94918ee088",
-   "key": "rarehatsandglasses",
-   "subject": "Rare Hats and Glasses",
-   "topic": "outro",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "theclick.gg",
-     "title": "GTA 6 NPC Hunt: How to Find Rare Hats and Glasses",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tVmFTZ1paUjhEbzJjbVFCbVRaTGVGQTFqaTFOYVVyenpfODNfSWFLTFdRQUVuV00xd1VzNVlXUnJwcnVRQk1xVXBQcTN5RWth?oc=5",
-     "date": "2026-12-24"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "ca0eb4afa9",
-   "key": "jasoninfamouslowcutgraysweatpants",
-   "subject": "Jason's Infamous Low-Cut Gray Sweatpants",
-   "topic": "outro",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": false,
-   "sources": [
-    {
-     "site": "GameRant",
-     "title": "Where to Find Jason's Infamous Low-Cut Gray Sweatpants in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xMG0yVUltT2l6QnloRld2bXM4MFl3QWhxUXNRZXJGNDBiZk1mNkxVWm5QcVRjRzc5c0x1dW1ZTEhFMTVJUi04MWlJekM0LWtmTk5ibmlQdEVRNTN5T3FRXzlEWFhQV1lGUHhiSzBCZFJ4Zw?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": []
   },
   {
    "id": "06ac95bfe6",
@@ -4375,6 +3972,595 @@
    ]
   },
   {
+   "id": "183b985647",
+   "key": "drbilldog",
+   "subject": "Dr Bill's Dog",
+   "topic": "animal",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IMDb",
+     "title": "Where to Find Dr Bill's Dog in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12MDl6Tm1ya0haVS1iOGY0WmZmUXdRZGZwOHZGV0xZeXRvaVlSY2hyVzVUc181MFR5M2dheloyalpTdVdISG1Ua1U1U19sQQ?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "117c94bb8b",
+   "key": "17magazinetattoos",
+   "subject": "17 Magazine Tattoos",
+   "topic": "colecionavel",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "VULKK",
+     "title": "Where to Find All 17 Magazine Tattoos in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBdnlEcjlwZDB0NF9Jd0dSSml2c1l2NWVYbUtnZ3FkVlVSRnpXTWV4aGtCQVpRLW15UVZwMVRzMDNYUW5EWkotaksxTG1vMFFCWkpmTG0zazFwbU9faDB0bDRPWDkyMUx0Qmd2NnZWOHJfenN0eFRuWHZqakxkQQ?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "18a3b96c9c",
+   "key": "uniquesmallgameriflevariants",
+   "subject": "Unique Small Game Rifle Variants",
+   "topic": "arma",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-20",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "IGN",
+     "title": "All Unique Small Game Rifle Variants and Locations - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQZ2dlRUdmTy05S3c2ZFJnT1RwOUs5ejVXZXRFMy1oVGQxRjZTakRUNUxHVXYzczQwbUMxQUFXUENGOFlVRVpUUDJxQnBacE5nVGN1NjRSMzZ1SThhVlhnRXJlWjdxQWZCRDNqNHA1U0xQUQ?oc=5",
+     "date": "2026-12-20"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "a27d4d4818",
+   "key": "andrestore70vapidriata",
+   "subject": "And Restore The '70 Vapid Riata",
+   "topic": "veiculo",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "HotCars",
+     "title": "GTA 6 Ford Bronco: How To Find And Restore The '70 Vapid Riata",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vOElfcGJscUpFQV9xbjBrUWtoWEVCNkk1TFkxSG9WSy05V0pVa1loT1BhSHRTaFhLNFkwZ1BSYUZnZHBsTmt3TWwtLXVTb2k1Q25UN0MzNjF2SmVrNUNTbV9hNEl2bG9rbi1GZFl2RW12T3E2emdERkhyNA?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "11f4acea7f",
+   "key": "actionsspeaklouderachievementandtrophy",
+   "subject": "Actions Speak Louder achievement and trophy",
+   "topic": "outro",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Xboxygen",
+     "title": "GTA 6: how to unlock the Actions Speak Louder achievement and trophy",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamhwb2FLZkttUmpkNHQtZVlGaE9Id0t5a242ck9YQVRZbC11X2xSUGxGdlNhRkhyYlV2R0FOQVRBUzl5SThyX2VXVTZnUGZqZVRpYko4MkhJSFh5LXJGc3d6bjlTZ1ZKOU5ELS1zWHVhM0VVZVQwN01FbGZxSTZLcnpDX0trRG05QThabVJLbDFiTXFkdkZiQ3V3?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "d9dbfaedef",
+   "key": "andunlockrareitemsyoucankeepforever",
+   "subject": "and Unlock Rare Secret Items You Can Keep Forever",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "MMOexp",
+     "title": "GTA 6: How to Find and Unlock Rare Secret Items You Can Keep Forever",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaG0wS3ZjeXJPV0lDcXg4NzkzYXBvbUJmaGJiSVhhLWZzR25LaVRVYldwN0YtZ3FVeVN5UnZ2WnpjcE84Nk9HV1lKWmFMQ3d6QXpEb3pDbGFOUUtmQmJDYlZOWjUzNzdhQ0JhLVdzSDFlbExVcXl3RWNzZXhldUtrb3ZNR1dQVTlGQ2hGaVRMeXRYUkRqVU01c192eDBuWDVLZkE?oc=5",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "66aa069f81",
+   "key": "marcmarquezmotogpbike",
+   "subject": "Marc Marquez's MotoGP bike",
+   "topic": "veiculo",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Crash.net",
+     "title": "How to get Marc Marquez’s MotoGP bike in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZDJxSDE5U21mdDVYLVIzcDZ3OUg4c3FubTZRcmFBN2FrZWhWY1RFa01VNkQ1LXNzbVI0TE1CaFdibWJHRlkyZUFpZHJSY19ZN2gwLXpxSENXWFRFM0h6aUNXZnFTOGlhczI5SU9IZmFGVGpkSVZ6MzhEUkhObWdMc21WZHBRY3NSVmU4?oc=5",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "70ee352a86",
+   "key": "thereandmoredetails",
+   "subject": "there and more details",
+   "topic": "lugar",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "The Times of India",
+     "title": "GTA 6 Christmas House: Location, how to get there and more details",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWm8zOXk2eHNHOVI0ZmlTVmNiSWh5WTNCY2oyTjloQjRXcDBZOFUwWjkzUjJvc25JT3puV2pyWGQzRTh2dkY2c0pESVpHS19FX1pvZk5Oa2NTVm9VRWoyUV90UEo0Tnp4UUNiQlNnUUhNcG5GeFAxTm9zbHBrZlpVTElFMzlNanRRTDZkMUhGUHMwRUFiT0RVU2ZGNllVRGhkbWk1QjFCVGlGeVMyNTN4OUZPck4zSjR1MzdYdWNNS1JrQVdqanhGYzhEWUk2RmVFZ2tTVXQ3YWIyc0x0bWfSAeMBQVVfeXFMUEJJTkdOZTNNNmRQbjc3MEEyOFFvX3VOTkJUZTRnb2VzWFhLR0dFcWZHZ3c3cnA1QTJrUU1VajI5NFVNbVExMC1UZ25Kejdua0tUWl9PN0NzMUdjMm5oZ3BnMDZmQWlKbEVMRDJoVEd2T29IakhDSkZTNnZ2Tkc0QS1XQ1pwMlRVeUFOc1lZUXlsTUtzbGswZ0JXc3FyZTYyNnJwaXdXTzVhSEZkcDFuRENpVkREWEJ2eFhCaUM4U01SSHU1S3ZRVjF3Z1c2YXBqMThRRXJSYmNXckcwQm5sM0RCSFk?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "a36d6b32ac",
+   "key": "personalbestachievementandtrophy",
+   "subject": "Personal Best achievement and trophy",
+   "topic": "outro",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Xboxygen",
+     "title": "GTA 6: how to unlock the Personal Best achievement and trophy",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSHBpZDdDMzlGNEE4YjE5aTAzNU9WeWdjWmRHeXlQZ3EtYTU2TTJOczd3ckVtQlplN0RzeVVXaTFuT2RCWFdETVJtQktzd2s1QUF4Mzd5VndscXFPMnlvVHo0QzVOWXVUWlJLU3RRMjJMb1g1OEJnYlVjSmhTbUVOQU9BVXJ3VjJGTFZZbERHS2M?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "36be3cce3c",
+   "key": "raul1922pistolandsunglassesaftervciatakedown",
+   "subject": "Raul's 1922 Pistol and Sunglasses After VCIA Takedown",
+   "topic": "arma",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-21",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GTA BOOM",
+     "title": "How to Get Raul's 1922 Pistol and Sunglasses After VCIA Takedown in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCNkptcmN4dktNelZ2MU5rendkaWZZN0doZ2ZGUzktcXdfOVE1WDBwbkVrSzdyeURid2RuOWJuMktaelhKNUV4Sno3eTduWmdac25MaGRab0RTNUlva2dBOTlJbDhsYmhWODE2Xw?oc=5",
+     "date": "2026-12-21"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "fe7cbbfdc5",
+   "key": "freeblackeagleimportm306tmrrifle",
+   "subject": "Free Black Eagle Import M306 TMR Rifle",
+   "topic": "arma",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-19",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GTA BOOM",
+     "title": "How to Get the Free Black Eagle Import M306 TMR Rifle in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUTRod0xCN3lLMm1iN3ZSS2RNTFZ3VW9kVF9veFhTSGZpQTgtN2dUc3FpSkgtSTZ3YmpIU2Nmcmd0Ml93dHdHUEZRU0RCWU5ibGNYWGg2QVV1WkdORkdyZFdlRk55dU5GMzVSUVFyOXNCLVVoNy1pc0l4SnNDZVRuRm10WQ?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "47586f2c6b",
+   "key": "mansionthraxoptionalmission",
+   "subject": "Mansion Thrax Optional Mission",
+   "topic": "missao",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-23",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "NoobFeed",
+     "title": "Grand Theft Auto 6 Guide | How to Complete Mansion Thrax Optional Mission",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yRF9McDBaQlQ0WGNJTW9BdEQxQm1PNTlFNnEwUzVhU3AyTjM5SDg1dHRCczRmVTU1OENHdTFjSWEwYkFvNGo4aXdZN3FJOWxrZXdMSVQ2UTRlblRuOHpwazVsMUpxSFk3R2J3SXVmVzRXZmoxdmZCQmZR?oc=5",
+     "date": "2026-12-23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "2bd46627be",
+   "key": "bulletproofzorbball",
+   "subject": "Bulletproof Zorb Ball",
+   "topic": "outro",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "Sportskeeda",
+     "title": "Where to find Bulletproof Zorb Ball in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1dUZpblZsOWJLMG9CN0NoV0k3V3Itbld0V2Z4MnFyb3FiOTRub2EwaVRNSHI5SldVUmtDT0dfVkh3UnpDaTl3MVJ6dzNwc1k3Tnh6ZENsYTEwbTJxQTNSMFhxV1RwYTk5bGJVNzdfZTNhZzVUa0tCS1Z3?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "1f82ef4265",
+   "key": "hazmatgear",
+   "subject": "Hazmat Gear",
+   "topic": "outro",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-22",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "GameRant",
+     "title": "How to Get the Hazmat Gear in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WeFRteERWRXcybG5DWTZLWmpYMlJaV2NXakN0d3YteHk3aDRlNUdmZGtReVBYV3JUQ3NKM01PMmZ4UmtidkozbGJHMmpJZWNobnFwb0FtdFdaOU5uWlE4WnkzR1JsVG5j?oc=5",
+     "date": "2026-12-22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "9e1eb27145",
+   "key": "laketallalokolockedcabin",
+   "subject": "Lake Tallaloko Locked Cabin",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "PowerPyx",
+     "title": "GTA 6 Lake Tallaloko Locked Cabin Easter Egg Walkthrough",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFZ5ZG9VTUp2S2lqeVhwQ2pVS1dXRVZtcUtza2NBcVBiWk1GcFdndlNWV0RsMnlGYnRPTU1oeTEzRXJyNmI4QzB4TGxzTUtJTW0xTUx2c2NRMXhtenhaSnRTSDluUEotVzdETkV5c09Ga0ZQY09hUmsxa1E5MFpKWHdadE84WkE0SlE?oc=5",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "62705a6e3b",
+   "key": "prankcoveralls",
+   "subject": "PRANK COVERALLS",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "How To Get The PRANK COVERALLS In GTA 6 (Storage Unit Secret)",
+     "url": "https://www.youtube.com/watch?v=g-APtR8bn7M",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Get The PRANK COVERALLS In GTA 6 (Storage Unit Secret)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=g-APtR8bn7M",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "0cfc064017",
+   "key": "musicalroad",
+   "subject": "MUSICAL ROAD",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "GTA 6 - The MUSICAL ROAD Easter Egg (SECRET LOCATION)",
+     "url": "https://www.youtube.com/watch?v=irU2W46sdJ0",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - The MUSICAL ROAD Easter Egg (SECRET LOCATION)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=irU2W46sdJ0",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "cbd46fdb16",
+   "key": "barkingdogwatch",
+   "subject": "BARKING DOG Watch",
+   "topic": "animal",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "How To Find The BARKING DOG Watch In GTA 6 (FREE SILVER WATCH)",
+     "url": "https://www.youtube.com/watch?v=IVYGpTqEFwU",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Find The BARKING DOG Watch In GTA 6 (FREE SILVER WATCH)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=IVYGpTqEFwU",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "634e9d7e0c",
+   "key": "lovefisttourvan",
+   "subject": "LOVE FIST Tour Van",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "How To Get The LOVE FIST Tour Van In GTA 6 (SECRET LOCATION)",
+     "url": "https://www.youtube.com/watch?v=zNJKVbTrqOw",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Get The LOVE FIST Tour Van In GTA 6 (SECRET LOCATION)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=zNJKVbTrqOw",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "752a9eb602",
+   "key": "tonymontanashirt",
+   "subject": "TONY MONTANA'S Car & Shirt",
+   "topic": "veiculo",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "How To Get TONY MONTANA'S Car & Shirt In GTA 6 (SECRET LOCATION)",
+     "url": "https://www.youtube.com/watch?v=M1KgBI07Nzs",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Get TONY MONTANA'S Car & Shirt In GTA 6 (SECRET LOCATION)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=M1KgBI07Nzs",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "6335798fa1",
+   "key": "garygator",
+   "subject": "GARY THE GATOR",
+   "topic": "animal",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "How To Find GARY THE GATOR In GTA 6 (FREE FOCUS BOOST)",
+     "url": "https://www.youtube.com/watch?v=yvdWP0WA1_Q",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Find GARY THE GATOR In GTA 6 (FREE FOCUS BOOST)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=yvdWP0WA1_Q",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "b0a2454204",
+   "key": "worthamw10",
+   "subject": "WORTHAM W-10",
+   "topic": "outro",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "How To Get The WORTHAM W-10 In GTA 6 (Liberty City Mobster)",
+     "url": "https://www.youtube.com/watch?v=l1c6jBFTe8s",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "How To Get The WORTHAM W-10 In GTA 6 (Liberty City Mobster)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=l1c6jBFTe8s",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "65cb898224",
+   "key": "luciasskimpyhikebikinibottomsv",
+   "subject": "Lucias Skimpy HIKE Bikini Bottoms!v",
+   "topic": "outro",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · EPICTREASURE",
+     "title": "GTA 6 How to Get Lucias Skimpy HIKE Bikini Bottoms!v",
+     "url": "https://www.youtube.com/watch?v=R9ttaw0mxVQ",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 How to Get Lucias Skimpy HIKE Bikini Bottoms!v",
+     "channel": "EPICTREASURE",
+     "url": "https://www.youtube.com/watch?v=R9ttaw0mxVQ",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "029ad831f5",
+   "key": "marioluigi",
+   "subject": "- Secret Mario & Luigi",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · TheGamingRevolution",
+     "title": "GTA 6 - Secret Mario & Luigi Easter Egg Guide (Free Jason & Lucia Hats Location)",
+     "url": "https://www.youtube.com/watch?v=SLCKTG05L7E",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - Secret Mario & Luigi Easter Egg Guide (Free Jason & Lucia Hats Location)",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=SLCKTG05L7E",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "ba5abe2599",
+   "key": "overpoweredearlybeststartinchapter1",
+   "subject": "Overpowered Early (Best Start in Chapter 1)",
+   "topic": "outro",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · LunarGaming",
+     "title": "GTA 6 - How To Get Overpowered Early (Best Start in Chapter 1)",
+     "url": "https://www.youtube.com/watch?v=tAMN2BcgRW8",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - How To Get Overpowered Early (Best Start in Chapter 1)",
+     "channel": "LunarGaming",
+     "url": "https://www.youtube.com/watch?v=tAMN2BcgRW8",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "32d9780248",
+   "key": "anniselegycarsnissanskyline",
+   "subject": "6 Annis Elegy Cars (Nissan Skyline Locations)",
+   "topic": "veiculo",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": false,
+   "sources": [
+    {
+     "site": "YouTube · LunarGaming",
+     "title": "GTA 6 - How To Get All 6 Annis Elegy Cars (Nissan Skyline Locations)",
+     "url": "https://www.youtube.com/watch?v=Nq-U8rUSO_I",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - How To Get All 6 Annis Elegy Cars (Nissan Skyline Locations)",
+     "channel": "LunarGaming",
+     "url": "https://www.youtube.com/watch?v=Nq-U8rUSO_I",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6   How To Find & Restore The Nissan Skyline Annis Elegy",
+     "channel": "LunarGaming",
+     "url": "https://www.youtube.com/watch?v=Dp3S9iRyV5Y",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
    "id": "98910a6e9a",
    "key": "them",
    "subject": "Them)",
@@ -4538,60 +4724,6 @@
    ]
   },
   {
-   "id": "2b21319ebf",
-   "key": "endings",
-   "subject": "endings",
-   "topic": "outro",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-18",
-   "n_sources": 2,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "Shacknews",
-     "title": "How to get all GTA 6 endings",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fdWRwdURKWFZtMC15ZjBSR3d0OWV3dVcwbk94ZmxuX2tPMDhxc21yV2hsYVBrWjFCVkZzUzhIczFVTXVjbkJ6R1QxTHlZUzRKWDVnSzNlcWtGM0N0aXkyUVVabnRuWU0?oc=5",
-     "date": "2026-12-18"
-    },
-    {
-     "site": "GamesRadar+",
-     "title": "How to get all GTA 6 endings",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GTEItZVV3NGRoemJOckR4bzRUYWpjd1lGVVlrUkZ0b3ltcDY2Mm1qS0JkWDl5UnQ0TUdadTd6eUV0N1BieHM4ZGZfMGNVVDZkZXlMOFpqNk83MGsyVHR1N1dsWU53TUE5WHRlUWlKVlVpZw?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All 16 Endings (All Scenes & How to Get All Outcomes) [PS5 4K]",
-     "channel": "GTA Series Videos",
-     "url": "https://www.youtube.com/watch?v=otimQ4G4KT4",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 Bigfoot Quest Guide & All 3 Endings $20,000 Hunt & FREE Sniper Rifle (Skunk Ape) #GTA6",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=zasfHRWfiGE",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 Secret Skunk Ape Quest Guide: All 6 Endings $20,000 Hunt & FREE Sniper Rifle (Bigfoot)",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=4hHMiTE7fxc",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - How to Get the Good Ending (True Ending) & All Endings Explained",
-     "channel": "Maka91Productions",
-     "url": "https://www.youtube.com/watch?v=IkWvIF1lIqE",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "59bd0fcc41",
    "key": "tattoomagazine",
    "subject": "tattoo magazine",
@@ -4625,65 +4757,23 @@
    ]
   },
   {
-   "id": "efce8cd161",
-   "key": "dexter",
-   "subject": "Dexter",
-   "topic": "easter_egg",
+   "id": "aabf4d3df5",
+   "key": "stripclub",
+   "subject": "strip club",
+   "topic": "lugar",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-23",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "IMDb",
-     "title": "There’s a ‘Dexter’ Easter Egg in ‘GTA VI’, Because Of Course There Is",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fdzRHYUlrTUE4TEVvN3hoUHdnQUgtZFlBUnpKY0NYUkZhZWpMVnoxSk1yY2JlQU9DOHFDbjhNODdGVGJsRWl1RERNQTFBcF9HZElQN2gxZXBaVkV0aXJoVw?oc=5",
-     "date": "2026-12-20"
+     "site": "GamesRadar+",
+     "title": "All GTA 6 strip club locations and where to find them",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckRhS2NEMGRSaU14SmptaE04dDRUNEM3X21OZHVBRFNRcXFsRUhoOE13bjM4Y25zbnJPeG1DQ1Q2Nm9TTTZMSHljY0RfajBpeGdsdkp6YXBYMWVjQVdRbldXZ0lMUWFfejg3dWY1NHEwbXd4Z0hucmtId0pQTXVZWU9HOA?oc=5",
+     "date": "2026-12-23"
     }
    ],
-   "videos": [
-    {
-     "title": "I Found Dexter Morgan In GTA 6! (Bay Harbor Butcher Easter Egg)",
-     "channel": "MrBossFTW",
-     "url": "https://www.youtube.com/watch?v=GPjl9Q-5hUI",
-     "official": false,
-     "loc": false
-    }
-   ]
-  },
-  {
-   "id": "3588fb5cbb",
-   "key": "bigfoot",
-   "subject": "Bigfoot -",
-   "topic": "easter_egg",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "IGN",
-     "title": "Skunk Apeology 101 Walkthrough: How to Find Bigfoot - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HU09vOTBYTkRpWFBtS0xkZGtqa01qbXloa3FBcjlRVzN3THlCUzFTeFBXSUt5aFdlV2FuakdmUUVLNVdGTFVNV0FoVnZ1TTI4NllaVmZUNmFTWVE5RDI0aWQtLXJGWE1KdVkwZ0RrVQ?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 Bigfoot Quest Guide & All 3 Endings $20,000 Hunt & FREE Sniper Rifle (Skunk Ape) #GTA6",
-     "channel": "TheGamingRevolution",
-     "url": "https://www.youtube.com/watch?v=zasfHRWfiGE",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "The Bigfoot Mystery In GTA 6 Is DEEPER Than You Think & Has A SECRET Ending That Most Fans Missed!",
-     "channel": "MrBossFTW",
-     "url": "https://www.youtube.com/watch?v=y8MfhIlj7es",
-     "official": false,
-     "loc": false
-    }
-   ]
+   "videos": []
   },
   {
    "id": "e1952705cc",
@@ -4700,25 +4790,6 @@
      "title": "GTA 6 Randy's Wishlist car locations: Where to find all cars",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MLWl5dS1YNllreUxuOGVUVjRJbmJmZ0xFeWVOQ0tfT2lidTNKRFBNNF9jeWNQQUYwTUhLZXBxMXU4TUwybjBoa1NBeFU1R2xKaUkxTlFqdHV3aTN6bVVWS0dqTnRxdjJVVXpGU3g2NHNLdHV3S2hsMjZFakM?oc=5",
      "date": "2026-12-21"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "aabf4d3df5",
-   "key": "stripclub",
-   "subject": "strip club",
-   "topic": "lugar",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "All GTA 6 strip club locations and where to find them",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckRhS2NEMGRSaU14SmptaE04dDRUNEM3X21OZHVBRFNRcXFsRUhoOE13bjM4Y25zbnJPeG1DQ1Q2Nm9TTTZMSHljY0RfajBpeGdsdkp6YXBYMWVjQVdRbldXZ0lMUWFfejg3dWY1NHEwbXd4Z0hucmtId0pQTXVZWU9HOA?oc=5",
-     "date": "2026-12-23"
     }
    ],
    "videos": []
@@ -4777,23 +4848,86 @@
    "videos": []
   },
   {
-   "id": "880629dce5",
-   "key": "arthurmorganhat",
-   "subject": "Arthur Morgan's Hat",
-   "topic": "roupa",
+   "id": "3588fb5cbb",
+   "key": "bigfoot",
+   "subject": "Bigfoot -",
+   "topic": "easter_egg",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-22",
    "n_sources": 1,
    "in_app": true,
    "sources": [
     {
-     "site": "GamesRadar+",
-     "title": "Where to find Arthur Morgan's Hat location in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTZEQzBKeDJPTHZFbXI2QXFlRVdMdE52MG1EMW16bHdXdzJqUGh1YmRXYll4NkpjR0RFVGlqMV95TWl5c3hNcUUxbXlneVZ6NWd2MUh0ZmJxdlZPOGVkMXFtUUlQcTRoLWN6dHJHZE1kNHJxek1ZZGNLSTBQRzgtTQ?oc=5",
-     "date": "2026-12-17"
+     "site": "IGN",
+     "title": "Skunk Apeology 101 Walkthrough: How to Find Bigfoot - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HU09vOTBYTkRpWFBtS0xkZGtqa01qbXloa3FBcjlRVzN3THlCUzFTeFBXSUt5aFdlV2FuakdmUUVLNVdGTFVNV0FoVnZ1TTI4NllaVmZUNmFTWVE5RDI0aWQtLXJGWE1KdVkwZ0RrVQ?oc=5",
+     "date": "2026-12-22"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "title": "GTA 6 Bigfoot Quest Guide & All 3 Endings $20,000 Hunt & FREE Sniper Rifle (Skunk Ape) #GTA6",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=zasfHRWfiGE",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "The Bigfoot Mystery In GTA 6 Is DEEPER Than You Think & Has A SECRET Ending That Most Fans Missed!",
+     "channel": "MrBossFTW",
+     "url": "https://www.youtube.com/watch?v=y8MfhIlj7es",
+     "official": false,
+     "loc": false
+    }
+   ]
+  },
+  {
+   "id": "4c2f65997d",
+   "key": "garage",
+   "subject": "Garage",
+   "topic": "veiculo",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "GameRant",
+     "title": "How Many Cars Can You Own in GTA 6? (All Garage Locations)",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5McVRKVjQtUWxRaHhQLXp2VXJ1cHhkRkczQ0JsdDhlUVZROGo4V1pfdW02V2g4RUhYYzV2V01kdDc5VkZrRFpRV0dhSzBReGt1d2hlSHBkNFhYUlg0WWtLSGc3Y3hUMVUyejhwYk1jUjl0YVBi?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - All Free Garage Locations Guide (Unlock More Garages)",
+     "channel": "HarryNinetyFour",
+     "url": "https://www.youtube.com/watch?v=7UUiplIEeXw",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "Go To This SECRET GARAGE in GTA 6 For ULTRA RARE QUADBIKE - Nagasaki Street Blazer With NITROUS!",
+     "channel": "MrDalekJD",
+     "url": "https://www.youtube.com/watch?v=ef2348BOXtQ",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
+     "channel": "LunarGaming",
+     "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "THIS SECRET LOCKED GARAGE IN GTA 6 ONLY OPENS IF YOU DO THIS! RARE Vehicle Hidden Inside 😳 #gta6",
+     "channel": "Millzaa",
+     "url": "https://www.youtube.com/watch?v=Tp5zU-xPwK8",
+     "official": false,
+     "loc": true
+    }
+   ]
   },
   {
    "id": "f387164a8d",
@@ -4814,6 +4948,13 @@
    ],
    "videos": [
     {
+     "title": "Niko Bellic Breaks His 14-Year Rule in GTA 6 #GTA6 #grandtheftauto #GTA4 #grandtheftauto6",
+     "channel": "TheGamingRevolution",
+     "url": "https://www.youtube.com/watch?v=xu8H3EkAdK0",
+     "official": false,
+     "loc": true
+    },
+    {
      "title": "What Niko Bellic Did Between GTA 4 & GTA 6 (2012 Timeline & Canon Ending Explained)",
      "channel": "TheGamingRevolution",
      "url": "https://www.youtube.com/watch?v=8WQrTZ0c2rE",
@@ -4828,9 +4969,9 @@
      "loc": true
     },
     {
-     "title": "This GTA 6 Update Is INSANE - Story Mode DLC, Liberty City Expansions, Niko Bellic Returns & MORE!",
-     "channel": "MrBossFTW",
-     "url": "https://www.youtube.com/watch?v=GE6rHQfoVPU",
+     "title": "GTA 6 Walkthrough Gameplay Part 36 - NIKO BELLIC (GRAND THEFT AUTO 6)",
+     "channel": "theRadBrad",
+     "url": "https://www.youtube.com/watch?v=Gt--ApIEnq0",
      "official": false,
      "loc": false
     }
@@ -4904,54 +5045,6 @@
    "videos": []
   },
   {
-   "id": "79d5600085",
-   "key": "randywishlistcars",
-   "subject": "Randy's Wish List Cars",
-   "topic": "veiculo",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "HotCars",
-     "title": "GTA 6: How To Find Randy's Wish List Cars",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tZzBIUXpmWm5lUGZOSkdoVHVBQzAwUXc1ekR1UHRMUkhibnY3SUVIaC0wX1doSGZ0MVBrNUl1REg5bW9zcFktemlOTzdydXMtcENUY1dVZk9WdVRwcVFUa24yVzV2THNZLVFidVE2TWNjdw?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All Randy's Wish List Car Locations",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - How To Get The Ocelot Jugular For Randy's Wish List (Spawn Location)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=uaIY5pjhpsg",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6: All Randy's Car Locations | Complete Randy's Wish List Guide",
-     "channel": "IGN",
-     "url": "https://www.youtube.com/watch?v=N9lKYTUa9rg",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - Pegassi Toros - Randy's Wish List",
-     "channel": "Trophy Tom",
-     "url": "https://www.youtube.com/watch?v=Y_AfkhqmH6g",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
    "id": "ede7f71465",
    "key": "eachone",
    "subject": "each one",
@@ -5015,6 +5108,33 @@
      "url": "https://www.youtube.com/watch?v=vP50KIWczbc",
      "official": false,
      "loc": true
+    }
+   ]
+  },
+  {
+   "id": "e56a481cc2",
+   "key": "ghostship",
+   "subject": "Ghost Ship",
+   "topic": "easter_egg",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "PowerPyx",
+     "title": "GTA 6 Ghost Ship Easter Egg Walkthrough",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81cndmSm5aZ1RwbERKVzhEN3Z2bXJpSkI1eFprS190UENleWgybFdxTkJDMjV1akZ3Qml2RFdoQUl0UGNIT1ppdm1WQ2lUV1RLeGFsMzA5ekt0VTh5aVJ1MTNSdktkbWhQNTFfejJ4Rnl2Mlk?oc=5",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6: How to Get the Cursed Knife | Ghost Ship Lighthouse Easter Egg",
+     "channel": "IGN",
+     "url": "https://www.youtube.com/watch?v=IqKb-yJGroE",
+     "official": false,
+     "loc": false
     }
    ]
   },
@@ -5121,112 +5241,6 @@
    ]
   },
   {
-   "id": "94cc5e4c0c",
-   "key": "magazinetattoos",
-   "subject": "Magazine Tattoos",
-   "topic": "colecionavel",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "VULKK",
-     "title": "Where to Find All Magazine Tattoos in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBdnlEcjlwZDB0NF9Jd0dSSml2c1l2NWVYbUtnZ3FkVlVSRnpXTWV4aGtCQVpRLW15UVZwMVRzMDNYUW5EWkotaksxTG1vMFFCWkpmTG0zazFwbU9faDB0bDRPWDkyMUx0Qmd2NnZWOHJfenN0eFRuWHZqakxkQQ?oc=5",
-     "date": "2026-12-22"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All Magazine Tattoos Locations Guide (Unlock More Tattoos)",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=pOj4RmTvZQU",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "525c4be841",
-   "key": "mosessultan",
-   "subject": "Moses' Sultan",
-   "topic": "veiculo",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "KeenGamer",
-     "title": "GTA 6: Sultan Location and How to Get Moses’ Sultan",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGdHWHFpWVloU1lmOWd4SnJKS0hVNDJxcGpNSTJ1ZDdLczhPQ2tUTEJuVzZWdkFTdEVjRjBmOEY3OFE5Vi1WTjBrQzNjNWNIZ3RnWWZiM2tmTm1jNEhyX0FaX042cVJjek1VU25jekV3eHRvYTNIRVFyakFzWjl1NVUyaWtoaVBiLW1Kc1RlSi1ZejVPNzdr?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "edf6950157",
-   "key": "cocaineflamingo",
-   "subject": "Cocaine Flamingo",
-   "topic": "animal",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "YouTube · HarryNinetyFour",
-     "title": "GTA 6 - All Cocaine Flamingo Locations Guide",
-     "url": "https://www.youtube.com/watch?v=Ui1tUPjGQz0",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - All Cocaine Flamingo Locations Guide",
-     "channel": "HarryNinetyFour",
-     "url": "https://www.youtube.com/watch?v=Ui1tUPjGQz0",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 - All Cocaine Flamingo Locations",
-     "channel": "PowerPyx",
-     "url": "https://www.youtube.com/watch?v=qn9vgUh1mwg",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "All 125 Cocaine Flamingo Locations in GTA 6",
-     "channel": "JFL VIDEOS",
-     "url": "https://www.youtube.com/watch?v=zMSJ4AjnqIA",
-     "official": false,
-     "loc": true
-    }
-   ]
-  },
-  {
-   "id": "fe05bcdcdc",
-   "key": "one",
-   "subject": "One",
-   "topic": "outro",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "KeenGamer",
-     "title": "GTA 6 Endings Guide: All Endings and How to Get the Best One",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUURCVXB6VWJubkdjTFA3eFlpLWtoT3lTOVlsbVFiZ0piZ2Y3UTZvZVRJdlBRR2VaQ2hMS3k1T00zQVowb0lHMUZnSW0yNWNJdDZrdkQ2amZqNWNaUVB0R2U5ejQzUmhuQ3RYYVNWeER3WlBHS2tCYzJHUXB0ZE9oZ2trUHItUDV4dHNUNGxZZWNkWE5Pc2VDOGtBOE1PNzFHM0FXaA?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
    "id": "de4bedce64",
    "key": "race",
    "subject": "Race",
@@ -5259,7 +5273,7 @@
      "site": "Radio Times",
      "title": "GTA 6 ghost girl location: How to find the ghost girl explained",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVlRjU2pJR0pPUHBtRm9xendoajBXZHJmN1lWcWx5THNmb0o1M3ViUUxWcU9GS2d1QWhpNWN6QVptNFhnekxVNnZUSGpaUVZ0TEdkd2U5alZsTkV2VW1ISW5kLTlqQXdoekdqcW8xUW5kNFV2MFFJU1hTNnFobDlGNUpaQ1haTlo3?oc=5",
-     "date": "2026-12-24"
+     "date": "2026-12-23"
     }
    ],
    "videos": [
@@ -5378,116 +5392,6 @@
      "url": "https://www.youtube.com/watch?v=U104fLTA8Dc",
      "official": false,
      "loc": false
-    }
-   ]
-  },
-  {
-   "id": "0b46c8d630",
-   "key": "pinkgintulip",
-   "subject": "Pink Gin Tulip",
-   "topic": "lugar",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-18",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "VICE",
-     "title": "GTA 6 Janjak Garage Safe Code and Location – How to Get the Pink Gin Tulip",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNXltaDJGLWRsMGg5bzl3Q09uNUV1WWtrVWNUZVBRQjlDbUN0SHp6b2gwdDVSSlBFVXAwUDNSSnVxazFhR3BCTFF1ajNOdlY3OWpoUzFkdTJ0LXZtTV9hMFhrU3pnTE5DTWc5NzA1clAxYjd1aEVBblNURQ?oc=5",
-     "date": "2026-12-18"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "26a47820c2",
-   "key": "leonidablackpanther",
-   "subject": "Leonida Black Panther",
-   "topic": "animal",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "How to find a Leonida Black Panther in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWGM4WEh0a0QzajUydjV5eFFCbjN0TWhnQzlzX21HOGt0cm8wT3BoZ1hmLUNabnlkTldnZ09zdXlWb1gzeVdCQkRPX2tSOF9hYktBcFdmOGFMSjdqVExIaVcxVTB5N3dmMDdidjR6YkdTSGZ4SFI5TUVNNEtJcnJ0U2x6WlU?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "41754e1fde",
-   "key": "blackfox",
-   "subject": "Black Fox",
-   "topic": "outro",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "GamesRadar+",
-     "title": "How to find a Black Fox in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CMjRVaXlEU3BOUDhZSmx1aU5idC1vcGRETElDcy1MdFA2SEdWaFViYzZkM0hGVlg1SkQ5X3ZRQVNUTDBpLWhSaUtraVIzSURGaFFMTHhIQWpPMHp0S2Z0QWFZOVNGVjhpTlhzZFB5T2p6QmdF?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "3a72a3b30d",
-   "key": "presidentbunkers",
-   "subject": "President's secret bunkers",
-   "topic": "easter_egg",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "The Tab",
-     "title": "How to find the President’s secret bunkers in GTA 6 and solve the eerie conspiracy",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlc0Qk5xb2RKTnJIRnppdjJNNGtydkF4VU9lRXN1enM3NXZoZFBzbXBkYm1vQmhzek5yckVUbk1TZ0phMUxLSjNYVkdGcEF6NVV1QUlTV3JnaDRKOVpkYnFCQ3ZHOVUyNlZQWV9FcG05bmZTY0Z1dUdXZ1dLbW5BQ1hhT2hqNFFXZTYzNWEweUdHWDJjX213UUhzcGctYjVPaE42SXJKZTAxb1lRUF9Tcg?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "19e48a85e6",
-   "key": "scoopcontainer",
-   "subject": "Car Scoop Container",
-   "topic": "veiculo",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-17",
-   "n_sources": 1,
-   "in_app": true,
-   "sources": [
-    {
-     "site": "GameRant",
-     "title": "All Car Scoop Container Locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01WnU5QW0wYktpekphaUxpSUluRnd2VDdqVHZlWVgwVWp3T0Z2Y1lNXzlVOXk1MG1KX1J1NWF3VTI4ZkZBWkRmdUV5RktSbzExZjY2SWdwSFU5eEJIVWFMSFdybWwycERrQ2dtdHZCbHZ2TkNGQVBPWg?oc=5",
-     "date": "2026-12-17"
-    }
-   ],
-   "videos": [
-    {
-     "title": "GTA 6 - Don't Miss These 12 Secret SCOOP Containers With Drug Stashes",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=ETQK-OTiuRg",
-     "official": false,
-     "loc": true
-    },
-    {
-     "title": "GTA 6 – 17 SECRET Cars Hidden in SCOOP Containers (Don't Waste Your Cash!)",
-     "channel": "LunarGaming",
-     "url": "https://www.youtube.com/watch?v=0XJyw-1TFLw",
-     "official": false,
-     "loc": true
     }
    ]
   },
@@ -5844,9 +5748,309 @@
      "loc": true
     }
    ]
+  },
+  {
+   "id": "9107935890",
+   "key": "peacockestates",
+   "subject": "Peacock Estates",
+   "topic": "veiculo",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "VICE",
+     "title": "Where to Find Peacock Estates in GTA 6 – All Rare Cars and Collectibles",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wT3pCcmxUX2U4Y0NEdllORGtiMTJ0WlY3dGxMc3k1LWtXekZWR0lMVlU4alhyR1hNa0JYNlZjYm5wRDhLMGU3RVQ4aVpobm13OHBlejV1SG42U3dIT3M0R1dXbGtGTy1GdFNEWDlwUW4?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 – How To Steal The Piccia Furia From Peacock Estates Without Alerting Police (Randy Wish List)",
+     "channel": "LunarGaming",
+     "url": "https://www.youtube.com/watch?v=IcjqBH8spGg",
+     "official": false,
+     "loc": true
+    }
+   ]
+  },
+  {
+   "id": "42445e44fe",
+   "key": "guardiabrothers",
+   "subject": "Guardia Brothers",
+   "topic": "lugar",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-24",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "VICE",
+     "title": "All Guardia Brothers GTA 6 Safe Codes and Locations",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UazBQelpEVFBGNW50LWEwU1VwZVdSY2x5YXZvOXBhU0lLam16S3ZWWlZSUHU4M1Y5X0I3aU1sWThRdnZhY2xDamFrWTJvRWVPR3Y4NUhrbldsbjRHUUhBSGVRUDR4NGllYWFZajEzTFd4WTJt?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "f8cf6dbf0f",
+   "key": "swampwitch",
+   "subject": "SWAMP WITCH",
+   "topic": "easter_egg",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "n_sources": 1,
+   "in_app": true,
+   "sources": [
+    {
+     "site": "YouTube · How to Everything",
+     "title": "GTA 6 - The SWAMP WITCH Easter Egg (ONLY AT NIGHT)",
+     "url": "https://www.youtube.com/watch?v=K_Z6uY5ZWSs",
+     "date": "2026-12-25"
+    }
+   ],
+   "videos": [
+    {
+     "title": "GTA 6 - The SWAMP WITCH Easter Egg (ONLY AT NIGHT)",
+     "channel": "How to Everything",
+     "url": "https://www.youtube.com/watch?v=K_Z6uY5ZWSs",
+     "official": false,
+     "loc": true
+    },
+    {
+     "title": "Here's Why You NEED To Revisit The Swamp Witch In GTA 6! (Most Players MISSED This)",
+     "channel": "MrBossFTW",
+     "url": "https://www.youtube.com/watch?v=607pff3mM0M",
+     "official": false,
+     "loc": false
+    }
+   ]
   }
  ],
  "videos": [
+  {
+   "id": "ll5KtDsXqX4",
+   "title": "GTA 6: Sinfrontera National Bank| Gameplay Walkthrough (4K)",
+   "channel": "IGN Guides",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=ll5KtDsXqX4",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "epUGbkIxtKA",
+   "title": "GTA 6 - The NANCY Mystery Explained (UNSOLVED CODE)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=epUGbkIxtKA",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "g-APtR8bn7M",
+   "title": "How To Get The PRANK COVERALLS In GTA 6 (Storage Unit Secret)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=g-APtR8bn7M",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "r4wLjGAggbo",
+   "title": "GTA 6 - The HOLLOW EARTH Mystery Explained (FULL GUIDE)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=r4wLjGAggbo",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "K_Z6uY5ZWSs",
+   "title": "GTA 6 - The SWAMP WITCH Easter Egg (ONLY AT NIGHT)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=K_Z6uY5ZWSs",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "irU2W46sdJ0",
+   "title": "GTA 6 - The MUSICAL ROAD Easter Egg (SECRET LOCATION)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=irU2W46sdJ0",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "IVYGpTqEFwU",
+   "title": "How To Find The BARKING DOG Watch In GTA 6 (FREE SILVER WATCH)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=IVYGpTqEFwU",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "zNJKVbTrqOw",
+   "title": "How To Get The LOVE FIST Tour Van In GTA 6 (SECRET LOCATION)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=zNJKVbTrqOw",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "9ye6RICBut8",
+   "title": "How To Rob The VR GAMER'S House In GTA 6 (FREE WATCH)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=9ye6RICBut8",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "KamAd8vUtPk",
+   "title": "How To Win The IGUANA Shooting Contest In GTA 6 (MAX FOCUS)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=KamAd8vUtPk",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "B_ykg4DSsVI",
+   "title": "How To Feed JUMBO The Alligator In GTA 6 (FOCUS BOOST)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=B_ykg4DSsVI",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "M1KgBI07Nzs",
+   "title": "How To Get TONY MONTANA'S Car & Shirt In GTA 6 (SECRET LOCATION)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=M1KgBI07Nzs",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "yvdWP0WA1_Q",
+   "title": "How To Find GARY THE GATOR In GTA 6 (FREE FOCUS BOOST)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=yvdWP0WA1_Q",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "6sDjX_RpPUQ",
+   "title": "How To Do The FLYING SCOOTER Glitch In GTA 6 (EASY)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=6sDjX_RpPUQ",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "BrNVmHZ0n_w",
+   "title": "GTA 6 - The TIED-UP COP Random Event (FREE FOCUS BOOST)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=BrNVmHZ0n_w",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "l1c6jBFTe8s",
+   "title": "How To Get The WORTHAM W-10 In GTA 6 (Liberty City Mobster)",
+   "channel": "How to Everything",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=l1c6jBFTe8s",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "R9ttaw0mxVQ",
+   "title": "GTA 6 How to Get Lucias Skimpy HIKE Bikini Bottoms!v",
+   "channel": "EPICTREASURE",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=R9ttaw0mxVQ",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "EC1GvtFsYCU",
+   "title": "GTA 6 Confirms Trevor, Michael & Franklin Survived GTA 5 (Ending C Canon) #GTA6 #grandtheftauto6",
+   "channel": "TheGamingRevolution",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=EC1GvtFsYCU",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "VLwvyEIf_HA",
+   "title": "GTA 6 All 33 Underwater Discoveries Guide (100% Completion Route, All Secret Monsters & Ship Wrecks)",
+   "channel": "TheGamingRevolution",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=VLwvyEIf_HA",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "tAMN2BcgRW8",
+   "title": "GTA 6 - How To Get Overpowered Early (Best Start in Chapter 1)",
+   "channel": "LunarGaming",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=tAMN2BcgRW8",
+   "published": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
   {
    "id": "eG14A3RY0wY",
    "title": "GTA 6 - All 24 Vice City Manatees Card Locations (Collectibles Guide)",
@@ -5855,7 +6059,7 @@
    "url": "https://www.youtube.com/watch?v=eG14A3RY0wY",
    "published": "2026-12-24",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -5866,7 +6070,7 @@
    "url": "https://www.youtube.com/watch?v=ZF875hxYxDE",
    "published": "2026-12-24",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6042,7 +6246,7 @@
    "url": "https://www.youtube.com/watch?v=7UUiplIEeXw",
    "published": "2026-12-24",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6163,7 +6367,7 @@
    "url": "https://www.youtube.com/watch?v=7-xa4_VV0Z8",
    "published": "2026-12-24",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6174,7 +6378,7 @@
    "url": "https://www.youtube.com/watch?v=-yxmHQqqKoA",
    "published": "2026-12-24",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6185,7 +6389,205 @@
    "url": "https://www.youtube.com/watch?v=ooJbf-7MfLI",
    "published": "2026-12-24",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "R1ZhH6OyYHU",
+   "title": "GTA 6: 8 Things You Can Do In Chapter 1",
+   "channel": "IGN",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=R1ZhH6OyYHU",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "MQ3qeMV1Fos",
+   "title": "Just Starting GTA 6? Here's How to Make Money Fast",
+   "channel": "IGN",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=MQ3qeMV1Fos",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "AN2J1h9SF4w",
+   "title": "GTA 6: Credit Check | Gameplay Walkthrough (4K)",
+   "channel": "IGN Guides",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=AN2J1h9SF4w",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "KKJtCjPLBkA",
+   "title": "GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K)",
+   "channel": "IGN Guides",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=KKJtCjPLBkA",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "vfBwQgy9Vrg",
+   "title": "GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K)",
+   "channel": "IGN Guides",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=vfBwQgy9Vrg",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "607pff3mM0M",
+   "title": "Here's Why You NEED To Revisit The Swamp Witch In GTA 6! (Most Players MISSED This)",
+   "channel": "MrBossFTW",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=607pff3mM0M",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "Yok4g4JbTV4",
+   "title": "If Jason And Lucia Make A Wish TOGETHER In GTA 6 Something AWESOME Happens! (SECRET Reward)",
+   "channel": "MrBossFTW",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=Yok4g4JbTV4",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "8RzT1n9wcQ4",
+   "title": "GTA 6 - All 24 Vice City Flamingos Card Locations (Collectibles Guide)",
+   "channel": "GTA Series Videos",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=8RzT1n9wcQ4",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "YQoQwd9qwrk",
+   "title": "GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] - No Commentary",
+   "channel": "MKIceAndFire",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=YQoQwd9qwrk",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "Gt--ApIEnq0",
+   "title": "GTA 6 Walkthrough Gameplay Part 36 - NIKO BELLIC (GRAND THEFT AUTO 6)",
+   "channel": "theRadBrad",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=Gt--ApIEnq0",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": false
+  },
+  {
+   "id": "n1sJl1VlvxY",
+   "title": "GTA 6 Fuel & Fire Physics Are INSANE",
+   "channel": "Arekkz Gaming",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=n1sJl1VlvxY",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "OyCqtH0lXUU",
+   "title": "GTA 6 ALL 12 Leather Jackets for Lucia and WHERE to get them!",
+   "channel": "EPICTREASURE",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=OyCqtH0lXUU",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "4fPOO4KM2n4",
+   "title": "I Tested What Changes Your Criminal Profile in GTA 6",
+   "channel": "Caspahz",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=4fPOO4KM2n4",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "SLCKTG05L7E",
+   "title": "GTA 6 - Secret Mario & Luigi Easter Egg Guide (Free Jason & Lucia Hats Location)",
+   "channel": "TheGamingRevolution",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=SLCKTG05L7E",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "xu8H3EkAdK0",
+   "title": "Niko Bellic Breaks His 14-Year Rule in GTA 6 #GTA6 #grandtheftauto #GTA4 #grandtheftauto6",
+   "channel": "TheGamingRevolution",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=xu8H3EkAdK0",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "Nq-U8rUSO_I",
+   "title": "GTA 6 - How To Get All 6 Annis Elegy Cars (Nissan Skyline Locations)",
+   "channel": "LunarGaming",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=Nq-U8rUSO_I",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "F64GfiO3d94",
+   "title": "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!",
+   "channel": "MrDalekJD",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=F64GfiO3d94",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "loc": true
+  },
+  {
+   "id": "gia33IlhwQ8",
+   "title": "GTA 6 HAS A CREEPY SECRET MESSAGE NO ONE NOTICED BEFORE...",
+   "channel": "MrDalekJD",
+   "official": false,
+   "url": "https://www.youtube.com/watch?v=gia33IlhwQ8",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6196,7 +6598,7 @@
    "url": "https://www.youtube.com/watch?v=MDjpPDCs0pA",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6207,7 +6609,7 @@
    "url": "https://www.youtube.com/watch?v=hyXCya7iNlY",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6383,7 +6785,7 @@
    "url": "https://www.youtube.com/watch?v=ybVxkYhiIGE",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6394,7 +6796,7 @@
    "url": "https://www.youtube.com/watch?v=-2HMfRZE5BE",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6405,7 +6807,7 @@
    "url": "https://www.youtube.com/watch?v=3hLoi-dBY-Q",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6416,7 +6818,7 @@
    "url": "https://www.youtube.com/watch?v=AeBiTq1bswE",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6427,7 +6829,7 @@
    "url": "https://www.youtube.com/watch?v=W6JvmVqd21M",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6438,7 +6840,7 @@
    "url": "https://www.youtube.com/watch?v=vVd73clQk7A",
    "published": "2026-12-23",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6449,7 +6851,7 @@
    "url": "https://www.youtube.com/watch?v=1OZjs7hb3ns",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6460,7 +6862,7 @@
    "url": "https://www.youtube.com/watch?v=fUYvfUWr4y4",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6471,7 +6873,7 @@
    "url": "https://www.youtube.com/watch?v=BUy1Wmtg8pc",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6482,7 +6884,7 @@
    "url": "https://www.youtube.com/watch?v=Gg3BYdV_bNg",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6493,7 +6895,7 @@
    "url": "https://www.youtube.com/watch?v=e_Bq5Dk85mU",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6504,7 +6906,7 @@
    "url": "https://www.youtube.com/watch?v=_yv8OZkBj5Q",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6515,7 +6917,7 @@
    "url": "https://www.youtube.com/watch?v=9GOIBLrOm8o",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6526,7 +6928,7 @@
    "url": "https://www.youtube.com/watch?v=XK6yWMQ6kxA",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6537,7 +6939,7 @@
    "url": "https://www.youtube.com/watch?v=JhjMpQXNmdc",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6548,7 +6950,7 @@
    "url": "https://www.youtube.com/watch?v=tOhhIfLxwco",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6559,7 +6961,7 @@
    "url": "https://www.youtube.com/watch?v=h7qsypzLm3M",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6570,7 +6972,7 @@
    "url": "https://www.youtube.com/watch?v=nXc1PJxOFgk",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6581,7 +6983,7 @@
    "url": "https://www.youtube.com/watch?v=9yCbyPwHfqE",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6592,7 +6994,7 @@
    "url": "https://www.youtube.com/watch?v=iCEp3FoJiVo",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6603,7 +7005,7 @@
    "url": "https://www.youtube.com/watch?v=p0LAGz_JHVQ",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6614,7 +7016,7 @@
    "url": "https://www.youtube.com/watch?v=qH8z0DysWao",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6625,7 +7027,7 @@
    "url": "https://www.youtube.com/watch?v=007oqalk6aw",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6636,7 +7038,7 @@
    "url": "https://www.youtube.com/watch?v=0DKUAqmwsAw",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6647,7 +7049,7 @@
    "url": "https://www.youtube.com/watch?v=S7mV8-NlA0Y",
    "published": "2026-12-22",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6779,7 +7181,7 @@
    "url": "https://www.youtube.com/watch?v=xLPOu5Ds_9o",
    "published": "2026-12-22",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6801,7 +7203,7 @@
    "url": "https://www.youtube.com/watch?v=wZIkcQXRrkU",
    "published": "2026-12-22",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6812,7 +7214,7 @@
    "url": "https://www.youtube.com/watch?v=ef2348BOXtQ",
    "published": "2026-12-22",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6823,7 +7225,7 @@
    "url": "https://www.youtube.com/watch?v=nLCBWsi9r7c",
    "published": "2026-12-22",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6856,7 +7258,7 @@
    "url": "https://www.youtube.com/watch?v=Aei6uM1crcQ",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6867,7 +7269,7 @@
    "url": "https://www.youtube.com/watch?v=yGt17gJD1i4",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6878,7 +7280,7 @@
    "url": "https://www.youtube.com/watch?v=UUbVtufNNyo",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6889,7 +7291,7 @@
    "url": "https://www.youtube.com/watch?v=N_sq46Ttmr4",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6900,7 +7302,7 @@
    "url": "https://www.youtube.com/watch?v=ZF4gEeb5jMY",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6911,7 +7313,7 @@
    "url": "https://www.youtube.com/watch?v=qDklvOim9-w",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -6922,7 +7324,7 @@
    "url": "https://www.youtube.com/watch?v=d_sE3R7JtaU",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6933,7 +7335,7 @@
    "url": "https://www.youtube.com/watch?v=aW-R8d2mpTk",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6944,7 +7346,7 @@
    "url": "https://www.youtube.com/watch?v=T7oqoGkhAYw",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6955,7 +7357,7 @@
    "url": "https://www.youtube.com/watch?v=GF81QsSx6Ik",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6966,7 +7368,7 @@
    "url": "https://www.youtube.com/watch?v=Ve4GJoztjrc",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6977,7 +7379,7 @@
    "url": "https://www.youtube.com/watch?v=DSgX0FB-1RE",
    "published": "2026-12-22",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -6988,7 +7390,7 @@
    "url": "https://www.youtube.com/watch?v=W37_gAGvaj8",
    "published": "2026-12-21",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7010,7 +7412,7 @@
    "url": "https://www.youtube.com/watch?v=cWufnsGwpMw",
    "published": "2026-12-21",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7032,7 +7434,7 @@
    "url": "https://www.youtube.com/watch?v=NOBr5YuIkxs",
    "published": "2026-12-21",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7098,7 +7500,7 @@
    "url": "https://www.youtube.com/watch?v=zuRxxNzPXSU",
    "published": "2026-12-21",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7109,7 +7511,7 @@
    "url": "https://www.youtube.com/watch?v=XA0-ngGPkPs",
    "published": "2026-12-21",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7142,7 +7544,7 @@
    "url": "https://www.youtube.com/watch?v=JdDKKQoxDGM",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7153,7 +7555,7 @@
    "url": "https://www.youtube.com/watch?v=anEksGDh49g",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7164,7 +7566,7 @@
    "url": "https://www.youtube.com/watch?v=i7_jDmusm8I",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7175,7 +7577,7 @@
    "url": "https://www.youtube.com/watch?v=IUmhQJYo8Es",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7186,7 +7588,7 @@
    "url": "https://www.youtube.com/watch?v=BV6q1nFK8Rg",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7197,7 +7599,7 @@
    "url": "https://www.youtube.com/watch?v=otimQ4G4KT4",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7208,7 +7610,7 @@
    "url": "https://www.youtube.com/watch?v=I1xJJH8v2tE",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7219,7 +7621,7 @@
    "url": "https://www.youtube.com/watch?v=Br5Aq5LjeX8",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7230,7 +7632,7 @@
    "url": "https://www.youtube.com/watch?v=VNJ0dEX3jHg",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7241,7 +7643,7 @@
    "url": "https://www.youtube.com/watch?v=E0t9z3-SzDo",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7252,7 +7654,7 @@
    "url": "https://www.youtube.com/watch?v=mBGXtVWol3M",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7263,7 +7665,7 @@
    "url": "https://www.youtube.com/watch?v=UQza4mVrbGQ",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7274,7 +7676,7 @@
    "url": "https://www.youtube.com/watch?v=zU9fKcz2jAs",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7285,7 +7687,7 @@
    "url": "https://www.youtube.com/watch?v=hy9qrXxPwP0",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7329,7 +7731,7 @@
    "url": "https://www.youtube.com/watch?v=AQJt0V3xLxQ",
    "published": "2026-12-21",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7351,7 +7753,7 @@
    "url": "https://www.youtube.com/watch?v=56-Ag8WMOpI",
    "published": "2026-12-20",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7362,7 +7764,7 @@
    "url": "https://www.youtube.com/watch?v=ueQNEaPDPkc",
    "published": "2026-12-20",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7373,7 +7775,7 @@
    "url": "https://www.youtube.com/watch?v=THjkGM3NnY4",
    "published": "2026-12-20",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7527,7 +7929,7 @@
    "url": "https://www.youtube.com/watch?v=soJQf46_e40",
    "published": "2026-12-20",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7538,7 +7940,7 @@
    "url": "https://www.youtube.com/watch?v=NRClVsD_xaE",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7549,7 +7951,7 @@
    "url": "https://www.youtube.com/watch?v=I349BcxHiew",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7560,7 +7962,7 @@
    "url": "https://www.youtube.com/watch?v=VhUjdkpJmqg",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7571,7 +7973,7 @@
    "url": "https://www.youtube.com/watch?v=9DiG3X-P18M",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7582,7 +7984,7 @@
    "url": "https://www.youtube.com/watch?v=jTuPLMb3F4A",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7593,7 +7995,7 @@
    "url": "https://www.youtube.com/watch?v=U-p0WdIB0NM",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7615,7 +8017,7 @@
    "url": "https://www.youtube.com/watch?v=3DXTY_09cZc",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7626,7 +8028,7 @@
    "url": "https://www.youtube.com/watch?v=zoxRpIjNSN4",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7637,7 +8039,7 @@
    "url": "https://www.youtube.com/watch?v=c2ONC5NPnEU",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7648,7 +8050,7 @@
    "url": "https://www.youtube.com/watch?v=l7jWEja3FN8",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7659,7 +8061,7 @@
    "url": "https://www.youtube.com/watch?v=bC93EKOmjqw",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7670,7 +8072,7 @@
    "url": "https://www.youtube.com/watch?v=quUh2GVVh0Q",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7681,7 +8083,7 @@
    "url": "https://www.youtube.com/watch?v=_P1CtHYOsVY",
    "published": "2026-12-20",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7835,7 +8237,7 @@
    "url": "https://www.youtube.com/watch?v=vXAgBDTAMyw",
    "published": "2026-12-19",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7912,7 +8314,7 @@
    "url": "https://www.youtube.com/watch?v=g2Ncvdtuqpg",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7923,7 +8325,7 @@
    "url": "https://www.youtube.com/watch?v=cMHtMetXkDA",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7934,7 +8336,7 @@
    "url": "https://www.youtube.com/watch?v=lSNZmRqEJtI",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7967,7 +8369,7 @@
    "url": "https://www.youtube.com/watch?v=AVov_oKQ55k",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -7978,7 +8380,7 @@
    "url": "https://www.youtube.com/watch?v=XaB3s8AN3nQ",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -7989,7 +8391,7 @@
    "url": "https://www.youtube.com/watch?v=ZcLYJcNOxZc",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8000,7 +8402,7 @@
    "url": "https://www.youtube.com/watch?v=YAVq7LsJ2zM",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8033,7 +8435,7 @@
    "url": "https://www.youtube.com/watch?v=1ES9TUqOkS8",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8044,7 +8446,7 @@
    "url": "https://www.youtube.com/watch?v=jQgJZlrrFSo",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8055,7 +8457,7 @@
    "url": "https://www.youtube.com/watch?v=QFhNm6rj6Hs",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8066,7 +8468,7 @@
    "url": "https://www.youtube.com/watch?v=Cm0skgXLWGI",
    "published": "2026-12-19",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8099,7 +8501,7 @@
    "url": "https://www.youtube.com/watch?v=OR66tay9-YA",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8110,7 +8512,7 @@
    "url": "https://www.youtube.com/watch?v=vl3MGO8Z61M",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8154,7 +8556,7 @@
    "url": "https://www.youtube.com/watch?v=MRtnntBR8nA",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8165,7 +8567,7 @@
    "url": "https://www.youtube.com/watch?v=szs5HLvHRT4",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8176,7 +8578,7 @@
    "url": "https://www.youtube.com/watch?v=eQFx0Le5tgM",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8187,7 +8589,7 @@
    "url": "https://www.youtube.com/watch?v=0dKcaorYRTw",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8198,7 +8600,7 @@
    "url": "https://www.youtube.com/watch?v=J2d1j2zwZ48",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8242,7 +8644,7 @@
    "url": "https://www.youtube.com/watch?v=yEKfV1csnpg",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8319,7 +8721,7 @@
    "url": "https://www.youtube.com/watch?v=v4FyhqM-v-U",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8330,7 +8732,7 @@
    "url": "https://www.youtube.com/watch?v=zu-FaCYPwZM",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8341,7 +8743,7 @@
    "url": "https://www.youtube.com/watch?v=9ThrDd7O60Y",
    "published": "2026-12-18",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8374,7 +8776,7 @@
    "url": "https://www.youtube.com/watch?v=Bqhfya3a9vI",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8385,7 +8787,7 @@
    "url": "https://www.youtube.com/watch?v=VqmnqAGPYIc",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8396,7 +8798,7 @@
    "url": "https://www.youtube.com/watch?v=bQjiPrT190U",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8440,7 +8842,7 @@
    "url": "https://www.youtube.com/watch?v=pg7ozxAfFxA",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8451,7 +8853,7 @@
    "url": "https://www.youtube.com/watch?v=vbwnjhAuOvU",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8462,7 +8864,7 @@
    "url": "https://www.youtube.com/watch?v=zWmwL5Xqgjo",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8473,7 +8875,7 @@
    "url": "https://www.youtube.com/watch?v=zBuDgMgTtiI",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8484,7 +8886,7 @@
    "url": "https://www.youtube.com/watch?v=PMwDtqzYOHg",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8495,7 +8897,7 @@
    "url": "https://www.youtube.com/watch?v=r80SUyxMaCs",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8506,7 +8908,7 @@
    "url": "https://www.youtube.com/watch?v=iuG7R82dsPc",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8517,7 +8919,7 @@
    "url": "https://www.youtube.com/watch?v=Ui1tUPjGQz0",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8528,7 +8930,7 @@
    "url": "https://www.youtube.com/watch?v=QoHOUilMbfU",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8539,7 +8941,7 @@
    "url": "https://www.youtube.com/watch?v=VcOVDulrmdc",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8605,7 +9007,7 @@
    "url": "https://www.youtube.com/watch?v=uWoX3jNfEmU",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8616,7 +9018,7 @@
    "url": "https://www.youtube.com/watch?v=-nYFaHSXnug",
    "published": "2026-12-17",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8792,7 +9194,7 @@
    "url": "https://www.youtube.com/watch?v=xKscOV3AY8Y",
    "published": "2026-12-16",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8880,7 +9282,7 @@
    "url": "https://www.youtube.com/watch?v=XyZTFkZQHY4",
    "published": "2026-12-16",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8902,7 +9304,7 @@
    "url": "https://www.youtube.com/watch?v=hAX4azj4sP8",
    "published": "2026-12-16",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -8957,7 +9359,7 @@
    "url": "https://www.youtube.com/watch?v=gj9DD4Eqm2I",
    "published": "2026-12-16",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -8968,7 +9370,7 @@
    "url": "https://www.youtube.com/watch?v=HQhAWJ83Dt0",
    "published": "2026-12-16",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9012,7 +9414,7 @@
    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
    "published": "2026-12-16",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9023,7 +9425,7 @@
    "url": "https://www.youtube.com/watch?v=qxQ52PXcQ8s",
    "published": "2026-12-16",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9166,7 +9568,7 @@
    "url": "https://www.youtube.com/watch?v=KpDvujSb3lE",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -9177,7 +9579,7 @@
    "url": "https://www.youtube.com/watch?v=zF5Va4hxx8I",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9188,7 +9590,7 @@
    "url": "https://www.youtube.com/watch?v=mkpF9LcaxDc",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9199,7 +9601,7 @@
    "url": "https://www.youtube.com/watch?v=PqpMycWJhM0",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9342,7 +9744,7 @@
    "url": "https://www.youtube.com/watch?v=oo8OKhjaxDY",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9353,7 +9755,7 @@
    "url": "https://www.youtube.com/watch?v=Tp5zU-xPwK8",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9364,7 +9766,7 @@
    "url": "https://www.youtube.com/watch?v=rBjN1COzcZM",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9375,7 +9777,7 @@
    "url": "https://www.youtube.com/watch?v=wzewKwom3Uc",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9386,7 +9788,7 @@
    "url": "https://www.youtube.com/watch?v=KD8s4lNIbf8",
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9507,7 +9909,7 @@
    "url": "https://www.youtube.com/watch?v=DUkgA-z-E0k",
    "published": "2026-12-14",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -9518,7 +9920,7 @@
    "url": "https://www.youtube.com/watch?v=gkVe9n_AQ-g",
    "published": "2026-12-14",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9529,7 +9931,7 @@
    "url": "https://www.youtube.com/watch?v=rMJ6aTdOUuE",
    "published": "2026-12-14",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9694,7 +10096,7 @@
    "url": "https://www.youtube.com/watch?v=mNbOuXyecn4",
    "published": "2026-12-14",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9705,7 +10107,7 @@
    "url": "https://www.youtube.com/watch?v=hzoLNz2vBis",
    "published": "2026-12-14",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9815,7 +10217,7 @@
    "url": "https://www.youtube.com/watch?v=AOAPUKIxsBw",
    "published": "2026-12-13",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -9848,7 +10250,7 @@
    "url": "https://www.youtube.com/watch?v=WhNZBLk2bvQ",
    "published": "2026-12-13",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9859,7 +10261,7 @@
    "url": "https://www.youtube.com/watch?v=E8AdWwrrs2k",
    "published": "2026-12-13",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -9870,7 +10272,7 @@
    "url": "https://www.youtube.com/watch?v=IkWvIF1lIqE",
    "published": "2026-12-13",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10046,7 +10448,7 @@
    "url": "https://www.youtube.com/watch?v=5yrTtukNSyg",
    "published": "2026-12-13",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10101,7 +10503,7 @@
    "url": "https://www.youtube.com/watch?v=UdD0e69O0-g",
    "published": "2026-12-13",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10112,7 +10514,7 @@
    "url": "https://www.youtube.com/watch?v=jc0FeJd_4f4",
    "published": "2026-12-13",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10255,7 +10657,7 @@
    "url": "https://www.youtube.com/watch?v=f2khMvEBXls",
    "published": "2026-12-12",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -10288,7 +10690,7 @@
    "url": "https://www.youtube.com/watch?v=K7Y2G7txDr8",
    "published": "2026-12-12",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10299,7 +10701,7 @@
    "url": "https://www.youtube.com/watch?v=SrR9-RhUuA0",
    "published": "2026-12-12",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10409,7 +10811,7 @@
    "url": "https://www.youtube.com/watch?v=KN9SWxaTE2w",
    "published": "2026-12-12",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10420,7 +10822,7 @@
    "url": "https://www.youtube.com/watch?v=7nSmH1GTENU",
    "published": "2026-12-12",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10431,7 +10833,7 @@
    "url": "https://www.youtube.com/watch?v=bTRVCfWZqXg",
    "published": "2026-12-12",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10464,7 +10866,7 @@
    "url": "https://www.youtube.com/watch?v=T83Js2EGffI",
    "published": "2026-12-11",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10475,7 +10877,7 @@
    "url": "https://www.youtube.com/watch?v=0fnjHl8kKbI",
    "published": "2026-12-11",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10596,7 +10998,7 @@
    "url": "https://www.youtube.com/watch?v=4bbYR_XZ7n0",
    "published": "2026-12-11",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -10629,7 +11031,7 @@
    "url": "https://www.youtube.com/watch?v=0e1WOTSvwqQ",
    "published": "2026-12-11",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10640,7 +11042,7 @@
    "url": "https://www.youtube.com/watch?v=lijPcFtIl4o",
    "published": "2026-12-11",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10750,7 +11152,7 @@
    "url": "https://www.youtube.com/watch?v=tIgW_dqwYJ8",
    "published": "2026-12-11",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10761,7 +11163,7 @@
    "url": "https://www.youtube.com/watch?v=ubZzqg6sAgk",
    "published": "2026-12-11",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10904,7 +11306,7 @@
    "url": "https://www.youtube.com/watch?v=9TjHU2RxFyQ",
    "published": "2026-12-11",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -10915,7 +11317,7 @@
    "url": "https://www.youtube.com/watch?v=FhSUGNmEVhc",
    "published": "2026-12-11",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11157,7 +11559,7 @@
    "url": "https://www.youtube.com/watch?v=SbWFe5adxys",
    "published": "2026-12-10",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -11168,7 +11570,7 @@
    "url": "https://www.youtube.com/watch?v=jfDY9qRSMp0",
    "published": "2026-12-10",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11190,7 +11592,7 @@
    "url": "https://www.youtube.com/watch?v=HWEMQE6i1_M",
    "published": "2026-12-10",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11355,7 +11757,7 @@
    "url": "https://www.youtube.com/watch?v=fW6-PKcs7DY",
    "published": "2026-12-10",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11366,7 +11768,7 @@
    "url": "https://www.youtube.com/watch?v=SSa7Um3O0II",
    "published": "2026-12-10",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11377,7 +11779,7 @@
    "url": "https://www.youtube.com/watch?v=GnreQdwHvOk",
    "published": "2026-12-10",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11619,7 +12021,7 @@
    "url": "https://www.youtube.com/watch?v=R4vmjPSuMBw",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11641,7 +12043,7 @@
    "url": "https://www.youtube.com/watch?v=IVDbibm_MlU",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11652,7 +12054,7 @@
    "url": "https://www.youtube.com/watch?v=vL6kkwZr6WE",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11663,7 +12065,7 @@
    "url": "https://www.youtube.com/watch?v=F0G4NiSrEMo",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11674,7 +12076,7 @@
    "url": "https://www.youtube.com/watch?v=KcRkPltO_dI",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11685,7 +12087,7 @@
    "url": "https://www.youtube.com/watch?v=QHnGSr_tgt4",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11696,7 +12098,7 @@
    "url": "https://www.youtube.com/watch?v=HA_UlUmOxdU",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11861,7 +12263,7 @@
    "url": "https://www.youtube.com/watch?v=odkqRS0vbzE",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -11872,7 +12274,7 @@
    "url": "https://www.youtube.com/watch?v=TeuRsrZqJYA",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -12411,7 +12813,7 @@
    "url": "https://www.youtube.com/watch?v=Nl4MZxB6i1U",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -12488,7 +12890,7 @@
    "url": "https://www.youtube.com/watch?v=BFi48UNo5Q8",
    "published": "2026-12-07",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -12554,7 +12956,7 @@
    "url": "https://www.youtube.com/watch?v=pzAIvq4jUxw",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -12675,7 +13077,7 @@
    "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -12686,7 +13088,7 @@
    "url": "https://www.youtube.com/watch?v=j6ekyVnshp0",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -12862,7 +13264,7 @@
    "url": "https://www.youtube.com/watch?v=Ba7CQ9iRHTY",
    "published": "2026-12-07",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -12950,7 +13352,7 @@
    "url": "https://www.youtube.com/watch?v=-Zq822xoVA0",
    "published": "2026-12-06",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13148,7 +13550,7 @@
    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13159,7 +13561,7 @@
    "url": "https://www.youtube.com/watch?v=yHXdhvxgDZk",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13170,7 +13572,7 @@
    "url": "https://www.youtube.com/watch?v=ZRXMuQL--Vo",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13181,7 +13583,7 @@
    "url": "https://www.youtube.com/watch?v=AsJWcixWo4M",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13192,7 +13594,7 @@
    "url": "https://www.youtube.com/watch?v=rmq3vevQVks",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13401,7 +13803,7 @@
    "url": "https://www.youtube.com/watch?v=z0v7TMGEHV4",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13434,7 +13836,7 @@
    "url": "https://www.youtube.com/watch?v=d3eSk0CEfr4",
    "published": "2026-12-06",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -13962,7 +14364,7 @@
    "url": "https://www.youtube.com/watch?v=bPqYXFl83f8",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -14028,7 +14430,7 @@
    "url": "https://www.youtube.com/watch?v=j7gsQpXNBEk",
    "published": "2026-12-05",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -14468,7 +14870,7 @@
    "url": "https://www.youtube.com/watch?v=hj31Dm1o3EM",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -14534,7 +14936,7 @@
    "url": "https://www.youtube.com/watch?v=D0tDAVERy34",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -14787,7 +15189,7 @@
    "url": "https://www.youtube.com/watch?v=XQyaFrZmoZg",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -14941,7 +15343,7 @@
    "url": "https://www.youtube.com/watch?v=3UwkG0bn9mw",
    "published": "2026-12-04",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -15392,7 +15794,7 @@
    "url": "https://www.youtube.com/watch?v=KZVy8tMgLyo",
    "published": "2026-12-03",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -15557,7 +15959,7 @@
    "url": "https://www.youtube.com/watch?v=eN6a_iY0ujc",
    "published": "2026-12-03",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -15568,7 +15970,7 @@
    "url": "https://www.youtube.com/watch?v=OjId8AHbBQc",
    "published": "2026-12-03",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -15623,7 +16025,7 @@
    "url": "https://www.youtube.com/watch?v=F-lTj4zipt8",
    "published": "2026-12-03",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -15920,7 +16322,7 @@
    "url": "https://www.youtube.com/watch?v=I_rGmiJVqCs",
    "published": "2026-12-02",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16250,7 +16652,7 @@
    "url": "https://www.youtube.com/watch?v=amCW1LNOU68",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16261,7 +16663,7 @@
    "url": "https://www.youtube.com/watch?v=rm4hMPrkiGQ",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16272,7 +16674,7 @@
    "url": "https://www.youtube.com/watch?v=Mp8Wfw5UVUw",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16283,7 +16685,7 @@
    "url": "https://www.youtube.com/watch?v=D2N9AFKTITc",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16294,7 +16696,7 @@
    "url": "https://www.youtube.com/watch?v=WQQCMad3pU8",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16305,7 +16707,7 @@
    "url": "https://www.youtube.com/watch?v=uCdY3W69_uM",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16723,7 +17125,7 @@
    "url": "https://www.youtube.com/watch?v=mKy_oqGtUAg",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -16767,7 +17169,7 @@
    "url": "https://www.youtube.com/watch?v=4mQSgORAMAw",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -17009,7 +17411,7 @@
    "url": "https://www.youtube.com/watch?v=pAiCNOYPVwA",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -17108,7 +17510,7 @@
    "url": "https://www.youtube.com/watch?v=B0XneSsJAxQ",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -17438,7 +17840,7 @@
    "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -17669,7 +18071,7 @@
    "url": "https://www.youtube.com/watch?v=NoFXniEBwGg",
    "published": "2026-12-01",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -17911,7 +18313,7 @@
    "url": "https://www.youtube.com/watch?v=QPBgswPtv2c",
    "published": "2026-11-30",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -17922,7 +18324,7 @@
    "url": "https://www.youtube.com/watch?v=pFiNvV8etO8",
    "published": "2026-11-30",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -17944,7 +18346,7 @@
    "url": "https://www.youtube.com/watch?v=pQtcdmYhUgE",
    "published": "2026-11-30",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -18472,7 +18874,7 @@
    "url": "https://www.youtube.com/watch?v=N-FMQeQ4Ue0",
    "published": "2026-11-30",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -18483,7 +18885,7 @@
    "url": "https://www.youtube.com/watch?v=W-GdU1i9JDE",
    "published": "2026-11-30",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -18494,7 +18896,7 @@
    "url": "https://www.youtube.com/watch?v=wkvtMv9W3ec",
    "published": "2026-11-30",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -19374,7 +19776,7 @@
    "url": "https://www.youtube.com/watch?v=Pg_koW8jmdw",
    "published": "2026-11-29",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -19517,7 +19919,7 @@
    "url": "https://www.youtube.com/watch?v=ZytlLMu6kEg",
    "published": "2026-11-29",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -20309,7 +20711,7 @@
    "url": "https://www.youtube.com/watch?v=BdZf5W529SQ",
    "published": "2026-11-28",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -20342,7 +20744,7 @@
    "url": "https://www.youtube.com/watch?v=sqvOPYJFKxg",
    "published": "2026-11-28",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -21079,7 +21481,7 @@
    "url": "https://www.youtube.com/watch?v=RCpMjCbTGo0",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -21090,7 +21492,7 @@
    "url": "https://www.youtube.com/watch?v=57iO1H57hMU",
    "published": "2026-11-27",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -22135,7 +22537,7 @@
    "url": "https://www.youtube.com/watch?v=yX_UK_AQGKI",
    "published": "2026-11-26",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -23422,7 +23824,7 @@
    "url": "https://www.youtube.com/watch?v=XKgcRbmofMg",
    "published": "2026-11-25",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -23433,7 +23835,7 @@
    "url": "https://www.youtube.com/watch?v=Df1jEhNPra8",
    "published": "2026-11-25",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": true
   },
   {
@@ -27690,7 +28092,7 @@
    "url": "https://www.youtube.com/watch?v=T95WGWkx7P0",
    "published": "2026-11-19",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -27844,7 +28246,7 @@
    "url": "https://www.youtube.com/watch?v=w8QF27_F8ME",
    "published": "2026-11-19",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28031,7 +28433,7 @@
    "url": "https://www.youtube.com/watch?v=pNioyTHk7k4",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28042,7 +28444,7 @@
    "url": "https://www.youtube.com/watch?v=lleSyT4HJ54",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28053,7 +28455,7 @@
    "url": "https://www.youtube.com/watch?v=xiDIyTTc_20",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28064,7 +28466,7 @@
    "url": "https://www.youtube.com/watch?v=zWSc0G1xjK0",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28075,7 +28477,7 @@
    "url": "https://www.youtube.com/watch?v=fYn6I2bQ0F8",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28086,7 +28488,7 @@
    "url": "https://www.youtube.com/watch?v=5X1biOaulk4",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28097,7 +28499,7 @@
    "url": "https://www.youtube.com/watch?v=oUNeCZEngM8",
    "published": "2026-11-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28174,7 +28576,7 @@
    "url": "https://www.youtube.com/watch?v=TIPlpDAsfWo",
    "published": "2026-11-10",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28185,7 +28587,7 @@
    "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
    "published": "2026-11-10",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28196,7 +28598,7 @@
    "url": "https://www.youtube.com/watch?v=AvBcfBrBl60",
    "published": "2026-11-10",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28295,7 +28697,7 @@
    "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
    "published": "2026-10-15",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28306,7 +28708,7 @@
    "url": "https://www.youtube.com/watch?v=icy-lhqJhMQ",
    "published": "2026-10-15",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28328,7 +28730,7 @@
    "url": "https://www.youtube.com/watch?v=MJOrsRRa9GM",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28339,7 +28741,7 @@
    "url": "https://www.youtube.com/watch?v=53C6gUqRpK4",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28350,7 +28752,7 @@
    "url": "https://www.youtube.com/watch?v=mAfR_ybf5WM",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28361,7 +28763,7 @@
    "url": "https://www.youtube.com/watch?v=L-9NI3mHZVo",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28372,7 +28774,7 @@
    "url": "https://www.youtube.com/watch?v=GVTE_MuInQg",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28383,7 +28785,7 @@
    "url": "https://www.youtube.com/watch?v=Xzxv75FjMJk",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28394,7 +28796,7 @@
    "url": "https://www.youtube.com/watch?v=tJbzMqJGH4k",
    "published": "2026-08-28",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   },
   {
@@ -28405,7 +28807,7 @@
    "url": "https://www.youtube.com/watch?v=YmzCydc4qOk",
    "published": "2026-08-06",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "loc": false
   }
  ]

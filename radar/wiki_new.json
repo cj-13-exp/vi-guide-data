@@ -1,5 +1,802 @@
 {
- "ts": "2026-12-24T13:14:00Z",
- "since": "2026-12-24T12:20:39Z",
- "pages": []
+ "ts": "2026-12-25T13:12:07Z",
+ "since": "2026-12-24T13:14:00Z",
+ "pages": [
+  {
+   "title": "Advanced Skunk Apeonomics",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3968,
+   "url": "https://gta.wiki/wiki/Advanced_Skunk_Apeonomics"
+  },
+  {
+   "title": "Aerial Application",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2308,
+   "url": "https://gta.wiki/wiki/Aerial_Application"
+  },
+  {
+   "title": "Aimie",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -2244.0,
+    -5266.0
+   ],
+   "in_app": true,
+   "size": 2338,
+   "url": "https://gta.wiki/wiki/Aimie"
+  },
+  {
+   "title": "Angel and the Knight (game)",
+   "thumb": "https://gta.wiki/images/AngelandtheKnightGame-GTAVI-BoxArt.png?9b72d",
+   "image": "AngelandtheKnightGame-GTAVI-BoxArt.png",
+   "created": "2026-12-25",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": false,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 2355,
+   "url": "https://gta.wiki/wiki/Angel_and_the_Knight_%28game%29"
+  },
+  {
+   "title": "Asphalt Jungle",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1793,
+   "url": "https://gta.wiki/wiki/Asphalt_Jungle"
+  },
+  {
+   "title": "Axel Hughes",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -3070.0,
+    4027.0
+   ],
+   "in_app": true,
+   "size": 1762,
+   "url": "https://gta.wiki/wiki/Axel_Hughes"
+  },
+  {
+   "title": "Bandito Racing",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI",
+    "Returning content in GTA VI"
+   ],
+   "new_content": false,
+   "returning": true,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1248,
+   "url": "https://gta.wiki/wiki/Bandito_Racing"
+  },
+  {
+   "title": "Blood Smith",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -5474.0,
+    4844.0
+   ],
+   "in_app": true,
+   "size": 1766,
+   "url": "https://gta.wiki/wiki/Blood_Smith"
+  },
+  {
+   "title": "Braelynn",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6640.0,
+    1728.0
+   ],
+   "in_app": true,
+   "size": 2392,
+   "url": "https://gta.wiki/wiki/Braelynn"
+  },
+  {
+   "title": "Catch a Bigger Fish",
+   "thumb": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg/320px-OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg?96201",
+   "image": "OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg",
+   "created": "2026-12-24",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2308,
+   "url": "https://gta.wiki/wiki/Catch_a_Bigger_Fish"
+  },
+  {
+   "title": "Cherry O'Glade",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -3926.0,
+    -2101.0
+   ],
+   "in_app": true,
+   "size": 1799,
+   "url": "https://gta.wiki/wiki/Cherry_O%27Glade"
+  },
+  {
+   "title": "Chico Bonez",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2818.0,
+    -3339.0
+   ],
+   "in_app": true,
+   "size": 1772,
+   "url": "https://gta.wiki/wiki/Chico_Bonez"
+  },
+  {
+   "title": "Chrissie",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -6496.0,
+    3872.0
+   ],
+   "in_app": true,
+   "size": 2418,
+   "url": "https://gta.wiki/wiki/Chrissie"
+  },
+  {
+   "title": "Chrissy Deangelo",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2818.0,
+    6154.0
+   ],
+   "in_app": true,
+   "size": 1817,
+   "url": "https://gta.wiki/wiki/Chrissy_Deangelo"
+  },
+  {
+   "title": "Clarissa",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1129.0,
+    -210.0
+   ],
+   "in_app": true,
+   "size": 2393,
+   "url": "https://gta.wiki/wiki/Clarissa"
+  },
+  {
+   "title": "Danny McLean",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -4361.0,
+    -3070.0
+   ],
+   "in_app": true,
+   "size": 1775,
+   "url": "https://gta.wiki/wiki/Danny_McLean"
+  },
+  {
+   "title": "Defeat Satan",
+   "thumb": "https://gta.wiki/images/thumb/ThePretender-GTAVI-Death.png/320px-ThePretender-GTAVI-Death.png?7f628",
+   "image": "ThePretender-GTAVI-Death.png",
+   "created": "2026-12-24",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2756,
+   "url": "https://gta.wiki/wiki/Defeat_Satan"
+  },
+  {
+   "title": "Georgia (dancer)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1163.0,
+    1318.0
+   ],
+   "in_app": true,
+   "size": 2398,
+   "url": "https://gta.wiki/wiki/Georgia_%28dancer%29"
+  },
+  {
+   "title": "Hazardous Materials",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2378,
+   "url": "https://gta.wiki/wiki/Hazardous_Materials"
+  },
+  {
+   "title": "J.D. Wild",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -2956.0,
+    -4079.0
+   ],
+   "in_app": true,
+   "size": 1744,
+   "url": "https://gta.wiki/wiki/J.D._Wild"
+  },
+  {
+   "title": "Jesenia",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1495.0,
+    1517.0
+   ],
+   "in_app": true,
+   "size": 2367,
+   "url": "https://gta.wiki/wiki/Jesenia"
+  },
+  {
+   "title": "Judas Sterling",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    571.0,
+    -1835.0
+   ],
+   "in_app": true,
+   "size": 1787,
+   "url": "https://gta.wiki/wiki/Judas_Sterling"
+  },
+  {
+   "title": "Julia",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -7245.0,
+    3421.0
+   ],
+   "in_app": true,
+   "size": 2443,
+   "url": "https://gta.wiki/wiki/Julia"
+  },
+  {
+   "title": "Katie K",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1483.0,
+    882.0
+   ],
+   "in_app": true,
+   "size": 1742,
+   "url": "https://gta.wiki/wiki/Katie_K"
+  },
+  {
+   "title": "Kawano",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1273,
+   "url": "https://gta.wiki/wiki/Kawano"
+  },
+  {
+   "title": "L. Heavy",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -5257.0,
+    -2897.0
+   ],
+   "in_app": true,
+   "size": 1720,
+   "url": "https://gta.wiki/wiki/L._Heavy"
+  },
+  {
+   "title": "Lavinia",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1130.0,
+    6429.0
+   ],
+   "in_app": true,
+   "size": 2363,
+   "url": "https://gta.wiki/wiki/Lavinia"
+  },
+  {
+   "title": "Lenora",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -998.0,
+    1057.0
+   ],
+   "in_app": true,
+   "size": 2421,
+   "url": "https://gta.wiki/wiki/Lenora"
+  },
+  {
+   "title": "Louise (dancer)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -1145.0,
+    -637.0
+   ],
+   "in_app": true,
+   "size": 2460,
+   "url": "https://gta.wiki/wiki/Louise_%28dancer%29"
+  },
+  {
+   "title": "Luke X",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -5622.0,
+    6307.0
+   ],
+   "in_app": true,
+   "size": 1721,
+   "url": "https://gta.wiki/wiki/Luke_X"
+  },
+  {
+   "title": "Manhunt (mission)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 3461,
+   "url": "https://gta.wiki/wiki/Manhunt_%28mission%29"
+  },
+  {
+   "title": "Meghan",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -665.0,
+    1173.0
+   ],
+   "in_app": true,
+   "size": 2452,
+   "url": "https://gta.wiki/wiki/Meghan"
+  },
+  {
+   "title": "Right Wing's Truck",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "veiculo",
+   "cats": [
+    "Vehicles in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -3975.0,
+    4995.0
+   ],
+   "in_app": true,
+   "size": 2893,
+   "url": "https://gta.wiki/wiki/Right_Wing%27s_Truck"
+  },
+  {
+   "title": "Search for Tree Effigies",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -3992.0,
+    -3594.0
+   ],
+   "in_app": true,
+   "size": 2120,
+   "url": "https://gta.wiki/wiki/Search_for_Tree_Effigies"
+  },
+  {
+   "title": "Serena",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 3,
+   "xy": [
+    -2440.0,
+    6472.0
+   ],
+   "in_app": true,
+   "size": 2343,
+   "url": "https://gta.wiki/wiki/Serena"
+  },
+  {
+   "title": "Shovel (wrestler)",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -7610.0,
+    3024.0
+   ],
+   "in_app": true,
+   "size": 1886,
+   "url": "https://gta.wiki/wiki/Shovel_%28wrestler%29"
+  },
+  {
+   "title": "Skunk Apeology 101",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "atividade",
+   "cats": [
+    "Gameplay in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 2692,
+   "url": "https://gta.wiki/wiki/Skunk_Apeology_101"
+  },
+  {
+   "title": "Southern RC Racing Association",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "organizacao",
+   "cats": [
+    "Organizations in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 966,
+   "url": "https://gta.wiki/wiki/Southern_RC_Racing_Association"
+  },
+  {
+   "title": "The Gentrifier",
+   "thumb": "https://gta.wiki/images/thumb/AmericanMania-GTAVI-AnExtendedLook.png/320px-AmericanMania-GTAVI-AnExtendedLook.png?a068e",
+   "image": "AmericanMania-GTAVI-AnExtendedLook.png",
+   "created": "2026-12-25",
+   "group": "personagem",
+   "cats": [
+    "Characters in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": true,
+   "size": 1361,
+   "url": "https://gta.wiki/wiki/The_Gentrifier"
+  },
+  {
+   "title": "Vice-Dale County Water Analysis and Testing",
+   "thumb": "https://gta.wiki/images/thumb/ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerExterior.png/320px-ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerExterior.png?26bcd",
+   "image": "ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerExterior.png",
+   "created": "2026-12-24",
+   "group": "lugar",
+   "cats": [
+    "Buildings in GTA VI in Lummox County"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 1,
+   "xy": [
+    -1781.0,
+    8535.0
+   ],
+   "in_app": false,
+   "size": 3023,
+   "url": "https://gta.wiki/wiki/Vice-Dale_County_Water_Analysis_and_Testing"
+  },
+  {
+   "title": "Voyair",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-25",
+   "group": "empresa",
+   "cats": [
+    "Businesses in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1078,
+   "url": "https://gta.wiki/wiki/Voyair"
+  },
+  {
+   "title": "XXX Video Rental Simulator VR",
+   "thumb": "",
+   "image": "",
+   "created": "2026-12-24",
+   "group": "midia",
+   "cats": [
+    "Media in GTA VI"
+   ],
+   "new_content": true,
+   "returning": false,
+   "map_points": 0,
+   "xy": null,
+   "in_app": false,
+   "size": 1125,
+   "url": "https://gta.wiki/wiki/XXX_Video_Rental_Simulator_VR"
+  }
+ ]
 }

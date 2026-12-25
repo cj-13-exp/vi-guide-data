@@ -1281,7 +1281,7 @@
 },
 "garage": {
 "first": "2026-11-24",
-"last": "2026-11-24",
+"last": "2026-12-24",
 "subject": "Garage"
 },
 "clothingstores": {
@@ -1406,7 +1406,7 @@
 },
 "1010murals": {
 "first": "2026-11-24",
-"last": "2026-12-17",
+"last": "2026-12-24",
 "subject": "1010 Murals"
 },
 "celltower": {
@@ -1711,7 +1711,7 @@
 },
 "buckinghamjubilee": {
 "first": "2026-11-24",
-"last": "2026-12-21",
+"last": "2026-12-25",
 "subject": "Buckingham Jubilee"
 },
 "pfistercomets2": {
@@ -2181,7 +2181,7 @@
 },
 "ghostship": {
 "first": "2026-11-25",
-"last": "2026-12-01",
+"last": "2026-12-25",
 "subject": "Ghost Ship"
 },
 "cootiesmission": {
@@ -6356,7 +6356,7 @@
 },
 "permanentstatboostsforhealthfocusstamina": {
 "first": "2026-12-05",
-"last": "2026-12-04",
+"last": "2026-12-24",
 "subject": "Permanent Stat Boosts For Health, Focus & Stamina — Every"
 },
 "chaseelfurro": {
@@ -7351,7 +7351,7 @@
 },
 "24vicecityflamingoscard": {
 "first": "2026-12-10",
-"last": "2026-12-09",
+"last": "2026-12-24",
 "subject": "24 Vice City Flamingos Card"
 },
 "112scan": {
@@ -7881,7 +7881,7 @@
 },
 "picciafuriaforrandy": {
 "first": "2026-12-15",
-"last": "2026-12-10",
+"last": "2026-12-23",
 "subject": "Piccia Furia for Randy"
 },
 "autoshop": {
@@ -8667,7 +8667,7 @@
 "dslrcamera": {
 "first": "2026-12-19",
 "last": "2026-12-24",
-"subject": "DSLR Camera"
+"subject": "DSLR CAMERA"
 },
 "vapidtruthandjusticecaracara": {
 "first": "2026-12-19",
@@ -9418,5 +9418,155 @@
 "first": "2026-12-24",
 "last": "2026-12-24",
 "subject": "Kolt & Associates 556 Assault Rifle"
+},
+"cursedknifefromghostship": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "cursed knife from the ghost ship"
+},
+"drbilldog": {
+"first": "2026-12-25",
+"last": "2026-12-22",
+"subject": "Dr Bill's Dog"
+},
+"peacockestates": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "Peacock Estates"
+},
+"17magazinetattoos": {
+"first": "2026-12-25",
+"last": "2026-12-22",
+"subject": "17 Magazine Tattoos"
+},
+"uniquesmallgameriflevariants": {
+"first": "2026-12-25",
+"last": "2026-12-20",
+"subject": "Unique Small Game Rifle Variants"
+},
+"guardiabrothers": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "Guardia Brothers"
+},
+"andrestore70vapidriata": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "And Restore The '70 Vapid Riata"
+},
+"actionsspeaklouderachievementandtrophy": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "Actions Speak Louder achievement and trophy"
+},
+"andunlockrareitemsyoucankeepforever": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "and Unlock Rare Secret Items You Can Keep Forever"
+},
+"marcmarquezmotogpbike": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "Marc Marquez's MotoGP bike"
+},
+"thereandmoredetails": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "there and more details"
+},
+"personalbestachievementandtrophy": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "Personal Best achievement and trophy"
+},
+"raul1922pistolandsunglassesaftervciatakedown": {
+"first": "2026-12-25",
+"last": "2026-12-21",
+"subject": "Raul's 1922 Pistol and Sunglasses After VCIA Takedown"
+},
+"freeblackeagleimportm306tmrrifle": {
+"first": "2026-12-25",
+"last": "2026-12-19",
+"subject": "Free Black Eagle Import M306 TMR Rifle"
+},
+"mansionthraxoptionalmission": {
+"first": "2026-12-25",
+"last": "2026-12-23",
+"subject": "Mansion Thrax Optional Mission"
+},
+"bulletproofzorbball": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "Bulletproof Zorb Ball"
+},
+"hazmatgear": {
+"first": "2026-12-25",
+"last": "2026-12-22",
+"subject": "Hazmat Gear"
+},
+"laketallalokolockedcabin": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "Lake Tallaloko Locked Cabin"
+},
+"prankcoveralls": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "PRANK COVERALLS"
+},
+"swampwitch": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "SWAMP WITCH"
+},
+"musicalroad": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "MUSICAL ROAD"
+},
+"barkingdogwatch": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "BARKING DOG Watch"
+},
+"lovefisttourvan": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "LOVE FIST Tour Van"
+},
+"tonymontanashirt": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "TONY MONTANA'S Car & Shirt"
+},
+"garygator": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "GARY THE GATOR"
+},
+"worthamw10": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "WORTHAM W-10"
+},
+"luciasskimpyhikebikinibottomsv": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "Lucias Skimpy HIKE Bikini Bottoms!v"
+},
+"marioluigi": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "- Secret Mario & Luigi"
+},
+"overpoweredearlybeststartinchapter1": {
+"first": "2026-12-25",
+"last": "2026-12-25",
+"subject": "Overpowered Early (Best Start in Chapter 1)"
+},
+"anniselegycarsnissanskyline": {
+"first": "2026-12-25",
+"last": "2026-12-24",
+"subject": "6 Annis Elegy Cars (Nissan Skyline Locations)"
 }
 }

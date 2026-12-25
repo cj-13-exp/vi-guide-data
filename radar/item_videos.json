@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-24",
+ "ts": "2026-12-25",
  "kinds": [
   {
    "kind": "missions",
-   "total": 190,
-   "with_video": 186,
+   "total": 198,
+   "with_video": 194,
    "sample": [
     {
      "item": "Prologue",
@@ -46,7 +46,7 @@
   },
   {
    "kind": "vehicles",
-   "total": 377,
+   "total": 378,
    "with_video": 268,
    "sample": [
     {
@@ -90,7 +90,7 @@
   {
    "kind": "weapons",
    "total": 88,
-   "with_video": 44,
+   "with_video": 46,
    "sample": [
     {
      "item": "AZ1200",
@@ -117,23 +117,23 @@
      "url": "https://www.youtube.com/watch?v=RYSJwi54Q7o"
     },
     {
+     "item": "Bushcraft Knife",
+     "title": "GTA 6 How to Find Bushcraft Knife Location Guide - Grand Theft Auto VI",
+     "channel": "Horizon Gaming",
+     "url": "https://www.youtube.com/watch?v=DDmor9X8NME"
+    },
+    {
      "item": "Combat Shotgun",
      "title": "GTA 6 How To Get The Best Legendary Shotgun Early - Unpacked Comshot 12  Combat Shotgun Location",
      "channel": "Sofa Supastar Gaming",
      "url": "https://www.youtube.com/watch?v=HBEJFFHCy6k"
-    },
-    {
-     "item": "Combat Sniper",
-     "title": "GTA 6 INTERNAL AFFAIRS FF SR COMBAT SNIPER RIFLE LOCATION FULL GUIDE #gta6 #grandtheftauto6",
-     "channel": "Christian Konopatzki",
-     "url": "https://www.youtube.com/watch?v=D_NFWYcqvS4"
     }
    ]
   },
   {
    "kind": "animals",
    "total": 157,
-   "with_video": 83,
+   "with_video": 117,
    "sample": [
     {
      "item": "Alpine Goat",
@@ -429,6 +429,12 @@
    "channel": "GTA Series Videos",
    "url": "https://www.youtube.com/watch?v=K24cuLXKr5c"
   },
+  "m:catch-a-bigger-fish": {
+   "id": "FWJB09pYT-E",
+   "title": "How to Complete Catch a Bigger Fish Mission in GTA 6! (Parrotfish 2 LBS Location) EASY STEPS!",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=FWJB09pYT-E"
+  },
   "m:home-sweet-home": {
    "id": "fmRmM9TRphE",
    "title": "GTA 6 Mission #21 - Home Sweet Home (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -705,11 +711,23 @@
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=R-nq2hcylC0"
   },
+  "m:aerial-application": {
+   "id": "v_Byf9aZbOY",
+   "title": "GTA 6: Crop Dust Over Kyle (Aerial Application Walkthrough)",
+   "channel": "Gamerpillar",
+   "url": "https://www.youtube.com/watch?v=v_Byf9aZbOY"
+  },
   "m:climbing-the-cellerichain": {
    "id": "Tt6tgMKF-VM",
    "title": "GTA 6 - Climbing the Cellerichain - Walkthrough Part 60",
    "channel": "Trophygamers",
    "url": "https://www.youtube.com/watch?v=Tt6tgMKF-VM"
+  },
+  "m:hazardous-materials": {
+   "id": "5leXSLMOzQk",
+   "title": "GTA 6 - Hazardous Materials - Walkthrough Part 40",
+   "channel": "Trophygamers",
+   "url": "https://www.youtube.com/watch?v=5leXSLMOzQk"
   },
   "m:hometown-heroes": {
    "id": "E3zaMhbMTqI",
@@ -1191,6 +1209,12 @@
    "channel": "Boss Fight Database",
    "url": "https://www.youtube.com/watch?v=qHoSGF92Kvs"
   },
+  "m:advanced-skunk-apeonomics": {
+   "id": "KSgvIaOQJ3s",
+   "title": "GTA 6 Walkthrough Part 38 – Advanced Skunk Apeonomics 🐾 | PS5 Pro 4K",
+   "channel": "Vice City Podcast",
+   "url": "https://www.youtube.com/watch?v=KSgvIaOQJ3s"
+  },
   "m:audacity-stunts": {
    "id": "BekefmezmTY",
    "title": "GTA 6 - Audacity Stunts: Downtown Mission Walkthrough",
@@ -1220,6 +1244,12 @@
    "title": "CHECK IN WITH KENTON - Side Mission (Grand Theft Auto 6)",
    "channel": "Supersonic Blue",
    "url": "https://www.youtube.com/watch?v=nOkKt-moTHc"
+  },
+  "m:defeat-satan": {
+   "id": "p-aYdV43ahY",
+   "title": "Grand Theft Auto 6 (GTA 6) | Mission 42 | Defeat Satan | 4K No Commentary Walkthrough",
+   "channel": "SourceSpy91",
+   "url": "https://www.youtube.com/watch?v=p-aYdV43ahY"
   },
   "m:dodo-rise": {
    "id": "RejpOq37Dy0",
@@ -1269,6 +1299,12 @@
    "channel": "HarryNinetyFour",
    "url": "https://www.youtube.com/watch?v=Ew_tcjbaN_4"
   },
+  "m:manhunt-mission": {
+   "id": "2JVS0FH1uLI",
+   "title": "GTA 6 - SAW Manhunt Mission Guide (How To Escape & Get The Secret Sniper Rifle)",
+   "channel": "LunarGaming",
+   "url": "https://www.youtube.com/watch?v=2JVS0FH1uLI"
+  },
   "m:maritime-disputes": {
    "id": "OeUnj0vAGA0",
    "title": "GTA 6: Maritime Disputes Walkthrough (Keaton's Quest)",
@@ -1299,6 +1335,12 @@
    "channel": "ZaFrostPet",
    "url": "https://www.youtube.com/watch?v=djk006cnLY0"
   },
+  "m:search-for-tree-effigies": {
+   "id": "pd8HzDDcQc0",
+   "title": "GTA 6 - Search for Tree Effigies Locations Guide (Kirk Quest)",
+   "channel": "HarryNinetyFour",
+   "url": "https://www.youtube.com/watch?v=pd8HzDDcQc0"
+  },
   "m:search-the-dive-sites": {
    "id": "Nlm98Rqaxoo",
    "title": "EASY WAY TO FIND ALL THE SHIPWRECK LOCATION IN SEARCH THE DIVE SITES MISSION GUIDE| GTA 6",
@@ -1310,6 +1352,12 @@
    "title": "GTA 6 Story Mode - Sisters Of The Sea (Full Walkthrough) Strangers & Freaks",
    "channel": "Game Time Live",
    "url": "https://www.youtube.com/watch?v=SntJUWCgqv0"
+  },
+  "m:skunk-apeology-101": {
+   "id": "eiYe8p13MPo",
+   "title": "GTA 6 - Skunk Apeology 101 Quest Guide (Decisions and Rewards)",
+   "channel": "IGN",
+   "url": "https://www.youtube.com/watch?v=eiYe8p13MPo"
   },
   "m:southside-trap-house": {
    "id": "hOhXAN-4bbQ",
@@ -2985,6 +3033,12 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=RYSJwi54Q7o"
   },
+  "w:bushcraftknife": {
+   "id": "DDmor9X8NME",
+   "title": "GTA 6 How to Find Bushcraft Knife Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=DDmor9X8NME"
+  },
   "w:combatshotgun": {
    "id": "HBEJFFHCy6k",
    "title": "GTA 6 How To Get The Best Legendary Shotgun Early - Unpacked Comshot 12  Combat Shotgun Location",
@@ -3014,6 +3068,12 @@
    "title": "GTA 6 - How to Get the SECRET GOLD PISTOL! (Guardian ES18 Location)",
    "channel": "Arekkz Gaming",
    "url": "https://www.youtube.com/watch?v=zv8j6pfah90"
+  },
+  "w:fist": {
+   "id": "zNJKVbTrqOw",
+   "title": "How To Get The LOVE FIST Tour Van In GTA 6 (SECRET LOCATION)",
+   "channel": "How to Everything",
+   "url": "https://www.youtube.com/watch?v=zNJKVbTrqOw"
   },
   "w:flaregun": {
    "id": "qwyCTX1q3Ng",
@@ -3657,11 +3717,59 @@
    "channel": "Abseedy",
    "url": "https://www.youtube.com/watch?v=8A1rG-BkZqU"
   },
+  "a:northamericanriverotter": {
+   "id": "3FhzEblhGmo",
+   "title": "GTA VI / North American River Otter / All Hunting Locations",
+   "channel": "TrophyLink",
+   "url": "https://www.youtube.com/watch?v=3FhzEblhGmo"
+  },
+  "a:northatlanticswordfish": {
+   "id": "UmTtjN1y7sE",
+   "title": "GTA 6 How to Find North Atlantic Swordfish - Aquatic #13 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=UmTtjN1y7sE"
+  },
+  "a:northerncardinal": {
+   "id": "w5bH32FnmK4",
+   "title": "Northern Cardinal Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=w5bH32FnmK4"
+  },
+  "a:northerngannet": {
+   "id": "qKQKvDhH2sY",
+   "title": "GTA 6 Northern Gannet Location - Where To Study Northern Gannet GTA 6",
+   "channel": "Mon Facts",
+   "url": "https://www.youtube.com/watch?v=qKQKvDhH2sY"
+  },
+  "a:northernmockingbird": {
+   "id": "3x9sLjyBQ38",
+   "title": "GTA 6 – Mockingbird Location (How to Find a Northern Mockingbird)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=3x9sLjyBQ38"
+  },
+  "a:northernredsnapper": {
+   "id": "2sKrg-QzKx0",
+   "title": "GTA 6 – Red Snapper Location (How to Find a Northern Red Snapper)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=2sKrg-QzKx0"
+  },
   "a:nutria": {
    "id": "_8FVxl4zxNE",
    "title": "How to Find Cane Toad, Nutria & Nile Monitor Locations in GTA 6! (ALL 3 Animals)",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=_8FVxl4zxNE"
+  },
+  "a:orchardoriole": {
+   "id": "bX5-eUyqsJw",
+   "title": "Orchard Oriole Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=bX5-eUyqsJw"
+  },
+  "a:peregrinefalcon": {
+   "id": "CXAc52tzA4c",
+   "title": "GTA 6 – Peregrine Falcon Location 🦅 | Animal Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=CXAc52tzA4c"
   },
   "a:permit": {
    "id": "ebV63u0uQx0",
@@ -3675,11 +3783,65 @@
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=ooJ6rPQXirY"
   },
+  "a:portuguesemanowar": {
+   "id": "eisMJS2RLCE",
+   "title": "GTA 6 How to Find Portuguese Man O War - Aquatic #15 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=eisMJS2RLCE"
+  },
+  "a:purplegallinule": {
+   "id": "0GD3LuckIO8",
+   "title": "GTA 6 How to Find Purple Gallinule - Birds #41 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=0GD3LuckIO8"
+  },
+  "a:redbelliedwoodpecker": {
+   "id": "b2Y-wCVF2Fc",
+   "title": "GTA 6 – Red-Bellied Woodpecker Location (How to Find a Red-Bellied Woodpecker)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=b2Y-wCVF2Fc"
+  },
+  "a:redcockadedwoodpecker": {
+   "id": "oD08Q9xzK9E",
+   "title": "Red Cockaded Woodpecker Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=oD08Q9xzK9E"
+  },
   "a:redcrownedparrot": {
    "id": "OQhWdg3TvMg",
    "title": "GTA 6 – Parrot Location (How to Find a Red-Crowned Parrot)",
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=OQhWdg3TvMg"
+  },
+  "a:redbreastsunfish": {
+   "id": "OCYaWAlI8Jg",
+   "title": "Where To Find Redbreast Sunfish In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=OCYaWAlI8Jg"
+  },
+  "a:redfinpickerel": {
+   "id": "bG7_CxGQSuA",
+   "title": "GTA 6 REDFIN PICKEREL LOCATION FULL GUIDE #gta6 #grandtheftauto6",
+   "channel": "Christian Konopatzki",
+   "url": "https://www.youtube.com/watch?v=bG7_CxGQSuA"
+  },
+  "a:rockseabass": {
+   "id": "oOncsM1qxRo",
+   "title": "GTA 6 How to Find Rock Sea Bass - Fishing #28 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=oOncsM1qxRo"
+  },
+  "a:roundtailedmuskrat": {
+   "id": "kr-Iv2eMwjs",
+   "title": "How To Get Round-Tailed Muskrat, Albino American Alligator & Mosaic Mottled Duck Locations in GTA 6",
+   "channel": "KingAlexHD",
+   "url": "https://www.youtube.com/watch?v=kr-Iv2eMwjs"
+  },
+  "a:sanderling": {
+   "id": "-Ms9HV27Fbg",
+   "title": "GTA 6 – Sanderling Location (How to Find a Sanderling)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=-Ms9HV27Fbg"
   },
   "a:scarletmacaw": {
    "id": "W3LzU6xrh1w",
@@ -3687,11 +3849,35 @@
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=W3LzU6xrh1w"
   },
+  "a:scrubjay": {
+   "id": "mGCBV0yRAqM",
+   "title": "Scrub Jay Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=mGCBV0yRAqM"
+  },
+  "a:snappingturtle": {
+   "id": "IR_UeOtj2kw",
+   "title": "Where To Find Snapping Turtle In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=IR_UeOtj2kw"
+  },
   "a:softshellturtle": {
    "id": "GyX5WzzRyW4",
    "title": "GTA 6 ALL 3 Animal Locations: Super Red Iguana, Softshell Turtle & Piebald Whitetail Buck",
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=GyX5WzzRyW4"
+  },
+  "a:southernleopardfrog": {
+   "id": "YwuCyP1kpfY",
+   "title": "GTA 6 – Southern Leopard Frog Location (How to Find a Southern Leopard Frog)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=YwuCyP1kpfY"
+  },
+  "a:southerntoad": {
+   "id": "JUZxVW3dOP8",
+   "title": "GTA 6 – Southern Toad Location 🐸 | Animal Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "url": "https://www.youtube.com/watch?v=JUZxVW3dOP8"
   },
   "a:spectacledcaiman": {
    "id": "YN27XrIXKZA",
@@ -3699,11 +3885,65 @@
    "channel": "KingAlexHD",
    "url": "https://www.youtube.com/watch?v=YN27XrIXKZA"
   },
+  "a:spermwhale": {
+   "id": "iKlLvked8Jk",
+   "title": "GTA 6 GIANT Sperm Whale Location (Easter Egg)",
+   "channel": "Robbin Rams",
+   "url": "https://www.youtube.com/watch?v=iKlLvked8Jk"
+  },
+  "a:spotbreastedoriole": {
+   "id": "2RltrDi1oiM",
+   "title": "GTA 6 – Spot-Breasted Oriole Location (How to Find a Spot-Breasted Oriole)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=2RltrDi1oiM"
+  },
+  "a:spottedeagleray": {
+   "id": "b_88sFL1Yho",
+   "title": "Where To Find Spotted Eagle Ray In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=b_88sFL1Yho"
+  },
+  "a:spottedsandpiper": {
+   "id": "5_FZNWS6Skg",
+   "title": "GTA 6 – Spotted Sandpiper Location (How to Find a Spotted Sandpiper)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=5_FZNWS6Skg"
+  },
+  "a:stoplightparrotfish": {
+   "id": "2bUzYex9M4w",
+   "title": "How To Fish In GTA 6 - GTA Stoplight Parrotfish Location",
+   "channel": "Mon Facts",
+   "url": "https://www.youtube.com/watch?v=2bUzYex9M4w"
+  },
+  "a:stripedbass": {
+   "id": "lKGUYMCRKlY",
+   "title": "GTA 6 How to Find Striped Bass - Fishing #32 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=lKGUYMCRKlY"
+  },
+  "a:tigergrouper": {
+   "id": "aVikEK2kxYs",
+   "title": "GTA 6 How to Find Tiger Grouper - Fishing #33 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=aVikEK2kxYs"
+  },
+  "a:tricoloredheron": {
+   "id": "J3uhP06KPks",
+   "title": "Tricolored Heron Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=J3uhP06KPks"
+  },
   "a:trumpeterswan": {
    "id": "4DLALoebwCk",
    "title": "GTA 6 – Trumpeter Swan Location 🦢 | Animal Location Guide #GTA6 ",
    "channel": "Dan The Delight",
    "url": "https://www.youtube.com/watch?v=4DLALoebwCk"
+  },
+  "a:turkeyvulture": {
+   "id": "Tac-Vi2mKcs",
+   "title": "Turkey Vulture Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=Tac-Vi2mKcs"
   },
   "a:westernchimpanzee": {
    "id": "GjJ2Kzj4RkY",
@@ -3717,11 +3957,35 @@
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=w7Uj83vV-4k"
   },
+  "a:woodstork": {
+   "id": "xsSzqIeJbwk",
+   "title": "Wood Stork Location - GTA 6",
+   "channel": "Abseedy",
+   "url": "https://www.youtube.com/watch?v=xsSzqIeJbwk"
+  },
   "a:yellowcrestedcockatoo": {
    "id": "WQ2Gz4L6b_s",
    "title": "GTA 6 – Yellow-Crested Cockatoo Location (How to Find Yellow-Crested Cockatoo)",
    "channel": "How To Gaming",
    "url": "https://www.youtube.com/watch?v=WQ2Gz4L6b_s"
+  },
+  "a:yellowfintuna": {
+   "id": "nObPCfAC3E4",
+   "title": "GTA 6 – Yellowfin Tuna Location (How to Find a Yellowfin Tuna)",
+   "channel": "How To Gaming",
+   "url": "https://www.youtube.com/watch?v=nObPCfAC3E4"
+  },
+  "a:yellowtaildamselfish": {
+   "id": "lh58N3vhy9E",
+   "title": "Where To Find Yellowtail Damselfish In GTA 6 (Location) - Full Guide",
+   "channel": "JustBOZ and 2 more",
+   "url": "https://www.youtube.com/watch?v=lh58N3vhy9E"
+  },
+  "a:yellowtailsnapper": {
+   "id": "07I0a6MUhb4",
+   "title": "GTA 6 How to Catch Yellowtail Snapper - Fishing #35 Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "url": "https://www.youtube.com/watch?v=07I0a6MUhb4"
   },
   "e:literal-egg": {
    "id": "Mj_beVHUJE4",
