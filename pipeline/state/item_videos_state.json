@@ -4978,7 +4978,7 @@
 "date": "2026-12-07"
 },
 "v:freighttrainboxcar": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "m:ufo-abduction": {
 "video": {
@@ -5004,10 +5004,10 @@
 "date": "2026-12-08"
 },
 "v:comopolice": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:furrowtc2350": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:futo": {
 "video": {
@@ -5090,7 +5090,7 @@
 "date": "2026-12-08"
 },
 "v:grangerpolice": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "m:spin-on-this": {
 "video": {
@@ -5994,7 +5994,7 @@
 "date": "2026-12-16"
 },
 "v:burritopolice": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:derelictspyvessel": {
 "video": {
@@ -6037,7 +6037,7 @@
 "date": "2026-12-16"
 },
 "v:rentalshuttlebus": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:rhino": {
 "video": {
@@ -6060,10 +6060,10 @@
 "date": "2026-12-16"
 },
 "v:rhodepolice": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:riata1970": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:ridgway": {
 "video": {
@@ -6116,7 +6116,7 @@
 "date": "2026-12-16"
 },
 "v:boattrailersmall": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:s23ccs": {
 "video": {
@@ -6129,7 +6129,7 @@
 "date": "2026-12-16"
 },
 "v:sadler": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:sanchez": {
 "video": {
@@ -6162,7 +6162,14 @@
 "date": "2026-12-16"
 },
 "v:schoolbus": {
-"tried": "2026-12-16"
+"video": {
+"id": "KOr66eWGBpk",
+"title": "How to Find the School Bus in GTA 6 (Junkyard Easter Egg)",
+"channel": "Once Upon a Find",
+"url": "https://www.youtube.com/watch?v=KOr66eWGBpk"
+},
+"how": "busca",
+"date": "2026-12-26"
 },
 "v:schutzen": {
 "video": {
@@ -6185,7 +6192,7 @@
 "date": "2026-12-16"
 },
 "v:seacucumber": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:seaenchantress": {
 "video": {
@@ -6218,7 +6225,7 @@
 "date": "2026-12-16"
 },
 "v:securicar": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:sedna": {
 "video": {
@@ -6231,7 +6238,14 @@
 "date": "2026-12-16"
 },
 "v:sentinelclassic": {
-"tried": "2026-12-16"
+"video": {
+"id": "uyjMic1ZoXQ",
+"title": "GTA 6 – BMW E30 Cabrio Location! (Übermacht Sentinel Classic",
+"channel": "MeyeR_",
+"url": "https://www.youtube.com/watch?v=uyjMic1ZoXQ"
+},
+"how": "busca",
+"date": "2026-12-26"
 },
 "v:shasa": {
 "video": {
@@ -6244,7 +6258,7 @@
 "date": "2026-12-16"
 },
 "v:shuttle": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:slamvan": {
 "video": {
@@ -6267,7 +6281,7 @@
 "date": "2026-12-16"
 },
 "v:sojourntaxi": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:speedo": {
 "video": {
@@ -6320,16 +6334,16 @@
 "date": "2026-12-16"
 },
 "v:stanierg2police": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:stanierg2taxi": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:staticplanes": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:stockadepolice": {
-"tried": "2026-12-16"
+"tried": "2026-12-26"
 },
 "v:stratum": {
 "tried": "2026-12-16"
@@ -7871,5 +7885,170 @@
 },
 "w:clubhammer": {
 "tried": "2026-12-25"
+},
+"a:blacktipsharks": {
+"tried": "2026-12-26"
+},
+"a:bullsharks": {
+"tried": "2026-12-26"
+},
+"a:nursesharks": {
+"tried": "2026-12-26"
+},
+"a:tigersharks": {
+"tried": "2026-12-26"
+},
+"w:combatknife": {
+"video": {
+"id": "Xz9RNrsrqQs",
+"title": "GTA 6 – How to Get the SOLDIER'S COMBAT KNIFE Early! (Unique Weapon Guide)",
+"channel": "Mic Fury",
+"url": "https://www.youtube.com/watch?v=Xz9RNrsrqQs"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"w:divingknife": {
+"video": {
+"id": "vhEb-BaV24U",
+"title": "GTA 6 How to Find Diving Knife Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=vhEb-BaV24U"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"w:edcknife": {
+"video": {
+"id": "C8gS3QJPgI4",
+"title": "GTA 6 How to Find EDC Knife Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=C8gS3QJPgI4"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"w:golfclub": {
+"video": {
+"id": "TcvWM4GF5CU",
+"title": "GTA 6: Golf Club drug dealers (Secret Location) Mount Hailes Club",
+"channel": "Voltioz",
+"url": "https://www.youtube.com/watch?v=TcvWM4GF5CU"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"w:mallet": {
+"tried": "2026-12-26"
+},
+"w:sledgehammer": {
+"video": {
+"id": "81ztH_9huSI",
+"title": "GTA 6 How to Find Sledgehammer Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=81ztH_9huSI"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"w:survivalknife": {
+"video": {
+"id": "ya1FwbFcmYA",
+"title": "GTA 6 How to Find Survival Knife Location Guide - Grand Theft Auto VI",
+"channel": "Horizon Gaming",
+"url": "https://www.youtube.com/watch?v=ya1FwbFcmYA"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:axanthictransgressor": {
+"video": {
+"id": "7PP7UM-tjNg",
+"title": "Where to Find the Mercury Cougar in GTA 6 (Wyman's Axanthic Transgressor)",
+"channel": "MetaForge",
+"url": "https://www.youtube.com/watch?v=7PP7UM-tjNg"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:blazinphoenix": {
+"video": {
+"id": "PXX4xiJCIYE",
+"title": "How to Get Cal's Imponte Blazin' Phoenix in GTA 6! (Car Location & Easy Steps)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=PXX4xiJCIYE"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:bornfreedeviant": {
+"video": {
+"id": "Zqv94rkD2bc",
+"title": "GTA 6 - Born Free Deviant - Standout Vehicle Location (Patriot 12/12)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=Zqv94rkD2bc"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:circlesofhellyouga": {
+"video": {
+"id": "dO9Q2BusGMU",
+"title": "How to Find SECRET Circles of Hell Youga Van Location in GTA 6! (RARE Vehicle)",
+"channel": "KingAlexHD",
+"url": "https://www.youtube.com/watch?v=dO9Q2BusGMU"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:endurancemambagt": {
+"video": {
+"id": "E2DG23EsyUE",
+"title": "Where to Find the Shelby Daytona in GTA 6 (Wyman's Endurance Mamba GT)",
+"channel": "MetaForge",
+"url": "https://www.youtube.com/watch?v=E2DG23EsyUE"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:narcoscavalcade": {
+"video": {
+"id": "rBIZy7pLh24",
+"title": "GTA 6 - Narcos Cavalcade - Standout Vehicle Location (Clout Chaser 7/8)",
+"channel": "Trophy Tom",
+"url": "https://www.youtube.com/watch?v=rBIZy7pLh24"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:revivalkitcar": {
+"video": {
+"id": "LmNurvWdFLU",
+"title": "GTA 6 WYMAN REYNOLDS REVIVAL KIT CAR LOCATION FULL GUIDE #gta6 #grandtheftauto6 ",
+"channel": "Christian Konopatzki",
+"url": "https://www.youtube.com/watch?v=LmNurvWdFLU"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:rightwingtruck": {
+"video": {
+"id": "36rl0gE8og8",
+"title": "GTA 6 – Right Wing’s Truck (Blue) | Right Wing: Americas Hero 27/36 Location | Card Location #GTA6",
+"channel": "Dan The Delight",
+"url": "https://www.youtube.com/watch?v=36rl0gE8og8"
+},
+"how": "busca",
+"date": "2026-12-26"
+},
+"v:silverbulletmallard": {
+"video": {
+"id": "P6_y2ft0pmE",
+"title": "GTA 6 – How to Get the Silver Bullet Mallard! (Unique Vehicle Guide)",
+"channel": "Mic Fury",
+"url": "https://www.youtube.com/watch?v=P6_y2ft0pmE"
+},
+"how": "busca",
+"date": "2026-12-26"
 }
 }

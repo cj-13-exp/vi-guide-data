@@ -4856,7 +4856,7 @@
 },
 "christmashouse": {
 "first": "2026-12-02",
-"last": "2026-12-23",
+"last": "2026-12-26",
 "subject": "Christmas House"
 },
 "janjakgaragekeyvaluables": {
@@ -5911,7 +5911,7 @@
 },
 "backrooms": {
 "first": "2026-12-04",
-"last": "2026-12-03",
+"last": "2026-12-25",
 "subject": "Backrooms"
 },
 "found": {
@@ -7461,8 +7461,8 @@
 },
 "applesaucebobcat": {
 "first": "2026-12-11",
-"last": "2026-12-10",
-"subject": "Applesauce Bobcat"
+"last": "2026-12-26",
+"subject": "APPLESAUCE BOBCAT"
 },
 "emeraldzombiebobber": {
 "first": "2026-12-11",
@@ -7656,7 +7656,7 @@
 },
 "nonlethalweapons": {
 "first": "2026-12-12",
-"last": "2026-12-09",
+"last": "2026-12-25",
 "subject": "Non-Lethal Weapons"
 },
 "coolest": {
@@ -7966,7 +7966,7 @@
 },
 "uniquerevolvervariants": {
 "first": "2026-12-15",
-"last": "2026-12-09",
+"last": "2026-12-20",
 "subject": "Unique Revolver Variants"
 },
 "uniquemachinegunvariants": {
@@ -8471,8 +8471,8 @@
 },
 "badluckiguesstrophy": {
 "first": "2026-12-16",
-"last": "2026-12-15",
-"subject": "Bad Luck, I Guess trophy"
+"last": "2026-12-26",
+"subject": "BAD LUCK, I GUESS Trophy"
 },
 "calfishingchallenges": {
 "first": "2026-12-16",
@@ -9466,7 +9466,7 @@
 },
 "marcmarquezmotogpbike": {
 "first": "2026-12-25",
-"last": "2026-12-25",
+"last": "2026-12-26",
 "subject": "Marc Marquez's MotoGP bike"
 },
 "thereandmoredetails": {
@@ -9568,5 +9568,115 @@
 "first": "2026-12-25",
 "last": "2026-12-24",
 "subject": "6 Annis Elegy Cars (Nissan Skyline Locations)"
+},
+"christmas": {
+"first": "2026-12-26",
+"last": "2026-12-25",
+"subject": "Christmas"
+},
+"giantzorbball": {
+"first": "2026-12-26",
+"last": "2026-12-23",
+"subject": "Giant Zorb Ball"
+},
+"addsfivechristmas": {
+"first": "2026-12-26",
+"last": "2026-12-25",
+"subject": "Adds Five Hidden Christmas"
+},
+"oneforjasonandlucia": {
+"first": "2026-12-26",
+"last": "2026-12-25",
+"subject": "Every One for Jason and Lucia"
+},
+"marcmarquezducati": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "Marc Marquez's Ducati"
+},
+"truthisouttheretrophyandachievement": {
+"first": "2026-12-26",
+"last": "2026-12-24",
+"subject": "Truth Is Out There trophy and achievement"
+},
+"franciscolmg": {
+"first": "2026-12-26",
+"last": "2026-12-20",
+"subject": "Francisco's LMG 6 -"
+},
+"hunterlaird350": {
+"first": "2026-12-26",
+"last": "2026-12-21",
+"subject": "Hunter's Laird 350 -"
+},
+"ultraluxe": {
+"first": "2026-12-26",
+"last": "2026-12-24",
+"subject": "Ultra-Luxe Vehicle"
+},
+"hairstylesmagazines": {
+"first": "2026-12-26",
+"last": "2026-12-19",
+"subject": "Hairstyles Magazines"
+},
+"125cocaineflamingos": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "125 Cocaine Flamingos"
+},
+"gentrifiercomet": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "GENTRIFIER COMET"
+},
+"snapmaticwhitefox": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "SNAPMATIC WHITE FOX"
+},
+"goldgolfcart": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "GOLD GOLF CART"
+},
+"scarletsun": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "SCARLET SUN"
+},
+"grx556": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "GRX 556"
+},
+"libertycityship": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "LIBERTY CITY SHIP"
+},
+"voiceintallgrass": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "VOICE IN THE TALL GRASS"
+},
+"barbiedreamhouse": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "BARBIE DREAM HOUSE"
+},
+"68bikinitopsbottomsforlucia": {
+"first": "2026-12-26",
+"last": "2026-12-25",
+"subject": "68 BIKINI TOPS & BOTTOMS for Lucia +"
+},
+"40gangoperation": {
+"first": "2026-12-26",
+"last": "2026-12-26",
+"subject": "40 Gang Operation"
+},
+"chronicvatrasmgweaponeasysteps": {
+"first": "2026-12-26",
+"last": "2026-12-25",
+"subject": "Chronic Vatra SMG (Secret Weapon Location - EASY STEPS)"
 }
 }

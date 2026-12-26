@@ -1,77 +1,217 @@
 {
- "ts": "2026-12-25",
+ "ts": "2026-12-26",
  "items": [
   {
-   "kind": "weapons",
-   "key": "w:Battle Rifle",
-   "title": "Battle Rifle",
-   "name": "Battle Rifle",
+   "kind": "orgs",
+   "key": "o:Capri Police Department",
+   "title": "Capri Police Department",
+   "name": "Capri Police Department",
    "has": 0,
    "cands": [
     {
-     "file": "FRA-GTAVI-Optic-StiffTipRanger.png",
-     "url": "https://gta.wiki/images/FRA-GTAVI-Optic-StiffTipRanger.png?b78ce",
-     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Optic-StiffTipRanger.png/320px-FRA-GTAVI-Optic-StiffTipRanger.png?b78ce",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Optic-StiffTipRanger.png",
-     "score": 96.0
+     "file": "CapriPoliceDepartment-GTAVI-BullyingPoorWoman.png",
+     "url": "https://gta.wiki/images/CapriPoliceDepartment-GTAVI-BullyingPoorWoman.png?e51f1",
+     "thumb": "https://gta.wiki/images/thumb/CapriPoliceDepartment-GTAVI-BullyingPoorWoman.png/320px-CapriPoliceDepartment-GTAVI-BullyingPoorWoman.png?e51f1",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:CapriPoliceDepartment-GTAVI-BullyingPoorWoman.png",
+     "score": 100.0
     },
     {
-     "file": "FRA-GTAVI-Optic-StiffTipRedDot-Fitted.png",
-     "url": "https://gta.wiki/images/FRA-GTAVI-Optic-StiffTipRedDot-Fitted.png?b78ce",
-     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Optic-StiffTipRedDot-Fitted.png/320px-FRA-GTAVI-Optic-StiffTipRedDot-Fitted.png?b78ce",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Optic-StiffTipRedDot-Fitted.png",
-     "score": 96.0
+     "file": "CapriPoliceDepartment-GTAVI-FemaleBicycleCop.jpg",
+     "url": "https://gta.wiki/images/CapriPoliceDepartment-GTAVI-FemaleBicycleCop.jpg?8d293",
+     "thumb": "https://gta.wiki/images/thumb/CapriPoliceDepartment-GTAVI-FemaleBicycleCop.jpg/320px-CapriPoliceDepartment-GTAVI-FemaleBicycleCop.jpg?8d293",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:CapriPoliceDepartment-GTAVI-FemaleBicycleCop.jpg",
+     "score": 100.0
     },
     {
-     "file": "FRA-GTAVI-Optic-StiffTipRedDot.png",
-     "url": "https://gta.wiki/images/FRA-GTAVI-Optic-StiffTipRedDot.png?b78ce",
-     "thumb": "https://gta.wiki/images/thumb/FRA-GTAVI-Optic-StiffTipRedDot.png/320px-FRA-GTAVI-Optic-StiffTipRedDot.png?b78ce",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:FRA-GTAVI-Optic-StiffTipRedDot.png",
-     "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "radios",
-   "key": "r:V-Rock (HD Universe)",
-   "title": "V-Rock (HD Universe)",
-   "name": "V-Rock (HD Universe)",
-   "has": 0,
-   "cands": [
-    {
-     "file": "VRock-GTAVI-Advertisement.png",
-     "url": "https://gta.wiki/images/VRock-GTAVI-Advertisement.png?e6b4c",
-     "thumb": "https://gta.wiki/images/thumb/VRock-GTAVI-Advertisement.png/320px-VRock-GTAVI-Advertisement.png?e6b4c",
-     "w": 2048,
-     "h": 1024,
-     "page": "https://gta.wiki/wiki/File:VRock-GTAVI-Advertisement.png",
+     "file": "CapriPoliceDepartment-GTAVI-GauntletHellfire-Officers.jpg",
+     "url": "https://gta.wiki/images/CapriPoliceDepartment-GTAVI-GauntletHellfire-Officers.jpg?b1c59",
+     "thumb": "https://gta.wiki/images/thumb/CapriPoliceDepartment-GTAVI-GauntletHellfire-Officers.jpg/320px-CapriPoliceDepartment-GTAVI-GauntletHellfire-Officers.jpg?b1c59",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:CapriPoliceDepartment-GTAVI-GauntletHellfire-Officers.jpg",
      "score": 100.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "missions",
-   "key": "ms:catch-a-bigger-fish",
-   "title": "Catch a Bigger Fish",
-   "name": "Catch a Bigger Fish",
+   "kind": "weapons",
+   "key": "w:Combat Shotgun",
+   "title": "Combat Shotgun",
+   "name": "Combat Shotgun",
    "has": 0,
    "cands": [
     {
-     "file": "OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg",
-     "url": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg?96201",
-     "thumb": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg/320px-OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg?96201",
+     "file": "WeaponVariant-GTAVI-HellspawnComshot12.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-HellspawnComshot12.jpg?af92b",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-HellspawnComshot12.jpg/320px-WeaponVariant-GTAVI-HellspawnComshot12.jpg?af92b",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS6.jpg",
-     "score": 110.0
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-HellspawnComshot12.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Crowbar",
+   "title": "Crowbar",
+   "name": "Crowbar",
+   "has": 0,
+   "cands": [
+    {
+     "file": "Crowbar-GTAVI.png",
+     "url": "https://gta.wiki/images/Crowbar-GTAVI.png?ad50d",
+     "thumb": "https://gta.wiki/images/thumb/Crowbar-GTAVI.png/320px-Crowbar-GTAVI.png?ad50d",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:Crowbar-GTAVI.png",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Diving Knife",
+   "title": "Diving Knife",
+   "name": "Diving Knife",
+   "has": 0,
+   "cands": [
+    {
+     "file": "WeaponVariant-GTAVI-ExplorersKnife.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-ExplorersKnife.jpg?563ca",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-ExplorersKnife.jpg/320px-WeaponVariant-GTAVI-ExplorersKnife.jpg?563ca",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-ExplorersKnife.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "WeaponVariant-GTAVI-SharkKnife.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-SharkKnife.jpg?2c9ab",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-SharkKnife.jpg/320px-WeaponVariant-GTAVI-SharkKnife.jpg?2c9ab",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-SharkKnife.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "orgs",
+   "key": "o:Hamlet Police Department",
+   "title": "Hamlet Police Department",
+   "name": "Hamlet Police Department",
+   "has": 0,
+   "cands": [
+    {
+     "file": "HamletPoliceDepartment-GTAVI-RacialProfiling-2.jpg",
+     "url": "https://gta.wiki/images/HamletPoliceDepartment-GTAVI-RacialProfiling-2.jpg?5b75d",
+     "thumb": "https://gta.wiki/images/thumb/HamletPoliceDepartment-GTAVI-RacialProfiling-2.jpg/320px-HamletPoliceDepartment-GTAVI-RacialProfiling-2.jpg?5b75d",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:HamletPoliceDepartment-GTAVI-RacialProfiling-2.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "HamletPoliceDepartment-GTAVI-RacialProfiling.jpg",
+     "url": "https://gta.wiki/images/HamletPoliceDepartment-GTAVI-RacialProfiling.jpg?5b75d",
+     "thumb": "https://gta.wiki/images/thumb/HamletPoliceDepartment-GTAVI-RacialProfiling.jpg/320px-HamletPoliceDepartment-GTAVI-RacialProfiling.jpg?5b75d",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:HamletPoliceDepartment-GTAVI-RacialProfiling.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "HamletPoliceDepartment-GTAVI-TrafficStop.jpg",
+     "url": "https://gta.wiki/images/HamletPoliceDepartment-GTAVI-TrafficStop.jpg?b0b5a",
+     "thumb": "https://gta.wiki/images/thumb/HamletPoliceDepartment-GTAVI-TrafficStop.jpg/320px-HamletPoliceDepartment-GTAVI-TrafficStop.jpg?b0b5a",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:HamletPoliceDepartment-GTAVI-TrafficStop.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "orgs",
+   "key": "o:Kelly County Sheriff's Office",
+   "title": "Kelly County Sheriff's Office",
+   "name": "Kelly County Sheriff's Office",
+   "has": 0,
+   "cands": [
+    {
+     "file": "KellyCountySheriffsOffice-GTAVI-Deputies.png",
+     "url": "https://gta.wiki/images/KellyCountySheriffsOffice-GTAVI-Deputies.png?ddbc3",
+     "thumb": "https://gta.wiki/images/thumb/KellyCountySheriffsOffice-GTAVI-Deputies.png/320px-KellyCountySheriffsOffice-GTAVI-Deputies.png?ddbc3",
+     "w": 2402,
+     "h": 1347,
+     "page": "https://gta.wiki/wiki/File:KellyCountySheriffsOffice-GTAVI-Deputies.png",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Heavy Pistol",
+   "title": "Heavy Pistol",
+   "name": "Heavy Pistol",
+   "has": 0,
+   "cands": [
+    {
+     "file": "WeaponVariant-GTAVI-Deadringer1922.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-Deadringer1922.jpg?10207",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-Deadringer1922.jpg/320px-WeaponVariant-GTAVI-Deadringer1922.jpg?10207",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-Deadringer1922.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "WeaponVariant-GTAVI-Marthas1922.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-Marthas1922.jpg?34566",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-Marthas1922.jpg/320px-WeaponVariant-GTAVI-Marthas1922.jpg?34566",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-Marthas1922.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "WeaponVariant-GTAVI-MoneyBag1922.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-MoneyBag1922.jpg?3f44a",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-MoneyBag1922.jpg/320px-WeaponVariant-GTAVI-MoneyBag1922.jpg?3f44a",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-MoneyBag1922.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "orgs",
+   "key": "o:Mariana County Sheriff's Office",
+   "title": "Mariana County Sheriff's Office",
+   "name": "Mariana County Sheriff's Office",
+   "has": 0,
+   "cands": [
+    {
+     "file": "MarianaCountySheriffsOffice-GTAVI-CrimeScene.jpg",
+     "url": "https://gta.wiki/images/MarianaCountySheriffsOffice-GTAVI-CrimeScene.jpg?a78bc",
+     "thumb": "https://gta.wiki/images/thumb/MarianaCountySheriffsOffice-GTAVI-CrimeScene.jpg/320px-MarianaCountySheriffsOffice-GTAVI-CrimeScene.jpg?a78bc",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:MarianaCountySheriffsOffice-GTAVI-CrimeScene.jpg",
+     "score": 100.0
     }
    ],
    "asked": false
@@ -84,13 +224,69 @@
    "has": 0,
    "cands": [
     {
-     "file": "Ridgway-GTAVI-FrontQuarter.png",
-     "url": "https://gta.wiki/images/Ridgway-GTAVI-FrontQuarter.png?d4fbb",
-     "thumb": "https://gta.wiki/images/thumb/Ridgway-GTAVI-FrontQuarter.png/320px-Ridgway-GTAVI-FrontQuarter.png?d4fbb",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Ridgway-GTAVI-FrontQuarter.png",
-     "score": 138.0
+     "file": "MileZeroAirStation-GTAVI-SecurityPersonnel.png",
+     "url": "https://gta.wiki/images/MileZeroAirStation-GTAVI-SecurityPersonnel.png?f4ed7",
+     "thumb": "https://gta.wiki/images/thumb/MileZeroAirStation-GTAVI-SecurityPersonnel.png/320px-MileZeroAirStation-GTAVI-SecurityPersonnel.png?f4ed7",
+     "w": 2721,
+     "h": 1859,
+     "page": "https://gta.wiki/wiki/File:MileZeroAirStation-GTAVI-SecurityPersonnel.png",
+     "score": 100.0
+    },
+    {
+     "file": "USArmy-GTAVI-Recruitment-2.jpg",
+     "url": "https://gta.wiki/images/USArmy-GTAVI-Recruitment-2.jpg?f4d20",
+     "thumb": "https://gta.wiki/images/thumb/USArmy-GTAVI-Recruitment-2.jpg/320px-USArmy-GTAVI-Recruitment-2.jpg?f4d20",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:USArmy-GTAVI-Recruitment-2.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "USArmy-GTAVI-Recruitment.jpg",
+     "url": "https://gta.wiki/images/USArmy-GTAVI-Recruitment.jpg?f4d20",
+     "thumb": "https://gta.wiki/images/thumb/USArmy-GTAVI-Recruitment.jpg/320px-USArmy-GTAVI-Recruitment.jpg?f4d20",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:USArmy-GTAVI-Recruitment.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Machine Pistol",
+   "title": "Machine Pistol",
+   "name": "Machine Pistol",
+   "has": 0,
+   "cands": [
+    {
+     "file": "WeaponVariant-GTAVI-ConspiracistType9.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-ConspiracistType9.jpg?aa71f",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-ConspiracistType9.jpg/320px-WeaponVariant-GTAVI-ConspiracistType9.jpg?aa71f",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-ConspiracistType9.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "orgs",
+   "key": "o:Serious Crime Task Force",
+   "title": "Serious Crime Task Force",
+   "name": "Serious Crime Task Force",
+   "has": 0,
+   "cands": [
+    {
+     "file": "GTAVITrailer2-GTAVI-SS48.jpg",
+     "url": "https://gta.wiki/images/GTAVITrailer2-GTAVI-SS48.jpg?d4654",
+     "thumb": "https://gta.wiki/images/thumb/GTAVITrailer2-GTAVI-SS48.jpg/320px-GTAVITrailer2-GTAVI-SS48.jpg?d4654",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:GTAVITrailer2-GTAVI-SS48.jpg",
+     "score": 106.0
     }
    ],
    "asked": false
@@ -103,41 +299,87 @@
    "has": 0,
    "cands": [
     {
-     "file": "NOOSE-STF-GTAVI-Garda-OperationSavageGlory.png",
-     "url": "https://gta.wiki/images/NOOSE-STF-GTAVI-Garda-OperationSavageGlory.png?8f2b7",
-     "thumb": "https://gta.wiki/images/thumb/NOOSE-STF-GTAVI-Garda-OperationSavageGlory.png/320px-NOOSE-STF-GTAVI-Garda-OperationSavageGlory.png?8f2b7",
+     "file": "NOOSE-STF-GTAVI-PlainClothed-2.png",
+     "url": "https://gta.wiki/images/NOOSE-STF-GTAVI-PlainClothed-2.png?44e16",
+     "thumb": "https://gta.wiki/images/thumb/NOOSE-STF-GTAVI-PlainClothed-2.png/320px-NOOSE-STF-GTAVI-PlainClothed-2.png?44e16",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:NOOSE-STF-GTAVI-Garda-OperationSavageGlory.png",
+     "page": "https://gta.wiki/wiki/File:NOOSE-STF-GTAVI-PlainClothed-2.png",
      "score": 100.0
     },
     {
-     "file": "APC-Turret-GTAVI-NOOSE-STF-1.jpeg",
-     "url": "https://gta.wiki/images/APC-Turret-GTAVI-NOOSE-STF-1.jpeg?3ca34",
-     "thumb": "https://gta.wiki/images/thumb/APC-Turret-GTAVI-NOOSE-STF-1.jpeg/320px-APC-Turret-GTAVI-NOOSE-STF-1.jpeg?3ca34",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:APC-Turret-GTAVI-NOOSE-STF-1.jpeg",
-     "score": 96.0
+     "file": "NOOSE-STF-GTAVI-PlainClothed.jpg",
+     "url": "https://gta.wiki/images/NOOSE-STF-GTAVI-PlainClothed.jpg?f17e1",
+     "thumb": "https://gta.wiki/images/thumb/NOOSE-STF-GTAVI-PlainClothed.jpg/320px-NOOSE-STF-GTAVI-PlainClothed.jpg?f17e1",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:NOOSE-STF-GTAVI-PlainClothed.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "PoliceBison1800-GTAVI-STF.png",
+     "url": "https://gta.wiki/images/PoliceBison1800-GTAVI-STF.png?93423",
+     "thumb": "https://gta.wiki/images/thumb/PoliceBison1800-GTAVI-STF.png/320px-PoliceBison1800-GTAVI-STF.png?93423",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:PoliceBison1800-GTAVI-STF.png",
+     "score": 100.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "characters",
-   "key": "c:Clive the Chimp",
-   "title": "Clive the Chimp",
-   "name": "Clive the Chimp",
+   "kind": "orgs",
+   "key": "o:Vice City Police Department",
+   "title": "Vice City Police Department",
+   "name": "Vice City Police Department",
    "has": 0,
    "cands": [
     {
-     "file": "CliveTheChimp-GTAVI-Portrait.png",
-     "url": "https://gta.wiki/images/CliveTheChimp-GTAVI-Portrait.png?d64ae",
-     "thumb": "https://gta.wiki/images/thumb/CliveTheChimp-GTAVI-Portrait.png/320px-CliveTheChimp-GTAVI-Portrait.png?d64ae",
-     "w": 1046,
-     "h": 1046,
-     "page": "https://gta.wiki/wiki/File:CliveTheChimp-GTAVI-Portrait.png",
-     "score": 82.3
+     "file": "ViceCityPoliceDepartment-GTAVI-MotorUnit.jpg",
+     "url": "https://gta.wiki/images/ViceCityPoliceDepartment-GTAVI-MotorUnit.jpg?bbf53",
+     "thumb": "https://gta.wiki/images/thumb/ViceCityPoliceDepartment-GTAVI-MotorUnit.jpg/320px-ViceCityPoliceDepartment-GTAVI-MotorUnit.jpg?bbf53",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:ViceCityPoliceDepartment-GTAVI-MotorUnit.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "ViceCityPoliceDepartment-GTAVI-RacialProfiling.jpg",
+     "url": "https://gta.wiki/images/ViceCityPoliceDepartment-GTAVI-RacialProfiling.jpg?b0b5a",
+     "thumb": "https://gta.wiki/images/thumb/ViceCityPoliceDepartment-GTAVI-RacialProfiling.jpg/320px-ViceCityPoliceDepartment-GTAVI-RacialProfiling.jpg?b0b5a",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:ViceCityPoliceDepartment-GTAVI-RacialProfiling.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "ViceCityPoliceDepartment-GTAVI-TattooedOfficer.jpg",
+     "url": "https://gta.wiki/images/ViceCityPoliceDepartment-GTAVI-TattooedOfficer.jpg?aa136",
+     "thumb": "https://gta.wiki/images/thumb/ViceCityPoliceDepartment-GTAVI-TattooedOfficer.jpg/320px-ViceCityPoliceDepartment-GTAVI-TattooedOfficer.jpg?aa136",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:ViceCityPoliceDepartment-GTAVI-TattooedOfficer.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "orgs",
+   "key": "o:Watson Bay Police Department",
+   "title": "Watson Bay Police Department",
+   "name": "Watson Bay Police Department",
+   "has": 0,
+   "cands": [
+    {
+     "file": "WatsonBayPoliceDepartment-GTAVI-SWAT.jpg",
+     "url": "https://gta.wiki/images/WatsonBayPoliceDepartment-GTAVI-SWAT.jpg?0f214",
+     "thumb": "https://gta.wiki/images/thumb/WatsonBayPoliceDepartment-GTAVI-SWAT.jpg/320px-WatsonBayPoliceDepartment-GTAVI-SWAT.jpg?0f214",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WatsonBayPoliceDepartment-GTAVI-SWAT.jpg",
+     "score": 100.0
     }
    ],
    "asked": false
@@ -150,49 +392,67 @@
    "has": 0,
    "cands": [
     {
-     "file": "Hell-GTAVI-Demon.png",
-     "url": "https://gta.wiki/images/Hell-GTAVI-Demon.png?e04cc",
-     "thumb": "https://gta.wiki/images/thumb/Hell-GTAVI-Demon.png/320px-Hell-GTAVI-Demon.png?e04cc",
-     "w": 2055,
-     "h": 2055,
-     "page": "https://gta.wiki/wiki/File:Hell-GTAVI-Demon.png",
-     "score": 100.0
+     "file": "Hell-GTAVI-Goat.png",
+     "url": "https://gta.wiki/images/Hell-GTAVI-Goat.png?1b627",
+     "thumb": "https://gta.wiki/images/thumb/Hell-GTAVI-Goat.png/320px-Hell-GTAVI-Goat.png?1b627",
+     "w": 1632,
+     "h": 1632,
+     "page": "https://gta.wiki/wiki/File:Hell-GTAVI-Goat.png",
+     "score": 81.6
     },
     {
-     "file": "Hell-GTAVI-ThePretenderThrone.png",
-     "url": "https://gta.wiki/images/Hell-GTAVI-ThePretenderThrone.png?08966",
-     "thumb": "https://gta.wiki/images/thumb/Hell-GTAVI-ThePretenderThrone.png/320px-Hell-GTAVI-ThePretenderThrone.png?08966",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Hell-GTAVI-ThePretenderThrone.png",
-     "score": 100.0
+     "file": "Hell-GTAVI-DemonFemale.png",
+     "url": "https://gta.wiki/images/Hell-GTAVI-DemonFemale.png?f2dff",
+     "thumb": "https://gta.wiki/images/thumb/Hell-GTAVI-DemonFemale.png/320px-Hell-GTAVI-DemonFemale.png?f2dff",
+     "w": 1601,
+     "h": 1601,
+     "page": "https://gta.wiki/wiki/File:Hell-GTAVI-DemonFemale.png",
+     "score": 80.0
     },
     {
-     "file": "ThePretender-GTAVI-Death.png",
-     "url": "https://gta.wiki/images/ThePretender-GTAVI-Death.png?7f628",
-     "thumb": "https://gta.wiki/images/thumb/ThePretender-GTAVI-Death.png/320px-ThePretender-GTAVI-Death.png?7f628",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:ThePretender-GTAVI-Death.png",
-     "score": 100.0
+     "file": "Hell-GTAVI-DemonExploder.png",
+     "url": "https://gta.wiki/images/Hell-GTAVI-DemonExploder.png?e04cc",
+     "thumb": "https://gta.wiki/images/thumb/Hell-GTAVI-DemonExploder.png/320px-Hell-GTAVI-DemonExploder.png?e04cc",
+     "w": 1160,
+     "h": 1160,
+     "page": "https://gta.wiki/wiki/File:Hell-GTAVI-DemonExploder.png",
+     "score": 58.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "missions",
-   "key": "ms:the-final-flush",
-   "title": "The Final Flush",
-   "name": "The Final Flush",
-   "has": 0,
+   "kind": "weapons",
+   "key": "w:Advanced Sniper",
+   "title": "Advanced Sniper",
+   "name": "Advanced Sniper",
+   "has": 1,
    "cands": [
     {
-     "file": "ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerInterior.png",
-     "url": "https://gta.wiki/images/ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerInterior.png?2572d",
-     "thumb": "https://gta.wiki/images/thumb/ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerInterior.png/320px-ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerInterior.png?2572d",
+     "file": "WeaponVariant-GTAVI-GunNutSMS01-Ambrosia.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-GunNutSMS01-Ambrosia.jpg?61725",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-GunNutSMS01-Ambrosia.jpg/320px-WeaponVariant-GTAVI-GunNutSMS01-Ambrosia.jpg?61725",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:ViceDaleCountyWaterAnalysisAndTesting-GTAVI-BunkerInterior.png",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-GunNutSMS01-Ambrosia.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "WeaponVariant-GTAVI-GunNutSMS01-GambitBay.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-GunNutSMS01-GambitBay.jpg?bc631",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-GunNutSMS01-GambitBay.jpg/320px-WeaponVariant-GTAVI-GunNutSMS01-GambitBay.jpg?bc631",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-GunNutSMS01-GambitBay.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "WeaponVariant-GTAVI-GunNutSMS01-KeyLento.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-GunNutSMS01-KeyLento.jpg?08bd4",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-GunNutSMS01-KeyLento.jpg/320px-WeaponVariant-GTAVI-GunNutSMS01-KeyLento.jpg?08bd4",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-GunNutSMS01-KeyLento.jpg",
      "score": 100.0
     }
    ],
@@ -206,22 +466,32 @@
    "has": 1,
    "cands": [
     {
-     "file": "KZ59-GTAVI-PistolGrip-Modern-Fitted.png",
-     "url": "https://gta.wiki/images/KZ59-GTAVI-PistolGrip-Modern-Fitted.png?4a664",
-     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-PistolGrip-Modern-Fitted.png/320px-KZ59-GTAVI-PistolGrip-Modern-Fitted.png?4a664",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-PistolGrip-Modern-Fitted.png",
-     "score": 96.0
-    },
+     "file": "WeaponVariant-GTAVI-DrugMuleKZ59.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-DrugMuleKZ59.jpg?20133",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-DrugMuleKZ59.jpg/320px-WeaponVariant-GTAVI-DrugMuleKZ59.jpg?20133",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-DrugMuleKZ59.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Baseball Bat",
+   "title": "Baseball Bat",
+   "name": "Baseball Bat",
+   "has": 1,
+   "cands": [
     {
-     "file": "KZ59-GTAVI-Trigger-Competition-Fitted.png",
-     "url": "https://gta.wiki/images/KZ59-GTAVI-Trigger-Competition-Fitted.png?f0bc6",
-     "thumb": "https://gta.wiki/images/thumb/KZ59-GTAVI-Trigger-Competition-Fitted.png/320px-KZ59-GTAVI-Trigger-Competition-Fitted.png?f0bc6",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:KZ59-GTAVI-Trigger-Competition-Fitted.png",
-     "score": 96.0
+     "file": "WeaponVariant-GTAVI-BuntosaurusBat.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-BuntosaurusBat.jpg?a4dda",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-BuntosaurusBat.jpg/320px-WeaponVariant-GTAVI-BuntosaurusBat.jpg?a4dda",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-BuntosaurusBat.jpg",
+     "score": 100.0
     }
    ],
    "asked": false
@@ -234,12 +504,12 @@
    "has": 1,
    "cands": [
     {
-     "file": "BushcraftKnife-GTAVI.png",
-     "url": "https://gta.wiki/images/BushcraftKnife-GTAVI.png?38942",
-     "thumb": "https://gta.wiki/images/thumb/BushcraftKnife-GTAVI.png/320px-BushcraftKnife-GTAVI.png?38942",
+     "file": "WeaponVariant-GTAVI-TallalokoKnife.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-TallalokoKnife.jpg?e0872",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-TallalokoKnife.jpg/320px-WeaponVariant-GTAVI-TallalokoKnife.jpg?e0872",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:BushcraftKnife-GTAVI.png",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-TallalokoKnife.jpg",
      "score": 100.0
     }
    ],
@@ -253,30 +523,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "556-GTAVI-Optic-ConvertMicro-Fitted.png",
-     "url": "https://gta.wiki/images/556-GTAVI-Optic-ConvertMicro-Fitted.png?9a13f",
-     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-Optic-ConvertMicro-Fitted.png/320px-556-GTAVI-Optic-ConvertMicro-Fitted.png?9a13f",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:556-GTAVI-Optic-ConvertMicro-Fitted.png",
-     "score": 96.0
+     "file": "WeaponVariant-GTAVI-CockroachXtreme556.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-CockroachXtreme556.jpg?9b057",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-CockroachXtreme556.jpg/320px-WeaponVariant-GTAVI-CockroachXtreme556.jpg?9b057",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-CockroachXtreme556.jpg",
+     "score": 100.0
     },
     {
-     "file": "556-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png",
-     "url": "https://gta.wiki/images/556-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png?e800b",
-     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png/320px-556-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png?e800b",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:556-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png",
-     "score": 96.0
+     "file": "WeaponVariant-GTAVI-ColdWar556.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-ColdWar556.jpg?10a55",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-ColdWar556.jpg/320px-WeaponVariant-GTAVI-ColdWar556.jpg?10a55",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-ColdWar556.jpg",
+     "score": 100.0
     },
     {
-     "file": "556-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
-     "url": "https://gta.wiki/images/556-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?e800b",
-     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png/320px-556-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?e800b",
+     "file": "556-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "url": "https://gta.wiki/images/556-GTAVI-Optic-FlexorMicro-Fitted.png?e800b",
+     "thumb": "https://gta.wiki/images/thumb/556-GTAVI-Optic-FlexorMicro-Fitted.png/320px-556-GTAVI-Optic-FlexorMicro-Fitted.png?e800b",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:556-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:556-GTAVI-Optic-FlexorMicro-Fitted.png",
      "score": 96.0
     }
    ],
@@ -284,27 +554,131 @@
   },
   {
    "kind": "weapons",
-   "key": "w:Golf Club",
-   "title": "Golf Club",
-   "name": "Golf Club",
+   "key": "w:Combat Sniper",
+   "title": "Combat Sniper",
+   "name": "Combat Sniper",
    "has": 1,
    "cands": [
     {
-     "file": "GolfClub-GTAVI-Putter.png",
-     "url": "https://gta.wiki/images/GolfClub-GTAVI-Putter.png?2062a",
-     "thumb": "https://gta.wiki/images/thumb/GolfClub-GTAVI-Putter.png/320px-GolfClub-GTAVI-Putter.png?2062a",
+     "file": "WeaponVariant-GTAVI-InternalAffairsFFSR.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-InternalAffairsFFSR.jpg?8b100",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-InternalAffairsFFSR.jpg/320px-WeaponVariant-GTAVI-InternalAffairsFFSR.jpg?8b100",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GolfClub-GTAVI-Putter.png",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-InternalAffairsFFSR.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:DRX",
+   "title": "DRX",
+   "name": "DRX",
+   "has": 1,
+   "cands": [
+    {
+     "file": "WeaponVariant-GTAVI-ThePatriarchDRX.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-ThePatriarchDRX.jpg?88ad7",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-ThePatriarchDRX.jpg/320px-WeaponVariant-GTAVI-ThePatriarchDRX.jpg?88ad7",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-ThePatriarchDRX.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:DW9",
+   "title": "DW9",
+   "name": "DW9",
+   "has": 1,
+   "cands": [
+    {
+     "file": "WeaponVariant-GTAVI-FurryDW9-LeafLinks.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-FurryDW9-LeafLinks.jpg?dea48",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-FurryDW9-LeafLinks.jpg/320px-WeaponVariant-GTAVI-FurryDW9-LeafLinks.jpg?dea48",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-FurryDW9-LeafLinks.jpg",
      "score": 100.0
     },
     {
-     "file": "GolfClub-GTAVI-Wedge.png",
-     "url": "https://gta.wiki/images/GolfClub-GTAVI-Wedge.png?2062a",
-     "thumb": "https://gta.wiki/images/thumb/GolfClub-GTAVI-Wedge.png/320px-GolfClub-GTAVI-Wedge.png?2062a",
+     "file": "WeaponVariant-GTAVI-FurryDW9-PeacockBay.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-FurryDW9-PeacockBay.jpg?d40ff",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-FurryDW9-PeacockBay.jpg/320px-WeaponVariant-GTAVI-FurryDW9-PeacockBay.jpg?d40ff",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GolfClub-GTAVI-Wedge.png",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-FurryDW9-PeacockBay.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "WeaponVariant-GTAVI-FurryDW9-StarfishIsland.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-FurryDW9-StarfishIsland.jpg?80e28",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-FurryDW9-StarfishIsland.jpg/320px-WeaponVariant-GTAVI-FurryDW9-StarfishIsland.jpg?80e28",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-FurryDW9-StarfishIsland.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Flashbangs",
+   "title": "Flashbangs",
+   "name": "Flashbangs",
+   "has": 1,
+   "cands": [
+    {
+     "file": "FlashGrenade-GTAVI.png",
+     "url": "https://gta.wiki/images/FlashGrenade-GTAVI.png?ad50d",
+     "thumb": "https://gta.wiki/images/thumb/FlashGrenade-GTAVI.png/320px-FlashGrenade-GTAVI.png?ad50d",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:FlashGrenade-GTAVI.png",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Gorse 425",
+   "title": "Gorse 425",
+   "name": "Gorse 425",
+   "has": 1,
+   "cands": [
+    {
+     "file": "WeaponVariant-GTAVI-SmugglerGorse425.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-SmugglerGorse425.jpg?85ce0",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-SmugglerGorse425.jpg/320px-WeaponVariant-GTAVI-SmugglerGorse425.jpg?85ce0",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-SmugglerGorse425.jpg",
+     "score": 100.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Grenades",
+   "title": "Grenades",
+   "name": "Grenades",
+   "has": 1,
+   "cands": [
+    {
+     "file": "FragGrenade-GTAVI.png",
+     "url": "https://gta.wiki/images/FragGrenade-GTAVI.png?7d3b6",
+     "thumb": "https://gta.wiki/images/thumb/FragGrenade-GTAVI.png/320px-FragGrenade-GTAVI.png?7d3b6",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:FragGrenade-GTAVI.png",
      "score": 100.0
     }
    ],
@@ -318,172 +692,49 @@
    "has": 1,
    "cands": [
     {
-     "file": "Heathen-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png",
-     "url": "https://gta.wiki/images/Heathen-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png?93ebf",
-     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png/320px-Heathen-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png?93ebf",
+     "file": "Heathen-GTAVI-Optic-FlexorRedDot-Fitted.png",
+     "url": "https://gta.wiki/images/Heathen-GTAVI-Optic-FlexorRedDot-Fitted.png?e4fee",
+     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Optic-FlexorRedDot-Fitted.png/320px-Heathen-GTAVI-Optic-FlexorRedDot-Fitted.png?e4fee",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Optic-FlexorRedDot-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Heathen-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
-     "url": "https://gta.wiki/images/Heathen-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?c3d93",
-     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png/320px-Heathen-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?c3d93",
+     "file": "Heathen-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "url": "https://gta.wiki/images/Heathen-GTAVI-Optic-StiffTipMicro-Fitted.png?d46ed",
+     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-Heathen-GTAVI-Optic-StiffTipMicro-Fitted.png?d46ed",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Optic-StiffTipMicro-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Heathen-GTAVI-Optic-FlexorMicro-Fitted.png",
-     "url": "https://gta.wiki/images/Heathen-GTAVI-Optic-FlexorMicro-Fitted.png?93ebf",
-     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Optic-FlexorMicro-Fitted.png/320px-Heathen-GTAVI-Optic-FlexorMicro-Fitted.png?93ebf",
+     "file": "Heathen-GTAVI-Optic-StiffTipRanger-Fitted.png",
+     "url": "https://gta.wiki/images/Heathen-GTAVI-Optic-StiffTipRanger-Fitted.png?93ebf",
+     "thumb": "https://gta.wiki/images/thumb/Heathen-GTAVI-Optic-StiffTipRanger-Fitted.png/320px-Heathen-GTAVI-Optic-StiffTipRanger-Fitted.png?93ebf",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Heathen-GTAVI-Optic-StiffTipRanger-Fitted.png",
      "score": 96.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "animals",
-   "key": "a:Common Loon",
-   "title": "Common Loon",
-   "name": "Common Loon",
+   "kind": "weapons",
+   "key": "w:Heavy Revolver",
+   "title": "Heavy Revolver",
+   "name": "Heavy Revolver",
    "has": 1,
    "cands": [
     {
-     "file": "CommonLoon-GTAVI.jpg",
-     "url": "https://gta.wiki/images/CommonLoon-GTAVI.jpg?0752d",
-     "thumb": "https://gta.wiki/images/thumb/CommonLoon-GTAVI.jpg/320px-CommonLoon-GTAVI.jpg?0752d",
+     "file": "WeaponVariant-GTAVI-SwampBaitAkulus.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-SwampBaitAkulus.jpg?32bb7",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-SwampBaitAkulus.jpg/320px-WeaponVariant-GTAVI-SwampBaitAkulus.jpg?32bb7",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:CommonLoon-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Cows",
-   "title": "Cows",
-   "name": "Cows",
-   "has": 1,
-   "cands": [
-    {
-     "file": "Cow-GTAVI.jpg",
-     "url": "https://gta.wiki/images/Cow-GTAVI.jpg?e4a1c",
-     "thumb": "https://gta.wiki/images/thumb/Cow-GTAVI.jpg/320px-Cow-GTAVI.jpg?e4a1c",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Cow-GTAVI.jpg",
-     "score": 100.0
-    },
-    {
-     "file": "HolsteinBull-GTAVI.jpg",
-     "url": "https://gta.wiki/images/HolsteinBull-GTAVI.jpg?7c416",
-     "thumb": "https://gta.wiki/images/thumb/HolsteinBull-GTAVI.jpg/320px-HolsteinBull-GTAVI.jpg?7c416",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:HolsteinBull-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Coyotes",
-   "title": "Coyotes",
-   "name": "Coyotes",
-   "has": 1,
-   "cands": [
-    {
-     "file": "NorthernCoyote-GTAVI.jpg",
-     "url": "https://gta.wiki/images/NorthernCoyote-GTAVI.jpg?6166a",
-     "thumb": "https://gta.wiki/images/thumb/NorthernCoyote-GTAVI.jpg/320px-NorthernCoyote-GTAVI.jpg?6166a",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:NorthernCoyote-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "characters",
-   "key": "c:Beelzebub",
-   "title": "Beelzebub",
-   "name": "Beelzebub",
-   "has": 1,
-   "cands": [
-    {
-     "file": "Beelzebub-GTAVI-Portrait.png",
-     "url": "https://gta.wiki/images/Beelzebub-GTAVI-Portrait.png?fe84d",
-     "thumb": "https://gta.wiki/images/thumb/Beelzebub-GTAVI-Portrait.png/320px-Beelzebub-GTAVI-Portrait.png?fe84d",
-     "w": 1086,
-     "h": 1086,
-     "page": "https://gta.wiki/wiki/File:Beelzebub-GTAVI-Portrait.png",
-     "score": 84.3
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Crab",
-   "title": "Crab",
-   "name": "Crab",
-   "has": 1,
-   "cands": [
-    {
-     "file": "Crab-GTAVI.jpg",
-     "url": "https://gta.wiki/images/Crab-GTAVI.jpg?35c3e",
-     "thumb": "https://gta.wiki/images/thumb/Crab-GTAVI.jpg/320px-Crab-GTAVI.jpg?35c3e",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Crab-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Crested Caracara",
-   "title": "Crested Caracara",
-   "name": "Crested Caracara",
-   "has": 1,
-   "cands": [
-    {
-     "file": "CrestedCaracara-GTAVI.jpg",
-     "url": "https://gta.wiki/images/CrestedCaracara-GTAVI.jpg?6181a",
-     "thumb": "https://gta.wiki/images/thumb/CrestedCaracara-GTAVI.jpg/320px-CrestedCaracara-GTAVI.jpg?6181a",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:CrestedCaracara-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Crows",
-   "title": "Crows",
-   "name": "Crows",
-   "has": 1,
-   "cands": [
-    {
-     "file": "AmericanCrow-GTAVI.jpg",
-     "url": "https://gta.wiki/images/AmericanCrow-GTAVI.jpg?93c68",
-     "thumb": "https://gta.wiki/images/thumb/AmericanCrow-GTAVI.jpg/320px-AmericanCrow-GTAVI.jpg?93c68",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AmericanCrow-GTAVI.jpg",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-SwampBaitAkulus.jpg",
      "score": 100.0
     }
    ],
@@ -491,66 +742,38 @@
   },
   {
    "kind": "weapons",
-   "key": "w:Jerry Can",
-   "title": "Jerry Can",
-   "name": "Jerry Can",
+   "key": "w:Heavy Sniper",
+   "title": "Heavy Sniper",
+   "name": "Heavy Sniper",
    "has": 1,
    "cands": [
     {
-     "file": "JerryCan-GTAVI.png",
-     "url": "https://gta.wiki/images/JerryCan-GTAVI.png?9492b",
-     "thumb": "https://gta.wiki/images/thumb/JerryCan-GTAVI.png/320px-JerryCan-GTAVI.png?9492b",
+     "file": "WeaponVariant-GTAVI-IslandPoacherFF50.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-IslandPoacherFF50.jpg?7048f",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-IslandPoacherFF50.jpg/320px-WeaponVariant-GTAVI-IslandPoacherFF50.jpg?7048f",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:JerryCan-GTAVI.png",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-IslandPoacherFF50.jpg",
      "score": 100.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "animals",
-   "key": "a:Deer",
-   "title": "Deer",
-   "name": "Deer",
+   "kind": "weapons",
+   "key": "w:K17",
+   "title": "K17",
+   "name": "K17",
    "has": 1,
    "cands": [
     {
-     "file": "WhitetailBuck-GTAVI.jpg",
-     "url": "https://gta.wiki/images/WhitetailBuck-GTAVI.jpg?0659c",
-     "thumb": "https://gta.wiki/images/thumb/WhitetailBuck-GTAVI.jpg/320px-WhitetailBuck-GTAVI.jpg?0659c",
+     "file": "WeaponVariant-GTAVI-EJsK17.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-EJsK17.jpg?34de8",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-EJsK17.jpg/320px-WeaponVariant-GTAVI-EJsK17.jpg?34de8",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:WhitetailBuck-GTAVI.jpg",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-EJsK17.jpg",
      "score": 100.0
-    },
-    {
-     "file": "WhitetailDoe-GTAVI.jpg",
-     "url": "https://gta.wiki/images/WhitetailDoe-GTAVI.jpg?4113b",
-     "thumb": "https://gta.wiki/images/thumb/WhitetailDoe-GTAVI.jpg/320px-WhitetailDoe-GTAVI.jpg?4113b",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:WhitetailDoe-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "vehicles",
-   "key": "v:Blazin' Phoenix",
-   "title": "Blazin' Phoenix",
-   "name": "Blazin' Phoenix",
-   "has": 1,
-   "cands": [
-    {
-     "file": "BlazinPhoenix-GTAVI-FrontQuarter.png",
-     "url": "https://gta.wiki/images/BlazinPhoenix-GTAVI-FrontQuarter.png?8601d",
-     "thumb": "https://gta.wiki/images/thumb/BlazinPhoenix-GTAVI-FrontQuarter.png/320px-BlazinPhoenix-GTAVI-FrontQuarter.png?8601d",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:BlazinPhoenix-GTAVI-FrontQuarter.png",
-     "score": 142.0
     }
    ],
    "asked": false
@@ -563,30 +786,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "AmericanFoxhound-GTAVI-Var2.jpg",
-     "url": "https://gta.wiki/images/AmericanFoxhound-GTAVI-Var2.jpg?187fc",
-     "thumb": "https://gta.wiki/images/thumb/AmericanFoxhound-GTAVI-Var2.jpg/320px-AmericanFoxhound-GTAVI-Var2.jpg?187fc",
+     "file": "AmericanPitBullTerrier-GTAVI-Var3.jpg",
+     "url": "https://gta.wiki/images/AmericanPitBullTerrier-GTAVI-Var3.jpg?96a15",
+     "thumb": "https://gta.wiki/images/thumb/AmericanPitBullTerrier-GTAVI-Var3.jpg/320px-AmericanPitBullTerrier-GTAVI-Var3.jpg?96a15",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AmericanFoxhound-GTAVI-Var2.jpg",
+     "page": "https://gta.wiki/wiki/File:AmericanPitBullTerrier-GTAVI-Var3.jpg",
      "score": 100.0
     },
     {
-     "file": "AmericanFoxhound-GTAVI.jpg",
-     "url": "https://gta.wiki/images/AmericanFoxhound-GTAVI.jpg?a83c4",
-     "thumb": "https://gta.wiki/images/thumb/AmericanFoxhound-GTAVI.jpg/320px-AmericanFoxhound-GTAVI.jpg?a83c4",
+     "file": "AmericanPitBullTerrier-GTAVI.jpg",
+     "url": "https://gta.wiki/images/AmericanPitBullTerrier-GTAVI.jpg?ffce7",
+     "thumb": "https://gta.wiki/images/thumb/AmericanPitBullTerrier-GTAVI.jpg/320px-AmericanPitBullTerrier-GTAVI.jpg?ffce7",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AmericanFoxhound-GTAVI.jpg",
+     "page": "https://gta.wiki/wiki/File:AmericanPitBullTerrier-GTAVI.jpg",
      "score": 100.0
     },
     {
-     "file": "AmericanPitBullTerrier-GTAVI-Var2.jpg",
-     "url": "https://gta.wiki/images/AmericanPitBullTerrier-GTAVI-Var2.jpg?70da9",
-     "thumb": "https://gta.wiki/images/thumb/AmericanPitBullTerrier-GTAVI-Var2.jpg/320px-AmericanPitBullTerrier-GTAVI-Var2.jpg?70da9",
+     "file": "AustralianShepherd-GTAVI.jpg",
+     "url": "https://gta.wiki/images/AustralianShepherd-GTAVI.jpg?bc236",
+     "thumb": "https://gta.wiki/images/thumb/AustralianShepherd-GTAVI.jpg/320px-AustralianShepherd-GTAVI.jpg?bc236",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AmericanPitBullTerrier-GTAVI-Var2.jpg",
+     "page": "https://gta.wiki/wiki/File:AustralianShepherd-GTAVI.jpg",
      "score": 100.0
     }
    ],
@@ -594,102 +817,18 @@
   },
   {
    "kind": "weapons",
-   "key": "w:LMG 6",
-   "title": "LMG 6",
-   "name": "LMG 6",
+   "key": "w:Laird 350",
+   "title": "Laird 350",
+   "name": "Laird 350",
    "has": 1,
    "cands": [
     {
-     "file": "LMG6-GTAVI-Optic-StiffTipRanger-Fitted.png",
-     "url": "https://gta.wiki/images/LMG6-GTAVI-Optic-StiffTipRanger-Fitted.png?74e29",
-     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Optic-StiffTipRanger-Fitted.png/320px-LMG6-GTAVI-Optic-StiffTipRanger-Fitted.png?74e29",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Optic-StiffTipRanger-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "LMG6-GTAVI-Optic-StiffTipRedDot-Fitted.png",
-     "url": "https://gta.wiki/images/LMG6-GTAVI-Optic-StiffTipRedDot-Fitted.png?41e20",
-     "thumb": "https://gta.wiki/images/thumb/LMG6-GTAVI-Optic-StiffTipRedDot-Fitted.png/320px-LMG6-GTAVI-Optic-StiffTipRedDot-Fitted.png?41e20",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:LMG6-GTAVI-Optic-StiffTipRedDot-Fitted.png",
-     "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Eastern Great Horned Owl",
-   "title": "Eastern Great Horned Owl",
-   "name": "Eastern Great Horned Owl",
-   "has": 1,
-   "cands": [
-    {
-     "file": "EasternGreatHornedOwl-GTAVI.jpg",
-     "url": "https://gta.wiki/images/EasternGreatHornedOwl-GTAVI.jpg?fa47c",
-     "thumb": "https://gta.wiki/images/thumb/EasternGreatHornedOwl-GTAVI.jpg/320px-EasternGreatHornedOwl-GTAVI.jpg?fa47c",
+     "file": "WeaponVariant-GTAVI-TwinsLaird350.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-TwinsLaird350.jpg?8b243",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-TwinsLaird350.jpg/320px-WeaponVariant-GTAVI-TwinsLaird350.jpg?8b243",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:EasternGreatHornedOwl-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Eastern Spotted Skunk",
-   "title": "Eastern Spotted Skunk",
-   "name": "Eastern Spotted Skunk",
-   "has": 1,
-   "cands": [
-    {
-     "file": "EasternSpottedSkunk-GTAVI.jpg",
-     "url": "https://gta.wiki/images/EasternSpottedSkunk-GTAVI.jpg?27ddc",
-     "thumb": "https://gta.wiki/images/thumb/EasternSpottedSkunk-GTAVI.jpg/320px-EasternSpottedSkunk-GTAVI.jpg?27ddc",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:EasternSpottedSkunk-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Eels",
-   "title": "Eels",
-   "name": "Eels",
-   "has": 1,
-   "cands": [
-    {
-     "file": "AmericanEel-GTAVI.jpg",
-     "url": "https://gta.wiki/images/AmericanEel-GTAVI.jpg?af145",
-     "thumb": "https://gta.wiki/images/thumb/AmericanEel-GTAVI.jpg/320px-AmericanEel-GTAVI.jpg?af145",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AmericanEel-GTAVI.jpg",
-     "score": 100.0
-    },
-    {
-     "file": "GreenMorayEel-GTAVI.jpg",
-     "url": "https://gta.wiki/images/GreenMorayEel-GTAVI.jpg?2ed32",
-     "thumb": "https://gta.wiki/images/thumb/GreenMorayEel-GTAVI.jpg/320px-GreenMorayEel-GTAVI.jpg?2ed32",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GreenMorayEel-GTAVI.jpg",
-     "score": 100.0
-    },
-    {
-     "file": "SpottedMorayEel-GTAVI.jpg",
-     "url": "https://gta.wiki/images/SpottedMorayEel-GTAVI.jpg?2fbb3",
-     "thumb": "https://gta.wiki/images/thumb/SpottedMorayEel-GTAVI.jpg/320px-SpottedMorayEel-GTAVI.jpg?2fbb3",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:SpottedMorayEel-GTAVI.jpg",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-TwinsLaird350.jpg",
      "score": 100.0
     }
    ],
@@ -703,30 +842,12 @@
    "has": 1,
    "cands": [
     {
-     "file": "Granger3600LX-GTAVI-NCG-2.png",
-     "url": "https://gta.wiki/images/Granger3600LX-GTAVI-NCG-2.png?db909",
-     "thumb": "https://gta.wiki/images/thumb/Granger3600LX-GTAVI-NCG-2.png/320px-Granger3600LX-GTAVI-NCG-2.png?db909",
+     "file": "NationalCoastGuard-GTAVI-TacticalOfficers-BirdInTheHand.png",
+     "url": "https://gta.wiki/images/NationalCoastGuard-GTAVI-TacticalOfficers-BirdInTheHand.png?4338f",
+     "thumb": "https://gta.wiki/images/thumb/NationalCoastGuard-GTAVI-TacticalOfficers-BirdInTheHand.png/320px-NationalCoastGuard-GTAVI-TacticalOfficers-BirdInTheHand.png?4338f",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Granger3600LX-GTAVI-NCG-2.png",
-     "score": 100.0
-    },
-    {
-     "file": "Granger3600LX-GTAVI-NCG-3.png",
-     "url": "https://gta.wiki/images/Granger3600LX-GTAVI-NCG-3.png?88ded",
-     "thumb": "https://gta.wiki/images/thumb/Granger3600LX-GTAVI-NCG-3.png/320px-Granger3600LX-GTAVI-NCG-3.png?88ded",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Granger3600LX-GTAVI-NCG-3.png",
-     "score": 100.0
-    },
-    {
-     "file": "Granger3600LX-GTAVI-NCG.png",
-     "url": "https://gta.wiki/images/Granger3600LX-GTAVI-NCG.png?88ded",
-     "thumb": "https://gta.wiki/images/thumb/Granger3600LX-GTAVI-NCG.png/320px-Granger3600LX-GTAVI-NCG.png?88ded",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Granger3600LX-GTAVI-NCG.png",
+     "page": "https://gta.wiki/wiki/File:NationalCoastGuard-GTAVI-TacticalOfficers-BirdInTheHand.png",
      "score": 100.0
     }
    ],
@@ -740,30 +861,30 @@
    "has": 1,
    "cands": [
     {
-     "file": "M306-GTAVI-Optic-ConvertMicro-Fitted.png",
-     "url": "https://gta.wiki/images/M306-GTAVI-Optic-ConvertMicro-Fitted.png?521f0",
-     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Optic-ConvertMicro-Fitted.png/320px-M306-GTAVI-Optic-ConvertMicro-Fitted.png?521f0",
+     "file": "M306-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
+     "url": "https://gta.wiki/images/M306-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?47291",
+     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png/320px-M306-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png?47291",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Optic-ConvertMicro-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Optic-Flexor3xFixedZoom-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "M306-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png",
-     "url": "https://gta.wiki/images/M306-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png?521f0",
-     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png/320px-M306-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png?521f0",
+     "file": "M306-GTAVI-Optic-Flexor3xFixedZoom.png",
+     "url": "https://gta.wiki/images/M306-GTAVI-Optic-Flexor3xFixedZoom.png?47291",
+     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Optic-Flexor3xFixedZoom.png/320px-M306-GTAVI-Optic-Flexor3xFixedZoom.png?47291",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Optic-Flexor2xFixedZoom-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Optic-Flexor3xFixedZoom.png",
      "score": 96.0
     },
     {
-     "file": "M306-GTAVI-Optic-Flexor2xFixedZoom.png",
-     "url": "https://gta.wiki/images/M306-GTAVI-Optic-Flexor2xFixedZoom.png?c7f0e",
-     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Optic-Flexor2xFixedZoom.png/320px-M306-GTAVI-Optic-Flexor2xFixedZoom.png?c7f0e",
+     "file": "M306-GTAVI-Optic-FlexorMicro-Fitted.png",
+     "url": "https://gta.wiki/images/M306-GTAVI-Optic-FlexorMicro-Fitted.png?47291",
+     "thumb": "https://gta.wiki/images/thumb/M306-GTAVI-Optic-FlexorMicro-Fitted.png/320px-M306-GTAVI-Optic-FlexorMicro-Fitted.png?47291",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Optic-Flexor2xFixedZoom.png",
+     "page": "https://gta.wiki/wiki/File:M306-GTAVI-Optic-FlexorMicro-Fitted.png",
      "score": 96.0
     }
    ],
@@ -777,115 +898,49 @@
    "has": 1,
    "cands": [
     {
-     "file": "M306TMR-GTAVI-Light-AftermathTactical-Fitted.png",
-     "url": "https://gta.wiki/images/M306TMR-GTAVI-Light-AftermathTactical-Fitted.png?28545",
-     "thumb": "https://gta.wiki/images/thumb/M306TMR-GTAVI-Light-AftermathTactical-Fitted.png/320px-M306TMR-GTAVI-Light-AftermathTactical-Fitted.png?28545",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306TMR-GTAVI-Light-AftermathTactical-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "M306TMR-GTAVI-Light-BrighthourTactical-Fitted.png",
-     "url": "https://gta.wiki/images/M306TMR-GTAVI-Light-BrighthourTactical-Fitted.png?28545",
-     "thumb": "https://gta.wiki/images/thumb/M306TMR-GTAVI-Light-BrighthourTactical-Fitted.png/320px-M306TMR-GTAVI-Light-BrighthourTactical-Fitted.png?28545",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306TMR-GTAVI-Light-BrighthourTactical-Fitted.png",
-     "score": 96.0
-    },
-    {
-     "file": "M306TMR-GTAVI-Magazine-10Round-Fitted.png",
-     "url": "https://gta.wiki/images/M306TMR-GTAVI-Magazine-10Round-Fitted.png?28545",
-     "thumb": "https://gta.wiki/images/thumb/M306TMR-GTAVI-Magazine-10Round-Fitted.png/320px-M306TMR-GTAVI-Magazine-10Round-Fitted.png?28545",
-     "w": 1920,
-     "h": 1080,
-     "page": "https://gta.wiki/wiki/File:M306TMR-GTAVI-Magazine-10Round-Fitted.png",
-     "score": 96.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Flamingos",
-   "title": "Flamingos",
-   "name": "Flamingos",
-   "has": 1,
-   "cands": [
-    {
-     "file": "AmericanFlamingo-GTAVI.jpg",
-     "url": "https://gta.wiki/images/AmericanFlamingo-GTAVI.jpg?724f6",
-     "thumb": "https://gta.wiki/images/thumb/AmericanFlamingo-GTAVI.jpg/320px-AmericanFlamingo-GTAVI.jpg?724f6",
+     "file": "WeaponVariant-GTAVI-BlackEagleImportM306TMR.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-BlackEagleImportM306TMR.jpg?f633a",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-BlackEagleImportM306TMR.jpg/320px-WeaponVariant-GTAVI-BlackEagleImportM306TMR.jpg?f633a",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AmericanFlamingo-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Foxes",
-   "title": "Foxes",
-   "name": "Foxes",
-   "has": 1,
-   "cands": [
-    {
-     "file": "AmericanRedFox-GTAVI.jpg",
-     "url": "https://gta.wiki/images/AmericanRedFox-GTAVI.jpg?b6e5d",
-     "thumb": "https://gta.wiki/images/thumb/AmericanRedFox-GTAVI.jpg/320px-AmericanRedFox-GTAVI.jpg?b6e5d",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:AmericanRedFox-GTAVI.jpg",
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-BlackEagleImportM306TMR.jpg",
      "score": 100.0
     },
     {
-     "file": "Fox-GTAVI.jpg",
-     "url": "https://gta.wiki/images/Fox-GTAVI.jpg?5070b",
-     "thumb": "https://gta.wiki/images/thumb/Fox-GTAVI.jpg/320px-Fox-GTAVI.jpg?5070b",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:Fox-GTAVI.jpg",
-     "score": 100.0
+     "file": "M306TMR-GTAVI-Magazine-30Round-Fitted.png",
+     "url": "https://gta.wiki/images/M306TMR-GTAVI-Magazine-30Round-Fitted.png?28545",
+     "thumb": "https://gta.wiki/images/thumb/M306TMR-GTAVI-Magazine-30Round-Fitted.png/320px-M306TMR-GTAVI-Magazine-30Round-Fitted.png?28545",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:M306TMR-GTAVI-Magazine-30Round-Fitted.png",
+     "score": 96.0
+    },
+    {
+     "file": "M306TMR-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
+     "url": "https://gta.wiki/images/M306TMR-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?28545",
+     "thumb": "https://gta.wiki/images/thumb/M306TMR-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png/320px-M306TMR-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?28545",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:M306TMR-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
+     "score": 96.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "animals",
-   "key": "a:Giant Oceanic Manta Ray",
-   "title": "Giant Oceanic Manta Ray",
-   "name": "Giant Oceanic Manta Ray",
+   "kind": "orgs",
+   "key": "o:Port Gellhorn Police Department",
+   "title": "Port Gellhorn Police Department",
+   "name": "Port Gellhorn Police Department",
    "has": 1,
    "cands": [
     {
-     "file": "GiantOceanicMantaRay-GTAVI.jpg",
-     "url": "https://gta.wiki/images/GiantOceanicMantaRay-GTAVI.jpg?ed71e",
-     "thumb": "https://gta.wiki/images/thumb/GiantOceanicMantaRay-GTAVI.jpg/320px-GiantOceanicMantaRay-GTAVI.jpg?ed71e",
+     "file": "PortGellhornPoliceDepartment-GTAVI-Arrest.jpg",
+     "url": "https://gta.wiki/images/PortGellhornPoliceDepartment-GTAVI-Arrest.jpg?b0b5a",
+     "thumb": "https://gta.wiki/images/thumb/PortGellhornPoliceDepartment-GTAVI-Arrest.jpg/320px-PortGellhornPoliceDepartment-GTAVI-Arrest.jpg?b0b5a",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GiantOceanicMantaRay-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Gloriana Opossum",
-   "title": "Gloriana Opossum",
-   "name": "Gloriana Opossum",
-   "has": 1,
-   "cands": [
-    {
-     "file": "GlorianaOpossum-GTAVI.jpg",
-     "url": "https://gta.wiki/images/GlorianaOpossum-GTAVI.jpg?f11d0",
-     "thumb": "https://gta.wiki/images/thumb/GlorianaOpossum-GTAVI.jpg/320px-GlorianaOpossum-GTAVI.jpg?f11d0",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GlorianaOpossum-GTAVI.jpg",
+     "page": "https://gta.wiki/wiki/File:PortGellhornPoliceDepartment-GTAVI-Arrest.jpg",
      "score": 100.0
     }
    ],
@@ -899,87 +954,49 @@
    "has": 1,
    "cands": [
     {
-     "file": "Mediator-GTAVI-Light-ConvertCompact-Fitted.png",
-     "url": "https://gta.wiki/images/Mediator-GTAVI-Light-ConvertCompact-Fitted.png?1239d",
-     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Light-ConvertCompact-Fitted.png/320px-Mediator-GTAVI-Light-ConvertCompact-Fitted.png?1239d",
+     "file": "Mediator-GTAVI-Magazine-33Round-Fitted.png",
+     "url": "https://gta.wiki/images/Mediator-GTAVI-Magazine-33Round-Fitted.png?9b199",
+     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Magazine-33Round-Fitted.png/320px-Mediator-GTAVI-Magazine-33Round-Fitted.png?9b199",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Light-ConvertCompact-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Magazine-33Round-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Mediator-GTAVI-Magazine-24Round-Fitted.png",
-     "url": "https://gta.wiki/images/Mediator-GTAVI-Magazine-24Round-Fitted.png?9b199",
-     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Magazine-24Round-Fitted.png/320px-Mediator-GTAVI-Magazine-24Round-Fitted.png?9b199",
+     "file": "Mediator-GTAVI-Magazine-33Round.png",
+     "url": "https://gta.wiki/images/Mediator-GTAVI-Magazine-33Round.png?1239d",
+     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Magazine-33Round.png/320px-Mediator-GTAVI-Magazine-33Round.png?1239d",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Magazine-24Round-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Magazine-33Round.png",
      "score": 96.0
     },
     {
-     "file": "Mediator-GTAVI-Magazine-24Round.png",
-     "url": "https://gta.wiki/images/Mediator-GTAVI-Magazine-24Round.png?1239d",
-     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Magazine-24Round.png/320px-Mediator-GTAVI-Magazine-24Round.png?1239d",
+     "file": "Mediator-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
+     "url": "https://gta.wiki/images/Mediator-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?9b199",
+     "thumb": "https://gta.wiki/images/thumb/Mediator-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png/320px-Mediator-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png?9b199",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Magazine-24Round.png",
+     "page": "https://gta.wiki/wiki/File:Mediator-GTAVI-Muzzle-AftermathMuzzleBrake-Fitted.png",
      "score": 96.0
     }
    ],
    "asked": false
   },
   {
-   "kind": "animals",
-   "key": "a:Glossy Ibis",
-   "title": "Glossy Ibis",
-   "name": "Glossy Ibis",
+   "kind": "vehicles",
+   "key": "v:Brigade",
+   "title": "Brigade",
+   "name": "Brigade",
    "has": 1,
    "cands": [
     {
-     "file": "GlossyIbis-GTAVI.jpg",
-     "url": "https://gta.wiki/images/GlossyIbis-GTAVI.jpg?955e6",
-     "thumb": "https://gta.wiki/images/thumb/GlossyIbis-GTAVI.jpg/320px-GlossyIbis-GTAVI.jpg?955e6",
+     "file": "Brigade-GTAVI-VDPD.png",
+     "url": "https://gta.wiki/images/Brigade-GTAVI-VDPD.png?614cf",
+     "thumb": "https://gta.wiki/images/thumb/Brigade-GTAVI-VDPD.png/320px-Brigade-GTAVI-VDPD.png?614cf",
      "w": 3840,
      "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GlossyIbis-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Golden Eagle",
-   "title": "Golden Eagle",
-   "name": "Golden Eagle",
-   "has": 1,
-   "cands": [
-    {
-     "file": "GoldenEagle-GTAVI.jpg",
-     "url": "https://gta.wiki/images/GoldenEagle-GTAVI.jpg?4661d",
-     "thumb": "https://gta.wiki/images/thumb/GoldenEagle-GTAVI.jpg/320px-GoldenEagle-GTAVI.jpg?4661d",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GoldenEagle-GTAVI.jpg",
-     "score": 100.0
-    }
-   ],
-   "asked": false
-  },
-  {
-   "kind": "animals",
-   "key": "a:Gopher Tortoise",
-   "title": "Gopher Tortoise",
-   "name": "Gopher Tortoise",
-   "has": 1,
-   "cands": [
-    {
-     "file": "GopherTortoise-GTAVI.jpg",
-     "url": "https://gta.wiki/images/GopherTortoise-GTAVI.jpg?3a443",
-     "thumb": "https://gta.wiki/images/thumb/GopherTortoise-GTAVI.jpg/320px-GopherTortoise-GTAVI.jpg?3a443",
-     "w": 3840,
-     "h": 2160,
-     "page": "https://gta.wiki/wiki/File:GopherTortoise-GTAVI.jpg",
+     "page": "https://gta.wiki/wiki/File:Brigade-GTAVI-VDPD.png",
      "score": 100.0
     }
    ],
@@ -993,30 +1010,67 @@
    "has": 1,
    "cands": [
     {
-     "file": "Moreland850-GTAVI-Forend-Tactical-Fitted.png",
-     "url": "https://gta.wiki/images/Moreland850-GTAVI-Forend-Tactical-Fitted.png?0fc7a",
-     "thumb": "https://gta.wiki/images/thumb/Moreland850-GTAVI-Forend-Tactical-Fitted.png/320px-Moreland850-GTAVI-Forend-Tactical-Fitted.png?0fc7a",
+     "file": "WeaponVariant-GTAVI-CPDMoreland850.jpg",
+     "url": "https://gta.wiki/images/WeaponVariant-GTAVI-CPDMoreland850.jpg?9c8b6",
+     "thumb": "https://gta.wiki/images/thumb/WeaponVariant-GTAVI-CPDMoreland850.jpg/320px-WeaponVariant-GTAVI-CPDMoreland850.jpg?9c8b6",
+     "w": 3840,
+     "h": 2160,
+     "page": "https://gta.wiki/wiki/File:WeaponVariant-GTAVI-CPDMoreland850.jpg",
+     "score": 100.0
+    },
+    {
+     "file": "Moreland850-GTAVI-Light-AftermathTactical-Fitted.png",
+     "url": "https://gta.wiki/images/Moreland850-GTAVI-Light-AftermathTactical-Fitted.png?0fc7a",
+     "thumb": "https://gta.wiki/images/thumb/Moreland850-GTAVI-Light-AftermathTactical-Fitted.png/320px-Moreland850-GTAVI-Light-AftermathTactical-Fitted.png?0fc7a",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Moreland850-GTAVI-Forend-Tactical-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Moreland850-GTAVI-Light-AftermathTactical-Fitted.png",
      "score": 96.0
     },
     {
-     "file": "Moreland850-GTAVI-IronSight-NightGlow-Fitted.png",
-     "url": "https://gta.wiki/images/Moreland850-GTAVI-IronSight-NightGlow-Fitted.png?018ff",
-     "thumb": "https://gta.wiki/images/thumb/Moreland850-GTAVI-IronSight-NightGlow-Fitted.png/320px-Moreland850-GTAVI-IronSight-NightGlow-Fitted.png?018ff",
+     "file": "Moreland850-GTAVI-Light-BrighthourTactical-Fitted.png",
+     "url": "https://gta.wiki/images/Moreland850-GTAVI-Light-BrighthourTactical-Fitted.png?0fc7a",
+     "thumb": "https://gta.wiki/images/thumb/Moreland850-GTAVI-Light-BrighthourTactical-Fitted.png/320px-Moreland850-GTAVI-Light-BrighthourTactical-Fitted.png?0fc7a",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Moreland850-GTAVI-IronSight-NightGlow-Fitted.png",
+     "page": "https://gta.wiki/wiki/File:Moreland850-GTAVI-Light-BrighthourTactical-Fitted.png",
+     "score": 96.0
+    }
+   ],
+   "asked": false
+  },
+  {
+   "kind": "weapons",
+   "key": "w:Morgan",
+   "title": "Morgan",
+   "name": "Morgan",
+   "has": 1,
+   "cands": [
+    {
+     "file": "Morgan-GTAVI-Optic-FlexorMicro.png",
+     "url": "https://gta.wiki/images/Morgan-GTAVI-Optic-FlexorMicro.png?bd20f",
+     "thumb": "https://gta.wiki/images/thumb/Morgan-GTAVI-Optic-FlexorMicro.png/320px-Morgan-GTAVI-Optic-FlexorMicro.png?bd20f",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:Morgan-GTAVI-Optic-FlexorMicro.png",
      "score": 96.0
     },
     {
-     "file": "Moreland850-GTAVI-IronSight-NightGlow.png",
-     "url": "https://gta.wiki/images/Moreland850-GTAVI-IronSight-NightGlow.png?0fc7a",
-     "thumb": "https://gta.wiki/images/thumb/Moreland850-GTAVI-IronSight-NightGlow.png/320px-Moreland850-GTAVI-IronSight-NightGlow.png?0fc7a",
+     "file": "Morgan-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "url": "https://gta.wiki/images/Morgan-GTAVI-Optic-StiffTipMicro-Fitted.png?bd20f",
+     "thumb": "https://gta.wiki/images/thumb/Morgan-GTAVI-Optic-StiffTipMicro-Fitted.png/320px-Morgan-GTAVI-Optic-StiffTipMicro-Fitted.png?bd20f",
      "w": 1920,
      "h": 1080,
-     "page": "https://gta.wiki/wiki/File:Moreland850-GTAVI-IronSight-NightGlow.png",
+     "page": "https://gta.wiki/wiki/File:Morgan-GTAVI-Optic-StiffTipMicro-Fitted.png",
+     "score": 96.0
+    },
+    {
+     "file": "Morgan-GTAVI-Optic-StiffTipMicro.png",
+     "url": "https://gta.wiki/images/Morgan-GTAVI-Optic-StiffTipMicro.png?bd20f",
+     "thumb": "https://gta.wiki/images/thumb/Morgan-GTAVI-Optic-StiffTipMicro.png/320px-Morgan-GTAVI-Optic-StiffTipMicro.png?bd20f",
+     "w": 1920,
+     "h": 1080,
+     "page": "https://gta.wiki/wiki/File:Morgan-GTAVI-Optic-StiffTipMicro.png",
      "score": 96.0
     }
    ],
